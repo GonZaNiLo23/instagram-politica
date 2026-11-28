@@ -442,3 +442,4 @@
 - 2026-11-28 07:30 UTC (publicación 08:00 Madrid) · 1 · @vox_es ("Broche de oro histórico", 94,2 s) · descartado: sin voz ni frases (habla: false), montaje de cierre de campaña sin medida concreta; viral 319
 - 2026-11-28 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-11-28 11:30 UTC (publicación 12:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-11-28 13:30 UTC (publicación 14:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
