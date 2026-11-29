@@ -220,3 +220,5 @@
 - 2026-11-28T11:00:47.698Z · 081-devolucion-14-dias: TikTok ERROR:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
 - 2026-11-28T18:01:05.835Z · 082-puente-7-diciembre v3: PUBLICADA en Instagram https://www.instagram.com/reel/DgS2U2Ez4HA/
 - 2026-11-28T18:01:08.779Z · 082-puente-7-diciembre: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-11-29T11:00:43.138Z · 084-multa-dgt-pronto-pago v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgUrC6WSl7w/
+- 2026-11-29T11:00:46.162Z · 084-multa-dgt-pronto-pago: TikTok en la bandeja de borradores (falta publicarlo desde la app)
