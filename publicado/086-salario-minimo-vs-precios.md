@@ -1,3 +1,7 @@
+# 086-salario-minimo-vs-precios · texto del post (v2)
+
+## Texto del post
+
 El salario mínimo subió un 61 % de 2018 a 2025. Los precios, un 22 %.
 
 En 2018 era de 735,90 € al mes (14 pagas); en 2025, de 1.184 €. Los precios en general (IPCA, índice armonizado de la UE, media anual) subieron un 22 % entre esos años. Descontada la inflación, el mínimo compra un 31 % más (cálculo propio: 1,609 ÷ 1,224).
