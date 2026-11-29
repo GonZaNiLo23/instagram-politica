@@ -88,3 +88,4 @@
 - 2026-11-28: si la cola ya cubre hoy y mañana, basta leer cola+programado-hoy y salir (2 llamadas).
 - [nube, 2026-11-29] Rutina claude.ai: red igual (curl 000). Informe y salida en ~3 min, sin subagentes. Huecos del 30-11 y 1-12 para produccion.yml.
 - 2026-11-29 produccion.yml: 2 piezas en ~1 h; hoy ya cubierto, solo se encargó el 30-11. Pedir en el encargo que los sellos no tapen rótulos ahorra vuelta (086).
+- 2026-11-29 (2.ª pasada nube): hoy y mañana cubiertos; salida en 2 llamadas sin agentes.
