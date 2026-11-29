@@ -454,3 +454,4 @@
 - 2026-11-29 13:30 UTC (publicación 16:00 Madrid) · 3 · @santi_abascal (mensaje de jornada electoral, tramo 3,8–25,52 s; declaración del líder con frase clara, viral 597,6, sin medida concreta; subtítulos cotejados con la transcripción; solo se atribuyen sus propias palabras) · publicado am20261129-1330-abascal-jornada
 - 2026-11-29 13:30 UTC · 2 · @vox_es («¡Hoy es el día!», 11,2 s) · descartado: solo «Otra vez» repetido, sin frase política ni tramo de 15–40 s; viral 532,4
 - 2026-11-29 15:30 UTC (publicación 16:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-11-29 17:30 UTC (publicación 18:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
