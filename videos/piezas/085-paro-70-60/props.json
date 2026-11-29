@@ -1,0 +1,707 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.89,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 90,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "ganchoP",
+            "a": "70 %",
+            "b": "180 DÍAS",
+            "y": 330,
+            "tamano": 130
+          },
+          {
+            "tipo": "rotulo",
+            "texto": "PRESTACIÓN POR DESEMPLEO",
+            "y": 700,
+            "en": -1,
+            "tamano": 64
+          },
+          {
+            "tipo": "escalonP",
+            "y": 1190,
+            "h": 330,
+            "lleno": true,
+            "cae": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ganchoP",
+          "a": "70 %",
+          "b": "180 DÍAS",
+          "y": 310,
+          "tamano": 130
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "70 % de tu base reguladora",
+          "y": 620,
+          "en": 1,
+          "tamano": 64
+        },
+        {
+          "tipo": "escalonP",
+          "y": 1190,
+          "h": 330,
+          "ini": 0.05,
+          "dur": 1.2,
+          "cae": 1.5
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Prestación contributiva · Fuente: SEPE"
+          ],
+          "en": 2,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 5.26,
+      "fin": 13.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#14213D"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Base reguladora: 1.500 €/mes",
+          "y": 420,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasP",
+          "y": 1180,
+          "hMax": 440,
+          "en1": 2.3600000000000003,
+          "en2": 5.46
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio con las reglas del SEPE"
+          ],
+          "en": 0.3,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 13.98,
+      "fin": 18.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#14213D"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Base reguladora = media de tus bases de cotización",
+          "y": 420,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calP",
+          "y": 780,
+          "en": 0.3,
+          "junta": 2.4,
+          "yCifra": 1060
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "No es tu sueldo neto"
+          ],
+          "en": 2,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 18.66,
+      "fin": 26.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Mínimo y máximo de la prestación, por hijos a cargo",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.67
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Base > 1.750 € → menos del 70 %",
+          "y": 330,
+          "en": 3.77,
+          "tamano": 64
+        },
+        {
+          "tipo": "bandaP",
+          "y": 720,
+          "en": 0.4,
+          "pulsa": 3.82
+        },
+        {
+          "tipo": "tarjetasP",
+          "filas": [
+            "SIN HIJOS: 560 – 1.225 €",
+            "1 HIJO: 749 – 1.400 €",
+            "2 O MÁS: 749 – 1.575 €"
+          ],
+          "y": 890,
+          "en": 1.5,
+          "paso": 0.5
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "IPREM 2026: 600 €/mes. Cuantías mensuales, SEPE"
+          ],
+          "en": 0.3,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 26.46,
+      "fin": 27.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "70 % → 60 %",
+          "y": 330,
+          "tamano": 110,
+          "en": 0.05
+        },
+        {
+          "tipo": "escalonP",
+          "y": 1190,
+          "h": 330,
+          "lleno": true,
+          "cae": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 27.98,
+      "fin": 31.69,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿Te parece bien que baje a los 180 días?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "botonesP",
+          "y": 860,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "inicio": 31.69,
+      "fin": 35.89,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "70 % → 60 %",
+          "pregunta": "¿Te parece bien que baje a los 180 días?",
+          "cta": "siguenos",
+          "tamano": 104,
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "085-paro-70-60",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Paro:",
+      "inicio": 0,
+      "fin": 0.64
+    },
+    {
+      "t": "cobras",
+      "inicio": 0.76,
+      "fin": 1.12
+    },
+    {
+      "t": "el",
+      "inicio": 1.2,
+      "fin": 1.28
+    },
+    {
+      "t": "setenta",
+      "inicio": 1.36,
+      "fin": 1.76
+    },
+    {
+      "t": "por",
+      "inicio": 1.92,
+      "fin": 2
+    },
+    {
+      "t": "ciento.",
+      "inicio": 2.08,
+      "fin": 2.8
+    },
+    {
+      "t": "Pero",
+      "inicio": 2.84,
+      "fin": 2.96
+    },
+    {
+      "t": "solo",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "t": "durante",
+      "inicio": 3.36,
+      "fin": 3.68
+    },
+    {
+      "t": "ciento",
+      "inicio": 3.84,
+      "fin": 4.08
+    },
+    {
+      "t": "ochenta",
+      "inicio": 4.24,
+      "fin": 4.48
+    },
+    {
+      "t": "días.",
+      "inicio": 4.64,
+      "fin": 5.04
+    },
+    {
+      "t": "Imagina",
+      "inicio": 5.36,
+      "fin": 5.76
+    },
+    {
+      "t": "una",
+      "inicio": 5.84,
+      "fin": 5.92
+    },
+    {
+      "t": "base",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "t": "de",
+      "inicio": 6.24,
+      "fin": 6.32
+    },
+    {
+      "t": "mil",
+      "inicio": 6.4,
+      "fin": 6.56
+    },
+    {
+      "t": "quinientos",
+      "inicio": 6.64,
+      "fin": 7.04
+    },
+    {
+      "t": "euros.",
+      "inicio": 7.2,
+      "fin": 7.84
+    },
+    {
+      "t": "Los",
+      "inicio": 7.92,
+      "fin": 8
+    },
+    {
+      "t": "primeros",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "t": "ciento",
+      "inicio": 8.48,
+      "fin": 8.72
+    },
+    {
+      "t": "ochenta",
+      "inicio": 8.8,
+      "fin": 9.04
+    },
+    {
+      "t": "días:",
+      "inicio": 9.12,
+      "fin": 9.68
+    },
+    {
+      "t": "mil",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "t": "cincuenta.",
+      "inicio": 9.92,
+      "fin": 10.8
+    },
+    {
+      "t": "Después,",
+      "inicio": 10.92,
+      "fin": 11.44
+    },
+    {
+      "t": "el",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "t": "sesenta",
+      "inicio": 11.68,
+      "fin": 12
+    },
+    {
+      "t": "por",
+      "inicio": 12.08,
+      "fin": 12.24
+    },
+    {
+      "t": "ciento:",
+      "inicio": 12.28,
+      "fin": 12.88
+    },
+    {
+      "t": "novecientos.",
+      "inicio": 12.92,
+      "fin": 14
+    },
+    {
+      "t": "La",
+      "inicio": 14.08,
+      "fin": 14.16
+    },
+    {
+      "t": "base",
+      "inicio": 14.32,
+      "fin": 14.48
+    },
+    {
+      "t": "es",
+      "inicio": 14.64,
+      "fin": 14.8
+    },
+    {
+      "t": "la",
+      "inicio": 14.84,
+      "fin": 14.88
+    },
+    {
+      "t": "media",
+      "inicio": 14.96,
+      "fin": 15.2
+    },
+    {
+      "t": "de",
+      "inicio": 15.24,
+      "fin": 15.28
+    },
+    {
+      "t": "lo",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "t": "cotizado",
+      "inicio": 15.44,
+      "fin": 15.92
+    },
+    {
+      "t": "en",
+      "inicio": 15.96,
+      "fin": 16
+    },
+    {
+      "t": "tus",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "t": "últimos",
+      "inicio": 16.24,
+      "fin": 16.64
+    },
+    {
+      "t": "ciento",
+      "inicio": 16.72,
+      "fin": 16.96
+    },
+    {
+      "t": "ochenta",
+      "inicio": 17.04,
+      "fin": 17.36
+    },
+    {
+      "t": "días",
+      "inicio": 17.44,
+      "fin": 17.68
+    },
+    {
+      "t": "trabajados.",
+      "inicio": 17.76,
+      "fin": 18.72
+    },
+    {
+      "t": "Pero",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "t": "hay",
+      "inicio": 18.96,
+      "fin": 19.04
+    },
+    {
+      "t": "techo:",
+      "inicio": 19.12,
+      "fin": 19.76
+    },
+    {
+      "t": "sin",
+      "inicio": 19.84,
+      "fin": 19.92
+    },
+    {
+      "t": "hijos,",
+      "inicio": 19.96,
+      "fin": 20.56
+    },
+    {
+      "t": "mil",
+      "inicio": 20.64,
+      "fin": 20.72
+    },
+    {
+      "t": "doscientos",
+      "inicio": 20.8,
+      "fin": 21.32
+    },
+    {
+      "t": "veinticinco.",
+      "inicio": 21.36,
+      "fin": 22.4
+    },
+    {
+      "t": "Con",
+      "inicio": 22.48,
+      "fin": 22.56
+    },
+    {
+      "t": "más",
+      "inicio": 22.6,
+      "fin": 22.72
+    },
+    {
+      "t": "de",
+      "inicio": 22.8,
+      "fin": 22.88
+    },
+    {
+      "t": "mil",
+      "inicio": 22.96,
+      "fin": 23.04
+    },
+    {
+      "t": "setecientos",
+      "inicio": 23.12,
+      "fin": 23.68
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 23.76,
+      "fin": 24.08
+    },
+    {
+      "t": "de",
+      "inicio": 24.16,
+      "fin": 24.24
+    },
+    {
+      "t": "base,",
+      "inicio": 24.4,
+      "fin": 24.8
+    },
+    {
+      "t": "ya",
+      "inicio": 24.88,
+      "fin": 24.96
+    },
+    {
+      "t": "no",
+      "inicio": 25.04,
+      "fin": 25.12
+    },
+    {
+      "t": "llegas",
+      "inicio": 25.173,
+      "fin": 25.44
+    },
+    {
+      "t": "al",
+      "inicio": 25.48,
+      "fin": 25.52
+    },
+    {
+      "t": "setenta.",
+      "inicio": 25.6,
+      "fin": 26.48
+    },
+    {
+      "t": "Setenta",
+      "inicio": 26.56,
+      "fin": 26.8
+    },
+    {
+      "t": "por",
+      "inicio": 26.88,
+      "fin": 27.04
+    },
+    {
+      "t": "ciento",
+      "inicio": 27.147,
+      "fin": 27.36
+    },
+    {
+      "t": "y",
+      "inicio": 27.6,
+      "fin": 27.68
+    },
+    {
+      "t": "luego",
+      "inicio": 27.76,
+      "fin": 28
+    },
+    {
+      "t": "sesenta.",
+      "inicio": 28.08,
+      "fin": 28.96
+    },
+    {
+      "t": "¿Te",
+      "inicio": 28.987,
+      "fin": 29.04
+    },
+    {
+      "t": "parece",
+      "inicio": 29.12,
+      "fin": 29.36
+    },
+    {
+      "t": "bien",
+      "inicio": 29.44,
+      "fin": 29.6
+    },
+    {
+      "t": "que",
+      "inicio": 29.68,
+      "fin": 29.76
+    },
+    {
+      "t": "baje",
+      "inicio": 29.84,
+      "fin": 30
+    },
+    {
+      "t": "a",
+      "inicio": 30.04,
+      "fin": 30.08
+    },
+    {
+      "t": "los",
+      "inicio": 30.16,
+      "fin": 30.24
+    },
+    {
+      "t": "ciento",
+      "inicio": 30.32,
+      "fin": 30.56
+    },
+    {
+      "t": "ochenta",
+      "inicio": 30.64,
+      "fin": 30.88
+    },
+    {
+      "t": "días?",
+      "inicio": 30.96,
+      "fin": 31.76
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 31.787,
+      "fin": 32.24
+    },
+    {
+      "t": "para",
+      "inicio": 32.32,
+      "fin": 32.48
+    },
+    {
+      "t": "estar",
+      "inicio": 32.6,
+      "fin": 32.72
+    },
+    {
+      "t": "informado.",
+      "inicio": 32.8,
+      "fin": 33.44
+    }
+  ]
+}

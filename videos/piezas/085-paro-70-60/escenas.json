@@ -1,0 +1,261 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.89,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 90,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "ganchoP",
+            "a": "70 %",
+            "b": "180 DÍAS",
+            "y": 330,
+            "tamano": 130
+          },
+          {
+            "tipo": "rotulo",
+            "texto": "PRESTACIÓN POR DESEMPLEO",
+            "y": 700,
+            "en": -1,
+            "tamano": 64
+          },
+          {
+            "tipo": "escalonP",
+            "y": 1190,
+            "h": 330,
+            "lleno": true,
+            "cae": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ganchoP",
+          "a": "70 %",
+          "b": "180 DÍAS",
+          "y": 310,
+          "tamano": 130
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "70 % de tu base reguladora",
+          "y": 620,
+          "en": 1,
+          "tamano": 64
+        },
+        {
+          "tipo": "escalonP",
+          "y": 1190,
+          "h": 330,
+          "ini": 0.05,
+          "dur": 1.2,
+          "cae": 1.5
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Prestación contributiva · Fuente: SEPE"
+          ],
+          "en": 2,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 5.26,
+      "fin": 13.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#14213D"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Base reguladora: 1.500 €/mes",
+          "y": 420,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasP",
+          "y": 1180,
+          "hMax": 440,
+          "en1": 2.3600000000000003,
+          "en2": 5.46
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio con las reglas del SEPE"
+          ],
+          "en": 0.3,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 13.98,
+      "fin": 18.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#14213D"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Base reguladora = media de tus bases de cotización",
+          "y": 420,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calP",
+          "y": 780,
+          "en": 0.3,
+          "junta": 2.4,
+          "yCifra": 1060
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "No es tu sueldo neto"
+          ],
+          "en": 2,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 18.66,
+      "fin": 26.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Mínimo y máximo de la prestación, por hijos a cargo",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.67
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Base > 1.750 € → menos del 70 %",
+          "y": 330,
+          "en": 3.77,
+          "tamano": 64
+        },
+        {
+          "tipo": "bandaP",
+          "y": 720,
+          "en": 0.4,
+          "pulsa": 3.82
+        },
+        {
+          "tipo": "tarjetasP",
+          "filas": [
+            "SIN HIJOS: 560 – 1.225 €",
+            "1 HIJO: 749 – 1.400 €",
+            "2 O MÁS: 749 – 1.575 €"
+          ],
+          "y": 890,
+          "en": 1.5,
+          "paso": 0.5
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "IPREM 2026: 600 €/mes. Cuantías mensuales, SEPE"
+          ],
+          "en": 0.3,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 26.46,
+      "fin": 27.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "70 % → 60 %",
+          "y": 330,
+          "tamano": 110,
+          "en": 0.05
+        },
+        {
+          "tipo": "escalonP",
+          "y": 1190,
+          "h": 330,
+          "lleno": true,
+          "cae": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 27.98,
+      "fin": 31.69,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿Te parece bien que baje a los 180 días?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "botonesP",
+          "y": 860,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "inicio": 31.69,
+      "fin": 35.89,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "70 % → 60 %",
+          "pregunta": "¿Te parece bien que baje a los 180 días?",
+          "cta": "siguenos",
+          "tamano": 104,
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "plantilla": "flash",
+  "duracion": 33.72,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 45,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "SALARIO MÍNIMO +61 %",
+            "y": 340,
+            "tamano": 104,
+            "en": -1
+          },
+          {
+            "tipo": "rotulo",
+            "texto": "8 años en cifras",
+            "y": 630,
+            "en": -1,
+            "tamano": 64
+          },
+          {
+            "tipo": "barrasVSerie",
+            "max": 70,
+            "w": 170,
+            "tamEtiqueta": 64,
+            "vivo": true,
+            "base": 1150,
+            "hMax": 330,
+            "centros": [
+              290,
+              730
+            ],
+            "barras": [
+              {
+                "etiqueta": "SMI",
+                "valor": 61,
+                "color": "#14213D",
+                "en": -1,
+                "dur": 0.05,
+                "prefijo": "+",
+                "dec": false
+              },
+              {
+                "etiqueta": "¿PRECIOS?",
+                "valor": 0,
+                "en": -1,
+                "contorno": true,
+                "altoContorno": 150
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "SALARIO MÍNIMO +61 %",
+          "y": 320,
+          "tamano": 104,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "8 años en cifras",
+          "y": 610,
+          "en": -1,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "max": 70,
+          "w": 170,
+          "tamEtiqueta": 64,
+          "vivo": true,
+          "base": 1100,
+          "hMax": 330,
+          "centros": [
+            290,
+            730
+          ],
+          "barras": [
+            {
+              "etiqueta": "SMI",
+              "valor": 61,
+              "color": "#14213D",
+              "en": -1,
+              "dur": 1,
+              "prefijo": "+",
+              "dec": false
+            },
+            {
+              "etiqueta": "¿PRECIOS?",
+              "valor": 0,
+              "en": 3.0799999999999996,
+              "contorno": true,
+              "altoContorno": 150
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "2018 → 2025 · euros al mes, 14 pagas",
+            "BOE · cálculo propio"
+          ],
+          "en": 0.2,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 4.3,
+      "fin": 11.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "barrasHSerie",
+          "filas": [
+            {
+              "etiqueta": "2018: 735,90 €/mes",
+              "valor": 735.9,
+              "color": "#14213D",
+              "en": 0.1
+            },
+            {
+              "etiqueta": "2025: 1.184 €/mes",
+              "valor": 1184,
+              "color": "#F2B134",
+              "en": 4.04
+            }
+          ],
+          "max": 1200,
+          "paso": 400,
+          "sufijoEje": " €",
+          "y0": 360,
+          "alto": 200,
+          "vivo": true
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "+448 € al mes",
+          "y": 900,
+          "en": 4.64,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1.184 − 735,90 = 448,10 €",
+          "y": 1050,
+          "en": 5.34,
+          "tamano": 64
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 700,
+          "y": 860,
+          "desde": 40,
+          "angulo": -5,
+          "tamano": 80,
+          "en": 6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Salario mínimo interprofesional ·",
+            "14 pagas · bruto"
+          ],
+          "en": 0.4,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 11.5,
+      "fin": 18.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PRECIOS EN GENERAL +22 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "max": 70,
+          "w": 170,
+          "tamEtiqueta": 64,
+          "vivo": true,
+          "base": 800,
+          "hMax": 220,
+          "centros": [
+            200,
+            640
+          ],
+          "lineasRef": [
+            {
+              "valor": 22,
+              "en": 1.5,
+              "color": "#14213D"
+            }
+          ],
+          "barras": [
+            {
+              "etiqueta": "SMI",
+              "valor": 61,
+              "color": "#14213D",
+              "en": -1,
+              "dur": 0.05,
+              "prefijo": "+",
+              "dec": false
+            },
+            {
+              "etiqueta": "PRECIOS",
+              "valor": 22,
+              "color": "#B4BBC8",
+              "en": 0.1,
+              "dur": 1.2,
+              "prefijo": "+",
+              "dec": false
+            }
+          ]
+        },
+        {
+          "tipo": "ejemploG",
+          "y": 905
+        },
+        {
+          "tipo": "cestaS",
+          "y": 985,
+          "cx": 260,
+          "en": 2.6999999999999997,
+          "cambio": 4.720000000000001
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "IPCA (índice de precios armonizado de la UE),",
+            "media anual · Eurostat"
+          ],
+          "en": 0.4,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 18.06,
+      "fin": 22.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PODER DE COMPRA DEL SMI +31 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "max": 70,
+          "w": 160,
+          "tamEtiqueta": 64,
+          "vivo": true,
+          "base": 900,
+          "hMax": 330,
+          "centros": [
+            180,
+            450,
+            770
+          ],
+          "barras": [
+            {
+              "etiqueta": "SMI",
+              "valor": 61,
+              "color": "#14213D",
+              "en": -1,
+              "dur": 0.05,
+              "prefijo": "+",
+              "dec": false
+            },
+            {
+              "etiqueta": "PRECIOS",
+              "valor": 22,
+              "color": "#B4BBC8",
+              "en": -1,
+              "dur": 0.05,
+              "prefijo": "+",
+              "dec": false,
+              "cx": 450
+            },
+            {
+              "etiqueta": "COMPRA",
+              "valor": 31,
+              "color": "#F2B134",
+              "en": 2.1399999999999997,
+              "dur": 1,
+              "prefijo": "+",
+              "dec": false
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "CÁLCULO",
+            "PROPIO"
+          ],
+          "x": 540,
+          "y": 470,
+          "desde": 40,
+          "angulo": -5,
+          "tamano": 72,
+          "en": 2.94
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1,609 ÷ 1,224 = 1,31",
+          "y": 1030,
+          "en": 2.04,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio con datos del BOE y Eurostat"
+          ],
+          "en": 0.3,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 22.34,
+      "fin": 25.87,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "BRUTO · 14 PAGAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "No es el sueldo medio",
+          "y": 440,
+          "en": 0.4,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasS",
+          "n": 14,
+          "texto": "1.184 €",
+          "y": 560,
+          "en": 0.3,
+          "paso": 0.07
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "× 14 = 16.576 € al año",
+          "y": 860,
+          "en": 1.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "NO MIDE:",
+            "SUELDO MEDIO"
+          ],
+          "x": 470,
+          "y": 960,
+          "desde": 40,
+          "angulo": -4,
+          "tamano": 64,
+          "en": 1.9
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "RD 87/2025, art. 3"
+          ],
+          "en": 0.5,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 25.87,
+      "fin": 29.53,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿MÁS QUE LOS PRECIOS… O AL MISMO RITMO?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "MÁS",
+          "b": "AL MISMO RITMO",
+          "y": 540,
+          "en": 0.5
+        },
+        {
+          "tipo": "barrasVSerie",
+          "max": 70,
+          "w": 170,
+          "tamEtiqueta": 64,
+          "vivo": true,
+          "base": 1090,
+          "hMax": 230,
+          "centros": [
+            290,
+            730
+          ],
+          "barras": [
+            {
+              "etiqueta": "SMI",
+              "valor": 61,
+              "color": "#14213D",
+              "en": -1,
+              "dur": 0.05,
+              "prefijo": "+",
+              "dec": false
+            },
+            {
+              "etiqueta": "PRECIOS",
+              "valor": 22,
+              "color": "#B4BBC8",
+              "en": -1,
+              "dur": 0.05,
+              "prefijo": "+",
+              "dec": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 29.53,
+      "fin": 33.72,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿AL MISMO RITMO?",
+          "cta": "siguenos",
+          "tamano": 76,
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

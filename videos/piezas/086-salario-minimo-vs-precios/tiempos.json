@@ -1,0 +1,423 @@
+{
+  "palabras": [
+    {
+      "t": "Salario",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "t": "mínimo:",
+      "inicio": 0.48,
+      "fin": 1.12
+    },
+    {
+      "t": "sesenta",
+      "inicio": 1.24,
+      "fin": 1.6
+    },
+    {
+      "t": "y",
+      "inicio": 1.68,
+      "fin": 1.76
+    },
+    {
+      "t": "uno",
+      "inicio": 1.84,
+      "fin": 1.92
+    },
+    {
+      "t": "por",
+      "inicio": 2,
+      "fin": 2.16
+    },
+    {
+      "t": "ciento",
+      "inicio": 2.24,
+      "fin": 2.48
+    },
+    {
+      "t": "más.",
+      "inicio": 2.56,
+      "fin": 2.96
+    },
+    {
+      "t": "¿Y",
+      "inicio": 3.28,
+      "fin": 3.36
+    },
+    {
+      "t": "los",
+      "inicio": 3.44,
+      "fin": 3.52
+    },
+    {
+      "t": "precios?",
+      "inicio": 3.6,
+      "fin": 4.2
+    },
+    {
+      "t": "En",
+      "inicio": 4.4,
+      "fin": 4.48
+    },
+    {
+      "t": "dos",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "t": "mil",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "t": "dieciocho,",
+      "inicio": 4.88,
+      "fin": 5.44
+    },
+    {
+      "t": "setecientos",
+      "inicio": 5.6,
+      "fin": 6.24
+    },
+    {
+      "t": "treinta",
+      "inicio": 6.32,
+      "fin": 6.56
+    },
+    {
+      "t": "y",
+      "inicio": 6.6,
+      "fin": 6.64
+    },
+    {
+      "t": "cinco",
+      "inicio": 6.72,
+      "fin": 6.88
+    },
+    {
+      "t": "con",
+      "inicio": 7.04,
+      "fin": 7.2
+    },
+    {
+      "t": "noventa",
+      "inicio": 7.24,
+      "fin": 7.52
+    },
+    {
+      "t": "euros.",
+      "inicio": 7.68,
+      "fin": 8.4
+    },
+    {
+      "t": "En",
+      "inicio": 8.44,
+      "fin": 8.48
+    },
+    {
+      "t": "dos",
+      "inicio": 8.56,
+      "fin": 8.64
+    },
+    {
+      "t": "mil",
+      "inicio": 8.72,
+      "fin": 8.8
+    },
+    {
+      "t": "veinticinco,",
+      "inicio": 8.84,
+      "fin": 9.76
+    },
+    {
+      "t": "mil",
+      "inicio": 9.84,
+      "fin": 9.92
+    },
+    {
+      "t": "ciento",
+      "inicio": 10.08,
+      "fin": 10.32
+    },
+    {
+      "t": "ochenta",
+      "inicio": 10.4,
+      "fin": 10.72
+    },
+    {
+      "t": "y",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "t": "cuatro.",
+      "inicio": 10.88,
+      "fin": 11.36
+    },
+    {
+      "t": "Los",
+      "inicio": 11.6,
+      "fin": 11.76
+    },
+    {
+      "t": "precios",
+      "inicio": 11.84,
+      "fin": 12.16
+    },
+    {
+      "t": "subieron",
+      "inicio": 12.24,
+      "fin": 12.56
+    },
+    {
+      "t": "un",
+      "inicio": 12.64,
+      "fin": 12.72
+    },
+    {
+      "t": "veintidós",
+      "inicio": 12.8,
+      "fin": 13.28
+    },
+    {
+      "t": "por",
+      "inicio": 13.44,
+      "fin": 13.52
+    },
+    {
+      "t": "ciento.",
+      "inicio": 13.6,
+      "fin": 14.32
+    },
+    {
+      "t": "Imagina",
+      "inicio": 14.4,
+      "fin": 14.72
+    },
+    {
+      "t": "una",
+      "inicio": 14.8,
+      "fin": 14.88
+    },
+    {
+      "t": "compra",
+      "inicio": 14.96,
+      "fin": 15.2
+    },
+    {
+      "t": "de",
+      "inicio": 15.28,
+      "fin": 15.36
+    },
+    {
+      "t": "cien",
+      "inicio": 15.44,
+      "fin": 15.6
+    },
+    {
+      "t": "euros:",
+      "inicio": 15.68,
+      "fin": 16.24
+    },
+    {
+      "t": "serían",
+      "inicio": 16.32,
+      "fin": 16.72
+    },
+    {
+      "t": "ciento",
+      "inicio": 16.76,
+      "fin": 17.04
+    },
+    {
+      "t": "veintidós.",
+      "inicio": 17.12,
+      "fin": 18.08
+    },
+    {
+      "t": "Descontados",
+      "inicio": 18.16,
+      "fin": 18.64
+    },
+    {
+      "t": "los",
+      "inicio": 18.72,
+      "fin": 18.8
+    },
+    {
+      "t": "precios,",
+      "inicio": 18.88,
+      "fin": 19.44
+    },
+    {
+      "t": "el",
+      "inicio": 19.52,
+      "fin": 19.6
+    },
+    {
+      "t": "mínimo",
+      "inicio": 19.68,
+      "fin": 19.92
+    },
+    {
+      "t": "compra",
+      "inicio": 20,
+      "fin": 20.32
+    },
+    {
+      "t": "un",
+      "inicio": 20.4,
+      "fin": 20.48
+    },
+    {
+      "t": "treinta",
+      "inicio": 20.56,
+      "fin": 20.88
+    },
+    {
+      "t": "y",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "t": "uno",
+      "inicio": 21.08,
+      "fin": 21.12
+    },
+    {
+      "t": "por",
+      "inicio": 21.28,
+      "fin": 21.36
+    },
+    {
+      "t": "ciento",
+      "inicio": 21.44,
+      "fin": 21.68
+    },
+    {
+      "t": "más.",
+      "inicio": 21.76,
+      "fin": 22.4
+    },
+    {
+      "t": "Ojo:",
+      "inicio": 22.44,
+      "fin": 22.96
+    },
+    {
+      "t": "son",
+      "inicio": 23.12,
+      "fin": 23.28
+    },
+    {
+      "t": "euros",
+      "inicio": 23.36,
+      "fin": 23.68
+    },
+    {
+      "t": "brutos,",
+      "inicio": 23.76,
+      "fin": 24.32
+    },
+    {
+      "t": "en",
+      "inicio": 24.44,
+      "fin": 24.56
+    },
+    {
+      "t": "catorce",
+      "inicio": 24.6,
+      "fin": 25.04
+    },
+    {
+      "t": "pagas.",
+      "inicio": 25.12,
+      "fin": 25.92
+    },
+    {
+      "t": "¿El",
+      "inicio": 25.973,
+      "fin": 26.08
+    },
+    {
+      "t": "mínimo",
+      "inicio": 26.133,
+      "fin": 26.4
+    },
+    {
+      "t": "debe",
+      "inicio": 26.44,
+      "fin": 26.56
+    },
+    {
+      "t": "subir",
+      "inicio": 26.64,
+      "fin": 26.96
+    },
+    {
+      "t": "más",
+      "inicio": 27.04,
+      "fin": 27.2
+    },
+    {
+      "t": "que",
+      "inicio": 27.24,
+      "fin": 27.28
+    },
+    {
+      "t": "los",
+      "inicio": 27.36,
+      "fin": 27.52
+    },
+    {
+      "t": "precios…",
+      "inicio": 27.64,
+      "fin": 28.24
+    },
+    {
+      "t": "o",
+      "inicio": 28.28,
+      "fin": 28.32
+    },
+    {
+      "t": "al",
+      "inicio": 28.4,
+      "fin": 28.48
+    },
+    {
+      "t": "mismo",
+      "inicio": 28.56,
+      "fin": 28.72
+    },
+    {
+      "t": "ritmo?",
+      "inicio": 28.8,
+      "fin": 29.6
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 29.627,
+      "fin": 30.08
+    },
+    {
+      "t": "para",
+      "inicio": 30.16,
+      "fin": 30.32
+    },
+    {
+      "t": "estar",
+      "inicio": 30.44,
+      "fin": 30.56
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.76,
+      "fin": 31.36
+    }
+  ],
+  "duracion": 31.320816,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}

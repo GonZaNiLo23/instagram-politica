@@ -115,4 +115,8 @@
 
 - [festivos, BOE-A-2025-21667, 082 2026-11-27] WebFetch de txt.php da la tabla mal columnada: baja el PDF (boe.es/boe/dias/2025/10/28/pdfs/BOE-A-2025-21667.pdf) y ábrelo con Read; la p. 4 trae la imagen del anexo. Lunes 7-12: 10 marcas ** (And, Ara, Ast, Cant, CyL, Ext, Mad, Mur, Rio, Melilla); 9 sin marca. Prensa (Infobae, Que.es) discrepa: manda el BOE.
 
+- [SMI, 086 2026-11-29] La serie "8 años" ya estaba entera (12 episodios); SMI 2018 = RD 1077/2017 (BOE-A-2017-15848, 735,90 €×14), 2025 = RD 87/2025 (BOE-A-2025-2576, 1.184), 2026 = RD 126/2026 (BOE-A-2026-3815, 1.221). WebSearch con allowed_domains ["boe.es"] da las cuantías; IPCA total ES 2018 = 81,69 (prc_hicp_ainr, coicop18=TOTAL) abrió en la nube.
+
+- [paro, SEPE, 085 2026-11-29] LGSS consolidada (BOE-A-2015-11724) no llega a los arts. 270–271 con WebFetch (cada offset sube ~20 arts.; ni el PDF consolidado se lee). Primaria sí: sepe.es/dam/jcr:22e56e65-c269-4f04-96bd-3dc86daf8fc8/hoja_informativa_contributiva.pdf (Read sobre el PDF guardado: 70/60, base 180 días, topes 175/200/225 % IPREM+1/6, tabla de duración) y sepe.es/HomeSepe/prestaciones-desempleo/Cuantias-anuales.html (2026: IPREM 600; 560/749 mín.; 1.225/1.400/1.575 máx.). La Guía Laboral de Trabajo aún dice 50 % (obsoleta).
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
