@@ -1,0 +1,96 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 25.22,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 21.72,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 21.72,
+          "fundidoFin": 21.72
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "ABASCAL PIDE PARTICIPACIÓN MASIVA",
+          "fecha": "29 NOV",
+          "credito": "Vídeo: @santi_abascal"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 2.62,
+              "texto": "Hoy únicamente quiero animar a los españoles"
+            },
+            {
+              "inicio": 2.62,
+              "fin": 5.1,
+              "texto": "a votar a una participación masiva"
+            },
+            {
+              "inicio": 5.1,
+              "fin": 7.28,
+              "texto": "para que no haya que arrepentirse mañana."
+            },
+            {
+              "inicio": 8.06,
+              "fin": 10.82,
+              "texto": "Yo confío en que todas aquellas personas"
+            },
+            {
+              "inicio": 10.82,
+              "fin": 13.5,
+              "texto": "que tienen derecho a voto puedan ejercerlo"
+            },
+            {
+              "inicio": 13.5,
+              "fin": 16.96,
+              "texto": "de manera libre y pacífica en unas elecciones"
+            },
+            {
+              "inicio": 16.96,
+              "fin": 19.02,
+              "texto": "sin ningún tipo de violencia,"
+            },
+            {
+              "inicio": 19.08,
+              "fin": 21.72,
+              "texto": "sin ningún tipo de incidente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 21.72,
+      "fin": 25.22,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Abascal pide votar sin miedo y sin incidentes",
+          "tamano": 84,
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261129-1330-abascal-jornada",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
