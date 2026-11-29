@@ -224,3 +224,5 @@
 - 2026-11-29T11:00:46.162Z · 084-multa-dgt-pronto-pago: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-11-29T14:00:51.383Z · am20261129-1330-abascal-jornada v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgU_pDbNgNY/
 - 2026-11-29T14:00:54.741Z · am20261129-1330-abascal-jornada: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-11-29T18:00:46.816Z · 083-gordo-hacienda v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgVbHGXB7pa/
+- 2026-11-29T18:00:50.445Z · 083-gordo-hacienda: TikTok en la bandeja de borradores (falta publicarlo desde la app)
