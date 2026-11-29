@@ -450,3 +450,4 @@
 - 2026-11-29 07:30 UTC (publicación 08:00 Madrid): sin publicación (ningún candidato llega a 3)
 - 2026-11-29 07:30 UTC · 1 · @partidopopular ("Es hoy ☀️🇪🇸", 96,4 s) · descartado: sin voz ni frases (habla: false), montaje de jornada electoral sin medida concreta; viral 1609,2
 - 2026-11-29 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-11-29 11:30 UTC (publicación 12:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
