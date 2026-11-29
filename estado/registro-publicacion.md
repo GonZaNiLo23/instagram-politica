@@ -222,3 +222,5 @@
 - 2026-11-28T18:01:08.779Z · 082-puente-7-diciembre: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-11-29T11:00:43.138Z · 084-multa-dgt-pronto-pago v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgUrC6WSl7w/
 - 2026-11-29T11:00:46.162Z · 084-multa-dgt-pronto-pago: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-11-29T14:00:51.383Z · am20261129-1330-abascal-jornada v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgU_pDbNgNY/
+- 2026-11-29T14:00:54.741Z · am20261129-1330-abascal-jornada: TikTok en la bandeja de borradores (falta publicarlo desde la app)
