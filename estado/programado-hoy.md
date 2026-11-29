@@ -67,3 +67,4 @@ Para vetar una pieza, di "no" o "para" en el chat: se desprograma.
 | 084-multa-dgt-pronto-pago (v1) | Reel 32 s | Instagram + TikTok () vía cola | 2026-11-29 12:00 | revisiones/guiones/084-…-v1.md (cambios aplicados) · revisiones/videos/084-…-v1.md (9/10). Recomprobar DGT/LGT art. 28 |
 | 083-gordo-hacienda (v2) | Reel 35 s | Instagram + TikTok () vía cola | 2026-11-29 19:00 | revisiones/guiones/083-…-v1.md · revisiones/videos/083-…-v2.md (9/10). Recomprobar Ley 35/2006 DA 33ª; importe Gordo 2026 no verificado (ejemplo rotulado) |
 | 085-paro-70-60 (v1) | Reel 36 s | Instagram + TikTok () vía cola | 2026-11-30 13:30 | revisiones/guiones/085-…-v1.md (literales aplicados) · revisiones/videos/085-…-v1.md (9/10). Recomprobar SEPE cuantías 2026 |
+| 086-salario-minimo-vs-precios (v2) | Reel 34 s | Instagram + TikTok () vía cola | 2026-11-30 19:00 | revisiones/guiones/086-…-v1.md (literales aplicados) · revisiones/videos/086-…-v2.md (9/10). Recomprobar Eurostat/BOE |

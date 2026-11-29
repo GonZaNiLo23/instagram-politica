@@ -180,3 +180,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 083 | gordo-hacienda | 💡 Curiosidad · Bolsillo | Flash | programado | 1 | 2 | 2026-11-29 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-11-28 (produccion.yml):** 29-11 cubierto (084 12:00, 083 19:00). Próximo número libre: 085. Informe en estado/informe-produccion-2026-11-28-nube.md.
 | 085 | paro-70-60 | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-11-30 13:30 (cola) | v1 APROBADO 9/10 |
+| 086 | salario-minimo-vs-precios | 📊 Datos | Flash | programado | 1 | 2 | 2026-11-30 19:00 (cola) | v2 APROBADO 9/10 |
+**2026-11-29 (produccion.yml):** 30-11 cubierto (085 13:30, 086 19:00). Próximo número libre: 087.

@@ -62,7 +62,7 @@ esc(b4, b5, {fondo: 'crema'}, [
     bar('PRECIOS', 22, GRIS, -1, {dec: false, cx: 450}),
     bar('COMPRA', 31, MOST, rel(b4, 53) - 0.2, {dur: 1.0, dec: false}),
   ]}),
-  {tipo: 'selloTexto', lineas: ['CÁLCULO', 'PROPIO'], x: 540, y: 470, desde: 40, angulo: -5, tamano: 72, en: rel(b4, 53) + 0.6},
+  {tipo: 'selloTexto', lineas: ['CÁLCULO', 'PROPIO'], x: 670, y: 470, desde: 20, angulo: -5, tamano: 56, en: rel(b4, 53) + 0.6},
   rot(`1,609 ÷ 1,224 = 1,31`, 1030, rel(b4, 53) - 0.3),
   nota([`Cálculo propio con datos del BOE y Eurostat`], 0.3),
 ]);
@@ -70,9 +70,9 @@ esc(b4, b5, {fondo: 'crema'}, [
 esc(b5, b6, {fondo: 'crema'}, [
   rot(`BRUTO · 14${NB}PAGAS`, 330, 0.05),
   rot('No es el sueldo medio', 440, 0.4),
-  {tipo: 'fichasS', n: 14, texto: `1.184${NB}€`, y: 560, en: 0.3, paso: 0.07},
+  {tipo: 'fichasS', n: 14, texto: `1.184${NB}€`, y: 540, en: 0.3, paso: 0.07},
   rot(`× 14 = 16.576${NB}€ al${NB}año`, 860, 1.2),
-  {tipo: 'selloTexto', lineas: ['NO MIDE:', 'SUELDO MEDIO'], x: 470, y: 960, desde: 40, angulo: -4, tamano: 64, en: 1.9},
+  {tipo: 'selloTexto', lineas: ['NO MIDE:', 'SUELDO MEDIO'], x: 470, y: 950, desde: 40, angulo: -4, tamano: 54, en: 1.9},
   nota(['RD 87/2025, art. 3'], 0.5),
 ]);
 // 6a · Pregunta
