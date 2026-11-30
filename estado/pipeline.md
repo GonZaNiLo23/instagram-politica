@@ -183,3 +183,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 086 | salario-minimo-vs-precios | 📊 Datos | Flash | programado | 1 | 2 | 2026-11-30 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-11-29 (produccion.yml):** 30-11 cubierto (085 13:30, 086 19:00). Próximo número libre: 087.
 | am20261129-1330-abascal-jornada | Al minuto | Abascal pide participación masiva | publicando (Al minuto horario) |
+**2026-11-30 (rutina claude.ai):** sin red; 30-11 cubierto (085, 086); 1-12 vacío para produccion.yml. Próximo número libre: 087.
