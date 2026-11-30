@@ -1279,5 +1279,12 @@
     "hora": "2026-11-30T08:00:00.000Z",
     "estado": "pendiente",
     "aprobacion": "Al minuto horario: publicación directa sin revisores, autorizada por la persona usuaria el 2026-10-29 (respeta estado/vetos.md)"
+  },
+  {
+    "pieza": "087-iva-alquiler-30-noches",
+    "version": "v2",
+    "hora": "2026-12-01T13:30:00+01:00",
+    "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/087-iva-alquiler-30-noches-v1.md APROBADO (literales aplicados) · revisiones/videos/087-iva-alquiler-30-noches-v2.md APROBADO test 9/10",
+    "estado": "pendiente"
   }
 ]

@@ -1,0 +1,605 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.52,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 45,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "PISO POR DÍAS: IVA",
+            "y": 340,
+            "tamano": 96,
+            "en": -1
+          },
+          {
+            "tipo": "calAl",
+            "y": 800
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "PISO POR DÍAS: IVA",
+          "y": 330,
+          "tamano": 96,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1 dic",
+          "y": 610,
+          "en": 0.8,
+          "tamano": 64
+        },
+        {
+          "tipo": "calAl",
+          "y": 780
+        }
+      ]
+    },
+    {
+      "inicio": 4.54,
+      "fin": 12.22,
+      "fondo": "crema",
+      "fuente": "BOE, RDL 29/2026, art. 7",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "≤ 30 noches · IVA 10 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.680000000000001
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO: 100 € → +10 € IVA",
+          "y": 330,
+          "en": 4.78,
+          "tamano": 64
+        },
+        {
+          "tipo": "nochesAl",
+          "y": 610,
+          "en": 0.2,
+          "dur": 2
+        },
+        {
+          "tipo": "facturaAl",
+          "y": 830,
+          "en": 4.88
+        }
+      ]
+    },
+    {
+      "inicio": 12.22,
+      "fin": 15.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vive ahí: exento",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "exentoAl",
+          "modo": "casa",
+          "y": 740,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 15.5,
+      "fin": 21.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "> 30 noches: exento",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "exentoAl",
+          "modo": "noches",
+          "y": 680,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 21.02,
+      "fin": 25.42,
+      "fondo": "crema",
+      "fuente": "LIVA art. 91",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Hotel 10 % = piso por días 10 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "igualAl",
+          "y": 740,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 25.42,
+      "fin": 32.52,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿PISO U HOTEL?",
+          "cta": "siguenos",
+          "tamano": 84,
+          "pulso": true,
+          "yFrase": 420
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Piso",
+          "b": "Hotel",
+          "y": 800,
+          "en": 0.6
+        }
+      ]
+    }
+  ],
+  "id": "087-iva-alquiler-30-noches",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Piso",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "t": "amueblado",
+      "inicio": 0.32,
+      "fin": 0.8
+    },
+    {
+      "t": "por",
+      "inicio": 0.88,
+      "fin": 0.96
+    },
+    {
+      "t": "días:",
+      "inicio": 1,
+      "fin": 1.6
+    },
+    {
+      "t": "IVA",
+      "inicio": 1.76,
+      "fin": 2
+    },
+    {
+      "t": "desde",
+      "inicio": 2.16,
+      "fin": 2.4
+    },
+    {
+      "t": "hoy.",
+      "inicio": 2.48,
+      "fin": 2.8
+    },
+    {
+      "t": "¿Y",
+      "inicio": 3.12,
+      "fin": 3.2
+    },
+    {
+      "t": "el",
+      "inicio": 3.28,
+      "fin": 3.36
+    },
+    {
+      "t": "alquiler",
+      "inicio": 3.44,
+      "fin": 3.76
+    },
+    {
+      "t": "de",
+      "inicio": 3.8,
+      "fin": 3.84
+    },
+    {
+      "t": "siempre?",
+      "inicio": 3.92,
+      "fin": 4.44
+    },
+    {
+      "t": "Hasta",
+      "inicio": 4.64,
+      "fin": 4.88
+    },
+    {
+      "t": "treinta",
+      "inicio": 4.96,
+      "fin": 5.2
+    },
+    {
+      "t": "noches",
+      "inicio": 5.36,
+      "fin": 5.68
+    },
+    {
+      "t": "con",
+      "inicio": 5.76,
+      "fin": 5.84
+    },
+    {
+      "t": "el",
+      "inicio": 5.88,
+      "fin": 5.92
+    },
+    {
+      "t": "mismo",
+      "inicio": 6,
+      "fin": 6.24
+    },
+    {
+      "t": "inquilino:",
+      "inicio": 6.32,
+      "fin": 7.04
+    },
+    {
+      "t": "IVA",
+      "inicio": 7.16,
+      "fin": 7.28
+    },
+    {
+      "t": "del",
+      "inicio": 7.36,
+      "fin": 7.52
+    },
+    {
+      "t": "diez",
+      "inicio": 7.6,
+      "fin": 7.8
+    },
+    {
+      "t": "por",
+      "inicio": 7.84,
+      "fin": 8
+    },
+    {
+      "t": "ciento.",
+      "inicio": 8.08,
+      "fin": 8.72
+    },
+    {
+      "t": "Por",
+      "inicio": 8.76,
+      "fin": 8.8
+    },
+    {
+      "t": "ejemplo,",
+      "inicio": 8.84,
+      "fin": 9.44
+    },
+    {
+      "t": "por",
+      "inicio": 9.52,
+      "fin": 9.6
+    },
+    {
+      "t": "cada",
+      "inicio": 9.68,
+      "fin": 9.84
+    },
+    {
+      "t": "cien",
+      "inicio": 10,
+      "fin": 10.16
+    },
+    {
+      "t": "euros",
+      "inicio": 10.24,
+      "fin": 10.48
+    },
+    {
+      "t": "de",
+      "inicio": 10.52,
+      "fin": 10.56
+    },
+    {
+      "t": "alquiler,",
+      "inicio": 10.64,
+      "fin": 11.2
+    },
+    {
+      "t": "diez",
+      "inicio": 11.28,
+      "fin": 11.48
+    },
+    {
+      "t": "de",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "t": "IVA.",
+      "inicio": 11.68,
+      "fin": 12
+    },
+    {
+      "t": "Si",
+      "inicio": 12.32,
+      "fin": 12.4
+    },
+    {
+      "t": "el",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "t": "anfitrión",
+      "inicio": 12.56,
+      "fin": 12.96
+    },
+    {
+      "t": "vive",
+      "inicio": 13.04,
+      "fin": 13.28
+    },
+    {
+      "t": "ahí",
+      "inicio": 13.32,
+      "fin": 13.44
+    },
+    {
+      "t": "habitualmente,",
+      "inicio": 13.56,
+      "fin": 14.4
+    },
+    {
+      "t": "sigue",
+      "inicio": 14.48,
+      "fin": 14.64
+    },
+    {
+      "t": "exento.",
+      "inicio": 14.72,
+      "fin": 15.4
+    },
+    {
+      "t": "Una",
+      "inicio": 15.6,
+      "fin": 15.76
+    },
+    {
+      "t": "vivienda",
+      "inicio": 15.8,
+      "fin": 16.16
+    },
+    {
+      "t": "amueblada",
+      "inicio": 16.24,
+      "fin": 16.64
+    },
+    {
+      "t": "alquilada",
+      "inicio": 16.72,
+      "fin": 17.2
+    },
+    {
+      "t": "más",
+      "inicio": 17.28,
+      "fin": 17.44
+    },
+    {
+      "t": "de",
+      "inicio": 17.48,
+      "fin": 17.52
+    },
+    {
+      "t": "treinta",
+      "inicio": 17.68,
+      "fin": 17.92
+    },
+    {
+      "t": "noches,",
+      "inicio": 18,
+      "fin": 18.56
+    },
+    {
+      "t": "sin",
+      "inicio": 18.64,
+      "fin": 18.72
+    },
+    {
+      "t": "servicios",
+      "inicio": 18.8,
+      "fin": 19.2
+    },
+    {
+      "t": "de",
+      "inicio": 19.28,
+      "fin": 19.387
+    },
+    {
+      "t": "hotel,",
+      "inicio": 19.493,
+      "fin": 19.84
+    },
+    {
+      "t": "sigue",
+      "inicio": 19.92,
+      "fin": 20.16
+    },
+    {
+      "t": "exenta.",
+      "inicio": 20.24,
+      "fin": 20.8
+    },
+    {
+      "t": "El",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "t": "hotel",
+      "inicio": 21.28,
+      "fin": 21.52
+    },
+    {
+      "t": "ya",
+      "inicio": 21.6,
+      "fin": 21.68
+    },
+    {
+      "t": "tributa",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "t": "al",
+      "inicio": 22.12,
+      "fin": 22.16
+    },
+    {
+      "t": "diez",
+      "inicio": 22.24,
+      "fin": 22.36
+    },
+    {
+      "t": "por",
+      "inicio": 22.4,
+      "fin": 22.56
+    },
+    {
+      "t": "ciento:",
+      "inicio": 22.667,
+      "fin": 23.2
+    },
+    {
+      "t": "ahora",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "t": "el",
+      "inicio": 23.56,
+      "fin": 23.6
+    },
+    {
+      "t": "piso",
+      "inicio": 23.68,
+      "fin": 23.92
+    },
+    {
+      "t": "por",
+      "inicio": 23.96,
+      "fin": 24
+    },
+    {
+      "t": "días,",
+      "inicio": 24.08,
+      "fin": 24.64
+    },
+    {
+      "t": "también.",
+      "inicio": 24.72,
+      "fin": 25.32
+    },
+    {
+      "t": "¿Piso",
+      "inicio": 25.52,
+      "fin": 25.76
+    },
+    {
+      "t": "por",
+      "inicio": 25.84,
+      "fin": 25.92
+    },
+    {
+      "t": "días",
+      "inicio": 25.96,
+      "fin": 26.32
+    },
+    {
+      "t": "u",
+      "inicio": 26.48,
+      "fin": 26.56
+    },
+    {
+      "t": "hotel",
+      "inicio": 26.72,
+      "fin": 26.88
+    },
+    {
+      "t": "en",
+      "inicio": 26.92,
+      "fin": 26.96
+    },
+    {
+      "t": "tu",
+      "inicio": 27.04,
+      "fin": 27.12
+    },
+    {
+      "t": "próxima",
+      "inicio": 27.16,
+      "fin": 27.44
+    },
+    {
+      "t": "escapada?",
+      "inicio": 27.52,
+      "fin": 28.32
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 28.36,
+      "fin": 28.8
+    },
+    {
+      "t": "para",
+      "inicio": 28.88,
+      "fin": 29.04
+    },
+    {
+      "t": "estar",
+      "inicio": 29.16,
+      "fin": 29.28
+    },
+    {
+      "t": "informado.",
+      "inicio": 29.44,
+      "fin": 30.16
+    }
+  ]
+}

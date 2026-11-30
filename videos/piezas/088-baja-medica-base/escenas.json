@@ -1,0 +1,218 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.69,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 70,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "BAJA EN DICIEMBRE: SE MIRA OCTUBRE",
+            "y": 340,
+            "tamano": 100,
+            "en": -1
+          },
+          {
+            "tipo": "calBaja",
+            "y": 920,
+            "flecha": 0,
+            "golpe": false
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "BAJA EN DICIEMBRE: SE MIRA OCTUBRE",
+          "y": 330,
+          "tamano": 100,
+          "en": -1
+        },
+        {
+          "tipo": "calBaja",
+          "y": 920,
+          "flecha": 1.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Enfermedad común o accidente no laboral",
+            "Fuente: BOE"
+          ],
+          "en": 0.9,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 4.94,
+      "fin": 11.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO: baja el 15‑12",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calBaja",
+          "y": 520,
+          "golpe": false,
+          "marca": 0.2,
+          "gris": 3.46,
+          "oct": 4.22
+        },
+        {
+          "tipo": "nominaBaja",
+          "y": 880,
+          "en": 3.14,
+          "enTxt": 4.82
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Base de cotización = lo que consta",
+            "en tu nómina para cotizar"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.82,
+      "fin": 17.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Mes anterior al mes previo",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaBaja",
+          "y": 520,
+          "casillas": 3.74,
+          "sello": 0.74
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cobro mensual, alta todo el mes: entre 30",
+            "Altas recientes: otro cálculo"
+          ],
+          "en": 0.9,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 17.5,
+      "fin": 22.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 casos nuevos · sin cotización mínima",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.25
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1) Menopausia: patología limitante, codificada",
+          "y": 330,
+          "en": 2.3,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetaBaja",
+          "caso": "meno",
+          "y": 600,
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 22.06,
+      "fin": 26.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2) Violencia de género: lesiones acreditadas",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetaBaja",
+          "caso": "meno",
+          "y": 600,
+          "en": -1
+        },
+        {
+          "tipo": "tarjetaBaja",
+          "caso": "viol",
+          "y": 900,
+          "en": 0.3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Con documentos oficiales previos al alta"
+          ],
+          "en": 0.6,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 26.62,
+      "fin": 34.69,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿ÚLTIMO MES O DOS MESES ANTES?",
+          "cta": "siguenos",
+          "tamano": 76,
+          "pulso": true,
+          "yFrase": 420
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Último mes",
+          "b": "2 meses antes",
+          "y": 800,
+          "en": 0.6
+        }
+      ]
+    }
+  ]
+}

@@ -66,8 +66,10 @@ import {REGISTRO_078} from './Fp';
 import {REGISTRO_083} from './Gordo';
 import {REGISTRO_086} from './Salario';
 import {REGISTRO_080} from './Iva';
+import {REGISTRO_087} from './Alquiler';
 import {REGISTRO_084} from './Multa';
 import {REGISTRO_085} from './Paro85';
+import {REGISTRO_088} from './BajaB';
 import {REGISTRO_081} from './Devolucion';
 import {REGISTRO_079} from './Tae';
 import {REGISTRO_037} from './Hipoteca';
@@ -184,9 +186,11 @@ export const REGISTRO: Record<string, React.FC<any>> = {
   ...REGISTRO_083,
   ...REGISTRO_086,
   ...REGISTRO_080,
+  ...REGISTRO_087,
   ...REGISTRO_084,
   ...REGISTRO_085,
   ...REGISTRO_081,
+  ...REGISTRO_088,
   ...REGISTRO_079,
   ...REGISTRO_040,
   ...REGISTRO_037,

@@ -1,183 +1,186 @@
 import React from 'react';
 import {Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../tema';
-import {useEntrada, useSalida} from './util';
+import {useSalida} from './util';
 
 /**
- * Componentes de la pieza 035 (alquiler y decreto 12-N). Todos usan tiempo de ESCENA (segundos desde el inicio de la escena).
- * REGISTRO_035: tiemposA (dos barras de prórroga), votosA (hemiciclo de 69 puntos), bandasA (2019-2030), iconoA (casa, llave, contrato).
+ * Pieza 087 (IVA alquiler de piso por días). SVG a lienzo completo; `en` en segundos desde el inicio de la ESCENA.
+ * REGISTRO_087: calAl (calendario 1 DIC + llave sobre factura), nochesAl (30 casillas), facturaAl (100 € + 10 €),
+ * exentoAl (casa con persona / barra de más de 30 noches, con tick), igualAl (hotel = piso, 10 %).
  */
-const T = C.tinta;
-const useT = () => {
-  const f = useCurrentFrame();
+const usa = () => {
+  const fr = useCurrentFrame();
   const {fps} = useVideoConfig();
-  return f / fps;
+  return {t: fr / fps};
 };
-const cl = (v: number) => Math.max(0, Math.min(1, v));
-const ease = (t: number, a: number, b: number) => Easing.out(Easing.cubic)(cl((t - a) / (b - a)));
+const ease = (t: number, a: number, b: number) =>
+  interpolate(t, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+const lienzo = (children: React.ReactNode, s = 1) => (
+  <div style={{opacity: s}}>
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', left: 0, top: 0}}>{children}</svg>
+  </div>
+);
+const T = (p: {x: number; y: number; s: number; w?: number; a?: string; f?: string; fill?: string; o?: number; children: React.ReactNode}) => (
+  <text x={p.x} y={p.y} textAnchor={(p.a as any) ?? 'middle'} fontFamily={p.f ?? F.texto} fontWeight={p.w ?? 800} fontSize={p.s} fill={p.fill ?? C.tinta} opacity={p.o ?? 1}>{p.children}</text>
+);
+const Tick: React.FC<{x: number; y: number; k: number; r?: number}> = ({x, y, k, r = 64}) => (
+  <g opacity={k} transform={`translate(${x} ${y - (1 - k) * 20})`}>
+    <circle cx={0} cy={0} r={r} fill={C.turquesa} stroke={C.tinta} strokeWidth={6} />
+    <path d={`M${-r * 0.45} ${r * 0.03} L${-r * 0.14} ${r * 0.38} L${r * 0.48} ${-r * 0.35}`} fill="none" stroke={C.crema} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" />
+  </g>
+);
 
-const Lienzo: React.FC<{en?: number; hasta?: number; children: React.ReactNode}> = ({en = 0, hasta, children}) => {
-  const e = useEntrada(en);
+const Llave: React.FC = () => (
+  <g>
+    <circle cx={0} cy={0} r={46} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+    <circle cx={0} cy={0} r={16} fill={C.crema} stroke={C.tinta} strokeWidth={4} />
+    <rect x={-12} y={44} width={24} height={150} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+    <rect x={12} y={130} width={36} height={22} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+    <rect x={12} y={168} width={28} height={22} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+  </g>
+);
+
+/** Calendario "1 DIC" (golpe desde el fotograma 0) y llave que cae sobre una factura con IVA. */
+export const CalAl: React.FC<{y?: number; hasta?: number}> = ({y = 760, hasta}) => {
+  const {t} = usa();
   const s = useSalida(hasta);
-  return (
-    <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0, opacity: Math.min(e, 1) * s, overflow: 'visible'}}>
-      {children}
-    </svg>
+  const pop = 1 + 0.12 * Math.max(0, 1 - t * 3);
+  const caida = ease(t, 0.5, 1.0);
+  const rebote = t > 1.0 ? Math.abs(Math.sin((t - 1.0) * 7)) * Math.max(0, 1 - (t - 1.0) * 1.4) * 22 : 0;
+  const bal = Math.sin(t * 2.4) * 6;
+  const p = 1 + Math.sin(t * 4) * 0.03;
+  return lienzo(
+    <g transform={`translate(0 ${bal})`}>
+      <g transform={`translate(270 ${y + 150}) scale(${pop}) translate(-270 ${-(y + 150)})`}>
+        <rect x={110} y={y} width={320} height={320} fill={C.crema} stroke={C.tinta} strokeWidth={6} />
+        <rect x={110} y={y} width={320} height={86} fill={C.teja} stroke={C.tinta} strokeWidth={6} />
+        <T x={270} y={y + 66} s={60} f={F.cifra} fill={C.crema}>DIC</T>
+        <T x={270} y={y + 250} s={170} f={F.cifra}>1</T>
+      </g>
+      <g transform={`translate(700 ${y + 170}) scale(${p})`}>
+        <path d="M-130 -190 H130 V190 L100 170 L65 190 L30 170 L0 190 L-30 170 L-65 190 L-100 170 L-130 190 Z" fill={C.crema} stroke={C.tinta} strokeWidth={6} />
+        <T x={0} y={-60} s={96} f={F.cifra}>IVA</T>
+        {[10, 70, 130].map((d, i) => <line key={i} x1={-90} y1={d} x2={90} y2={d} stroke={C.piedra} strokeWidth={10} strokeLinecap="round" />)}
+      </g>
+      <g opacity={caida} transform={`translate(872 ${y - 230 + caida * 340 - rebote}) rotate(${(1 - caida) * -12}) scale(0.8)`}>
+        <Llave />
+      </g>
+    </g>,
+    s,
   );
 };
 
-/** Dos barras de tiempo con la misma escala (1 año = 46 px): hoy se detienen en un tope; con el decreto se encadenan sin tope. */
-export const TiemposA: React.FC<{y: number; en?: number; hasta?: number; hoyEn: number[]; topeEn: number; decEn: number[]; puntosEn: number; filaDecEn: number}> = ({y, en = 0, hasta, hoyEn, topeEn, decEn, puntosEn, filaDecEn}) => {
-  const t = useT();
-  const A = 46;
-  const x0 = 90;
-  const H = 92;
-  const bloque = (x: number, w: number, yy: number, k: number, fill: string, txt?: string) => (
-    <g opacity={k} transform={`translate(0 ${(1 - k) * -26})`}>
-      <rect x={x} y={yy} width={w} height={H} rx={8} fill={fill} stroke={T} strokeWidth={6} />
-      {txt ? <text x={x + w / 2} y={yy + 66} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T}>{txt}</text> : null}
+/** 30 casillas (2 filas de 15) que se iluminan una a una. */
+export const NochesAl: React.FC<{y?: number; en?: number; dur?: number; hasta?: number}> = ({y = 600, en = 0.1, dur = 2.0, hasta}) => {
+  const {t} = usa();
+  const s = useSalida(hasta);
+  const bal = Math.sin(t * 2.4) * 5;
+  return lienzo(
+    <g transform={`translate(0 ${bal})`}>
+      {Array.from({length: 30}).map((_, i) => {
+        const f = i % 15;
+        const r = Math.floor(i / 15);
+        const k = ease(t, en + (i / 30) * dur, en + (i / 30) * dur + 0.2);
+        return <rect key={i} x={100 + f * 56} y={y + r * 100} width={50} height={90} fill={k > 0.5 ? C.mostaza : C.crema} stroke={C.tinta} strokeWidth={4} />;
+      })}
+    </g>,
+    s,
+  );
+};
+
+/** Factura de alquiler 100 € con +10 € que sale como moneda. */
+export const FacturaAl: React.FC<{y?: number; en?: number; hasta?: number}> = ({y = 800, en = 0, hasta}) => {
+  const {t} = usa();
+  const s = useSalida(hasta);
+  const k = ease(t, en, en + 0.4);
+  const m = ease(t, en + 0.7, en + 1.1);
+  const bal = Math.sin(t * 2.4) * 7;
+  return lienzo(
+    <g transform={`translate(0 ${bal})`}>
+      <g opacity={k} transform={`translate(330 ${y + 160 + (1 - k) * 40})`}>
+        <path d="M-200 -160 H200 V160 L165 140 L110 160 L55 140 L0 160 L-55 140 L-110 160 L-165 140 L-200 160 Z" fill={C.crema} stroke={C.tinta} strokeWidth={6} />
+        <T x={0} y={20} s={100} f={F.cifra}>100 €</T>
+        {[-95, -135].map((d, i) => <line key={i} x1={-140} y1={d} x2={140 - i * 60} y2={d} stroke={C.piedra} strokeWidth={10} strokeLinecap="round" />)}
+      </g>
+      <g opacity={m} transform={`translate(${690 + (1 - m) * -70} ${y + 160}) scale(${0.6 + 0.4 * m})`}>
+        <circle cx={0} cy={0} r={120} fill={C.mostaza} stroke={C.tinta} strokeWidth={7} />
+        <T x={0} y={26} s={68} f={F.cifra}>+10 €</T>
+      </g>
+    </g>,
+    s,
+  );
+};
+
+/** modo 'casa': casa con persona y tick; modo 'noches': barra con más de 30 noches y tick. */
+export const ExentoAl: React.FC<{y?: number; modo: 'casa' | 'noches'; en?: number; hasta?: number}> = ({y = 700, modo, en = 0.2, hasta}) => {
+  const {t} = usa();
+  const s = useSalida(hasta);
+  const k = ease(t, en, en + 0.4);
+  const tk = ease(t, en + 0.8, en + 1.1);
+  const bal = Math.sin(t * 2.4) * 7;
+  return lienzo(
+    <g transform={`translate(0 ${bal})`}>
+      {modo === 'casa' ? (
+        <g opacity={k} transform={`translate(0 ${(1 - k) * 30})`}>
+          <path d={`M180 ${y + 130} L400 ${y - 40} L620 ${y + 130} V${y + 380} H180 Z`} fill={C.crema} stroke={C.tinta} strokeWidth={7} strokeLinejoin="round" />
+          <rect x={360} y={y + 250} width={80} height={130} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+          <circle cx={290} cy={y + 190} r={34} fill={C.tinta} />
+          <path d={`M245 ${y + 300} Q290 ${y + 220} 335 ${y + 300} V${y + 380} H245 Z`} fill={C.tinta} />
+          <Tick x={760} y={y + 190} k={tk} r={80} />
+        </g>
+      ) : (
+        <g opacity={k}>
+          {Array.from({length: 30}).map((_, i) => (
+            <rect key={i} x={100 + (i % 15) * 56} y={y + Math.floor(i / 15) * 100} width={50} height={90} fill={C.mostaza} stroke={C.tinta} strokeWidth={4} />
+          ))}
+          {Array.from({length: 15}).map((_, i) => {
+            const kk = ease(t, en + 0.3 + i * 0.05, en + 0.55 + i * 0.05);
+            return <rect key={i} x={100 + i * 56} y={y + 200} width={50} height={90} fill={C.piedra} stroke={C.tinta} strokeWidth={4} opacity={kk} />;
+          })}
+          <Tick x={520} y={y + 390} k={tk} r={70} />
+        </g>
+      )}
+    </g>,
+    s,
+  );
+};
+
+/** Hotel (cama) = piso, los dos con moneda del 10 %. */
+export const IgualAl: React.FC<{y?: number; en?: number; hasta?: number}> = ({y = 720, en = 0.2, hasta}) => {
+  const {t} = usa();
+  const s = useSalida(hasta);
+  const a = ease(t, en, en + 0.4);
+  const b = ease(t, en + 0.6, en + 1.0);
+  const e = ease(t, en + 1.2, en + 1.5);
+  const bal = Math.sin(t * 2.4) * 7;
+  const Moneda = (x: number, k: number) => (
+    <g opacity={k} transform={`translate(${x} ${y + 310 + (1 - k) * -20})`}>
+      <circle cx={0} cy={0} r={100} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+      <T x={0} y={20} s={60} f={F.cifra}>10 %</T>
     </g>
   );
-  const yH = y + 80;
-  const yD = y + 330;
-  const kT = ease(t, topeEn, topeEn + 0.35);
-  const kF = ease(t, filaDecEn, filaDecEn + 0.35);
-  const kP = ease(t, puntosEn, puntosEn + 0.4);
-  return (
-    <Lienzo en={en} hasta={hasta}>
-      <text x={x0} y={y + 62} fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T}>HOY</text>
-      {bloque(x0, 5 * A, yH, ease(t, hoyEn[0], hoyEn[0] + 0.3), C.piedra, '5')}
-      {[1, 2, 3].map((i) => bloque(x0 + (4 + i) * A, A, yH, ease(t, hoyEn[i], hoyEn[i] + 0.3), C.turquesa))}
-      <g opacity={kT}>
-        <rect x={x0 + 8 * A + 12} y={yH - 26} width={14} height={H + 52} rx={5} fill={T} />
-        <text x={x0 + 8 * A + 50} y={yH + 66} fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T}>TOPE</text>
+  return lienzo(
+    <g transform={`translate(0 ${bal})`}>
+      <g opacity={a}>
+        <rect x={110} y={y + 90} width={330} height={40} fill={C.tinta} />
+        <rect x={110} y={y + 130} width={330} height={20} fill={C.piedra} stroke={C.tinta} strokeWidth={5} />
+        <rect x={125} y={y + 60} width={110} height={42} rx={12} fill={C.crema} stroke={C.tinta} strokeWidth={5} />
+        <rect x={110} y={y - 10} width={18} height={160} fill={C.tinta} />
+        <rect x={422} y={y + 60} width={18} height={90} fill={C.tinta} />
       </g>
-      <g opacity={kF}>
-        <text x={x0} y={yD - 18} fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T}>DECRETO</text>
+      {Moneda(275, a)}
+      <g opacity={b}>
+        <path d={`M640 ${y + 70} L780 ${y - 30} L920 ${y + 70} V${y + 150} H640 Z`} fill={C.crema} stroke={C.tinta} strokeWidth={6} strokeLinejoin="round" />
+        <rect x={755} y={y + 90} width={50} height={60} fill={C.mostaza} stroke={C.tinta} strokeWidth={5} />
       </g>
-      {bloque(x0, 5 * A, yD, ease(t, decEn[0], decEn[0] + 0.3), C.piedra, '5')}
-      {bloque(x0 + 5 * A, 5 * A, yD, ease(t, decEn[1], decEn[1] + 0.3), C.turquesa, '+5')}
-      {bloque(x0 + 10 * A, 5 * A, yD, ease(t, decEn[2], decEn[2] + 0.3), C.turquesa, '+5')}
-      <text x={x0 + 15 * A + 20} y={yD + 66} fontFamily={F.cifra} fontWeight={700} fontSize={80} fill={T} opacity={kP * (0.6 + 0.4 * Math.abs(Math.sin(t * 4)))}>…</text>
-    </Lienzo>
+      {Moneda(780, b)}
+      <g opacity={e}>
+        <rect x={470} y={y + 280} width={70} height={14} fill={C.tinta} />
+        <rect x={470} y={y + 316} width={70} height={14} fill={C.tinta} />
+      </g>
+    </g>,
+    s,
   );
 };
 
-/** Hemiciclo de 69 puntos: 34 a un lado, 34 al otro y un punto aparte (PNV) que cruza y deja 34 / 35. */
-export const VotosA: React.FC<{y: number; en?: number; hasta?: number; pnvEn: number; pnvDur?: number; etiquetaEn?: number}> = ({y, en = 0, hasta, pnvEn, pnvDur = 0.9, etiquetaEn = 0.4}) => {
-  const t = useT();
-  const cx = 515;
-  const filas = [{R: 420, n: 24}, {R: 340, n: 20}, {R: 260, n: 15}, {R: 180, n: 10}];
-  const seats: {x: number; y: number; a: number}[] = [];
-  filas.forEach((f) => {
-    for (let i = 0; i < f.n; i++) {
-      const a = Math.PI - (Math.PI * i) / (f.n - 1);
-      seats.push({x: cx + f.R * Math.cos(a), y: y - f.R * Math.sin(a), a});
-    }
-  });
-  seats.sort((p, q) => q.a - p.a);
-  const centro = seats[34];
-  const q = interpolate(t, [pnvEn, pnvEn + pnvDur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
-  const ini = {x: 330, y: y - 470};
-  const px = ini.x + (centro.x - ini.x) * q;
-  const py = ini.y + (centro.y - ini.y) * q - 90 * Math.sin(Math.PI * q);
-  const llega = t >= pnvEn + pnvDur;
-  const pulsa = llega ? 1 + 0.5 * Math.max(0, 1 - (t - pnvEn - pnvDur) * 3) : 1;
-  const nContra = llega ? 35 : 34;
-  return (
-    <Lienzo en={en} hasta={hasta}>
-      {seats.map((s, i) => {
-        if (i === 34) {
-          return <circle key={i} cx={s.x} cy={s.y} r={21} fill="none" stroke={T} strokeWidth={4} strokeDasharray="6 7" opacity={llega ? 0 : 0.7} />;
-        }
-        const k = ease(t, 0.05 + (i / 69) * 0.9, 0.35 + (i / 69) * 0.9);
-        const wob = 1 + 0.07 * Math.sin(t * 3 + i * 0.7);
-        return <circle key={i} cx={s.x} cy={s.y} r={21 * k * wob} fill={i < 34 ? C.turquesa : T} stroke={T} strokeWidth={3} />;
-      })}
-      <g opacity={ease(t, etiquetaEn, etiquetaEn + 0.4)}>
-        <circle cx={px} cy={py} r={21 * pulsa} fill={C.mostaza} stroke={T} strokeWidth={5} />
-        {!llega ? <text x={px + 36} y={py + 22} fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T}>PNV</text> : null}
-      </g>
-      <text x={cx - 80} y={y - 40} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={84} fill={C.turquesa} stroke={T} strokeWidth={0}>34</text>
-      <text x={cx + 80} y={y - 40} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={84} fill={T}>{nContra}</text>
-    </Lienzo>
-  );
-};
-
-/** Eje 2019-2030: la banda de contratos firmados 2019-2022 se desplaza a 2027-2030 (vencen). */
-export const BandasA: React.FC<{y: number; en?: number; hasta?: number; bandaEn: number; mueveEn: number}> = ({y, en = 0, hasta, bandaEn, mueveEn}) => {
-  const t = useT();
-  const x0 = 130;
-  const P = 700 / 11;
-  const X = (a: number) => x0 + (a - 2019) * P;
-  const m = Easing.inOut(Easing.cubic)(cl((t - mueveEn) / 1.3));
-  const llega = m >= 1;
-  const bx = X(2019) + (X(2027) - X(2019)) * m;
-  const kB = ease(t, bandaEn, bandaEn + 0.4);
-  const pulso = 6 * Math.sin(t * 5);
-  const kAnio = ease(t, mueveEn + 0.5, mueveEn + 1.0);
-  const anio = (a: number, k: number) => (
-    <text x={X(a)} y={y + 210} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T} opacity={k}>{a}</text>
-  );
-  return (
-    <Lienzo en={en} hasta={hasta}>
-      <rect x={x0} y={y + 80} width={700} height={12} rx={6} fill={T} />
-      {Array.from({length: 12}).map((_, i) => (
-        <rect key={i} x={X(2019 + i) - 3} y={y + 70} width={6} height={32} fill={T} />
-      ))}
-      {anio(2019, kB)}
-      {anio(2022, kB)}
-      {anio(2027, kAnio)}
-      {anio(2030, kAnio)}
-      <rect x={X(2019)} y={y + 20} width={3 * P} height={70} rx={8} fill="none" stroke={T} strokeWidth={4} strokeDasharray="8 8" opacity={m > 0.02 ? kB : 0} />
-      <g opacity={kB}>
-        <rect x={bx} y={y + 14 - pulso / 2} width={3 * P} height={82 + pulso} rx={8} fill={llega ? C.teja : C.mostaza} stroke={T} strokeWidth={6} />
-        <text x={bx + 1.5 * P} y={y - 12} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={T}>{llega ? 'vencen' : 'firmados'}</text>
-      </g>
-    </Lienzo>
-  );
-};
-
-/** Iconos planos para las pastillas: casa, llave, contrato. Pequeño balanceo continuo. */
-export const IconoA: React.FC<{nombre: 'casa' | 'llave' | 'contrato'; x: number; y: number; tamano?: number; en?: number; hasta?: number}> = ({nombre, x, y, tamano = 220, en = 0, hasta}) => {
-  const t = useT();
-  const e = useEntrada(en);
-  const s = useSalida(hasta);
-  const sw = {stroke: T, strokeWidth: 7, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
-  return (
-    <div style={{position: 'absolute', left: x - tamano / 2, top: y - tamano / 2, width: tamano, height: tamano, opacity: Math.min(e, 1) * s, transform: `scale(${0.6 + 0.4 * Math.min(e, 1)}) rotate(${3 * Math.sin(t * 3)}deg)`}}>
-      <svg viewBox="0 0 200 200" width={tamano} height={tamano} style={{overflow: 'visible'}}>
-        {nombre === 'casa' ? (
-          <g>
-            <path d="M20 96 L100 28 L180 96 V176 H20 Z" fill={C.mostaza} {...sw} />
-            <rect x={80} y={118} width={40} height={58} rx={4} fill={C.crema} {...sw} />
-            <rect x={132} y={102} width={26} height={26} rx={3} fill={C.crema} {...sw} strokeWidth={5} />
-          </g>
-        ) : null}
-        {nombre === 'llave' ? (
-          <g>
-            <circle cx={64} cy={100} r={40} fill={C.mostaza} {...sw} />
-            <circle cx={64} cy={100} r={12} fill={C.crema} {...sw} strokeWidth={5} />
-            <path d="M104 100 H184 M156 100 v30 M178 100 v22" fill="none" {...sw} strokeWidth={14} />
-          </g>
-        ) : null}
-        {nombre === 'contrato' ? (
-          <g>
-            <rect x={44} y={14} width={112} height={172} rx={10} fill={C.crema} {...sw} />
-            <rect x={64} y={44} width={72} height={9} rx={4.5} fill={T} />
-            <rect x={64} y={68} width={72} height={9} rx={4.5} fill={T} />
-            <rect x={64} y={92} width={46} height={9} rx={4.5} fill={T} />
-            <path d="M70 148 q14 -22 30 0 t30 -4" fill="none" stroke={C.turquesa} strokeWidth={8} strokeLinecap="round" />
-          </g>
-        ) : null}
-      </svg>
-    </div>
-  );
-};
-
-export const REGISTRO_035: Record<string, React.FC<any>> = {
-  tiemposA: TiemposA,
-  votosA: VotosA,
-  bandasA: BandasA,
-  iconoA: IconoA,
-};
+export const REGISTRO_087: Record<string, React.FC<any>> = {calAl: CalAl, nochesAl: NochesAl, facturaAl: FacturaAl, exentoAl: ExentoAl, igualAl: IgualAl};
