@@ -69,3 +69,4 @@ Para vetar una pieza, di "no" o "para" en el chat: se desprograma.
 | 085-paro-70-60 (v1) | Reel 36 s | Instagram + TikTok () vía cola | 2026-11-30 13:30 | revisiones/guiones/085-…-v1.md (literales aplicados) · revisiones/videos/085-…-v1.md (9/10). Recomprobar SEPE cuantías 2026 |
 | 086-salario-minimo-vs-precios (v2) | Reel 34 s | Instagram + TikTok () vía cola | 2026-11-30 19:00 | revisiones/guiones/086-…-v1.md (literales aplicados) · revisiones/videos/086-…-v2.md (9/10). Recomprobar Eurostat/BOE |
 | 087-iva-alquiler-30-noches (v2) | Reel 32 s | Instagram + TikTok () vía cola | 2026-12-01 13:30 | revisiones/guiones/087-…-v1.md (literales aplicados) · revisiones/videos/087-…-v2.md (9/10). Recomprobar BOE-A-2026-20823 art. 7 |
+| 088-baja-medica-base (v1) | Reel 35 s | Instagram + TikTok () vía cola | 2026-12-01 19:00 | revisiones/guiones/088-…-v1.md (literales aplicados) · revisiones/videos/088-…-v1.md (9/10). Recomprobar BOE-A-2026-21872 (art. 171 LGSS) |

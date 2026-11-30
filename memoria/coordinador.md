@@ -90,3 +90,4 @@
 - 2026-11-29 produccion.yml: 2 piezas en ~1 h; hoy ya cubierto, solo se encargó el 30-11. Pedir en el encargo que los sellos no tapen rótulos ahorra vuelta (086).
 - 2026-11-29 (2.ª pasada nube): hoy y mañana cubiertos; salida en 2 llamadas sin agentes.
 - [nube, 2026-11-30] Rutina claude.ai: red igual (curl 000). Informe y salida en ~3 min, sin subagentes. Huecos del 1-12 para produccion.yml.
+- 2026-11-30: con la propuesta ya redactada, guion+revisión+render en paralelo de 2 piezas cabe bien; los cambios literales del revisor los apliqué con sed/python (sin 2.ª vuelta).

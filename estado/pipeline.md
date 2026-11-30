@@ -186,3 +186,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-11-30 (rutina claude.ai):** sin red; 30-11 cubierto (085, 086); 1-12 vacío para produccion.yml. Próximo número libre: 087.
 | am20261130-0730-alvise-oposicion | Al minuto | Alvise exige a PP y Vox cumplir sus promesas | publicando (Al minuto horario) |
 | 087 | iva-alquiler-30-noches | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-01 13:30 (cola) | v2 APROBADO 9/10 |
+| 088 | baja-medica-base | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-12-01 19:00 (cola) | v1 APROBADO 9/10 |
+**2026-11-30 (produccion.yml):** 1-12 cubierto (087 13:30, 088 19:00). Próximo número libre: 089. Informe en estado/informe-produccion-2026-11-30-nube.md.
