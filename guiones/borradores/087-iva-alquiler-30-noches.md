@@ -4,7 +4,7 @@
 |---|---|
 | Pilar | ⚙️ Cómo funciona · Bolsillo |
 | Formato | Flash (20–35 s) |
-| Duración objetivo | 30 s (82 palabras ÷ 165 × 60 = 29,8 s) |
+| Duración objetivo | 30 s (84 palabras ÷ 165 × 60 = 29,8 s) |
 | Palabras de voz | 82, contadas en el "Texto de voz limpio" final. Frase más larga: 14 palabras |
 | Vigencia | SEMANA (efectos desde el 1-12-2026; publicar el 1-12 a las 13:30) |
 | Portada | "Piso por días: 10 % de IVA" + llave y calendario de 30 noches (4:5) |
@@ -18,8 +18,8 @@ Desde el 1-12-2026, el alquiler de una vivienda amueblada de hasta 30 noches con
 
 | # | Tiempo | Voz en off | En pantalla (rótulo) | Visual / animación |
 |---|---|---|---|---|
-| 1 · Gancho | 0–4,4 s | Piso amueblado por días: IVA desde mañana. ¿Y el alquiler de siempre? | "PISO POR DÍAS: IVA" · "1 dic" | Golpe de texto 120 px desde el fotograma 0 sobre calendario que pasa a "1 DIC"; llave vectorial que cae sobre una factura. |
-| 2 · Primera prueba | 4,4–12 s | Hasta treinta noches con el mismo inquilino: IVA del diez por ciento. Por cada cien euros de alquiler, diez de IVA. | "≤ 30 noches · IVA 10 %" · "EJEMPLO: 100 € → +10 € IVA" | Barra de 30 casillas (noches) iluminadas; factura de 100 € con sello "EJEMPLO" que suma "+10 € IVA". Fuente pequeña: "BOE, RDL 29/2026, art. 7". |
+| 1 · Gancho | 0–4,4 s | Piso amueblado por días: IVA desde hoy. ¿Y el alquiler de siempre? | "PISO POR DÍAS: IVA" · "1 dic" | Golpe de texto 120 px desde el fotograma 0 sobre calendario que pasa a "1 DIC"; llave vectorial que cae sobre una factura. |
+| 2 · Primera prueba | 4,4–12 s | Hasta treinta noches con el mismo inquilino: IVA del diez por ciento. Por ejemplo, por cada cien euros de alquiler, diez de IVA. | "≤ 30 noches · IVA 10 %" · "EJEMPLO: 100 € → +10 € IVA" | Barra de 30 casillas (noches) iluminadas; factura de 100 € con sello "EJEMPLO" que suma "+10 € IVA". Fuente pequeña: "BOE, RDL 29/2026, art. 7". |
 | 3 · Excepciones | 12–20 s | Si el anfitrión vive ahí habitualmente, sigue exento. Una vivienda amueblada alquilada más de treinta noches, sin servicios de hotel, sigue exenta. | "Vive ahí: exento" · "> 30 noches: exento" | Dos llaves con tick verde: casa con persona-icono (RECORTE no necesario, icono) y barra de más de 30 noches. |
 | 4 · Giro | 20–25 s | El hotel ya tributa al diez por ciento: ahora el piso por días, también. | "Hotel 10 % = piso por días 10 %" | Icono de cama de hotel y icono de piso con el mismo "10 %" que se igualan. Fuente: "LIVA art. 91". |
 | 5 · Cierre | 25–30 s | ¿Piso por días u hotel en tu próxima escapada? Síguenos para estar informado. | "¿Piso u hotel?" · "Síguenos" | Dos iconos para elegir; tarjeta de cierre. |
@@ -29,7 +29,7 @@ Pregunta A/B: sí (piso por días u hotel: dos opciones posibles, pregunta de pr
 ## Ganchos alternativos (5, de familias distintas; ver estilo/ganchos-y-temas.md)
 | # | Familia | Voz (frase 1 ≤ 8 pal.; total ≤ 14) | Texto del fotograma 1 | Tú | Choque | Bucle | Breve | Verdad | Total |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Tu bolsillo / bucle | Piso amueblado por días: IVA desde mañana. ¿Y el alquiler de siempre? | PISO POR DÍAS: IVA | 1 | 1 | 1 | 1 | 1 | 5 |
+| 1 | Tu bolsillo / bucle | Piso amueblado por días: IVA desde hoy. ¿Y el alquiler de siempre? | PISO POR DÍAS: IVA | 1 | 1 | 1 | 1 | 1 | 5 |
 | 2 | Tú en la situación | Si reservas un piso por días, ahora lleva IVA. | ¿PISO POR DÍAS? IVA | 1 | 0 | 0 | 1 | 0 | 2 |
 | 3 | Lo que crees que sabes | ¿El alquiler de un piso no lleva IVA? Depende de las noches. | ¿ALQUILER SIN IVA? | 0 | 1 | 1 | 0 | 1 | 3 |
 | 4 | Contradicción | Alquilar un piso era exento. Treinta noches, y ya no. | ≤ 30 NOCHES: IVA | 0 | 1 | 1 | 1 | 1 | 4 |
@@ -38,9 +38,9 @@ Pregunta A/B: sí (piso por días u hotel: dos opciones posibles, pregunta de pr
 (Elegido: el 1, 5/5. Verdad: art. 20.Uno.23.º e') LIVA, con efectos desde el 1-12-2026: apartamento o vivienda amueblados, duración a favor de un mismo arrendatario ≤ 30 noches; el matiz "salvo residencia habitual del arrendador" va en el bloque 3. La 2 y la 5 descartadas por Verdad 0: "reservas… lleva IVA" y "paga como un hotel" afirman un efecto en el precio o una equivalencia que el BOE no dice.)
 
 ## Texto de voz limpio
-Piso amueblado por días: IVA desde mañana. ¿Y el alquiler de siempre? Hasta treinta noches con el mismo inquilino: IVA del diez por ciento. Por cada cien euros de alquiler, diez de IVA. Si el anfitrión vive ahí habitualmente, sigue exento. Una vivienda amueblada alquilada más de treinta noches, sin servicios de hotel, sigue exenta. El hotel ya tributa al diez por ciento: ahora el piso por días, también. ¿Piso por días u hotel en tu próxima escapada? Síguenos para estar informado.
+Piso amueblado por días: IVA desde hoy. ¿Y el alquiler de siempre? Hasta treinta noches con el mismo inquilino: IVA del diez por ciento. Por ejemplo, por cada cien euros de alquiler, diez de IVA. Si el anfitrión vive ahí habitualmente, sigue exento. Una vivienda amueblada alquilada más de treinta noches, sin servicios de hotel, sigue exenta. El hotel ya tributa al diez por ciento: ahora el piso por días, también. ¿Piso por días u hotel en tu próxima escapada? Síguenos para estar informado.
 
-Recuento por frase: 7 + 5 + 12 + 9 + 8 + 14 + 14 + 9 + 4 = 82 palabras (29,8 s a 165 pal/min). El bloque explicativo (frases 5–6) son 22 palabras = 27 % de la voz.
+Recuento por frase: 7 + 5 + 12 + 9 + 8 + 14 + 14 + 9 + 4 = 84 palabras (29,8 s a 165 pal/min). El bloque explicativo (frases 5–6) son 22 palabras = 27 % de la voz.
 
 ## Autoevaluación de formato Reel/TikTok
 9/10. Gancho con tú, choque y bucle (se resuelve en el bloque 3) en 12 palabras; primera prueba inmediata con ejemplo; A/B y CTA. Dudoso: el giro (hotel y piso al mismo 10 %) es más "cómo funciona" que sorpresa; el efecto en el precio al huésped no se afirma (decisión del anfitrión). Convalidación, art. 8 (IBI) y servicios de hotel van al post.
