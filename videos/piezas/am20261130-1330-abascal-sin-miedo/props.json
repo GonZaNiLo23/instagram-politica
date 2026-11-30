@@ -1,0 +1,81 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 23.6,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 20.1,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 20.1,
+          "fundidoFin": 20.1
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "ABASCAL: SIN REVANCHA CONTRA OTROS VOTANTES",
+          "fecha": "30 NOV",
+          "credito": "Vídeo: @vox_es"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 4.9,
+              "texto": "No tenemos ningún ánimo de revancha hacia los votantes de otros partidos"
+            },
+            {
+              "inicio": 4.95,
+              "fin": 8.2,
+              "texto": "Lo que va a pasar en España en los próximos años es que"
+            },
+            {
+              "inicio": 8.25,
+              "fin": 12.65,
+              "texto": "muchas personas a las que se ha asustado con los mensajes de Vox,"
+            },
+            {
+              "inicio": 12.7,
+              "fin": 16.15,
+              "texto": "a las que el mensaje de Vox les ha llegado retorcido y mal traducido,"
+            },
+            {
+              "inicio": 16.2,
+              "fin": 20.1,
+              "texto": "van a darse cuenta de que no había nada que temer, que todo va a ir bien"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 20.1,
+      "fin": 23.6,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Abascal promete que Vox no tiene ánimo de revancha",
+          "tamano": 84,
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261130-1330-abascal-sin-miedo",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
