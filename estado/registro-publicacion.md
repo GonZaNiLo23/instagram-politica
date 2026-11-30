@@ -230,3 +230,5 @@
 - 2026-11-30T08:01:01.688Z · am20261130-0730-alvise-oposicion: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-11-30T12:30:53.510Z · 085-paro-70-60 v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgXaJgaNd87/
 - 2026-11-30T12:30:59.202Z · 085-paro-70-60: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-11-30T14:00:43.452Z · am20261130-1330-abascal-sin-miedo v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgXkb8fSgDe/
+- 2026-11-30T14:00:44.776Z · am20261130-1330-abascal-sin-miedo: TikTok ERROR:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
