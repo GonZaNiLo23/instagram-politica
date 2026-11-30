@@ -75,3 +75,4 @@
 - 2026-11-29T13:37:05Z · am20261129-1330-abascal-jornada v1 · OK · ffprobe: h264 1080x1920 @30/1 · 25.30 s (objetivo 25.22 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-11-30T07:38:08Z · am20261130-0730-alvise-oposicion v1 · OK · ffprobe: h264 1080x1920 @30/1 · 32.66 s (objetivo 32.6 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-11-30T13:38:29Z · am20261130-1330-abascal-sin-miedo v1 · OK · ffprobe: h264 1080x1920 @30/1 · 23.70 s (objetivo 23.6 s) -> OK Volumen integrado: -14.3 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-11-30T15:39:29Z · am20261130-1530-abascal-dimision v1 · OK · ffprobe: h264 1080x1920 @30/1 · 27.10 s (objetivo 27.04 s) -> OK Volumen integrado: -14.3 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
