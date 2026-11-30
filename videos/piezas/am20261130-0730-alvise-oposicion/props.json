@@ -1,0 +1,101 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 32.6,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 29.1,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 29.1,
+          "fundidoFin": 29.1
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "ALVISE EXIGE A PP Y VOX CUMPLIR SUS PROMESAS",
+          "fecha": "30 NOV",
+          "credito": "Vídeo: @alviseperez"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0.06,
+              "fin": 2.1,
+              "texto": "Os digo que haremos la mayor oposición"
+            },
+            {
+              "inicio": 2.15,
+              "fin": 5.15,
+              "texto": "extraparlamentaria de la historia de este país"
+            },
+            {
+              "inicio": 5.2,
+              "fin": 8.9,
+              "texto": "para que PP y Vox cumplan lo que han prometido."
+            },
+            {
+              "inicio": 9.38,
+              "fin": 13.12,
+              "texto": "No permitiremos como mayor fuerza extraparlamentaria"
+            },
+            {
+              "inicio": 13.2,
+              "fin": 15.15,
+              "texto": "que no cumplan la equiparación salarial,"
+            },
+            {
+              "inicio": 15.6,
+              "fin": 18.05,
+              "texto": "que no cumplan la vertebración de España que prometieron,"
+            },
+            {
+              "inicio": 18.48,
+              "fin": 22.3,
+              "texto": "que no cumplan el fin masivo de la inmigración ilegal,"
+            },
+            {
+              "inicio": 22.4,
+              "fin": 25.7,
+              "texto": "que no cumplan la mano dura contra el crimen organizado,"
+            },
+            {
+              "inicio": 25.78,
+              "fin": 29.05,
+              "texto": "la delincuencia y la inseguridad de este país."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 29.1,
+      "fin": 32.6,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Alvise exigirá a PP y Vox que cumplan lo prometido",
+          "tamano": 84,
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261130-0730-alvise-oposicion",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
