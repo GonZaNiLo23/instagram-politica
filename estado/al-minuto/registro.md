@@ -466,3 +466,4 @@
 - 2026-11-30 13:30 UTC · 2 · @alviseperez (polémica Inda, 26,9 s) · descartado: un envío por hora; viral 493
 - 2026-11-30 15:30 UTC (publicación 16:00 Madrid) · 5 · @vox_es (Abascal reacciona a la dimisión de Sánchez, tramo 0,11–23,65 s; declaración del líder con frase clara, viral 663,6; subtítulos cotejados con la transcripción, «amistía»→«amnistía»; solo se atribuyen sus propias palabras, sin acusaciones nuestras) · publicado am20261130-1530-abascal-dimision
 - 2026-11-30 17:30 UTC (publicación 18:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-11-30 19:30 UTC (publicación 20:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
