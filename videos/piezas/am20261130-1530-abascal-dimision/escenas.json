@@ -1,0 +1,86 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 27.04,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 23.54,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 23.54,
+     "fundidoFin": 23.54
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "ABASCAL: LA DIMISIÓN DE SÁNCHEZ LLEGA TARDE",
+     "fecha": "30 NOV",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0.0,
+       "fin": 4.04,
+       "texto": "En relación a la dimisión del presidente del Gobierno,"
+      },
+      {
+       "inicio": 4.24,
+       "fin": 7.22,
+       "texto": "quiero decir que se produce ocho años tarde."
+      },
+      {
+       "inicio": 7.7,
+       "fin": 9.16,
+       "texto": "Tenía que haber dimitido hace mucho tiempo."
+      },
+      {
+       "inicio": 9.84,
+       "fin": 12.6,
+       "texto": "Es ilegítimo llegar al poder mintiendo a los electores,"
+      },
+      {
+       "inicio": 13.98,
+       "fin": 17.94,
+       "texto": "diciéndoles que iba a evitar determinados pactos."
+      },
+      {
+       "inicio": 18.16,
+       "fin": 20.44,
+       "texto": "Bueno, prometiendo que no iba a pactar con aquellos"
+      },
+      {
+       "inicio": 20.44,
+       "fin": 23.54,
+       "texto": "con los que luego pactó, mintiendo sobre la amnistía y sobre tantas cosas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 23.54,
+   "fin": 27.04,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Abascal: la dimisión de Sánchez llega ocho años tarde",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}

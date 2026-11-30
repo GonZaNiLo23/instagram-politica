@@ -189,3 +189,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 088 | baja-medica-base | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-12-01 19:00 (cola) | v1 APROBADO 9/10 |
 **2026-11-30 (produccion.yml):** 1-12 cubierto (087 13:30, 088 19:00). Próximo número libre: 089. Informe en estado/informe-produccion-2026-11-30-nube.md.
 | am20261130-1330-abascal-sin-miedo | Al minuto | Abascal: sin revancha contra otros votantes | publicando (Al minuto horario) |
+| am20261130-1530-abascal-dimision | Al minuto | Abascal: la dimisión de Sánchez llega tarde | publicando (Al minuto horario) |
