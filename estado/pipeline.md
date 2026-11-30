@@ -188,3 +188,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 087 | iva-alquiler-30-noches | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-01 13:30 (cola) | v2 APROBADO 9/10 |
 | 088 | baja-medica-base | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-12-01 19:00 (cola) | v1 APROBADO 9/10 |
 **2026-11-30 (produccion.yml):** 1-12 cubierto (087 13:30, 088 19:00). Próximo número libre: 089. Informe en estado/informe-produccion-2026-11-30-nube.md.
+| am20261130-1330-abascal-sin-miedo | Al minuto | Abascal: sin revancha contra otros votantes | publicando (Al minuto horario) |

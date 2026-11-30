@@ -461,3 +461,6 @@
 - 2026-11-30 07:30 UTC · 2 · @partidopopular (serie sobre la campaña, 49 s) · descartado: anécdota sin contenido político; viral 339,3
 - 2026-11-30 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-11-30 11:30 UTC (publicación 12:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-11-30 13:30 UTC (publicación 14:00 Madrid) · 4 · @vox_es (Abascal, mensaje a los españoles, tramo 0,05–20,15 s; declaración clara del líder, viral 1154,4; subtítulos cotejados con la transcripción; solo se atribuyen sus propias palabras) · publicado am20261130-1330-abascal-sin-miedo
+- 2026-11-30 13:30 UTC · 2 · @vox_es (balance electoral, 69,2 s, 1 frase) · descartado: un envío por hora; viral 750,7
+- 2026-11-30 13:30 UTC · 2 · @alviseperez (polémica Inda, 26,9 s) · descartado: un envío por hora; viral 493
