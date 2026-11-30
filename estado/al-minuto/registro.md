@@ -460,3 +460,4 @@
 - 2026-11-30 07:30 UTC · 4 · @partidopopular (discurso de victoria, 97,8 s) · descartado: un envío por hora; transcripción duplicada y con errores, sin medida concreta; viral 800,2
 - 2026-11-30 07:30 UTC · 2 · @partidopopular (serie sobre la campaña, 49 s) · descartado: anécdota sin contenido político; viral 339,3
 - 2026-11-30 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-11-30 11:30 UTC (publicación 12:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
