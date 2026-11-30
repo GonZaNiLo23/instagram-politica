@@ -459,3 +459,4 @@
 - 2026-11-30 07:30 UTC (publicación 08:00 Madrid) · 5 · @alviseperez (discurso tras el 29N, tramos 45,0–53,95 y 59,7–79,85 s; compromisos concretos de inmigración y seguridad, viral 1088,5; subtítulos cotejados con la transcripción, «Pepe Vox»→«PP y Vox»; solo se atribuyen sus palabras, sin datos de resultados) · publicado am20261130-0730-alvise-oposicion
 - 2026-11-30 07:30 UTC · 4 · @partidopopular (discurso de victoria, 97,8 s) · descartado: un envío por hora; transcripción duplicada y con errores, sin medida concreta; viral 800,2
 - 2026-11-30 07:30 UTC · 2 · @partidopopular (serie sobre la campaña, 49 s) · descartado: anécdota sin contenido político; viral 339,3
+- 2026-11-30 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
