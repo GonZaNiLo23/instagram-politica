@@ -119,4 +119,8 @@
 
 - [paro, SEPE, 085 2026-11-29] LGSS consolidada (BOE-A-2015-11724) no llega a los arts. 270–271 con WebFetch (cada offset sube ~20 arts.; ni el PDF consolidado se lee). Primaria sí: sepe.es/dam/jcr:22e56e65-c269-4f04-96bd-3dc86daf8fc8/hoja_informativa_contributiva.pdf (Read sobre el PDF guardado: 70/60, base 180 días, topes 175/200/225 % IPREM+1/6, tabla de duración) y sepe.es/HomeSepe/prestaciones-desempleo/Cuantias-anuales.html (2026: IPREM 600; 560/749 mín.; 1.225/1.400/1.575 máx.). La Guía Laboral de Trabajo aún dice 50 % (obsoleta).
 
+- [RDL 31/2026, baja médica, 088 2026-11-30] Convalidado por la Diputación Permanente el 18-11: BOE-A-2026-24292 (BOE 20-11); la página consolidada BOE-A-2026-21872 lo dice arriba. Art. 171.2 (mes anterior al previo), 169.1.a) 4.ª/5.ª y 172 abren en esa misma página con WebFetch. La redacción anterior del 171 no sale: no afirmes "cambia el mes".
+
+- [IVA alquiler ≤30 noches, 087 2026-11-30] BOE-A-2026-20823 (RDL 29/2026): art. 7 (letra e') art. 20.Uno.23.º y 91.Uno.2.2.º, "efectos desde 1-12-2026") en offset 200000 con WebFetch; el offset 0 solo da un resumen. LIVA consolidada BOE-A-1992-28740: art. 20 en offset 100000 (muestra ya el texto nuevo, sin el anterior). Convalidado 12-11 (BOE-A-2026-23755, abre).
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
