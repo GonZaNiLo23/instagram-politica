@@ -228,3 +228,5 @@
 - 2026-11-29T18:00:50.445Z · 083-gordo-hacienda: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-11-30T08:00:58.896Z · am20261130-0730-alvise-oposicion v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgW7PM9Mq47/
 - 2026-11-30T08:01:01.688Z · am20261130-0730-alvise-oposicion: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-11-30T12:30:53.510Z · 085-paro-70-60 v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgXaJgaNd87/
+- 2026-11-30T12:30:59.202Z · 085-paro-70-60: TikTok en la bandeja de borradores (falta publicarlo desde la app)
