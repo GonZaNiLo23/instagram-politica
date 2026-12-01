@@ -470,3 +470,4 @@
 - 2026-12-01 07:30 UTC (publicación 08:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-12-01 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-12-01 11:30 UTC (publicación 12:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-12-01 14:00 Madrid (radar 13:31Z): sin candidatos con frases (único: @vox_es ig-18140121394655824, sin habla) → sin publicación
