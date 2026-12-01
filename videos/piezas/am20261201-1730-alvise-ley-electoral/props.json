@@ -1,0 +1,106 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 23,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 19.5,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 19.5,
+          "fundidoFin": 19.5
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "ALVISE CRITICA LA LEY ELECTORAL TRAS EL 29N",
+          "fecha": "1 DIC",
+          "credito": "Vídeo: @alviseperez"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 2.1,
+              "texto": "Con un partido que no ha cumplido ni dos años"
+            },
+            {
+              "inicio": 2.1,
+              "fin": 4.24,
+              "texto": "ya somos el cuarto partido nacional de España."
+            },
+            {
+              "inicio": 4.58,
+              "fin": 6.9,
+              "texto": "Más votos que Junts, más que el BNG,"
+            },
+            {
+              "inicio": 6.9,
+              "fin": 9.34,
+              "texto": "más que el PNV, que tiene 11 diputados."
+            },
+            {
+              "inicio": 9.7,
+              "fin": 11.04,
+              "texto": "No nos han faltado votos."
+            },
+            {
+              "inicio": 11.12,
+              "fin": 13.6,
+              "texto": "Nos ha sobrado una injusta ley electoral"
+            },
+            {
+              "inicio": 13.6,
+              "fin": 14.86,
+              "texto": "que todo el mundo critica,"
+            },
+            {
+              "inicio": 15.16,
+              "fin": 16.56,
+              "texto": "pero que en el poder nada cambia."
+            },
+            {
+              "inicio": 16.62,
+              "fin": 18,
+              "texto": "He puesto la primera piedra"
+            },
+            {
+              "inicio": 18,
+              "fin": 19.5,
+              "texto": "para el verdadero cambio de este país."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 19.5,
+      "fin": 23,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Alvise culpa a la ley electoral, no a los votos",
+          "tamano": 84,
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261201-1730-alvise-ley-electoral",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
