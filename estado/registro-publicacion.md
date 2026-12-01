@@ -238,3 +238,7 @@
 - 2026-11-30T18:00:51.953Z · 086-salario-minimo-vs-precios: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-01T12:30:52.079Z · 087-iva-alquiler-30-noches v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgZ-8fAg423/
 - 2026-12-01T12:30:54.795Z · 087-iva-alquiler-30-noches: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-01T18:00:50.899Z · 088-baja-medica-base v1: PUBLICADA en Instagram https://www.instagram.com/reel/Dgaktx4uvdw/
+- 2026-12-01T18:00:54.036Z · 088-baja-medica-base: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-01T18:01:33.662Z · am20261201-1730-alvise-ley-electoral v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgakyxSOvLa/
+- 2026-12-01T18:01:38.099Z · am20261201-1730-alvise-ley-electoral: TikTok en la bandeja de borradores (falta publicarlo desde la app)
