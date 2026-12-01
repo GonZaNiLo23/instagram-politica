@@ -472,3 +472,4 @@
 - 2026-12-01 11:30 UTC (publicación 12:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-12-01 14:00 Madrid (radar 13:31Z): sin candidatos con frases (único: @vox_es ig-18140121394655824, sin habla) → sin publicación
 - 2026-12-01 16:00 (Madrid): radar sin respuesta (pedido 15:27 UTC; el workflow al-minuto seguía en curso a las 15:48 UTC). Sin publicación.
+- 2026-12-01 17:30 UTC (publicación 18:00 Madrid) · 4 · @alviseperez (valoración tras el 29N, tramos 30,32–46,88 y 71,88–74,82 s; viral 1042,8; subtítulos cotejados con la transcripción, «Junz»→«Junts»; todo atribuido a él como valoración propia, se omiten los insultos y las acusaciones a terceros) · publicado am20261201-1730-alvise-ley-electoral
