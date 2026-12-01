@@ -1,6 +1,6 @@
 {
   "plantilla": "flash",
-  "duracion": 36.87,
+  "duracion": 39.97,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -19,12 +19,13 @@
         "componentes": [
           {
             "tipo": "cuatroRef",
-            "y": 270,
+            "y": 320,
+            "tam": 300,
             "en": -1
           },
           {
             "tipo": "gancho",
-            "texto": "REFORMAS · 48 AÑOS",
+            "texto": "REFORMAS · 48 AÑOS",
             "y": 600,
             "tamano": 104,
             "en": -1
@@ -54,12 +55,13 @@
       "componentes": [
         {
           "tipo": "cuatroRef",
-          "y": 270,
+          "y": 320,
+          "tam": 300,
           "en": 0
         },
         {
           "tipo": "gancho",
-          "texto": "REFORMAS · 48 AÑOS",
+          "texto": "REFORMAS · 48 AÑOS",
           "y": 600,
           "tamano": 104,
           "en": -1,
@@ -67,7 +69,7 @@
         },
         {
           "tipo": "gancho",
-          "texto": "UNA, POR 2 PALABRAS",
+          "texto": "UNA, POR 2 PALABRAS",
           "y": 600,
           "tamano": 104,
           "en": 2.1
@@ -112,7 +114,7 @@
         },
         {
           "tipo": "rotulo",
-          "texto": "+ «Y PASIVO»",
+          "texto": "+ «Y PASIVO»",
           "y": 410,
           "en": 0.56,
           "tamano": 64,
@@ -120,22 +122,28 @@
         },
         {
           "tipo": "rotulo",
-          "texto": "CON RECIPROCIDAD · TRATADO O LEY",
+          "texto": "CON RECIPROCIDAD · TRATADO O LEY",
           "y": 330,
           "en": 3.01,
           "tamano": 64
         },
         {
+          "tipo": "citaRef",
+          "y": 540,
+          "en": 0.2,
+          "subEn": 0.61
+        },
+        {
           "tipo": "iconoRef",
           "x": 280,
-          "y": 760,
+          "y": 900,
           "en": 0.3,
           "ico": "papeleta"
         },
         {
           "tipo": "iconoRef",
           "x": 720,
-          "y": 760,
+          "y": 900,
           "en": 3.5,
           "luzEn": 5.760000000000001,
           "ico": "candidato"
@@ -173,7 +181,7 @@
       "componentes": [
         {
           "tipo": "rotulo",
-          "texto": "2011 · ART. 135 · LÍMITE AL DÉFICIT ESTRUCTURAL",
+          "texto": "2011 · ART. 135 · LÍMITE AL DÉFICIT ESTRUCTURAL",
           "y": 330,
           "en": 0.05,
           "tamano": 64,
@@ -181,7 +189,7 @@
         },
         {
           "tipo": "rotulo",
-          "texto": "2024 · ART. 49 · «PERSONAS CON DISCAPACIDAD»",
+          "texto": "2024 · ART. 49 · «PERSONAS CON DISCAPACIDAD»",
           "y": 330,
           "en": 3.4299999999999997,
           "tamano": 64,
@@ -189,7 +197,7 @@
         },
         {
           "tipo": "rotulo",
-          "texto": "2026 · ART. 69.3 · SENADOR DE FORMENTERA",
+          "texto": "2026 · ART. 69.3 · SENADOR DE FORMENTERA",
           "y": 330,
           "en": 5.5,
           "tamano": 64
@@ -204,7 +212,7 @@
         {
           "tipo": "iconoRef",
           "x": 540,
-          "y": 850,
+          "y": 930,
           "en": 0.3,
           "hasta": 3.38,
           "ico": "balanza"
@@ -212,7 +220,7 @@
         {
           "tipo": "iconoRef",
           "x": 540,
-          "y": 850,
+          "y": 930,
           "en": 3.4299999999999997,
           "hasta": 5.45,
           "ico": "acc"
@@ -220,9 +228,22 @@
         {
           "tipo": "iconoRef",
           "x": 540,
-          "y": 880,
+          "y": 950,
           "en": 5.5,
           "ico": "isla"
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "1.ª VEZ: GENERALES",
+            "DEL 29‑11‑2026"
+          ],
+          "x": 450,
+          "y": 640,
+          "tamano": 48,
+          "angulo": -4,
+          "desde": 40,
+          "en": 7.37
         },
         {
           "tipo": "lineaRef",
@@ -255,15 +276,26 @@
       "componentes": [
         {
           "tipo": "rotulo",
-          "texto": "CONGRESO: MÍNIMO 210 DE 350",
+          "texto": "CONGRESO: MÍNIMO 210 DE 350",
           "y": 330,
           "en": 0.05,
           "tamano": 64
         },
         {
+          "tipo": "notas",
+          "lineas": [
+            "DIPUTADOS NECESARIOS",
+            "(MÍNIMO 3/5 DEL CONGRESO)"
+          ],
+          "en": 0.2,
+          "tamano": 40,
+          "y": 500
+        },
+        {
           "tipo": "rejillaRef",
           "x": 150,
-          "y": 540,
+          "y": 625,
+          "paso": 22,
           "en": 0.05,
           "llena": 210,
           "llenaEn": 2.06,
@@ -272,8 +304,8 @@
         {
           "tipo": "candadoRef",
           "x": 300,
-          "y": 1075,
-          "esc": 0.85,
+          "y": 985,
+          "esc": 0.7,
           "texto": "3/5",
           "en": 0.2,
           "llaves": [
@@ -289,18 +321,28 @@
             "y mayoría absoluta del Senado"
           ],
           "en": 0.05,
+          "tamano": 36,
+          "y": 1125
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: CE, art. 167.1 y 167.2 · LOREG, art. 162.1 ·",
+            "cálculo: 3/5 de 350"
+          ],
+          "en": 0.1,
           "tamano": 36
         }
       ]
     },
     {
       "inicio": 26.310000000000002,
-      "fin": 30.34,
+      "fin": 33.44,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "rotulo",
-          "texto": "1/10 DE UNA CÁMARA → REFERÉNDUM",
+          "texto": "1/10 DE UNA CÁMARA → REFERÉNDUM",
           "y": 330,
           "en": 0.05,
           "tamano": 64
@@ -309,6 +351,7 @@
           "tipo": "rejillaRef",
           "x": 150,
           "y": 540,
+          "paso": 24,
           "en": 0.05,
           "dest": 35,
           "destEn": 0.53
@@ -316,7 +359,7 @@
         {
           "tipo": "urnaRef",
           "x": 760,
-          "y": 1040,
+          "y": 900,
           "cae": 2.13,
           "en": 0.3,
           "desdeY": 560
@@ -324,8 +367,8 @@
         {
           "tipo": "candadoRef",
           "x": 260,
-          "y": 1060,
-          "esc": 0.7,
+          "y": 960,
+          "esc": 0.6,
           "texto": "2/3",
           "en": 0.8
         },
@@ -333,26 +376,37 @@
           "tipo": "notas",
           "lineas": [
             "EN 15 DÍAS (ART. 167.3)",
-            "ART. 168: 2/3 + ELECCIONES + REFERÉNDUM"
+            "Revisión total, Título preliminar, Cap. II Sec. 1.ª del",
+            "Título I o Título II: art. 168"
           ],
-          "en": 0.3,
+          "en": 0.05,
+          "tamano": 36,
+          "y": 1060
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: CE, arts. 167.3 y 168.1"
+          ],
+          "en": 0.1,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 30.34,
-      "fin": 34.1,
+      "inicio": 33.44,
+      "fin": 37.2,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "cuatroRef",
-          "y": 270,
+          "y": 320,
+          "tam": 300,
           "en": 0
         },
         {
           "tipo": "rotulo",
-          "texto": "4 EN 48 AÑOS: ¿POCAS O MUCHAS?",
+          "texto": "4 EN 48 AÑOS: ¿POCAS O MUCHAS?",
           "y": 600,
           "en": 0.05,
           "tamano": 64
@@ -378,14 +432,14 @@
       ]
     },
     {
-      "inicio": 34.1,
-      "fin": 36.87,
+      "inicio": 37.2,
+      "fin": 39.97,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
         {
           "tipo": "cierre",
-          "frase": "¿POCAS O MUCHAS?",
+          "frase": "¿POCAS O MUCHAS?",
           "cta": "siguenos",
           "pulso": true
         }
@@ -764,68 +818,68 @@
     },
     {
       "t": "Cuatro",
-      "inicio": 30.44,
-      "fin": 30.72
+      "inicio": 33.54,
+      "fin": 33.82
     },
     {
       "t": "en",
-      "inicio": 30.8,
-      "fin": 30.96
+      "inicio": 33.9,
+      "fin": 34.06
     },
     {
       "t": "cuarenta",
-      "inicio": 31.067,
-      "fin": 31.32
+      "inicio": 34.17,
+      "fin": 34.42
     },
     {
       "t": "y",
-      "inicio": 31.36,
-      "fin": 31.4
+      "inicio": 34.46,
+      "fin": 34.5
     },
     {
       "t": "ocho",
-      "inicio": 31.44,
-      "fin": 31.6
+      "inicio": 34.54,
+      "fin": 34.7
     },
     {
       "t": "años:",
-      "inicio": 31.76,
-      "fin": 32.4
+      "inicio": 34.86,
+      "fin": 35.5
     },
     {
       "t": "¿pocas",
-      "inicio": 32.427,
-      "fin": 32.88
+      "inicio": 35.53,
+      "fin": 35.98
     },
     {
       "t": "o",
-      "inicio": 33.12,
-      "fin": 33.2
+      "inicio": 36.22,
+      "fin": 36.3
     },
     {
       "t": "muchas?",
-      "inicio": 33.36,
-      "fin": 34.16
+      "inicio": 36.46,
+      "fin": 37.26
     },
     {
       "t": "Síguenos",
-      "inicio": 34.2,
-      "fin": 34.72
+      "inicio": 37.3,
+      "fin": 37.82
     },
     {
       "t": "para",
-      "inicio": 34.8,
-      "fin": 34.88
+      "inicio": 37.9,
+      "fin": 37.98
     },
     {
       "t": "estar",
-      "inicio": 35,
-      "fin": 35.12
+      "inicio": 38.1,
+      "fin": 38.22
     },
     {
       "t": "informado.",
-      "inicio": 35.28,
-      "fin": 35.92
+      "inicio": 38.38,
+      "fin": 39.02
     }
   ]
 }

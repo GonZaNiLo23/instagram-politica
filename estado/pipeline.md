@@ -191,3 +191,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | am20261130-1330-abascal-sin-miedo | Al minuto | Abascal: sin revancha contra otros votantes | publicando (Al minuto horario) |
 | am20261130-1530-abascal-dimision | Al minuto | Abascal: la dimisión de Sánchez llega tarde | publicando (Al minuto horario) |
 | 089 | festivos-2027 | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-02 13:30 (cola) | v2 APROBADO 9/10 |
+| 090 | constitucion-cuatro-reformas | 💡 Curiosidad · Cómo funciona | Flash | programado | 1 | 2 | 2026-12-02 19:00 (cola) | v2 APROBADO 9/10 |
+**2026-12-01 (produccion.yml):** 2-12 cubierto (089 13:30, 090 19:00). Próximo número libre: 091. Informe en estado/informe-produccion-2026-12-01.md.

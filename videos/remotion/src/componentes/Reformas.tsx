@@ -172,7 +172,7 @@ export const CandadoRef: React.FC<{
           <line x1={30} y1={0} x2={30} y2={18} />
           <line x1={46} y1={0} x2={46} y2={18} />
         </g>
-        <text x={0} y={82} textAnchor="middle" fontFamily={F.titular} fontSize={44} fill={T}>{etq}</text>
+        <text x={0} y={82} textAnchor="middle" fontFamily={F.titular} fontSize={44} fill={T} opacity={ease(t, llavesEn + d + 0.7, llavesEn + d + 1.0)}>{etq}</text>
       </g>
     );
   };
@@ -214,14 +214,28 @@ export const FichasRef: React.FC<{y?: number; en?: number; hasta?: number; texto
     const k = interpolate(t, [en + d, en + d + 0.5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.4))});
     return (
       <g key={txt} transform={`translate(${x} ${y + Math.sin(t * 2.3 + d * 5) * 5}) scale(${k || 0.001})`} opacity={Math.min(k, 1)}>
-        <rect x={-210} y={-60} width={420} height={120} rx={28} fill={C.crema} stroke={T} strokeWidth={7} />
+        <rect x={-190} y={-60} width={380} height={120} rx={28} fill={C.crema} stroke={T} strokeWidth={7} />
         <text x={0} y={22} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={T}>{txt}</text>
       </g>
     );
   };
-  return lienzo(<g>{f(textos[0], 280, 0)}{f(textos[1], 690, 0.3)}</g>, s);
+  return lienzo(<g>{f(textos[0], 270, 0)}{f(textos[1], 690, 0.3)}</g>, s);
+};
+
+export const CitaRef: React.FC<{y?: number; en?: number; hasta?: number; subEn?: number}> = ({y = 560, en = 0, hasta, subEn = 1.2}) => {
+  const {t} = usa();
+  const s = useSalida(hasta);
+  const k = ease(t, en, en + 0.4);
+  const u = ease(t, subEn, subEn + 0.6);
+  return (
+    <div style={{position: 'absolute', left: 60, width: 880, top: y, opacity: k * s, fontFamily: 'Georgia, "Times New Roman", serif', fontStyle: 'italic', fontSize: 46, lineHeight: '58px', color: T, transform: `translateY(${(1 - k) * 20}px)`}}>
+      …derecho de sufragio activo{' '}
+      <span style={{backgroundImage: `linear-gradient(${C.mostaza},${C.mostaza})`, backgroundSize: `${u * 100}% 100%`, backgroundRepeat: 'no-repeat', borderBottom: `6px solid ${T}`, padding: '0 6px', fontStyle: 'normal'}}>[y pasivo]</span>{' '}
+      en las elecciones municipales
+    </div>
+  );
 };
 
 export const REGISTRO_REFORMAS: Record<string, React.FC<any>> = {
-  cuatroRef: CuatroRef, lineaRef: LineaRef, iconoRef: IconoRef, rejillaRef: RejillaRef, candadoRef: CandadoRef, urnaRef: UrnaRef, fichasRef: FichasRef,
+  cuatroRef: CuatroRef, lineaRef: LineaRef, iconoRef: IconoRef, rejillaRef: RejillaRef, candadoRef: CandadoRef, urnaRef: UrnaRef, fichasRef: FichasRef, citaRef: CitaRef,
 };

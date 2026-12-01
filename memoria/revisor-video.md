@@ -103,3 +103,5 @@
 - [088] Pieza 'flash' calBaja/lineaBaja/tarjetaBaja: control-N.png (1,2,3,4,5,6) + comprobar + loudnorm + escenas.json bastan (4 llamadas); cierre con "Fuentes en la descripción" añadido; guion en aprobados. (088, 2026-11-30)
 - [089] Pieza 'flash' calFest/fichasFest/mapaPuente: control-N.png (6, hstack 360) + comprobar + loudnorm + 1 crop del aviso BORDE bastan; rótulo 'NO SUSTITUIBLES POR LAS CCAA' parte con 'NO' huérfano y llega a x≈1013 (BORDE real). Guion en aprobados. (089, 2026-12-01)
 - [089 v2] Vuelta de un bloqueante de rótulo: comprobar + loudnorm + 1 crop del instante (17,5 s) + 1 hoja 8x2 bastan (3 llamadas). (089, 2026-12-01)
+- [090] Pieza 'flash' cuatroRef/rejillaRef/candadoRef: comprobar.mjs OK pero el generador omite sellos, títulos de gráfico 40 px, notas largas y fuentes de bloques 4-5 del guion: compara a mano con 'Guion por bloques'. control-N.png (6, hstack 360) + 2 crops + loudnorm bastan. (090, 2026-12-01)
+- [090 v2] Pausa de voz insertada: gap de `tiempos.json` + `select` 0,001 (con `-v info`, sin `-ss`) da el movimiento dentro de la pausa; hoja 5x2 (crop 200–1700, 360 px) + 1 par de fotogramas bastan (3 llamadas). (090, 2026-12-01)
