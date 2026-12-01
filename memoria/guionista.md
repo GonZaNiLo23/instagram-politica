@@ -123,4 +123,8 @@
 
 - [IVA alquiler ≤30 noches, 087 2026-11-30] BOE-A-2026-20823 (RDL 29/2026): art. 7 (letra e') art. 20.Uno.23.º y 91.Uno.2.2.º, "efectos desde 1-12-2026") en offset 200000 con WebFetch; el offset 0 solo da un resumen. LIVA consolidada BOE-A-1992-28740: art. 20 en offset 100000 (muestra ya el texto nuevo, sin el anterior). Convalidado 12-11 (BOE-A-2026-23755, abre).
 
+- [festivos 2027, BOE-A-2026-21254, 089 2026-12-01] WebFetch da el PDF binario: Read sobre el PDF guardado lo lee entero (págs. 3–4 = anexo con imagen). Código * = nacional no sustituible (8: 1-ene, 26-mar, 1-may, 12-oct, 1-nov, 6-dic, 8-dic, 25-dic); 6-ene y Jueves Santo van con ** (sustituibles, no sustituidas): la propuesta contaba "nueve/siete"; usa 8/6. ET 37.2 literal en offset 100000.
+
+- [Constitución, reformas, 090 2026-12-01] BOE-A-1978-31229 con WebFetch: offset 0 = arts. 13, 49, 69.3 con notas de reforma; offset 100000 = arts. 135 (nota "Reforma de 27-9-2011", BOE-A-2011-15210), 167 y 168. Reformas: BOE-A-1992-20403 (BOE 28-8-1992), -2011-15210, BOE-A-2024-3099 (17-2-2024), BOE-A-2026-10881 (20-5-2026); las fechas de la propuesta eran de sanción, no de BOE. constitucion.congreso.es/w/primera-reforma-constitucional dice "añadir… «y pasivo»" (dos palabras); la tercera reforma (2024) trae votaciones 312-32 y 254-3. Moncloa 19-5-2026: "Cuarta reforma".
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
