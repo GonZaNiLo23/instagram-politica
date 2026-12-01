@@ -1,0 +1,223 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.71,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 45,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "1 DÍA, 5 LIBRES",
+            "y": 340,
+            "tamano": 130,
+            "en": -1
+          },
+          {
+            "tipo": "calFest",
+            "y": 760,
+            "ch": 150,
+            "zoom": false,
+            "en": -1,
+            "franja": -1,
+            "mar7": 0
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "1 DÍA → 5 LIBRES",
+          "y": 330,
+          "tamano": 130,
+          "en": -1
+        },
+        {
+          "tipo": "calFest",
+          "y": 760,
+          "ch": 150,
+          "zoom": true,
+          "franja": 0.35,
+          "mar7": 0.35
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Diciembre 2027 · lunes a viernes"
+          ],
+          "en": 0.2,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.82,
+      "fin": 14.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LUN 6 + MIÉ 8 = FESTIVOS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.54
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PIDES SOLO EL MAR 7",
+          "y": 330,
+          "en": 4.69,
+          "tamano": 64
+        },
+        {
+          "tipo": "calFest",
+          "y": 560,
+          "ch": 135,
+          "en": -1,
+          "fest": [
+            0,
+            0.56
+          ],
+          "mar7": 5.680000000000001
+        },
+        {
+          "tipo": "barraFest",
+          "y": 990,
+          "en": 0.05,
+          "mar7": 5.680000000000001,
+          "cinco": 6.82
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE 13‑10‑2026"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 14.06,
+      "fin": 21.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "VALE EN TODA ESPAÑA",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.0999999999999996
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO SUSTITUIBLES POR LAS CCAA",
+          "y": 330,
+          "en": 3.25,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaPuente",
+          "x": 230,
+          "y": 730,
+          "esc": 0.29,
+          "en": -1,
+          "cajaEn": 0.3,
+          "festEn": -9,
+          "paso": 0.1,
+          "restoEn": -9,
+          "todasEn": 0.3,
+          "todasColor": "#2A9D8F",
+          "contador": {
+            "valor": "19",
+            "etiqueta": "de 19",
+            "color": "#2A9D8F",
+            "en": 0.5
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Salvo convenio o fiesta propia"
+          ],
+          "en": 4.26,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 21.06,
+      "fin": 28.27,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "8 NO SUSTITUIBLES  · 2 EN SÁBADO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.34
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1 MAYO · 25 DIC",
+          "y": 330,
+          "en": 4.49,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasFest",
+          "y": 680,
+          "en": 0.28,
+          "paso": 0.28,
+          "sabado": 4.54,
+          "ocho": 0.3,
+          "dos": 3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE; calendario 2027"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 28.27,
+      "fin": 35.71,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿FESTIVO EN SÁBADO O LUNES LIBRE?",
+          "cta": "siguenos",
+          "tamano": 76,
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

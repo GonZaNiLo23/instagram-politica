@@ -1,0 +1,395 @@
+{
+  "plantilla": "flash",
+  "duracion": 36.87,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "cuatroRef",
+            "y": 270,
+            "en": -1
+          },
+          {
+            "tipo": "gancho",
+            "texto": "REFORMAS · 48 AÑOS",
+            "y": 600,
+            "tamano": 104,
+            "en": -1
+          },
+          {
+            "tipo": "lineaRef",
+            "y": 1050,
+            "en": -1,
+            "dibuja": 0.01,
+            "vacias": -1,
+            "on": [
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "cuatroRef",
+          "y": 270,
+          "en": 0
+        },
+        {
+          "tipo": "gancho",
+          "texto": "REFORMAS · 48 AÑOS",
+          "y": 600,
+          "tamano": 104,
+          "en": -1,
+          "hasta": 2
+        },
+        {
+          "tipo": "gancho",
+          "texto": "UNA, POR 2 PALABRAS",
+          "y": 600,
+          "tamano": 104,
+          "en": 2.1
+        },
+        {
+          "tipo": "lineaRef",
+          "y": 1050,
+          "en": 0.2,
+          "dibuja": 1.3,
+          "vacias": 1.9,
+          "on": [
+            3.04,
+            null,
+            null,
+            null
+          ],
+          "foco": 0,
+          "focoEn": 3.04
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE, Constitución (texto consolidado)"
+          ],
+          "en": 0.2,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.7,
+      "fin": 11.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "1992 · ART. 13.2",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.86
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "+ «Y PASIVO»",
+          "y": 410,
+          "en": 0.56,
+          "tamano": 64,
+          "hasta": 2.86
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CON RECIPROCIDAD · TRATADO O LEY",
+          "y": 330,
+          "en": 3.01,
+          "tamano": 64
+        },
+        {
+          "tipo": "iconoRef",
+          "x": 280,
+          "y": 760,
+          "en": 0.3,
+          "ico": "papeleta"
+        },
+        {
+          "tipo": "iconoRef",
+          "x": 720,
+          "y": 760,
+          "en": 3.5,
+          "luzEn": 5.760000000000001,
+          "ico": "candidato"
+        },
+        {
+          "tipo": "lineaRef",
+          "y": 1120,
+          "en": -1,
+          "dibuja": 0.01,
+          "vacias": -1,
+          "on": [
+            -1,
+            null,
+            null,
+            null
+          ],
+          "foco": 0,
+          "focoEn": -1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "SUFRAGIO PASIVO = PODER SER ELEGIDO",
+            "Fuente: BOE-A-1992-20403"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.9,
+      "fin": 21.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2011 · ART. 135 · LÍMITE AL DÉFICIT ESTRUCTURAL",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.38
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2024 · ART. 49 · «PERSONAS CON DISCAPACIDAD»",
+          "y": 330,
+          "en": 3.4299999999999997,
+          "tamano": 64,
+          "hasta": 5.45
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2026 · ART. 69.3 · SENADOR DE FORMENTERA",
+          "y": 330,
+          "en": 5.5,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ESTRENADO EL 29‑11‑2026",
+          "y": 520,
+          "en": 7.32,
+          "tamano": 64
+        },
+        {
+          "tipo": "iconoRef",
+          "x": 540,
+          "y": 850,
+          "en": 0.3,
+          "hasta": 3.38,
+          "ico": "balanza"
+        },
+        {
+          "tipo": "iconoRef",
+          "x": 540,
+          "y": 850,
+          "en": 3.4299999999999997,
+          "hasta": 5.45,
+          "ico": "acc"
+        },
+        {
+          "tipo": "iconoRef",
+          "x": 540,
+          "y": 880,
+          "en": 5.5,
+          "ico": "isla"
+        },
+        {
+          "tipo": "lineaRef",
+          "y": 1120,
+          "en": -1,
+          "dibuja": 0.01,
+          "vacias": -1,
+          "on": [
+            -1,
+            2.5,
+            3.83,
+            5.7
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE-A-2011-15210 · BOE-A-2024-3099 ·",
+            "BOE-A-2026-10881 · RD 806/2026, art. 3.2"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 21.1,
+      "fin": 26.310000000000002,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONGRESO: MÍNIMO 210 DE 350",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rejillaRef",
+          "x": 150,
+          "y": 540,
+          "en": 0.05,
+          "llena": 210,
+          "llenaEn": 2.06,
+          "llenaDur": 1.8
+        },
+        {
+          "tipo": "candadoRef",
+          "x": 300,
+          "y": 1075,
+          "esc": 0.85,
+          "texto": "3/5",
+          "en": 0.2,
+          "llaves": [
+            "CONGRESO",
+            "SENADO"
+          ],
+          "llavesEn": 1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 167: 3/5 de cada Cámara, o 2/3 del Congreso",
+            "y mayoría absoluta del Senado"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.310000000000002,
+      "fin": 30.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "1/10 DE UNA CÁMARA → REFERÉNDUM",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rejillaRef",
+          "x": 150,
+          "y": 540,
+          "en": 0.05,
+          "dest": 35,
+          "destEn": 0.53
+        },
+        {
+          "tipo": "urnaRef",
+          "x": 760,
+          "y": 1040,
+          "cae": 2.13,
+          "en": 0.3,
+          "desdeY": 560
+        },
+        {
+          "tipo": "candadoRef",
+          "x": 260,
+          "y": 1060,
+          "esc": 0.7,
+          "texto": "2/3",
+          "en": 0.8
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EN 15 DÍAS (ART. 167.3)",
+            "ART. 168: 2/3 + ELECCIONES + REFERÉNDUM"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 30.34,
+      "fin": 34.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "cuatroRef",
+          "y": 270,
+          "en": 0
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "4 EN 48 AÑOS: ¿POCAS O MUCHAS?",
+          "y": 600,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasRef",
+          "y": 900,
+          "en": 1.9899999999999998
+        },
+        {
+          "tipo": "lineaRef",
+          "y": 1110,
+          "en": -1,
+          "dibuja": 0.01,
+          "vacias": -1,
+          "on": [
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 34.1,
+      "fin": 36.87,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿POCAS O MUCHAS?",
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

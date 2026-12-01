@@ -55,6 +55,8 @@ import {REGISTRO_ALMINUTO} from './AlMinuto';
 import {REGISTRO_SERIE} from './Serie';
 import {REGISTRO_ESPERA} from './Espera';
 import {REGISTRO_PUENTE} from './Puente';
+import {REGISTRO_FESTIVOS} from './Festivos';
+import {REGISTRO_REFORMAS} from './Reformas';
 import {REGISTRO_041} from './Serie2';
 import {REGISTRO_049} from './Pib';
 import {REGISTRO_065} from './Epa';
@@ -175,6 +177,8 @@ export const REGISTRO: Record<string, React.FC<any>> = {
   ...REGISTRO_SERIE,
   ...REGISTRO_ESPERA,
   ...REGISTRO_PUENTE,
+  ...REGISTRO_FESTIVOS,
+  ...REGISTRO_REFORMAS,
   ...REGISTRO_041,
   ...REGISTRO_049,
   ...REGISTRO_065,

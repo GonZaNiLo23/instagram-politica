@@ -131,8 +131,8 @@ const ETIQ: [string, string, number, number, number?, number?][] = [
 
 export const MapaPuente: React.FC<{
   x?: number; y?: number; esc?: number; en?: number; hasta?: number; festEn?: number; restoEn?: number; todasEn?: number; vuelveEn?: number;
-  etiquetas?: number; cajaEn?: number; leyenda?: number; paso?: number; canarias?: boolean; pastilla?: boolean; contador?: {valor: string; etiqueta: string; color: string; en: number};
-}> = ({x = 150, y = 560, esc = 0.34, en = 0, hasta, festEn = 99, restoEn = 99, todasEn = 99, vuelveEn = 99, etiquetas = -1, cajaEn = 0, leyenda = -1, paso = 0.12, canarias = true, contador}) => {
+  todasColor?: string; etiquetas?: number; cajaEn?: number; leyenda?: number; paso?: number; canarias?: boolean; pastilla?: boolean; contador?: {valor: string; etiqueta: string; color: string; en: number};
+}> = ({x = 150, y = 560, esc = 0.34, en = 0, hasta, festEn = 99, restoEn = 99, todasEn = 99, vuelveEn = 99, etiquetas = -1, cajaEn = 0, leyenda = -1, paso = 0.12, canarias = true, contador, todasColor = C.mostaza}) => {
   const {t} = usa();
   const s = useSalida(hasta);
   const k = ease(t, en, en + 0.5);
@@ -140,7 +140,7 @@ export const MapaPuente: React.FC<{
   Object.keys(CCAA).forEach((cc) => CCAA[cc].forEach((p) => { ccDe[p] = cc; }));
   const todas = t >= todasEn && t < vuelveEn;
   const estado = (cc: string | undefined): string => {
-    if (todas) return C.mostaza;
+    if (todas) return todasColor;
     const i = cc ? FEST.indexOf(cc) : -1;
     if (i >= 0 && t >= festEn + i * paso) return C.turquesa;
     if (i < 0 && t >= restoEn) return C.piedra;
@@ -150,8 +150,8 @@ export const MapaPuente: React.FC<{
   const sx = (bx: number) => x + bx * esc;
   const sy = (by: number) => y + by * esc;
   const csc = 0.55, cx0 = 30, cy0 = 1290;
-  const melColor = todas ? C.mostaza : t >= festEn + 9 * paso ? C.turquesa : CLARO;
-  const ceutaColor = todas ? C.mostaza : t >= restoEn ? C.piedra : CLARO;
+  const melColor = todas ? todasColor : t >= festEn + 9 * paso ? C.turquesa : CLARO;
+  const ceutaColor = todas ? todasColor : t >= restoEn ? C.piedra : CLARO;
   const can = M.canarias;
   // caja Ceuta / Melilla (pantalla)
   const bx = x + 20, by = y + 1500 * esc;
