@@ -468,3 +468,4 @@
 - 2026-11-30 17:30 UTC (publicación 18:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-11-30 19:30 UTC (publicación 20:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
 - 2026-12-01 07:30 UTC (publicación 08:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
+- 2026-12-01 09:30 UTC (publicación 10:00 Madrid): sin publicación (sin candidatos; el radar no detectó ninguno)
