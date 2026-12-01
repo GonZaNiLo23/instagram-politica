@@ -236,3 +236,5 @@
 - 2026-11-30T16:01:03.164Z · am20261130-1530-abascal-dimision: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-11-30T18:00:49.511Z · 086-salario-minimo-vs-precios v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgX_6QIs5oM/
 - 2026-11-30T18:00:51.953Z · 086-salario-minimo-vs-precios: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-01T12:30:52.079Z · 087-iva-alquiler-30-noches v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgZ-8fAg423/
+- 2026-12-01T12:30:54.795Z · 087-iva-alquiler-30-noches: TikTok en la bandeja de borradores (falta publicarlo desde la app)
