@@ -79,3 +79,4 @@
 - 2026-12-01T17:45:46Z · am20261201-1730-alvise-ley-electoral v1 · OK · ffprobe: h264 1080x1920 @30/1 · 23.10 s (objetivo 23 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-02T09:50:40Z · am20261202-0930-vox-negociacion-pp v1 · OK · ffprobe: h264 1080x1920 @30/1 · 33.80 s (objetivo 33.64 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-02T17:43:38Z · am20261202-1730-vox-programa-primero v1 · OK · ffprobe: h264 1080x1920 @30/1 · 30.40 s (objetivo 30.34 s) -> OK Volumen integrado: -14.3 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-12-02T19:51:14Z · am20261202-1930-vox-querella-uco v1 · OK · ffprobe: h264 1080x1920 @30/1 · 29.50 s (objetivo 29.4 s) -> OK Volumen integrado: -14.3 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
