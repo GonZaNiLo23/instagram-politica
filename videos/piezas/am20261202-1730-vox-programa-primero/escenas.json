@@ -1,0 +1,106 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 30.34,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 26.84,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 26.84,
+     "fundidoFin": 26.84
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "VOX: PRIMERO EL PROGRAMA, DESPUÉS EL GOBIERNO",
+     "fecha": "2 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 1.3,
+       "texto": "Sabemos cómo se negocia."
+      },
+      {
+       "inicio": 1.62,
+       "fin": 4.26,
+       "texto": "Tenemos experiencia y somos previsibles."
+      },
+      {
+       "inicio": 4.94,
+       "fin": 6.34,
+       "texto": "Nuestra posición es muy clara."
+      },
+      {
+       "inicio": 6.72,
+       "fin": 9.2,
+       "texto": "Tenemos la mano tendida al Partido Popular"
+      },
+      {
+       "inicio": 9.2,
+       "fin": 12.1,
+       "texto": "para negociar un cambio de 180 grados en España."
+      },
+      {
+       "inicio": 12.1,
+       "fin": 14.2,
+       "texto": "Para dejar atrás la ruina, la corrupción"
+      },
+      {
+       "inicio": 14.2,
+       "fin": 16.92,
+       "texto": "y la inseguridad que ha traído Pedro Sánchez."
+      },
+      {
+       "inicio": 17.3,
+       "fin": 19.3,
+       "texto": "Pero hay un orden que conviene respetar."
+      },
+      {
+       "inicio": 19.48,
+       "fin": 21.4,
+       "texto": "Lo primero es hablar del programa,"
+      },
+      {
+       "inicio": 21.4,
+       "fin": 24.64,
+       "texto": "de qué queremos hacer durante los próximos cuatro años."
+      },
+      {
+       "inicio": 24.64,
+       "fin": 26.84,
+       "texto": "Primero el programa. Después el gobierno."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 26.84,
+   "fin": 30.34,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Vox pide pactar el programa antes de repartir ministerios",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}
