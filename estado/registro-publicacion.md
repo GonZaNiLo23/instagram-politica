@@ -249,3 +249,5 @@
 - 2026-12-02T18:00:48.420Z · 090-constitucion-cuatro-reformas: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-02T18:01:26.129Z · am20261202-1730-vox-programa-primero v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgdJkuZST34/
 - 2026-12-02T18:01:29.244Z · am20261202-1730-vox-programa-primero: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-02T20:00:43.803Z · am20261202-1930-vox-querella-uco v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgdXOa4BSwo/
+- 2026-12-02T20:00:48.032Z · am20261202-1930-vox-querella-uco: TikTok en la bandeja de borradores (falta publicarlo desde la app)
