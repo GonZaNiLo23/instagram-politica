@@ -1,0 +1,96 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 29.4,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "sinVoz": true,
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 25.9,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 25.9,
+     "fundidoFin": 25.9
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "VOX AMPLÍA LA QUERELLA CONTRA SÁNCHEZ",
+     "fecha": "2 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 2.0,
+       "texto": "Nadie está por encima de la ley"
+      },
+      {
+       "inicio": 2.0,
+       "fin": 5.3,
+       "texto": "y no vamos a admitir ni impunidades ni amnistías ni indultos."
+      },
+      {
+       "inicio": 5.38,
+       "fin": 7.96,
+       "texto": "Vox ampliará la querella para que se investigue la posible"
+      },
+      {
+       "inicio": 7.96,
+       "fin": 10.68,
+       "texto": "participación de Pedro Sánchez en los hechos recogidos"
+      },
+      {
+       "inicio": 10.68,
+       "fin": 13.6,
+       "texto": "por el informe de la Unidad Central Operativa de la Guardia Civil"
+      },
+      {
+       "inicio": 13.6,
+       "fin": 17.3,
+       "texto": "que hemos conocido hoy por tráfico de influencias y organización criminal."
+      },
+      {
+       "inicio": 17.54,
+       "fin": 20.2,
+       "texto": "La UCO ha recogido suficientes y amplios indicios"
+      },
+      {
+       "inicio": 20.2,
+       "fin": 23.4,
+       "texto": "que obligan a investigar la participación y en su caso la"
+      },
+      {
+       "inicio": 23.44,
+       "fin": 25.9,
+       "texto": "responsabilidad criminal de Pedro Sánchez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 25.9,
+   "fin": 29.4,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Vox pide investigar la posible implicación de Sánchez",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ]
+}

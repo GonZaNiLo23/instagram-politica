@@ -200,3 +200,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 091 | inflacion-baja-precios-no | 📊 Datos y mitos · Bolsillo | Flash | programado | 1 | 1 | 2026-12-03 13:30 (cola) | v1 APROBADO 9/10 |
 **2026-12-02 (produccion.yml):** 3-12 cubierto (091 13:30, 092 19:00). Próximo número libre: 093. Informe en estado/informe-produccion-2026-12-02.md.
 | am20261202-1730-vox-programa-primero | Al minuto | Vox: primero el programa, después el Gobierno | publicando (Al minuto horario) |
+| am20261202-1930-vox-querella-uco | Al minuto | Vox amplía la querella contra Sánchez tras el informe de la UCO | publicando (Al minuto horario) |
