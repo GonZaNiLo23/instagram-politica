@@ -475,3 +475,4 @@
 - 2026-12-01 17:30 UTC (publicación 18:00 Madrid) · 4 · @alviseperez (valoración tras el 29N, tramos 30,32–46,88 y 71,88–74,82 s; viral 1042,8; subtítulos cotejados con la transcripción, «Junz»→«Junts»; todo atribuido a él como valoración propia, se omiten los insultos y las acusaciones a terceros) · publicado am20261201-1730-alvise-ley-electoral
 - 2026-12-01 20:00 Madrid (radar 19:30 UTC): sin candidatos con frases; sin publicación.
 - 2026-12-02 07:26 UTC (publicación 08:00): radar sin respuesta (candidatos.json sigue en 05:52Z tras 20 min); sin publicación.
+- 2026-12-02 09:30 UTC (publicación 10:00-11:00 Madrid) · 3 · @vox_es (Ainhoa García Flórez, negociación PP-Vox, tramos 0,62–7,32 y 28,04–51,48 s; viral 95,7; subtítulos cotejados con la transcripción, «Partido Popular» tal cual; solo se atribuyen sus palabras, sin acusaciones nuestras) · publicado am20261202-0930-vox-negociacion-pp

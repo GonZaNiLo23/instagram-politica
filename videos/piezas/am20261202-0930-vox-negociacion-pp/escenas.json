@@ -1,0 +1,136 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 33.64,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 30.14,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 30.14,
+     "fundidoFin": 30.14
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "VOX DICE QUE AÚN NO HAY NEGOCIACIÓN CON PP",
+     "fecha": "2 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 2.9,
+       "texto": "Pues está pasando lo que 4 millones y medio"
+      },
+      {
+       "inicio": 2.9,
+       "fin": 4.72,
+       "texto": "de españoles han pedido en las urnas"
+      },
+      {
+       "inicio": 4.72,
+       "fin": 6.7,
+       "texto": "que es un cambio de gobierno."
+      },
+      {
+       "inicio": 6.7,
+       "fin": 7.86,
+       "texto": "Ha habido comunicación entre los dos"
+      },
+      {
+       "inicio": 7.86,
+       "fin": 9.0,
+       "texto": "presidentes del partido,"
+      },
+      {
+       "inicio": 9.5,
+       "fin": 10.94,
+       "texto": "pero la negociación como tal"
+      },
+      {
+       "inicio": 10.94,
+       "fin": 12.82,
+       "texto": "no se ha iniciado."
+      },
+      {
+       "inicio": 13.2,
+       "fin": 14.3,
+       "texto": "Vox tiene un programa,"
+      },
+      {
+       "inicio": 14.62,
+       "fin": 15.96,
+       "texto": "el Partido Popular tiene otro."
+      },
+      {
+       "inicio": 16.44,
+       "fin": 17.54,
+       "texto": "Ahora lo que habrá que hacer"
+      },
+      {
+       "inicio": 17.54,
+       "fin": 19.16,
+       "texto": "en esa negociación es poner"
+      },
+      {
+       "inicio": 19.16,
+       "fin": 22.0,
+       "texto": "esos programas y llegar a un acuerdo,"
+      },
+      {
+       "inicio": 22.06,
+       "fin": 23.38,
+       "texto": "un acuerdo programático."
+      },
+      {
+       "inicio": 23.78,
+       "fin": 24.94,
+       "texto": "Eso va a ser lo fundamental"
+      },
+      {
+       "inicio": 24.94,
+       "fin": 27.18,
+       "texto": "y desde Vox lo que queremos es"
+      },
+      {
+       "inicio": 27.18,
+       "fin": 28.66,
+       "texto": "que ese acuerdo sea rápido,"
+      },
+      {
+       "inicio": 29.1,
+       "fin": 30.14,
+       "texto": "que sea discreto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 30.14,
+   "fin": 33.64,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Vox quiere un pacto rápido y discreto con el PP",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}
