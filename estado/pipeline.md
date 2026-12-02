@@ -194,3 +194,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 090 | constitucion-cuatro-reformas | 💡 Curiosidad · Cómo funciona | Flash | programado | 1 | 2 | 2026-12-02 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-12-01 (produccion.yml):** 2-12 cubierto (089 13:30, 090 19:00). Próximo número libre: 091. Informe en estado/informe-produccion-2026-12-01.md.
 | am20261201-1730-alvise-ley-electoral | Al minuto | Alvise: critica la ley electoral tras el 29N | publicando (Al minuto horario) |
+**2026-12-02 (rutina claude.ai):** sin red; 2-12 cubierto (089, 090); 3-12 vacío para produccion.yml. Próximo número libre: 091.
