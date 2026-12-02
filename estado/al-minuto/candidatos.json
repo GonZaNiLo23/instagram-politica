@@ -1,5 +1,1224 @@
 {
- "generado": "2026-12-02T07:43:48.081Z",
- "total_detectados": 1,
- "candidatos": []
+ "generado": "2026-12-02T09:31:23.619Z",
+ "total_detectados": 2,
+ "candidatos": [
+  {
+   "id": "ig-18133056112867962",
+   "fuente": "instagram",
+   "cuenta": "@vox_es",
+   "nombre": "VOX 🇪🇸",
+   "espacio": "afin",
+   "seguidores": 1344391,
+   "fecha": "2026-12-02T08:51:52+0000",
+   "horas": 0.7,
+   "me_gusta": 814,
+   "comentarios": 17,
+   "viral": 95.7,
+   "enlace": "https://www.instagram.com/reel/DgcKJYeRPFP/",
+   "texto": "🔴 ainhoagarciaflorez sobre las negociaciones con el PP:\n\n“Ha habido comunicación entre los dos presidentes del partido, pero la negociación como tal no se ha iniciado”.\n\n“Desde VOX lo que queremos es que ese acuerdo sea rápido, discreto y eficaz”.",
+   "credito": "Vídeo: @vox_es",
+   "duracion": 82.6,
+   "archivo": "ig-18133056112867962.mp4",
+   "frases": [
+    {
+     "inicio": 0.62,
+     "fin": 5.34,
+     "texto": "Pues está pasando lo que 4 millones y medio de españoles han pedido en las"
+    },
+    {
+     "inicio": 5.34,
+     "fin": 10.28,
+     "texto": "urnas que es un cambio de gobierno. Nosotros, como dijo nuestro presidente,"
+    },
+    {
+     "inicio": 10.54,
+     "fin": 15.1,
+     "texto": "misión cumplida y ahora viene una negociación. Es verdad que estamos"
+    },
+    {
+     "inicio": 15.1,
+     "fin": 19.76,
+     "texto": "escuchando pues muchas hipótesis, muchas especulaciones, pero de verdad que"
+    },
+    {
+     "inicio": 19.76,
+     "fin": 24.62,
+     "texto": "toda información que escuchen viene de gente que no está dentro de la"
+    },
+    {
+     "inicio": 24.62,
+     "fin": 28.32,
+     "texto": "negociación. Como bien apuntas ha habido comunicaciones, ha habido"
+    },
+    {
+     "inicio": 28.32,
+     "fin": 32.28,
+     "texto": "comunicación entre los dos presidentes del partido, pero la negociación como tal"
+    },
+    {
+     "inicio": 32.28,
+     "fin": 38.22,
+     "texto": "no se ha iniciado. Vox tiene un programa, el partido popular tiene otro. Ahora lo"
+    },
+    {
+     "inicio": 38.22,
+     "fin": 43,
+     "texto": "que habrá que hacer en esa negociación es poner esos programas y llegar a un"
+    },
+    {
+     "inicio": 43,
+     "fin": 47.5,
+     "texto": "acuerdo, un acuerdo programático. Eso va a ser lo fundamental y desde Vox lo"
+    },
+    {
+     "inicio": 47.5,
+     "fin": 52.7,
+     "texto": "que queremos es que ese acuerdo sea rápido, que sea discreto y que se"
+    },
+    {
+     "inicio": 52.7,
+     "fin": 56.58,
+     "texto": "eficaz porque es lo que nos están pidiendo los españoles, que sea"
+    },
+    {
+     "inicio": 56.58,
+     "fin": 62.32,
+     "texto": "eficaz y que sea rápido. Otros al final le hemos tendido la mano al partido"
+    },
+    {
+     "inicio": 62.32,
+     "fin": 67.92,
+     "texto": "popular porque así nos lo han pedido los españoles y esa mano está atendida y"
+    },
+    {
+     "inicio": 67.92,
+     "fin": 73.4,
+     "texto": "como decía, deseando que ese acuerdo llegue de manera rápida. No queremos que"
+    },
+    {
+     "inicio": 73.4,
+     "fin": 78.04,
+     "texto": "Pedro Sánchez pase ni un día más en el Palacio de la Moncloa, pero queremos"
+    },
+    {
+     "inicio": 78.04,
+     "fin": 81.7,
+     "texto": "que esa negociación sea lo más discreta y lo más eficaz posible."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "Pues",
+     "inicio": 0.62,
+     "fin": 1.12
+    },
+    {
+     "t": "está",
+     "inicio": 1.12,
+     "fin": 1.38
+    },
+    {
+     "t": "pasando",
+     "inicio": 1.38,
+     "fin": 1.78
+    },
+    {
+     "t": "lo",
+     "inicio": 1.78,
+     "fin": 2.14
+    },
+    {
+     "t": "que",
+     "inicio": 2.14,
+     "fin": 2.32
+    },
+    {
+     "t": "4",
+     "inicio": 2.32,
+     "fin": 2.64
+    },
+    {
+     "t": "millones",
+     "inicio": 2.64,
+     "fin": 2.96
+    },
+    {
+     "t": "y",
+     "inicio": 2.96,
+     "fin": 3.26
+    },
+    {
+     "t": "medio",
+     "inicio": 3.26,
+     "fin": 3.52
+    },
+    {
+     "t": "de",
+     "inicio": 3.52,
+     "fin": 3.64
+    },
+    {
+     "t": "españoles",
+     "inicio": 3.64,
+     "fin": 4.16
+    },
+    {
+     "t": "han",
+     "inicio": 4.16,
+     "fin": 4.54
+    },
+    {
+     "t": "pedido",
+     "inicio": 4.54,
+     "fin": 5.06
+    },
+    {
+     "t": "en",
+     "inicio": 5.06,
+     "fin": 5.18
+    },
+    {
+     "t": "las",
+     "inicio": 5.18,
+     "fin": 5.34
+    },
+    {
+     "t": "urnas",
+     "inicio": 5.34,
+     "fin": 5.72
+    },
+    {
+     "t": "que",
+     "inicio": 5.72,
+     "fin": 6.02
+    },
+    {
+     "t": "es",
+     "inicio": 6.02,
+     "fin": 6.26
+    },
+    {
+     "t": "un",
+     "inicio": 6.26,
+     "fin": 6.44
+    },
+    {
+     "t": "cambio",
+     "inicio": 6.44,
+     "fin": 6.8
+    },
+    {
+     "t": "de",
+     "inicio": 6.8,
+     "fin": 6.94
+    },
+    {
+     "t": "gobierno.",
+     "inicio": 6.94,
+     "fin": 7.32
+    },
+    {
+     "t": "Nosotros,",
+     "inicio": 7.96,
+     "fin": 8.56
+    },
+    {
+     "t": "como",
+     "inicio": 8.78,
+     "fin": 9.16
+    },
+    {
+     "t": "dijo",
+     "inicio": 9.16,
+     "fin": 9.46
+    },
+    {
+     "t": "nuestro",
+     "inicio": 9.46,
+     "fin": 9.74
+    },
+    {
+     "t": "presidente,",
+     "inicio": 9.74,
+     "fin": 10.28
+    },
+    {
+     "t": "misión",
+     "inicio": 10.54,
+     "fin": 10.82
+    },
+    {
+     "t": "cumplida",
+     "inicio": 10.82,
+     "fin": 11.32
+    },
+    {
+     "t": "y",
+     "inicio": 11.32,
+     "fin": 12.02
+    },
+    {
+     "t": "ahora",
+     "inicio": 12.02,
+     "fin": 12.36
+    },
+    {
+     "t": "viene",
+     "inicio": 12.36,
+     "fin": 12.82
+    },
+    {
+     "t": "una",
+     "inicio": 12.82,
+     "fin": 13.26
+    },
+    {
+     "t": "negociación.",
+     "inicio": 13.26,
+     "fin": 14.42
+    },
+    {
+     "t": "Es",
+     "inicio": 14.56,
+     "fin": 14.58
+    },
+    {
+     "t": "verdad",
+     "inicio": 14.58,
+     "fin": 14.78
+    },
+    {
+     "t": "que",
+     "inicio": 14.78,
+     "fin": 14.92
+    },
+    {
+     "t": "estamos",
+     "inicio": 14.92,
+     "fin": 15.1
+    },
+    {
+     "t": "escuchando",
+     "inicio": 15.1,
+     "fin": 15.68
+    },
+    {
+     "t": "pues",
+     "inicio": 15.68,
+     "fin": 16.28
+    },
+    {
+     "t": "muchas",
+     "inicio": 16.28,
+     "fin": 16.58
+    },
+    {
+     "t": "hipótesis,",
+     "inicio": 16.58,
+     "fin": 17.14
+    },
+    {
+     "t": "muchas",
+     "inicio": 17.28,
+     "fin": 17.44
+    },
+    {
+     "t": "especulaciones,",
+     "inicio": 17.44,
+     "fin": 18.28
+    },
+    {
+     "t": "pero",
+     "inicio": 18.28,
+     "fin": 18.98
+    },
+    {
+     "t": "de",
+     "inicio": 18.98,
+     "fin": 19.14
+    },
+    {
+     "t": "verdad",
+     "inicio": 19.14,
+     "fin": 19.44
+    },
+    {
+     "t": "que",
+     "inicio": 19.44,
+     "fin": 19.76
+    },
+    {
+     "t": "toda",
+     "inicio": 19.76,
+     "fin": 20.2
+    },
+    {
+     "t": "información",
+     "inicio": 20.2,
+     "fin": 20.72
+    },
+    {
+     "t": "que",
+     "inicio": 20.72,
+     "fin": 21.02
+    },
+    {
+     "t": "escuchen",
+     "inicio": 21.02,
+     "fin": 21.56
+    },
+    {
+     "t": "viene",
+     "inicio": 21.56,
+     "fin": 22.98
+    },
+    {
+     "t": "de",
+     "inicio": 22.98,
+     "fin": 23.2
+    },
+    {
+     "t": "gente",
+     "inicio": 23.2,
+     "fin": 23.5
+    },
+    {
+     "t": "que",
+     "inicio": 23.5,
+     "fin": 23.7
+    },
+    {
+     "t": "no",
+     "inicio": 23.7,
+     "fin": 23.84
+    },
+    {
+     "t": "está",
+     "inicio": 23.84,
+     "fin": 24.02
+    },
+    {
+     "t": "dentro",
+     "inicio": 24.02,
+     "fin": 24.3
+    },
+    {
+     "t": "de",
+     "inicio": 24.3,
+     "fin": 24.5
+    },
+    {
+     "t": "la",
+     "inicio": 24.5,
+     "fin": 24.62
+    },
+    {
+     "t": "negociación.",
+     "inicio": 24.62,
+     "fin": 25.16
+    },
+    {
+     "t": "Como",
+     "inicio": 25.78,
+     "fin": 25.94
+    },
+    {
+     "t": "bien",
+     "inicio": 25.94,
+     "fin": 26.1
+    },
+    {
+     "t": "apuntas",
+     "inicio": 26.1,
+     "fin": 26.56
+    },
+    {
+     "t": "ha",
+     "inicio": 26.56,
+     "fin": 26.9
+    },
+    {
+     "t": "habido",
+     "inicio": 26.9,
+     "fin": 27.04
+    },
+    {
+     "t": "comunicaciones,",
+     "inicio": 27.04,
+     "fin": 27.92
+    },
+    {
+     "t": "ha",
+     "inicio": 28.04,
+     "fin": 28.14
+    },
+    {
+     "t": "habido",
+     "inicio": 28.14,
+     "fin": 28.32
+    },
+    {
+     "t": "comunicación",
+     "inicio": 28.32,
+     "fin": 28.86
+    },
+    {
+     "t": "entre",
+     "inicio": 28.86,
+     "fin": 29.04
+    },
+    {
+     "t": "los",
+     "inicio": 29.04,
+     "fin": 29.2
+    },
+    {
+     "t": "dos",
+     "inicio": 29.2,
+     "fin": 29.34
+    },
+    {
+     "t": "presidentes",
+     "inicio": 29.34,
+     "fin": 29.9
+    },
+    {
+     "t": "del",
+     "inicio": 29.9,
+     "fin": 30.04
+    },
+    {
+     "t": "partido,",
+     "inicio": 30.04,
+     "fin": 30.32
+    },
+    {
+     "t": "pero",
+     "inicio": 30.84,
+     "fin": 31.02
+    },
+    {
+     "t": "la",
+     "inicio": 31.02,
+     "fin": 31.16
+    },
+    {
+     "t": "negociación",
+     "inicio": 31.16,
+     "fin": 31.8
+    },
+    {
+     "t": "como",
+     "inicio": 31.8,
+     "fin": 32
+    },
+    {
+     "t": "tal",
+     "inicio": 32,
+     "fin": 32.28
+    },
+    {
+     "t": "no",
+     "inicio": 32.28,
+     "fin": 32.8
+    },
+    {
+     "t": "se",
+     "inicio": 32.8,
+     "fin": 33.46
+    },
+    {
+     "t": "ha",
+     "inicio": 33.46,
+     "fin": 33.64
+    },
+    {
+     "t": "iniciado.",
+     "inicio": 33.64,
+     "fin": 34.16
+    },
+    {
+     "t": "Vox",
+     "inicio": 34.54,
+     "fin": 34.68
+    },
+    {
+     "t": "tiene",
+     "inicio": 34.68,
+     "fin": 35.02
+    },
+    {
+     "t": "un",
+     "inicio": 35.02,
+     "fin": 35.28
+    },
+    {
+     "t": "programa,",
+     "inicio": 35.28,
+     "fin": 35.64
+    },
+    {
+     "t": "el",
+     "inicio": 35.96,
+     "fin": 36.04
+    },
+    {
+     "t": "partido",
+     "inicio": 36.04,
+     "fin": 36.3
+    },
+    {
+     "t": "popular",
+     "inicio": 36.3,
+     "fin": 36.76
+    },
+    {
+     "t": "tiene",
+     "inicio": 36.76,
+     "fin": 37.02
+    },
+    {
+     "t": "otro.",
+     "inicio": 37.02,
+     "fin": 37.3
+    },
+    {
+     "t": "Ahora",
+     "inicio": 37.78,
+     "fin": 38.04
+    },
+    {
+     "t": "lo",
+     "inicio": 38.04,
+     "fin": 38.22
+    },
+    {
+     "t": "que",
+     "inicio": 38.22,
+     "fin": 38.34
+    },
+    {
+     "t": "habrá",
+     "inicio": 38.34,
+     "fin": 38.56
+    },
+    {
+     "t": "que",
+     "inicio": 38.56,
+     "fin": 38.64
+    },
+    {
+     "t": "hacer",
+     "inicio": 38.64,
+     "fin": 38.88
+    },
+    {
+     "t": "en",
+     "inicio": 38.88,
+     "fin": 39.04
+    },
+    {
+     "t": "esa",
+     "inicio": 39.04,
+     "fin": 39.2
+    },
+    {
+     "t": "negociación",
+     "inicio": 39.2,
+     "fin": 39.84
+    },
+    {
+     "t": "es",
+     "inicio": 39.84,
+     "fin": 40.1
+    },
+    {
+     "t": "poner",
+     "inicio": 40.1,
+     "fin": 40.5
+    },
+    {
+     "t": "esos",
+     "inicio": 40.5,
+     "fin": 41.28
+    },
+    {
+     "t": "programas",
+     "inicio": 41.28,
+     "fin": 42.08
+    },
+    {
+     "t": "y",
+     "inicio": 42.08,
+     "fin": 42.3
+    },
+    {
+     "t": "llegar",
+     "inicio": 42.3,
+     "fin": 42.52
+    },
+    {
+     "t": "a",
+     "inicio": 42.52,
+     "fin": 42.84
+    },
+    {
+     "t": "un",
+     "inicio": 42.84,
+     "fin": 43
+    },
+    {
+     "t": "acuerdo,",
+     "inicio": 43,
+     "fin": 43.34
+    },
+    {
+     "t": "un",
+     "inicio": 43.4,
+     "fin": 43.54
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 43.54,
+     "fin": 43.84
+    },
+    {
+     "t": "programático.",
+     "inicio": 43.84,
+     "fin": 44.72
+    },
+    {
+     "t": "Eso",
+     "inicio": 45.12,
+     "fin": 45.24
+    },
+    {
+     "t": "va",
+     "inicio": 45.24,
+     "fin": 45.4
+    },
+    {
+     "t": "a",
+     "inicio": 45.4,
+     "fin": 45.42
+    },
+    {
+     "t": "ser",
+     "inicio": 45.42,
+     "fin": 45.54
+    },
+    {
+     "t": "lo",
+     "inicio": 45.54,
+     "fin": 45.78
+    },
+    {
+     "t": "fundamental",
+     "inicio": 45.78,
+     "fin": 46.28
+    },
+    {
+     "t": "y",
+     "inicio": 46.28,
+     "fin": 46.82
+    },
+    {
+     "t": "desde",
+     "inicio": 46.82,
+     "fin": 46.98
+    },
+    {
+     "t": "Vox",
+     "inicio": 46.98,
+     "fin": 47.28
+    },
+    {
+     "t": "lo",
+     "inicio": 47.28,
+     "fin": 47.5
+    },
+    {
+     "t": "que",
+     "inicio": 47.5,
+     "fin": 47.64
+    },
+    {
+     "t": "queremos",
+     "inicio": 47.64,
+     "fin": 47.96
+    },
+    {
+     "t": "es",
+     "inicio": 47.96,
+     "fin": 48.52
+    },
+    {
+     "t": "que",
+     "inicio": 48.52,
+     "fin": 48.64
+    },
+    {
+     "t": "ese",
+     "inicio": 48.64,
+     "fin": 48.78
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 48.78,
+     "fin": 49.02
+    },
+    {
+     "t": "sea",
+     "inicio": 49.02,
+     "fin": 49.38
+    },
+    {
+     "t": "rápido,",
+     "inicio": 49.38,
+     "fin": 50
+    },
+    {
+     "t": "que",
+     "inicio": 50.44,
+     "fin": 50.66
+    },
+    {
+     "t": "sea",
+     "inicio": 50.66,
+     "fin": 50.86
+    },
+    {
+     "t": "discreto",
+     "inicio": 50.86,
+     "fin": 51.48
+    },
+    {
+     "t": "y",
+     "inicio": 51.48,
+     "fin": 51.94
+    },
+    {
+     "t": "que",
+     "inicio": 51.94,
+     "fin": 52.08
+    },
+    {
+     "t": "se",
+     "inicio": 52.08,
+     "fin": 52.7
+    },
+    {
+     "t": "eficaz",
+     "inicio": 52.7,
+     "fin": 53.18
+    },
+    {
+     "t": "porque",
+     "inicio": 53.18,
+     "fin": 53.82
+    },
+    {
+     "t": "es",
+     "inicio": 53.82,
+     "fin": 54.58
+    },
+    {
+     "t": "lo",
+     "inicio": 54.58,
+     "fin": 54.7
+    },
+    {
+     "t": "que",
+     "inicio": 54.7,
+     "fin": 54.78
+    },
+    {
+     "t": "nos",
+     "inicio": 54.78,
+     "fin": 54.92
+    },
+    {
+     "t": "están",
+     "inicio": 54.92,
+     "fin": 55.14
+    },
+    {
+     "t": "pidiendo",
+     "inicio": 55.14,
+     "fin": 55.46
+    },
+    {
+     "t": "los",
+     "inicio": 55.46,
+     "fin": 55.62
+    },
+    {
+     "t": "españoles,",
+     "inicio": 55.62,
+     "fin": 56.08
+    },
+    {
+     "t": "que",
+     "inicio": 56.24,
+     "fin": 56.32
+    },
+    {
+     "t": "sea",
+     "inicio": 56.32,
+     "fin": 56.58
+    },
+    {
+     "t": "eficaz",
+     "inicio": 56.58,
+     "fin": 57.14
+    },
+    {
+     "t": "y",
+     "inicio": 57.14,
+     "fin": 57.24
+    },
+    {
+     "t": "que",
+     "inicio": 57.24,
+     "fin": 57.28
+    },
+    {
+     "t": "sea",
+     "inicio": 57.28,
+     "fin": 57.5
+    },
+    {
+     "t": "rápido.",
+     "inicio": 57.5,
+     "fin": 57.92
+    },
+    {
+     "t": "Otros",
+     "inicio": 58.7,
+     "fin": 59.12
+    },
+    {
+     "t": "al",
+     "inicio": 59.12,
+     "fin": 59.48
+    },
+    {
+     "t": "final",
+     "inicio": 59.48,
+     "fin": 59.8
+    },
+    {
+     "t": "le",
+     "inicio": 59.8,
+     "fin": 60.22
+    },
+    {
+     "t": "hemos",
+     "inicio": 60.22,
+     "fin": 60.38
+    },
+    {
+     "t": "tendido",
+     "inicio": 60.38,
+     "fin": 60.86
+    },
+    {
+     "t": "la",
+     "inicio": 60.86,
+     "fin": 61.14
+    },
+    {
+     "t": "mano",
+     "inicio": 61.14,
+     "fin": 61.66
+    },
+    {
+     "t": "al",
+     "inicio": 61.66,
+     "fin": 62
+    },
+    {
+     "t": "partido",
+     "inicio": 62,
+     "fin": 62.32
+    },
+    {
+     "t": "popular",
+     "inicio": 62.32,
+     "fin": 62.88
+    },
+    {
+     "t": "porque",
+     "inicio": 62.88,
+     "fin": 63.2
+    },
+    {
+     "t": "así",
+     "inicio": 63.2,
+     "fin": 63.74
+    },
+    {
+     "t": "nos",
+     "inicio": 63.74,
+     "fin": 63.92
+    },
+    {
+     "t": "lo",
+     "inicio": 63.92,
+     "fin": 64.08
+    },
+    {
+     "t": "han",
+     "inicio": 64.08,
+     "fin": 64.16
+    },
+    {
+     "t": "pedido",
+     "inicio": 64.16,
+     "fin": 64.52
+    },
+    {
+     "t": "los",
+     "inicio": 64.52,
+     "fin": 65.04
+    },
+    {
+     "t": "españoles",
+     "inicio": 65.04,
+     "fin": 65.88
+    },
+    {
+     "t": "y",
+     "inicio": 65.88,
+     "fin": 66.46
+    },
+    {
+     "t": "esa",
+     "inicio": 66.46,
+     "fin": 66.64
+    },
+    {
+     "t": "mano",
+     "inicio": 66.64,
+     "fin": 66.88
+    },
+    {
+     "t": "está",
+     "inicio": 66.88,
+     "fin": 67.1
+    },
+    {
+     "t": "atendida",
+     "inicio": 67.1,
+     "fin": 67.64
+    },
+    {
+     "t": "y",
+     "inicio": 67.64,
+     "fin": 67.92
+    },
+    {
+     "t": "como",
+     "inicio": 67.92,
+     "fin": 68.26
+    },
+    {
+     "t": "decía,",
+     "inicio": 68.26,
+     "fin": 69.06
+    },
+    {
+     "t": "deseando",
+     "inicio": 69.62,
+     "fin": 70.04
+    },
+    {
+     "t": "que",
+     "inicio": 70.04,
+     "fin": 70.24
+    },
+    {
+     "t": "ese",
+     "inicio": 70.24,
+     "fin": 70.4
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 70.4,
+     "fin": 70.76
+    },
+    {
+     "t": "llegue",
+     "inicio": 70.76,
+     "fin": 71.44
+    },
+    {
+     "t": "de",
+     "inicio": 71.44,
+     "fin": 71.54
+    },
+    {
+     "t": "manera",
+     "inicio": 71.54,
+     "fin": 71.84
+    },
+    {
+     "t": "rápida.",
+     "inicio": 71.84,
+     "fin": 72.56
+    },
+    {
+     "t": "No",
+     "inicio": 72.62,
+     "fin": 72.66
+    },
+    {
+     "t": "queremos",
+     "inicio": 72.66,
+     "fin": 72.94
+    },
+    {
+     "t": "que",
+     "inicio": 72.94,
+     "fin": 73.4
+    },
+    {
+     "t": "Pedro",
+     "inicio": 73.4,
+     "fin": 73.68
+    },
+    {
+     "t": "Sánchez",
+     "inicio": 73.68,
+     "fin": 73.98
+    },
+    {
+     "t": "pase",
+     "inicio": 73.98,
+     "fin": 74.26
+    },
+    {
+     "t": "ni",
+     "inicio": 74.26,
+     "fin": 74.48
+    },
+    {
+     "t": "un",
+     "inicio": 74.48,
+     "fin": 74.58
+    },
+    {
+     "t": "día",
+     "inicio": 74.58,
+     "fin": 74.72
+    },
+    {
+     "t": "más",
+     "inicio": 74.72,
+     "fin": 74.96
+    },
+    {
+     "t": "en",
+     "inicio": 74.96,
+     "fin": 75.6
+    },
+    {
+     "t": "el",
+     "inicio": 75.6,
+     "fin": 75.74
+    },
+    {
+     "t": "Palacio",
+     "inicio": 75.74,
+     "fin": 76.1
+    },
+    {
+     "t": "de",
+     "inicio": 76.1,
+     "fin": 76.24
+    },
+    {
+     "t": "la",
+     "inicio": 76.24,
+     "fin": 76.38
+    },
+    {
+     "t": "Moncloa,",
+     "inicio": 76.38,
+     "fin": 76.9
+    },
+    {
+     "t": "pero",
+     "inicio": 77.34,
+     "fin": 77.68
+    },
+    {
+     "t": "queremos",
+     "inicio": 77.68,
+     "fin": 78.04
+    },
+    {
+     "t": "que",
+     "inicio": 78.04,
+     "fin": 78.34
+    },
+    {
+     "t": "esa",
+     "inicio": 78.34,
+     "fin": 78.6
+    },
+    {
+     "t": "negociación",
+     "inicio": 78.6,
+     "fin": 79.38
+    },
+    {
+     "t": "sea",
+     "inicio": 79.38,
+     "fin": 79.56
+    },
+    {
+     "t": "lo",
+     "inicio": 79.56,
+     "fin": 79.72
+    },
+    {
+     "t": "más",
+     "inicio": 79.72,
+     "fin": 80
+    },
+    {
+     "t": "discreta",
+     "inicio": 80,
+     "fin": 80.6
+    },
+    {
+     "t": "y",
+     "inicio": 80.6,
+     "fin": 80.84
+    },
+    {
+     "t": "lo",
+     "inicio": 80.84,
+     "fin": 80.86
+    },
+    {
+     "t": "más",
+     "inicio": 80.86,
+     "fin": 81.04
+    },
+    {
+     "t": "eficaz",
+     "inicio": 81.04,
+     "fin": 81.38
+    },
+    {
+     "t": "posible.",
+     "inicio": 81.38,
+     "fin": 81.7
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
