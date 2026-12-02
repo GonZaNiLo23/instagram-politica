@@ -127,4 +127,8 @@
 
 - [Constitución, reformas, 090 2026-12-01] BOE-A-1978-31229 con WebFetch: offset 0 = arts. 13, 49, 69.3 con notas de reforma; offset 100000 = arts. 135 (nota "Reforma de 27-9-2011", BOE-A-2011-15210), 167 y 168. Reformas: BOE-A-1992-20403 (BOE 28-8-1992), -2011-15210, BOE-A-2024-3099 (17-2-2024), BOE-A-2026-10881 (20-5-2026); las fechas de la propuesta eran de sanción, no de BOE. constitucion.congreso.es/w/primera-reforma-constitucional dice "añadir… «y pasivo»" (dos palabras); la tercera reforma (2024) trae votaciones 312-32 y 254-3. Moncloa 19-5-2026: "Cuarta reforma".
 
+- [Euríbor, 092 2026-12-02] Notas del BdE del día 1 abren con WebFetch y WebSearch allowed_domains ["bde.es"]: .../notas-banco-espana/el-euribor-se-situa-en-el-3314-en-noviembre-1097-puntos-mas-que-hace-un-ano.html (nov-26 = 3,314 %) y ...-el-2217-en-noviembre.html (nov-25). No dicen "media". Escritura y mes de referencia: clientebancario.bde.es/pcb/es/blog/calcula-la-nueva-cuota-de-tu-hipoteca.html. Sin Bash no hay PAGO: cuota a mano con logaritmos.
+
+- [IPC adelantado nov-2026, 091 2026-12-02] ine.es/dyngs/Prensa/adIPC1126.htm abre: anual 4,1 (oct 4,9), mensual −0,6, subyacente 2,6, carburantes = principal factor; sin alimentos ni electricidad. Ojo: la propuesta decía "los precios no bajan", pero en el mes SÍ bajaron (−0,6 %): el gancho "No" a secas era falso. Calendario INE: definitivo 15-12 (ine.es/en/daco/daco41/calen_en.htm); serie IPC290751?nult=14 da el índice.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)

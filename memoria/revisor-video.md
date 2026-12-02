@@ -105,3 +105,5 @@
 - [089 v2] Vuelta de un bloqueante de rótulo: comprobar + loudnorm + 1 crop del instante (17,5 s) + 1 hoja 8x2 bastan (3 llamadas). (089, 2026-12-01)
 - [090] Pieza 'flash' cuatroRef/rejillaRef/candadoRef: comprobar.mjs OK pero el generador omite sellos, títulos de gráfico 40 px, notas largas y fuentes de bloques 4-5 del guion: compara a mano con 'Guion por bloques'. control-N.png (6, hstack 360) + 2 crops + loudnorm bastan. (090, 2026-12-01)
 - [090 v2] Pausa de voz insertada: gap de `tiempos.json` + `select` 0,001 (con `-v info`, sin `-ss`) da el movimiento dentro de la pausa; hoja 5x2 (crop 200–1700, 360 px) + 1 par de fotogramas bastan (3 llamadas). (090, 2026-12-01)
+- [092] Pieza 'flash' cuotaH/barrasCuotaH/calendarioH: gancho de 110 px "CASI +59 €/MES" llega a x≈1010 y comprobar.mjs NO lo avisó (míralo siempre en control-1/hoja con drawbox x=192 a 216 px). Cuotas se verifican con node (anualidad). Guion en borradores. (092, 2026-12-02)
+- [092 v2] Vuelta de un bloqueante de gancho: comprobar + loudnorm + 1 tira hstack de 5 frames (n=0,60,780,870,1010; crop 200–1700, 360 px, drawbox x=320) bastan (3 llamadas). (092, 2026-12-02)

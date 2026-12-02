@@ -27,7 +27,7 @@ const lienzo = (children: React.ReactNode, s: number) => (
 const eur = (v: number, d = 2) => v.toLocaleString('es-ES', {minimumFractionDigits: d, maximumFractionDigits: d});
 
 /** Contador de cuota (zoom desde el fotograma 0). Etiqueta EJEMPLO fija en la propia tarjeta. */
-export const CuotaH: React.FC<{y?: number; de?: number; a?: number; sube?: number; dur?: number; golpe?: number}> = ({y = 900, de = 706.41, a = 790.84, sube = 0.3, dur = 1.6, golpe = 2.1}) => {
+export const CuotaH: React.FC<{y?: number; de?: number; a?: number; sube?: number; dur?: number; golpe?: number; badge?: string; badgeAncho?: number; fmt2?: boolean}> = ({y = 900, de = 706.41, a = 790.84, sube = 0.3, dur = 1.6, golpe = 2.1, badge = '+84,43 €', badgeAncho = 300}) => {
   const {t} = usa();
   const z = 0.6 + 0.4 * ease(t, 0, 0.5, true);
   const v = de + (a - de) * ease(t, sube, sube + dur);
@@ -36,9 +36,9 @@ export const CuotaH: React.FC<{y?: number; de?: number; a?: number; sube?: numbe
     <g transform={`translate(0 ${y}) translate(540 100) scale(${z}) translate(-540 -100)`}>
       <rect x={90} y={0} width={780} height={190} rx={28} fill={C.tinta} />
       <text x={480} y={135} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={118} fill={C.crema}>{eur(v)} €</text>
-      <g transform={`translate(730 -20) scale(${g || 0.001})`} opacity={Math.min(1, g * 2)}>
-        <rect x={-150} y={-52} width={300} height={90} rx={45} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
-        <text x={0} y={14} textAnchor="middle" fontFamily={F.titular} fontSize={52} fill={C.tinta}>+84,43 €</text>
+      <g transform={`translate(${870 - badgeAncho / 2 - 20} -20) scale(${g || 0.001})`} opacity={Math.min(1, g * 2)}>
+        <rect x={-badgeAncho / 2} y={-52} width={badgeAncho} height={90} rx={45} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
+        <text x={0} y={14} textAnchor="middle" fontFamily={F.titular} fontSize={52} fill={C.tinta}>{badge}</text>
       </g>
     </g>,
     1,
@@ -119,10 +119,10 @@ export const TermoH: React.FC<{y?: number; de?: number; a: number; sube?: number
 };
 
 /** Dos barras de cuota con eje en cero (misma escala k px por euro). Diferencia resaltada en mostaza. */
-export const BarrasCuotaH: React.FC<{base?: number; k?: number; a?: number; b?: number; difEn?: number}> = ({base = 1120, k = 0.62, a = 706.41, b = 790.84, difEn = 2.2}) => {
+export const BarrasCuotaH: React.FC<{base?: number; k?: number; a?: number; b?: number; difEn?: number; ta?: string; tb?: string; dif?: string; subA?: string; subB?: string; bEn?: number}> = ({base = 1120, k = 0.62, a = 706.41, b = 790.84, difEn = 2.2, ta = '706,41 €', tb = '790,84 €', dif = '+84,43 €', subA, subB, bEn = 0.9}) => {
   const {t} = usa();
   const ha = a * k * ease(t, 0, 0.7, true);
-  const hb = b * k * ease(t, 0.9, 1.7, true);
+  const hb = b * k * ease(t, bEn, bEn + 0.8, true);
   const dh = (b - a) * k * ease(t, difEn, difEn + 0.4, true);
   const g = pop(t, difEn + 0.1, 0.5);
   const xa = 130, xb = 560, w = 330;
@@ -132,12 +132,14 @@ export const BarrasCuotaH: React.FC<{base?: number; k?: number; a?: number; b?: 
       <rect x={xa} y={base - ha} width={w} height={ha} fill={C.piedra} stroke={C.tinta} strokeWidth={6} />
       <rect x={xb} y={base - hb} width={w} height={hb} fill={C.tinta} />
       <rect x={xb} y={base - hb - dh} width={w} height={dh} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
-      {ha > 120 ? <text x={xa + w / 2} y={base - 40} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.tinta}>706,41 €</text> : null}
-      {hb > 120 ? <text x={xb + w / 2} y={base - 40} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.crema}>790,84 €</text> : null}
+      {ha > 120 ? <text x={xa + w / 2} y={base - 40} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.tinta}>{ta}</text> : null}
+      {hb > 120 ? <text x={xb + w / 2} y={base - 40} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.crema}>{tb}</text> : null}
       <g transform={`translate(${xb + w / 2} ${base - hb - dh - 70}) scale(${g || 0.001})`} opacity={Math.min(1, g * 2)}>
         <rect x={-165} y={-48} width={330} height={92} rx={46} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
-        <text x={0} y={18} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={C.tinta}>+84,43 €</text>
+        <text x={0} y={18} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={C.tinta}>{dif}</text>
       </g>
+      {subA ? <text x={xa + w / 2} y={base + 70} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.tinta}>{subA}</text> : null}
+      {subB && hb > 120 ? <text x={xb + w / 2} y={base + 70} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.tinta}>{subB}</text> : null}
     </g>,
     1,
   );
@@ -219,6 +221,39 @@ export const CalendarioH: React.FC<{y?: number; marca?: number; marcaEn?: number
   );
 };
 
+/** Euríbor que sube y baja (línea) frente a la cuota, fija hasta la marca de revisión (en s de escena). */
+export const LineaEuriH: React.FC<{y?: number; marcaEn?: number}> = ({y = 640, marcaEn = 2.0}) => {
+  const {t} = usa();
+  const pts: [number, number][] = [[90, 240], [190, 170], [290, 250], [390, 140], [490, 220], [590, 120], [690, 210], [790, 150], [890, 100]];
+  const k = ease(t, 0.2, 3.2);
+  const n = k * (pts.length - 1);
+  const i = Math.min(pts.length - 2, Math.floor(n));
+  const f = n - i;
+  const cur: [number, number] = [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f];
+  const d = pts.slice(0, i + 1).map((p, j) => (j ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ') + ' L' + cur[0] + ' ' + cur[1];
+  const mx = 690;
+  const m = pop(t, marcaEn, 0.5);
+  const salto = ease(t, marcaEn + 0.2, marcaEn + 0.6, true);
+  const yc = 470 - 70 * salto;
+  return lienzo(
+    <g transform={`translate(0 ${y})`}>
+      <line x1={90} y1={360} x2={930} y2={360} stroke={C.tinta} strokeWidth={6} />
+      <path d={d} fill="none" stroke={C.tinta} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+      <text x={90} y={50} fontFamily={F.titular} fontSize={64} fill={C.tinta}>EURÍBOR</text>
+      <line x1={90} y1={yc} x2={mx} y2={yc + 70 * 0} stroke={C.mostaza} strokeWidth={22} strokeLinecap="round" opacity={t < marcaEn + 0.2 ? 1 : 0} />
+      <line x1={90} y1={470} x2={mx} y2={470} stroke={C.mostaza} strokeWidth={22} strokeLinecap="round" opacity={t < marcaEn + 0.2 ? 1 : 0} />
+      {t >= marcaEn + 0.2 ? <g><line x1={90} y1={470} x2={mx} y2={470} stroke={C.mostaza} strokeWidth={22} strokeLinecap="round" /><line x1={mx} y1={470} x2={mx} y2={yc} stroke={C.mostaza} strokeWidth={22} strokeLinecap="round" /><line x1={mx} y1={yc} x2={930} y2={yc} stroke={C.mostaza} strokeWidth={22} strokeLinecap="round" /></g> : null}
+      <text x={90} y={575} fontFamily={F.titular} fontSize={64} fill={C.tinta}>TU CUOTA</text>
+      <line x1={mx} y1={100} x2={mx} y2={560} stroke={C.tinta} strokeWidth={6} strokeDasharray="14 12" opacity={Math.min(1, m * 2)} />
+      <g transform={`translate(${mx - 40} 660) scale(${m || 0.001})`} opacity={Math.min(1, m * 2)}>
+        <rect x={-190} y={-44} width={380} height={90} rx={45} fill={C.tinta} />
+        <text x={0} y={20} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={C.crema}>REVISIÓN</text>
+      </g>
+    </g>,
+    1,
+  );
+};
+
 export const REGISTRO_037: Record<string, React.FC<any>> = {
-  cuotaH: CuotaH, fichasH: FichasH, termoH: TermoH, barrasCuotaH: BarrasCuotaH, huchaH: HuchaH, calendarioH: CalendarioH,
+  cuotaH: CuotaH, fichasH: FichasH, termoH: TermoH, barrasCuotaH: BarrasCuotaH, huchaH: HuchaH, calendarioH: CalendarioH, lineaEuriH: LineaEuriH,
 };

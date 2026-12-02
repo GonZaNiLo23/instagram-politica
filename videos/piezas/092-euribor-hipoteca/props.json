@@ -1,0 +1,771 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.62,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 90,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "CASI +59 €/MES",
+            "y": 330,
+            "tamano": 96,
+            "en": -1
+          },
+          {
+            "tipo": "foto",
+            "src": "casa-foto.jpg",
+            "x": 500,
+            "y": 790,
+            "ancho": 880,
+            "alto": 280,
+            "foco": "50% 50%",
+            "dur": 0.01,
+            "en": -1,
+            "credito": "Foto: JLVwiki / Wikimedia Commons, CC BY-SA 4.0"
+          },
+          {
+            "tipo": "cuotaH",
+            "y": 1000,
+            "de": 531.38,
+            "a": 531.38,
+            "sube": 0,
+            "dur": 0.01,
+            "golpe": 0,
+            "badge": "casi +59 €",
+            "badgeAncho": 340
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 6.62,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "CASI +59 €/MES",
+          "y": 330,
+          "tamano": 96,
+          "en": -1
+        },
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "foto",
+          "src": "casa-foto.jpg",
+          "x": 500,
+          "y": 790,
+          "ancho": 880,
+          "alto": 280,
+          "foco": "50% 50%",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "dur": 5,
+          "en": -1,
+          "credito": "Foto: JLVwiki / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "tipo": "cuotaH",
+          "y": 1000,
+          "de": 472.5,
+          "a": 531.38,
+          "sube": 0.5,
+          "dur": 3.2,
+          "golpe": 3.8,
+          "badge": "casi +59 €",
+          "badgeAncho": 340
+        }
+      ]
+    },
+    {
+      "inicio": 6.62,
+      "fin": 11.54,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Euríbor a 12 meses, noviembre",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "max": 4,
+          "base": 1090,
+          "hMax": 520,
+          "w": 280,
+          "centros": [
+            300,
+            700
+          ],
+          "tamEtiqueta": 64,
+          "vivo": true,
+          "barras": [
+            {
+              "etiqueta": "NOV‑2025",
+              "valor": 2.217,
+              "dec": 3,
+              "prefijo": "",
+              "sufijo": " %",
+              "color": "piedra",
+              "en": 0.2,
+              "dur": 0.8
+            },
+            {
+              "etiqueta": "NOV‑2026",
+              "valor": 3.314,
+              "dec": 3,
+              "prefijo": "",
+              "sufijo": " %",
+              "en": 2.7199999999999998,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Media mensual del Euríbor a 12 meses",
+            "Fuente: Banco de España"
+          ],
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 11.54,
+      "fin": 14.7,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Euríbor + diferencial",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "contratoH",
+          "x": 540,
+          "y": 850,
+          "esc": 1.2,
+          "check": 1.88
+        }
+      ]
+    },
+    {
+      "inicio": 14.7,
+      "fin": 19.74,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "fichasH",
+          "y": 400,
+          "paso": 240,
+          "alto": 210,
+          "items": [
+            {
+              "icono": "importe",
+              "lineas": [
+                "100.000 €",
+                "pendientes"
+              ],
+              "en": 0.1
+            },
+            {
+              "icono": "plazo",
+              "lineas": [
+                "25 años",
+                "por delante"
+              ],
+              "en": 3.12
+            },
+            {
+              "icono": "dif",
+              "lineas": [
+                "diferencial",
+                "0,75 %"
+              ],
+              "en": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 19.74,
+      "fin": 25.1,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "472,50 € → 531,38 € · +58,88 €",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasCuotaH",
+          "base": 1130,
+          "k": 0.95,
+          "a": 472.5,
+          "b": 531.38,
+          "ta": "472,50 €",
+          "tb": "531,38 €",
+          "dif": "+58,88 €",
+          "subA": "2,967 %",
+          "subB": "4,064 %",
+          "bEn": 2.8,
+          "difEn": 4.62
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio, sin seguros ni comisiones"
+          ],
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 25.1,
+      "fin": 29.1,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "La cuota cambia en tu fecha de revisión",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaEuriH",
+          "y": 640,
+          "marcaEn": 2.64
+        }
+      ]
+    },
+    {
+      "inicio": 29.1,
+      "fin": 31.86,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿FIJA O VARIABLE?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "abSerie",
+          "a": "FIJA",
+          "b": "VARIABLE",
+          "y": 560,
+          "en": 0.35
+        }
+      ]
+    },
+    {
+      "inicio": 31.86,
+      "fin": 35.62,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿FIJA O VARIABLE?",
+          "tamano": 96,
+          "pulso": true
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CASI +59 €/MES",
+          "y": 760,
+          "en": 0.3,
+          "tamano": 80
+        }
+      ]
+    }
+  ],
+  "id": "092-euribor-hipoteca",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Imagina:",
+      "inicio": 0,
+      "fin": 0.88
+    },
+    {
+      "t": "debes",
+      "inicio": 0.96,
+      "fin": 1.28
+    },
+    {
+      "t": "cien",
+      "inicio": 1.32,
+      "fin": 1.44
+    },
+    {
+      "t": "mil",
+      "inicio": 1.6,
+      "fin": 1.68
+    },
+    {
+      "t": "euros,",
+      "inicio": 1.76,
+      "fin": 2.4
+    },
+    {
+      "t": "variable.",
+      "inicio": 2.48,
+      "fin": 3.04
+    },
+    {
+      "t": "Cuota:",
+      "inicio": 3.36,
+      "fin": 3.76
+    },
+    {
+      "t": "casi",
+      "inicio": 4,
+      "fin": 4.24
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 4.32,
+      "fin": 4.8
+    },
+    {
+      "t": "y",
+      "inicio": 4.84,
+      "fin": 4.88
+    },
+    {
+      "t": "nueve",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "t": "euros",
+      "inicio": 5.2,
+      "fin": 5.44
+    },
+    {
+      "t": "más",
+      "inicio": 5.6,
+      "fin": 5.76
+    },
+    {
+      "t": "al",
+      "inicio": 5.84,
+      "fin": 5.92
+    },
+    {
+      "t": "mes.",
+      "inicio": 6.08,
+      "fin": 6.32
+    },
+    {
+      "t": "Hace",
+      "inicio": 6.72,
+      "fin": 6.88
+    },
+    {
+      "t": "un",
+      "inicio": 6.96,
+      "fin": 7.04
+    },
+    {
+      "t": "año,",
+      "inicio": 7.08,
+      "fin": 7.44
+    },
+    {
+      "t": "el",
+      "inicio": 7.48,
+      "fin": 7.52
+    },
+    {
+      "t": "Euríbor",
+      "inicio": 7.6,
+      "fin": 8
+    },
+    {
+      "t": "era",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "t": "dos",
+      "inicio": 8.32,
+      "fin": 8.48
+    },
+    {
+      "t": "coma",
+      "inicio": 8.56,
+      "fin": 8.72
+    },
+    {
+      "t": "dos.",
+      "inicio": 8.8,
+      "fin": 9.2
+    },
+    {
+      "t": "Este",
+      "inicio": 9.44,
+      "fin": 9.6
+    },
+    {
+      "t": "noviembre,",
+      "inicio": 9.68,
+      "fin": 10.32
+    },
+    {
+      "t": "tres",
+      "inicio": 10.44,
+      "fin": 10.56
+    },
+    {
+      "t": "coma",
+      "inicio": 10.64,
+      "fin": 10.8
+    },
+    {
+      "t": "tres.",
+      "inicio": 10.88,
+      "fin": 11.6
+    },
+    {
+      "t": "Tu",
+      "inicio": 11.64,
+      "fin": 11.68
+    },
+    {
+      "t": "escritura",
+      "inicio": 11.76,
+      "fin": 12.16
+    },
+    {
+      "t": "fija",
+      "inicio": 12.24,
+      "fin": 12.48
+    },
+    {
+      "t": "el",
+      "inicio": 12.56,
+      "fin": 12.64
+    },
+    {
+      "t": "mes",
+      "inicio": 12.72,
+      "fin": 12.88
+    },
+    {
+      "t": "de",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "t": "Euríbor",
+      "inicio": 13,
+      "fin": 13.44
+    },
+    {
+      "t": "y",
+      "inicio": 13.52,
+      "fin": 13.6
+    },
+    {
+      "t": "el",
+      "inicio": 13.68,
+      "fin": 13.72
+    },
+    {
+      "t": "diferencial.",
+      "inicio": 13.76,
+      "fin": 14.48
+    },
+    {
+      "t": "Ejemplo:",
+      "inicio": 14.8,
+      "fin": 15.44
+    },
+    {
+      "t": "diferencial",
+      "inicio": 15.6,
+      "fin": 16.16
+    },
+    {
+      "t": "cero",
+      "inicio": 16.32,
+      "fin": 16.48
+    },
+    {
+      "t": "coma",
+      "inicio": 16.56,
+      "fin": 16.72
+    },
+    {
+      "t": "setenta",
+      "inicio": 16.8,
+      "fin": 17.12
+    },
+    {
+      "t": "y",
+      "inicio": 17.2,
+      "fin": 17.24
+    },
+    {
+      "t": "cinco,",
+      "inicio": 17.28,
+      "fin": 17.72
+    },
+    {
+      "t": "veinticinco",
+      "inicio": 17.92,
+      "fin": 18.48
+    },
+    {
+      "t": "años",
+      "inicio": 18.56,
+      "fin": 18.8
+    },
+    {
+      "t": "pendientes.",
+      "inicio": 18.92,
+      "fin": 19.52
+    },
+    {
+      "t": "Con",
+      "inicio": 19.84,
+      "fin": 20
+    },
+    {
+      "t": "el",
+      "inicio": 20.04,
+      "fin": 20.08
+    },
+    {
+      "t": "de",
+      "inicio": 20.12,
+      "fin": 20.16
+    },
+    {
+      "t": "entonces,",
+      "inicio": 20.24,
+      "fin": 20.88
+    },
+    {
+      "t": "cuatrocientos",
+      "inicio": 20.92,
+      "fin": 21.6
+    },
+    {
+      "t": "setenta",
+      "inicio": 21.68,
+      "fin": 21.92
+    },
+    {
+      "t": "y",
+      "inicio": 22,
+      "fin": 22.04
+    },
+    {
+      "t": "dos.",
+      "inicio": 22.08,
+      "fin": 22.4
+    },
+    {
+      "t": "Con",
+      "inicio": 22.64,
+      "fin": 22.72
+    },
+    {
+      "t": "el",
+      "inicio": 22.8,
+      "fin": 22.88
+    },
+    {
+      "t": "de",
+      "inicio": 22.92,
+      "fin": 22.96
+    },
+    {
+      "t": "ahora,",
+      "inicio": 23.04,
+      "fin": 23.44
+    },
+    {
+      "t": "quinientos",
+      "inicio": 23.56,
+      "fin": 24
+    },
+    {
+      "t": "treinta",
+      "inicio": 24.08,
+      "fin": 24.32
+    },
+    {
+      "t": "y",
+      "inicio": 24.4,
+      "fin": 24.48
+    },
+    {
+      "t": "uno.",
+      "inicio": 24.56,
+      "fin": 25.12
+    },
+    {
+      "t": "Aunque",
+      "inicio": 25.2,
+      "fin": 25.44
+    },
+    {
+      "t": "el",
+      "inicio": 25.48,
+      "fin": 25.52
+    },
+    {
+      "t": "Euríbor",
+      "inicio": 25.56,
+      "fin": 25.92
+    },
+    {
+      "t": "baje",
+      "inicio": 26,
+      "fin": 26.24
+    },
+    {
+      "t": "un",
+      "inicio": 26.28,
+      "fin": 26.32
+    },
+    {
+      "t": "día,",
+      "inicio": 26.4,
+      "fin": 26.8
+    },
+    {
+      "t": "tu",
+      "inicio": 26.84,
+      "fin": 26.88
+    },
+    {
+      "t": "cuota",
+      "inicio": 26.96,
+      "fin": 27.2
+    },
+    {
+      "t": "espera",
+      "inicio": 27.28,
+      "fin": 27.6
+    },
+    {
+      "t": "a",
+      "inicio": 27.64,
+      "fin": 27.68
+    },
+    {
+      "t": "la",
+      "inicio": 27.72,
+      "fin": 27.76
+    },
+    {
+      "t": "próxima",
+      "inicio": 27.84,
+      "fin": 28.24
+    },
+    {
+      "t": "revisión.",
+      "inicio": 28.28,
+      "fin": 28.8
+    },
+    {
+      "t": "¿Fija",
+      "inicio": 29.2,
+      "fin": 29.52
+    },
+    {
+      "t": "o",
+      "inicio": 29.6,
+      "fin": 29.68
+    },
+    {
+      "t": "variable:",
+      "inicio": 29.96,
+      "fin": 30.56
+    },
+    {
+      "t": "cuál",
+      "inicio": 30.6,
+      "fin": 30.72
+    },
+    {
+      "t": "elegirías",
+      "inicio": 30.8,
+      "fin": 31.36
+    },
+    {
+      "t": "hoy?",
+      "inicio": 31.413,
+      "fin": 31.92
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 31.96,
+      "fin": 32.4
+    },
+    {
+      "t": "para",
+      "inicio": 32.48,
+      "fin": 32.56
+    },
+    {
+      "t": "estar",
+      "inicio": 32.64,
+      "fin": 32.88
+    },
+    {
+      "t": "informado.",
+      "inicio": 33.04,
+      "fin": 33.76
+    }
+  ]
+}

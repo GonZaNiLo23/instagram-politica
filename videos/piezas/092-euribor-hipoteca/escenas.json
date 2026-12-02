@@ -1,0 +1,325 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.62,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 90,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "CASI +59 €/MES",
+            "y": 330,
+            "tamano": 96,
+            "en": -1
+          },
+          {
+            "tipo": "foto",
+            "src": "casa-foto.jpg",
+            "x": 500,
+            "y": 790,
+            "ancho": 880,
+            "alto": 280,
+            "foco": "50% 50%",
+            "dur": 0.01,
+            "en": -1,
+            "credito": "Foto: JLVwiki / Wikimedia Commons, CC BY-SA 4.0"
+          },
+          {
+            "tipo": "cuotaH",
+            "y": 1000,
+            "de": 531.38,
+            "a": 531.38,
+            "sube": 0,
+            "dur": 0.01,
+            "golpe": 0,
+            "badge": "casi +59 €",
+            "badgeAncho": 340
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 6.62,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "CASI +59 €/MES",
+          "y": 330,
+          "tamano": 96,
+          "en": -1
+        },
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "foto",
+          "src": "casa-foto.jpg",
+          "x": 500,
+          "y": 790,
+          "ancho": 880,
+          "alto": 280,
+          "foco": "50% 50%",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "dur": 5,
+          "en": -1,
+          "credito": "Foto: JLVwiki / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "tipo": "cuotaH",
+          "y": 1000,
+          "de": 472.5,
+          "a": 531.38,
+          "sube": 0.5,
+          "dur": 3.2,
+          "golpe": 3.8,
+          "badge": "casi +59 €",
+          "badgeAncho": 340
+        }
+      ]
+    },
+    {
+      "inicio": 6.62,
+      "fin": 11.54,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Euríbor a 12 meses, noviembre",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "max": 4,
+          "base": 1090,
+          "hMax": 520,
+          "w": 280,
+          "centros": [
+            300,
+            700
+          ],
+          "tamEtiqueta": 64,
+          "vivo": true,
+          "barras": [
+            {
+              "etiqueta": "NOV‑2025",
+              "valor": 2.217,
+              "dec": 3,
+              "prefijo": "",
+              "sufijo": " %",
+              "color": "piedra",
+              "en": 0.2,
+              "dur": 0.8
+            },
+            {
+              "etiqueta": "NOV‑2026",
+              "valor": 3.314,
+              "dec": 3,
+              "prefijo": "",
+              "sufijo": " %",
+              "en": 2.7199999999999998,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Media mensual del Euríbor a 12 meses",
+            "Fuente: Banco de España"
+          ],
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 11.54,
+      "fin": 14.7,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Euríbor + diferencial",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "contratoH",
+          "x": 540,
+          "y": 850,
+          "esc": 1.2,
+          "check": 1.88
+        }
+      ]
+    },
+    {
+      "inicio": 14.7,
+      "fin": 19.74,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "fichasH",
+          "y": 400,
+          "paso": 240,
+          "alto": 210,
+          "items": [
+            {
+              "icono": "importe",
+              "lineas": [
+                "100.000 €",
+                "pendientes"
+              ],
+              "en": 0.1
+            },
+            {
+              "icono": "plazo",
+              "lineas": [
+                "25 años",
+                "por delante"
+              ],
+              "en": 3.12
+            },
+            {
+              "icono": "dif",
+              "lineas": [
+                "diferencial",
+                "0,75 %"
+              ],
+              "en": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 19.74,
+      "fin": 25.1,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "472,50 € → 531,38 € · +58,88 €",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasCuotaH",
+          "base": 1130,
+          "k": 0.95,
+          "a": 472.5,
+          "b": 531.38,
+          "ta": "472,50 €",
+          "tb": "531,38 €",
+          "dif": "+58,88 €",
+          "subA": "2,967 %",
+          "subB": "4,064 %",
+          "bEn": 2.8,
+          "difEn": 4.62
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio, sin seguros ni comisiones"
+          ],
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 25.1,
+      "fin": 29.1,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "La cuota cambia en tu fecha de revisión",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaEuriH",
+          "y": 640,
+          "marcaEn": 2.64
+        }
+      ]
+    },
+    {
+      "inicio": 29.1,
+      "fin": 31.86,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿FIJA O VARIABLE?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "abSerie",
+          "a": "FIJA",
+          "b": "VARIABLE",
+          "y": 560,
+          "en": 0.35
+        }
+      ]
+    },
+    {
+      "inicio": 31.86,
+      "fin": 35.62,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿FIJA O VARIABLE?",
+          "tamano": 96,
+          "pulso": true
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CASI +59 €/MES",
+          "y": 760,
+          "en": 0.3,
+          "tamano": 80
+        }
+      ]
+    }
+  ]
+}
