@@ -476,3 +476,4 @@
 - 2026-12-01 20:00 Madrid (radar 19:30 UTC): sin candidatos con frases; sin publicación.
 - 2026-12-02 07:26 UTC (publicación 08:00): radar sin respuesta (candidatos.json sigue en 05:52Z tras 20 min); sin publicación.
 - 2026-12-02 09:30 UTC (publicación 10:00-11:00 Madrid) · 3 · @vox_es (Ainhoa García Flórez, negociación PP-Vox, tramos 0,62–7,32 y 28,04–51,48 s; viral 95,7; subtítulos cotejados con la transcripción, «Partido Popular» tal cual; solo se atribuyen sus palabras, sin acusaciones nuestras) · publicado am20261202-0930-vox-negociacion-pp
+- 2026-12-02 11:26 UTC (publicación 13:00 Madrid) · 2 · @isabeldiazayuso (presentación de su libro, 132 s; viral 194,5) · descartado: promoción personal sin medida ni declaración política; sin publicación
