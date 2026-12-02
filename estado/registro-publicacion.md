@@ -245,3 +245,7 @@
 - 2026-12-02T10:00:51.338Z · am20261202-0930-vox-negociacion-pp v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgcSkHtIPU6/
 - 2026-12-02T10:00:53.215Z · am20261202-0930-vox-negociacion-pp: TikTok ERROR:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
 - 2026-12-02T12:31:08.913Z · 089-festivos-2027: ERROR al publicar: Error: Subida de 089-festivos-2027-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"{\"success\":false,\"error\":{\"message\":\"The ig container is not in the status to upload a video\"}}"}}
+- 2026-12-02T18:00:45.007Z · 090-constitucion-cuatro-reformas v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgdJfq1y6sv/
+- 2026-12-02T18:00:48.420Z · 090-constitucion-cuatro-reformas: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-02T18:01:26.129Z · am20261202-1730-vox-programa-primero v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgdJkuZST34/
+- 2026-12-02T18:01:29.244Z · am20261202-1730-vox-programa-primero: TikTok en la bandeja de borradores (falta publicarlo desde la app)
