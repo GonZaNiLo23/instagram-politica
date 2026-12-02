@@ -244,3 +244,4 @@
 - 2026-12-01T18:01:38.099Z · am20261201-1730-alvise-ley-electoral: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-02T10:00:51.338Z · am20261202-0930-vox-negociacion-pp v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgcSkHtIPU6/
 - 2026-12-02T10:00:53.215Z · am20261202-0930-vox-negociacion-pp: TikTok ERROR:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+- 2026-12-02T12:31:08.913Z · 089-festivos-2027: ERROR al publicar: Error: Subida de 089-festivos-2027-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"{\"success\":false,\"error\":{\"message\":\"The ig container is not in the status to upload a video\"}}"}}
