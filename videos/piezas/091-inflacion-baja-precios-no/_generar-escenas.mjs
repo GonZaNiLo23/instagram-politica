@@ -42,9 +42,9 @@ esc(b4, b5, {fondo: 'crema'}, [
   rot(`ANUAL (vs NOV${'‑'}2025): +4,1${NB}%`, 330, a1 + 0.05),
   {tipo: 'notas', lineas: ['Índice general de precios,', 'nov-2025 = 100'], en: 0.3, tamano: 40, y: 500},
   {tipo: 'indiceInfl', y: 880, en: 0.15, baja: rel(b4, 52) - 0.2, brecha: rel(b4, 67) - 0.2},
-  {tipo: 'mitoInfl', y: 970, en: rel(b4, 62)},
+  {tipo: 'mitoInfl', y: 995, en: rel(b4, 62)},
   {tipo: 'selloTexto', lineas: ['DATO'], x: 735, y: 825, tamano: 64, angulo: -4, desde: 40, en: rel(b4, 69)},
-  {tipo: 'selloTexto', lineas: ['MITO'], x: 735, y: 1070, tamano: 64, angulo: 4, desde: 40, fondo: '#C8553D', en: rel(b4, 74)},
+  {tipo: 'selloTexto', lineas: ['MITO'], x: 765, y: 975, tamano: 56, angulo: 4, desde: 40, fondo: '#C8553D', en: rel(b4, 74)},
 ]);
 esc(b5, b7, {fondo: 'crema'}, [
   rot(`¿LO NOTAS EN TU${NB}COMPRA?`, 330, 0.05),
