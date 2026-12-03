@@ -483,3 +483,4 @@
 - 2026-12-02 19:26 UTC (publicación 20:00 Madrid) · 5 · @vox_es (querella ampliada tras el informe de la UCO, tramo 0–25,9 s; viral 407,2; subtítulos cotejados con la transcripción; todo atribuido a Vox como su postura, sin dar nada por probado; tema distinto al de las piezas previas) · publicado am20261202-1930-vox-querella-uco
 - 2026-12-02 19:26 UTC · 2 · @vox_es (Ainhoa García Flórez, 359,9 s) · descartado: un envío por hora; tema ya tratado hoy; viral 55,1
 - 2026-12-03 08:00 Madrid (radar 07:27Z): sin candidatos (total_detectados 0); sin publicación.
+- 2026-12-03 09:30 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:30Z con 0 candidatos); sin publicación.
