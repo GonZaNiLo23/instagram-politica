@@ -107,3 +107,4 @@
 - [090 v2] Pausa de voz insertada: gap de `tiempos.json` + `select` 0,001 (con `-v info`, sin `-ss`) da el movimiento dentro de la pausa; hoja 5x2 (crop 200–1700, 360 px) + 1 par de fotogramas bastan (3 llamadas). (090, 2026-12-01)
 - [092] Pieza 'flash' cuotaH/barrasCuotaH/calendarioH: gancho de 110 px "CASI +59 €/MES" llega a x≈1010 y comprobar.mjs NO lo avisó (míralo siempre en control-1/hoja con drawbox x=192 a 216 px). Cuotas se verifican con node (anualidad). Guion en borradores. (092, 2026-12-02)
 - [092 v2] Vuelta de un bloqueante de gancho: comprobar + loudnorm + 1 tira hstack de 5 frames (n=0,60,780,870,1010; crop 200–1700, 360 px, drawbox x=320) bastan (3 llamadas). (092, 2026-12-02)
+- [093 v2] Vuelta de 3 bloqueantes (tramo, contador, cierre): comprobar + loudnorm + escenas.json + control-6 + 1 tira de 3 frames (16,2/19,8/20,4 s, crop 250–1350, 540 px) bastan; contador directo = mira el frame a ini+0,3 s. (093, 2026-12-03)

@@ -1,0 +1,842 @@
+{
+  "plantilla": "flash",
+  "duracion": 31.59,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "CASI 788.000 AFILIADOS MÁS. EL PARO, IGUAL",
+            "y": 330,
+            "tamano": 100,
+            "en": -1
+          },
+          {
+            "tipo": "barrasVSerie",
+            "barras": [
+              {
+                "etiqueta": "AFILIADOS",
+                "valor": 787895,
+                "en": -1,
+                "dur": 0.01,
+                "sinValor": true
+              },
+              {
+                "etiqueta": "PARO",
+                "valor": 6562,
+                "color": "#C8553D",
+                "en": -1,
+                "dur": 0.01,
+                "sinValor": true
+              }
+            ],
+            "max": 787895,
+            "base": 1120,
+            "hMax": 400,
+            "w": 200,
+            "centros": [
+              300,
+              700
+            ],
+            "tamEtiqueta": 64
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "CASI 788.000 AFILIADOS MÁS",
+          "y": 330,
+          "tamano": 98,
+          "en": -1,
+          "hasta": 3.1300000000000003
+        },
+        {
+          "tipo": "gancho",
+          "texto": "EL PARO, CASI IGUAL: ¿POR QUÉ?",
+          "y": 330,
+          "tamano": 100,
+          "en": 3.18
+        },
+        {
+          "tipo": "barrasVSerie",
+          "barras": [
+            {
+              "etiqueta": "AFILIADOS",
+              "valor": 787895,
+              "en": -1,
+              "dur": 1,
+              "sinValor": true
+            },
+            {
+              "etiqueta": "PARO",
+              "valor": 6562,
+              "color": "#C8553D",
+              "en": 3.18,
+              "dur": 0.3,
+              "sinValor": true
+            }
+          ],
+          "max": 787895,
+          "base": 1120,
+          "hMax": 400,
+          "w": 200,
+          "centros": [
+            300,
+            700
+          ],
+          "tamEtiqueta": 64,
+          "vivo": true
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "?"
+          ],
+          "x": 700,
+          "y": 900,
+          "tamano": 88,
+          "angulo": -4,
+          "desde": 40,
+          "en": 4.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Seguridad Social · noviembre 2026 · en un año"
+          ],
+          "en": -1,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.82,
+      "fin": 12.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "12 MESES A NOV‑2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PARO: -6.562 PERSONAS",
+          "y": 440,
+          "en": 4.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "barras": [
+            {
+              "etiqueta": "AFILIADOS",
+              "valor": 3.61,
+              "en": 0.3,
+              "dur": 0.05,
+              "prefijo": "+",
+              "sufijo": " %",
+              "dec": 2
+            },
+            {
+              "etiqueta": "PARADOS",
+              "valor": 0.27,
+              "color": "#C8553D",
+              "en": 3.94,
+              "dur": 0.05,
+              "prefijo": "-",
+              "sufijo": " %",
+              "dec": 2
+            }
+          ],
+          "max": 4,
+          "base": 1120,
+          "hMax": 400,
+          "w": 200,
+          "centros": [
+            300,
+            700
+          ],
+          "tamEtiqueta": 64,
+          "vivo": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Variación en 12 meses, %",
+            "Afiliados: cálculo propio",
+            "Fuente: La Moncloa (SEPE y Seguridad Social)"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 12.62,
+      "fin": 14.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "AFILIADO = COTIZA",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "icono",
+          "nombre": "nomina",
+          "x": 540,
+          "y": 800,
+          "tamano": 360,
+          "en": 0.1,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "inicio": 14.3,
+      "fin": 18.33,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PARADO REGISTRADO = INSCRITO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EN LOS SERVICIOS DE EMPLEO",
+          "y": 560,
+          "en": 2.0900000000000003,
+          "tamano": 64
+        },
+        {
+          "tipo": "icono",
+          "nombre": "nomina",
+          "x": 300,
+          "y": 1000,
+          "tamano": 260,
+          "en": -1,
+          "dur": 0.4
+        },
+        {
+          "tipo": "dib",
+          "nombre": "lista",
+          "x": 780,
+          "y": 1000,
+          "tamano": 260,
+          "en": 0.1,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "inicio": 18.33,
+      "fin": 21.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "COTIZAR ≠ ESTAR EN EL PARO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DOS LISTAS DISTINTAS",
+          "y": 540,
+          "en": 1.8099999999999998,
+          "tamano": 64
+        },
+        {
+          "tipo": "icono",
+          "nombre": "nomina",
+          "x": 300,
+          "y": 1000,
+          "tamano": 260,
+          "en": -1,
+          "mover": {
+            "x": 300,
+            "y": 900,
+            "en": 0.4,
+            "dur": 0.8
+          }
+        },
+        {
+          "tipo": "dib",
+          "nombre": "lista",
+          "x": 780,
+          "y": 1000,
+          "tamano": 260,
+          "en": -1,
+          "mover": {
+            "x": 840,
+            "y": 1000,
+            "en": 0.4,
+            "dur": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "inicio": 21.14,
+      "fin": 25.77,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "REGULARIZACIÓN: 544.810 EN ALTA (30‑11)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cifraGrandeSerie",
+          "valor": "544.810",
+          "y": 760,
+          "tam": 170,
+          "en": 0.4
+        },
+        {
+          "tipo": "icono",
+          "nombre": "nomina",
+          "x": 800,
+          "y": 1090,
+          "tamano": 220,
+          "en": 0.2,
+          "dur": 0.8,
+          "vibra": [
+            1.4,
+            4.2
+          ],
+          "mover": {
+            "x": 800,
+            "y": 1090,
+            "en": 1,
+            "dur": 3,
+            "arco": 70
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Dato de fin de mes; no se resta de la media"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 25.77,
+      "fin": 28.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿QUÉ MIDE MEJOR EL EMPLEO?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "AFILIADOS",
+          "b": "PARO",
+          "y": 640,
+          "en": 0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LISTAS DISTINTAS + REGULARIZACIÓN",
+          "y": 900,
+          "en": 1,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 28.82,
+      "fin": 31.59,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿QUÉ MIDE MEJOR EL EMPLEO?",
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "094-paro-afiliacion-noviembre",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Casi",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "t": "setecientos",
+      "inicio": 0.32,
+      "fin": 1.067
+    },
+    {
+      "t": "ochenta",
+      "inicio": 1.12,
+      "fin": 1.52
+    },
+    {
+      "t": "y",
+      "inicio": 1.6,
+      "fin": 1.64
+    },
+    {
+      "t": "ocho",
+      "inicio": 1.68,
+      "fin": 1.84
+    },
+    {
+      "t": "mil",
+      "inicio": 1.92,
+      "fin": 2.08
+    },
+    {
+      "t": "afiliados",
+      "inicio": 2.16,
+      "fin": 2.64
+    },
+    {
+      "t": "más.",
+      "inicio": 2.72,
+      "fin": 3.04
+    },
+    {
+      "t": "Y",
+      "inicio": 3.28,
+      "fin": 3.32
+    },
+    {
+      "t": "el",
+      "inicio": 3.36,
+      "fin": 3.44
+    },
+    {
+      "t": "paro,",
+      "inicio": 3.52,
+      "fin": 3.92
+    },
+    {
+      "t": "casi",
+      "inicio": 4.08,
+      "fin": 4.32
+    },
+    {
+      "t": "igual.",
+      "inicio": 4.4,
+      "fin": 4.88
+    },
+    {
+      "t": "¿Por",
+      "inicio": 5.04,
+      "fin": 5.2
+    },
+    {
+      "t": "qué?",
+      "inicio": 5.28,
+      "fin": 5.44
+    },
+    {
+      "t": "En",
+      "inicio": 5.92,
+      "fin": 6.08
+    },
+    {
+      "t": "un",
+      "inicio": 6.12,
+      "fin": 6.16
+    },
+    {
+      "t": "año:",
+      "inicio": 6.24,
+      "fin": 6.8
+    },
+    {
+      "t": "afiliados,",
+      "inicio": 6.88,
+      "fin": 7.6
+    },
+    {
+      "t": "más",
+      "inicio": 7.64,
+      "fin": 7.84
+    },
+    {
+      "t": "del",
+      "inicio": 7.92,
+      "fin": 8
+    },
+    {
+      "t": "tres",
+      "inicio": 8.08,
+      "fin": 8.24
+    },
+    {
+      "t": "coma",
+      "inicio": 8.4,
+      "fin": 8.56
+    },
+    {
+      "t": "seis",
+      "inicio": 8.64,
+      "fin": 8.8
+    },
+    {
+      "t": "por",
+      "inicio": 8.88,
+      "fin": 8.96
+    },
+    {
+      "t": "ciento.",
+      "inicio": 9.04,
+      "fin": 9.44
+    },
+    {
+      "t": "El",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "t": "paro",
+      "inicio": 9.92,
+      "fin": 10.16
+    },
+    {
+      "t": "baja",
+      "inicio": 10.24,
+      "fin": 10.48
+    },
+    {
+      "t": "menos",
+      "inicio": 10.64,
+      "fin": 10.88
+    },
+    {
+      "t": "del",
+      "inicio": 10.96,
+      "fin": 11.04
+    },
+    {
+      "t": "cero",
+      "inicio": 11.2,
+      "fin": 11.28
+    },
+    {
+      "t": "coma",
+      "inicio": 11.36,
+      "fin": 11.52
+    },
+    {
+      "t": "tres",
+      "inicio": 11.6,
+      "fin": 11.76
+    },
+    {
+      "t": "por",
+      "inicio": 11.84,
+      "fin": 11.92
+    },
+    {
+      "t": "ciento.",
+      "inicio": 12,
+      "fin": 12.64
+    },
+    {
+      "t": "Afiliado",
+      "inicio": 12.72,
+      "fin": 13.12
+    },
+    {
+      "t": "es",
+      "inicio": 13.2,
+      "fin": 13.28
+    },
+    {
+      "t": "quien",
+      "inicio": 13.36,
+      "fin": 13.52
+    },
+    {
+      "t": "cotiza.",
+      "inicio": 13.6,
+      "fin": 14.24
+    },
+    {
+      "t": "Parado",
+      "inicio": 14.4,
+      "fin": 14.72
+    },
+    {
+      "t": "registrado,",
+      "inicio": 14.92,
+      "fin": 15.44
+    },
+    {
+      "t": "quien",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "t": "está",
+      "inicio": 15.68,
+      "fin": 15.88
+    },
+    {
+      "t": "inscrito",
+      "inicio": 15.92,
+      "fin": 16.4
+    },
+    {
+      "t": "en",
+      "inicio": 16.44,
+      "fin": 16.48
+    },
+    {
+      "t": "los",
+      "inicio": 16.56,
+      "fin": 16.64
+    },
+    {
+      "t": "servicios",
+      "inicio": 16.76,
+      "fin": 17.12
+    },
+    {
+      "t": "públicos",
+      "inicio": 17.2,
+      "fin": 17.6
+    },
+    {
+      "t": "de",
+      "inicio": 17.627,
+      "fin": 17.653
+    },
+    {
+      "t": "empleo.",
+      "inicio": 17.68,
+      "fin": 18.4
+    },
+    {
+      "t": "Quien",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "t": "empieza",
+      "inicio": 18.56,
+      "fin": 18.8
+    },
+    {
+      "t": "a",
+      "inicio": 18.84,
+      "fin": 18.88
+    },
+    {
+      "t": "cotizar",
+      "inicio": 18.96,
+      "fin": 19.44
+    },
+    {
+      "t": "no",
+      "inicio": 19.52,
+      "fin": 19.6
+    },
+    {
+      "t": "tenía",
+      "inicio": 19.68,
+      "fin": 20
+    },
+    {
+      "t": "por",
+      "inicio": 20.08,
+      "fin": 20.16
+    },
+    {
+      "t": "qué",
+      "inicio": 20.24,
+      "fin": 20.32
+    },
+    {
+      "t": "estar",
+      "inicio": 20.4,
+      "fin": 20.48
+    },
+    {
+      "t": "apuntado",
+      "inicio": 20.56,
+      "fin": 20.88
+    },
+    {
+      "t": "al",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "t": "paro.",
+      "inicio": 21.12,
+      "fin": 21.6
+    },
+    {
+      "t": "Y",
+      "inicio": 21.64,
+      "fin": 21.68
+    },
+    {
+      "t": "la",
+      "inicio": 21.72,
+      "fin": 21.76
+    },
+    {
+      "t": "regularización",
+      "inicio": 21.84,
+      "fin": 22.64
+    },
+    {
+      "t": "ya",
+      "inicio": 22.72,
+      "fin": 22.8
+    },
+    {
+      "t": "suma",
+      "inicio": 22.88,
+      "fin": 23.12
+    },
+    {
+      "t": "más",
+      "inicio": 23.16,
+      "fin": 23.28
+    },
+    {
+      "t": "de",
+      "inicio": 23.36,
+      "fin": 23.52
+    },
+    {
+      "t": "medio",
+      "inicio": 23.6,
+      "fin": 23.84
+    },
+    {
+      "t": "millón",
+      "inicio": 23.92,
+      "fin": 24.24
+    },
+    {
+      "t": "de",
+      "inicio": 24.267,
+      "fin": 24.293
+    },
+    {
+      "t": "afiliados",
+      "inicio": 24.32,
+      "fin": 24.8
+    },
+    {
+      "t": "extranjeros.",
+      "inicio": 24.92,
+      "fin": 25.84
+    },
+    {
+      "t": "¿Qué",
+      "inicio": 25.867,
+      "fin": 25.92
+    },
+    {
+      "t": "mide",
+      "inicio": 26,
+      "fin": 26.16
+    },
+    {
+      "t": "mejor",
+      "inicio": 26.24,
+      "fin": 26.48
+    },
+    {
+      "t": "el",
+      "inicio": 26.52,
+      "fin": 26.56
+    },
+    {
+      "t": "empleo:",
+      "inicio": 26.72,
+      "fin": 27.28
+    },
+    {
+      "t": "afiliados",
+      "inicio": 27.36,
+      "fin": 28.08
+    },
+    {
+      "t": "o",
+      "inicio": 28.12,
+      "fin": 28.16
+    },
+    {
+      "t": "paro?",
+      "inicio": 28.24,
+      "fin": 28.88
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 28.92,
+      "fin": 29.44
+    },
+    {
+      "t": "para",
+      "inicio": 29.52,
+      "fin": 29.6
+    },
+    {
+      "t": "estar",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.04,
+      "fin": 30.64
+    }
+  ]
+}

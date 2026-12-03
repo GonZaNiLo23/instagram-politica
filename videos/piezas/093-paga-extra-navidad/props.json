@@ -1,0 +1,749 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.26,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 90,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "TU EXTRA SÍ COTIZA",
+            "y": 330,
+            "tamano": 130,
+            "en": -1
+          },
+          {
+            "tipo": "ejemploP"
+          },
+          {
+            "tipo": "barrasPaga",
+            "max": 3000,
+            "base": 1150,
+            "hMax": 540,
+            "centros": [
+              300,
+              700
+            ],
+            "barras": [
+              {
+                "etiqueta": "PAGA",
+                "valor": 2142.86,
+                "texto": "2.142,86 €",
+                "color": "#8D99AE",
+                "en": -1,
+                "dur": 0.01
+              },
+              {
+                "etiqueta": "BASE",
+                "valor": 2500,
+                "texto": "2.500 €",
+                "en": -1,
+                "dur": 0.01
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.82,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "TU EXTRA SÍ COTIZA",
+          "y": 330,
+          "tamano": 130,
+          "en": -1
+        },
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "mesesPaga",
+          "y": 640,
+          "ini": 0.3,
+          "paso": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 5.82,
+      "fin": 9.5,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO: 30.000 € BRUTOS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "14 PAGAS · CONTRATO INDEFINIDO",
+          "y": 500,
+          "en": 1.44,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasPaga",
+          "y": 760,
+          "resalta": 2.74,
+          "texto": "2.142,86 €"
+        }
+      ]
+    },
+    {
+      "inicio": 9.5,
+      "fin": 13.34,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "BASE DE COTIZACIÓN: 2.500 € AL MES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "30.000 ÷ 12",
+          "y": 490,
+          "en": 1.44,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasPaga",
+          "max": 3000,
+          "base": 1080,
+          "hMax": 540,
+          "centros": [
+            300,
+            700
+          ],
+          "barras": [
+            {
+              "etiqueta": "PAGA",
+              "valor": 2142.86,
+              "texto": "2.142,86 €",
+              "color": "#8D99AE",
+              "en": 0.2
+            },
+            {
+              "etiqueta": "BASE",
+              "valor": 2500,
+              "texto": "2.500 €",
+              "en": 0.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 13.34,
+      "fin": 17.58,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "+357 € = 2 EXTRAS ÷ 12",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasPaga",
+          "max": 3000,
+          "base": 1080,
+          "hMax": 540,
+          "centros": [
+            300,
+            700
+          ],
+          "barras": [
+            {
+              "etiqueta": "PAGA",
+              "valor": 2142.86,
+              "texto": "2.142,86 €",
+              "color": "#8D99AE",
+              "en": -1
+            },
+            {
+              "etiqueta": "BASE",
+              "valor": 2500,
+              "texto": "2.500 €",
+              "en": -1
+            }
+          ],
+          "tramo": {
+            "barra": 1,
+            "desde": 2142.86,
+            "hasta": 2500,
+            "en": 1.1,
+            "texto": "tus 2 extras ÷ 12"
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 147.1 LGSS"
+          ],
+          "en": 0.4,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 17.58,
+      "fin": 21.74,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TU PARTE: 6,5 % DE 2.500 €",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "162,50 € AL MES",
+          "y": 500,
+          "en": 1.6600000000000001,
+          "tamano": 64
+        },
+        {
+          "tipo": "nominaPaga",
+          "y": 680,
+          "valor": 162.5,
+          "ini": 1.96,
+          "dur": 1.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "4,70 + 1,55 + 0,10 + 0,15",
+            "Orden PJC/297/2026 · 2026"
+          ],
+          "en": 0.4,
+          "tamano": 40
+        }
+      ]
+    },
+    {
+      "inicio": 21.74,
+      "fin": 27.42,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "ejemploP"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "12 MESES DE 162,50 €",
+          "y": 330,
+          "en": 2.9200000000000004,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasPaga",
+          "max": 2000,
+          "base": 1080,
+          "hMax": 520,
+          "centros": [
+            300,
+            700
+          ],
+          "igual": {
+            "en": 2.61
+          },
+          "barras": [
+            {
+              "etiqueta": "14 PAGAS",
+              "valor": 1950,
+              "texto": "1.950 €",
+              "color": "#8D99AE",
+              "en": 0.16
+            },
+            {
+              "etiqueta": "12 PAGAS",
+              "valor": 1950,
+              "texto": "1.950 €",
+              "en": 1.44
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 27.42,
+      "fin": 30.78,
+      "fondo": "crema",
+      "subDy": 90,
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿EXTRA EN DICIEMBRE O REPARTIDA?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "dosPaga",
+          "y": 720,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 30.78,
+      "fin": 34.26,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "TU EXTRA SÍ COTIZA",
+          "tamano": 104,
+          "pulso": true,
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "id": "093-paga-extra-navidad",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Si",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "cobras",
+      "inicio": 0.24,
+      "fin": 0.56
+    },
+    {
+      "t": "catorce",
+      "inicio": 0.6,
+      "fin": 0.96
+    },
+    {
+      "t": "pagas,",
+      "inicio": 1.04,
+      "fin": 1.68
+    },
+    {
+      "t": "tu",
+      "inicio": 1.76,
+      "fin": 1.84
+    },
+    {
+      "t": "extra",
+      "inicio": 2.04,
+      "fin": 2.24
+    },
+    {
+      "t": "sí",
+      "inicio": 2.4,
+      "fin": 2.56
+    },
+    {
+      "t": "cotiza.",
+      "inicio": 2.68,
+      "fin": 3.28
+    },
+    {
+      "t": "Pero",
+      "inicio": 3.44,
+      "fin": 3.6
+    },
+    {
+      "t": "cotiza",
+      "inicio": 3.68,
+      "fin": 4.08
+    },
+    {
+      "t": "en",
+      "inicio": 4.24,
+      "fin": 4.32
+    },
+    {
+      "t": "tus",
+      "inicio": 4.48,
+      "fin": 4.64
+    },
+    {
+      "t": "doce",
+      "inicio": 4.72,
+      "fin": 5.04
+    },
+    {
+      "t": "nóminas.",
+      "inicio": 5.08,
+      "fin": 5.76
+    },
+    {
+      "t": "Ejemplo:",
+      "inicio": 5.92,
+      "fin": 6.48
+    },
+    {
+      "t": "treinta",
+      "inicio": 6.8,
+      "fin": 7.04
+    },
+    {
+      "t": "mil",
+      "inicio": 7.2,
+      "fin": 7.28
+    },
+    {
+      "t": "euros",
+      "inicio": 7.36,
+      "fin": 7.6
+    },
+    {
+      "t": "brutos,",
+      "inicio": 7.68,
+      "fin": 8.32
+    },
+    {
+      "t": "catorce",
+      "inicio": 8.36,
+      "fin": 8.72
+    },
+    {
+      "t": "pagas.",
+      "inicio": 8.8,
+      "fin": 9.28
+    },
+    {
+      "t": "Cada",
+      "inicio": 9.6,
+      "fin": 9.76
+    },
+    {
+      "t": "mes",
+      "inicio": 9.84,
+      "fin": 10
+    },
+    {
+      "t": "cotizas",
+      "inicio": 10.08,
+      "fin": 10.48
+    },
+    {
+      "t": "sobre",
+      "inicio": 10.52,
+      "fin": 10.72
+    },
+    {
+      "t": "dos",
+      "inicio": 10.8,
+      "fin": 10.96
+    },
+    {
+      "t": "mil",
+      "inicio": 11.04,
+      "fin": 11.12
+    },
+    {
+      "t": "quinientos,",
+      "inicio": 11.28,
+      "fin": 12.08
+    },
+    {
+      "t": "no",
+      "inicio": 12.16,
+      "fin": 12.24
+    },
+    {
+      "t": "sobre",
+      "inicio": 12.32,
+      "fin": 12.56
+    },
+    {
+      "t": "tu",
+      "inicio": 12.64,
+      "fin": 12.72
+    },
+    {
+      "t": "paga.",
+      "inicio": 12.76,
+      "fin": 13.12
+    },
+    {
+      "t": "La",
+      "inicio": 13.44,
+      "fin": 13.52
+    },
+    {
+      "t": "diferencia",
+      "inicio": 13.6,
+      "fin": 14.08
+    },
+    {
+      "t": "son",
+      "inicio": 14.16,
+      "fin": 14.32
+    },
+    {
+      "t": "tus",
+      "inicio": 14.4,
+      "fin": 14.56
+    },
+    {
+      "t": "dos",
+      "inicio": 14.64,
+      "fin": 14.8
+    },
+    {
+      "t": "extras,",
+      "inicio": 14.88,
+      "fin": 15.44
+    },
+    {
+      "t": "repartidas",
+      "inicio": 15.52,
+      "fin": 16.16
+    },
+    {
+      "t": "en",
+      "inicio": 16.32,
+      "fin": 16.4
+    },
+    {
+      "t": "doce",
+      "inicio": 16.48,
+      "fin": 16.72
+    },
+    {
+      "t": "meses.",
+      "inicio": 16.8,
+      "fin": 17.28
+    },
+    {
+      "t": "De",
+      "inicio": 17.68,
+      "fin": 17.76
+    },
+    {
+      "t": "Seguridad",
+      "inicio": 17.84,
+      "fin": 18.16
+    },
+    {
+      "t": "Social,",
+      "inicio": 18.24,
+      "fin": 18.8
+    },
+    {
+      "t": "tu",
+      "inicio": 18.88,
+      "fin": 18.96
+    },
+    {
+      "t": "parte:",
+      "inicio": 19.12,
+      "fin": 19.6
+    },
+    {
+      "t": "ciento",
+      "inicio": 19.64,
+      "fin": 19.92
+    },
+    {
+      "t": "sesenta",
+      "inicio": 20.08,
+      "fin": 20.4
+    },
+    {
+      "t": "y",
+      "inicio": 20.44,
+      "fin": 20.48
+    },
+    {
+      "t": "dos",
+      "inicio": 20.52,
+      "fin": 20.56
+    },
+    {
+      "t": "con",
+      "inicio": 20.72,
+      "fin": 20.8
+    },
+    {
+      "t": "cincuenta.",
+      "inicio": 20.88,
+      "fin": 21.76
+    },
+    {
+      "t": "Con",
+      "inicio": 21.84,
+      "fin": 21.92
+    },
+    {
+      "t": "catorce",
+      "inicio": 22,
+      "fin": 22.32
+    },
+    {
+      "t": "pagas",
+      "inicio": 22.4,
+      "fin": 22.72
+    },
+    {
+      "t": "o",
+      "inicio": 22.88,
+      "fin": 22.96
+    },
+    {
+      "t": "con",
+      "inicio": 23.04,
+      "fin": 23.2
+    },
+    {
+      "t": "doce,",
+      "inicio": 23.28,
+      "fin": 23.76
+    },
+    {
+      "t": "pagas",
+      "inicio": 23.84,
+      "fin": 24.08
+    },
+    {
+      "t": "lo",
+      "inicio": 24.16,
+      "fin": 24.24
+    },
+    {
+      "t": "mismo:",
+      "inicio": 24.347,
+      "fin": 24.88
+    },
+    {
+      "t": "mil",
+      "inicio": 24.96,
+      "fin": 25.04
+    },
+    {
+      "t": "novecientos",
+      "inicio": 25.12,
+      "fin": 25.68
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 25.76,
+      "fin": 26.16
+    },
+    {
+      "t": "euros",
+      "inicio": 26.32,
+      "fin": 26.56
+    },
+    {
+      "t": "al",
+      "inicio": 26.64,
+      "fin": 26.72
+    },
+    {
+      "t": "año.",
+      "inicio": 26.8,
+      "fin": 27.28
+    },
+    {
+      "t": "¿Extra",
+      "inicio": 27.52,
+      "fin": 27.84
+    },
+    {
+      "t": "en",
+      "inicio": 27.88,
+      "fin": 27.92
+    },
+    {
+      "t": "diciembre",
+      "inicio": 28,
+      "fin": 28.48
+    },
+    {
+      "t": "o",
+      "inicio": 28.64,
+      "fin": 28.72
+    },
+    {
+      "t": "repartida:",
+      "inicio": 28.8,
+      "fin": 29.68
+    },
+    {
+      "t": "cuál",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "t": "prefieres?",
+      "inicio": 29.96,
+      "fin": 30.48
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.88,
+      "fin": 31.36
+    },
+    {
+      "t": "para",
+      "inicio": 31.44,
+      "fin": 31.6
+    },
+    {
+      "t": "estar",
+      "inicio": 31.68,
+      "fin": 31.92
+    },
+    {
+      "t": "informado.",
+      "inicio": 32.08,
+      "fin": 32.8
+    }
+  ]
+}
