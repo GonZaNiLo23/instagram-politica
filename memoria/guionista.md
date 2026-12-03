@@ -131,4 +131,8 @@
 
 - [IPC adelantado nov-2026, 091 2026-12-02] ine.es/dyngs/Prensa/adIPC1126.htm abre: anual 4,1 (oct 4,9), mensual −0,6, subyacente 2,6, carburantes = principal factor; sin alimentos ni electricidad. Ojo: la propuesta decía "los precios no bajan", pero en el mes SÍ bajaron (−0,6 %): el gancho "No" a secas era falso. Calendario INE: definitivo 15-12 (ine.es/en/daco/daco41/calen_en.htm); serie IPC290751?nult=14 da el índice.
 
+- [paro/afiliación nov-2026, 094 2026-12-03] Las dos notas abren con WebFetch en lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/Paginas/2026/021226-datos-paro-registrado-noviembre.aspx y .../inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx (patrón DDMMAA-…; la propuesta daba 404 por la web de inclusion.gob.es). WebSearch con allowed_domains ["lamoncloa.gob.es","sepe.es"] las localiza el mismo día.
+
+- [paga extra, LGSS art. 147, 093 2026-12-03] boe.es/diario_boe/txt.php?id=BOE-A-2015-11724 con WebFetch offset 310000 da el art. 147.1 literal ("se prorratearán a lo largo de los doce meses"); act.php no llega. Orden PJC/297/2026 (BOE-A-2026-7296): tipos trabajador 4,70+1,55+0,10+0,15 = 6,50 % (arts. 4.a, 33.2, 16), base máx. 5.101,20 (art. 2.1) en offset 0/100000. El "no lleva SS" de la propuesta era falso: cotiza prorrateada. Sin primaria sobre el recibo de la extra.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
