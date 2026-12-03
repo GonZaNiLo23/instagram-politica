@@ -44,7 +44,7 @@
               }
             ],
             "max": 787895,
-            "base": 1120,
+            "base": 1100,
             "hMax": 400,
             "w": 200,
             "centros": [
@@ -85,8 +85,10 @@
               "etiqueta": "AFILIADOS",
               "valor": 787895,
               "en": -1,
-              "dur": 1,
-              "sinValor": true
+              "dur": 1.6,
+              "prefijo": "+",
+              "sufijo": "",
+              "miles": true
             },
             {
               "etiqueta": "PARO",
@@ -94,12 +96,14 @@
               "color": "#C8553D",
               "en": 3.18,
               "dur": 0.3,
-              "sinValor": true
+              "prefijo": "-",
+              "sufijo": "",
+              "miles": true
             }
           ],
           "max": 787895,
-          "base": 1120,
-          "hMax": 400,
+          "base": 1100,
+          "hMax": 340,
           "w": 200,
           "centros": [
             300,
@@ -114,7 +118,7 @@
             "?"
           ],
           "x": 700,
-          "y": 900,
+          "y": 830,
           "tamano": 88,
           "angulo": -4,
           "desde": 40,
@@ -173,7 +177,7 @@
             }
           ],
           "max": 4,
-          "base": 1120,
+          "base": 1100,
           "hMax": 400,
           "w": 200,
           "centros": [
@@ -211,8 +215,8 @@
           "tipo": "icono",
           "nombre": "nomina",
           "x": 540,
-          "y": 800,
-          "tamano": 360,
+          "y": 900,
+          "tamano": 440,
           "en": 0.1,
           "dur": 0.8
         }
@@ -241,8 +245,8 @@
           "tipo": "icono",
           "nombre": "nomina",
           "x": 300,
-          "y": 1000,
-          "tamano": 260,
+          "y": 1090,
+          "tamano": 300,
           "en": -1,
           "dur": 0.4
         },
@@ -250,8 +254,8 @@
           "tipo": "dib",
           "nombre": "lista",
           "x": 780,
-          "y": 1000,
-          "tamano": 260,
+          "y": 1090,
+          "tamano": 300,
           "en": 0.1,
           "dur": 0.8
         }
@@ -280,12 +284,12 @@
           "tipo": "icono",
           "nombre": "nomina",
           "x": 300,
-          "y": 1000,
-          "tamano": 260,
+          "y": 1090,
+          "tamano": 300,
           "en": -1,
           "mover": {
             "x": 300,
-            "y": 900,
+            "y": 990,
             "en": 0.4,
             "dur": 0.8
           }
@@ -294,12 +298,12 @@
           "tipo": "dib",
           "nombre": "lista",
           "x": 780,
-          "y": 1000,
-          "tamano": 260,
+          "y": 1090,
+          "tamano": 300,
           "en": -1,
           "mover": {
             "x": 840,
-            "y": 1000,
+            "y": 1090,
             "en": 0.4,
             "dur": 0.8
           }
@@ -321,16 +325,16 @@
         {
           "tipo": "cifraGrandeSerie",
           "valor": "544.810",
-          "y": 760,
-          "tam": 170,
+          "y": 800,
+          "tam": 190,
           "en": 0.4
         },
         {
           "tipo": "icono",
           "nombre": "nomina",
           "x": 800,
-          "y": 1090,
-          "tamano": 220,
+          "y": 1120,
+          "tamano": 240,
           "en": 0.2,
           "dur": 0.8,
           "vibra": [
@@ -339,7 +343,7 @@
           ],
           "mover": {
             "x": 800,
-            "y": 1090,
+            "y": 1120,
             "en": 1,
             "dur": 3,
             "arco": 70
@@ -371,13 +375,13 @@
           "tipo": "abSerie",
           "a": "AFILIADOS",
           "b": "PARO",
-          "y": 640,
+          "y": 700,
           "en": 0.4
         },
         {
           "tipo": "rotulo",
           "texto": "LISTAS DISTINTAS + REGULARIZACIÓN",
-          "y": 900,
+          "y": 980,
           "en": 1,
           "tamano": 64
         }

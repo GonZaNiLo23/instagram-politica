@@ -203,3 +203,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | am20261202-1930-vox-querella-uco | Al minuto | Vox amplía la querella contra Sánchez tras el informe de la UCO | publicando (Al minuto horario) |
 **2026-12-03 (rutina claude.ai):** sin red; 3-12 cubierto (091, 092); 4-12 vacío para produccion.yml. 089 quedó en error en IG el 2-12. Próximo número libre: 093.
 | 093 | paga-extra-navidad | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-04 13:30 (cola) | v2 APROBADO 9/10 |
+| 094 | paro-afiliacion-noviembre | 📊 Datos · Bolsillo | Flash | programado | 2 | 2 | 2026-12-04 19:00 (cola) | v2 APROBADO 9/10 |
+**2026-12-03 (produccion.yml):** 4-12 cubierto (093 13:30, 094 19:00). Próximo número libre: 095.

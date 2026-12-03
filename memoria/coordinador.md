@@ -97,3 +97,4 @@
 - [nube, 2026-12-03] Rutina claude.ai: red igual (curl 000). Informe y salida en ~3 min, sin subagentes. Huecos del 4-12 para produccion.yml; 089 en error en IG (container), avisado.
 - 2026-12-02: buscador-temas repitió un tema ya hecho (066); comprobar títulos antes de encargar. Guionista sin Bash: verifica cuentas tú con node.
 - 2026-12-02 (2.ª pasada nube, 23:24): hoy y mañana ya cubiertos; solo cola + git pull, sin agentes.
+- 2026-12-03 produccion.yml: 2 piezas en ~1 h; el buscador propuso un titular falso (paga extra 'sin SS'): el guionista lo verificó y reformuló. Aplicar literales del revisor por SendMessage al guionista ahorró 2.ª revisión.

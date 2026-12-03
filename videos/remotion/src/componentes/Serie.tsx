@@ -249,7 +249,7 @@ export const AbSerie: React.FC<{a: string; b: string; c?: string; y?: number; en
  */
 const MULT = [0.5, 1.4, 0.85, 1.5, 0.35, 1.2, 0.75, 1.45, 0.6, 1.05];
 export const BarrasVSerie: React.FC<{
-  barras: {etiqueta: string; valor: number; color?: string; en: number; dur?: number; contorno?: boolean; altoContorno?: number; prefijo?: string; sufijo?: string; sinValor?: boolean; cx?: number; dec?: boolean | number}[];
+  barras: {etiqueta: string; valor: number; color?: string; en: number; dur?: number; contorno?: boolean; altoContorno?: number; prefijo?: string; sufijo?: string; sinValor?: boolean; miles?: boolean; cx?: number; dec?: boolean | number}[];
   max?: number; base?: number; hMax?: number; w?: number; centros?: number[]; tamEtiqueta?: number; hasta?: number;
   lineaRef?: {valor: number; en: number; color?: string};
   lineasRef?: {valor: number; en: number; color?: string; etiqueta?: string}[];
@@ -294,7 +294,7 @@ export const BarrasVSerie: React.FC<{
             ) : (
               <rect x={cx - w / 2} y={base - h} width={w} height={h} fill={color} stroke={C.tinta} strokeWidth={5} />
             )}
-            {!b.contorno && !b.sinValor && t >= b.en ? <text x={cx} y={base - (partida ? alto(b.valor) * 1.55 : h) - 22} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={tamValor} fill={C.tinta}>{`${b.prefijo ?? '+'}${b.dec ? v.toFixed(typeof b.dec === 'number' ? b.dec : 1).replace(".", ",") : Math.round(v)}${b.sufijo ?? " %"}`}</text> : null}
+            {!b.contorno && !b.sinValor && t >= b.en ? <text x={cx} y={base - (partida ? alto(b.valor) * 1.55 : h) - 22} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={tamValor} fill={C.tinta}>{`${b.prefijo ?? '+'}${b.dec ? v.toFixed(typeof b.dec === 'number' ? b.dec : 1).replace(".", ",") : (b.miles ? miles(Math.round(v)) : Math.round(v))}${b.sufijo ?? " %"}`}</text> : null}
             <text x={cx} y={base + 58} textAnchor="middle" fontFamily={F.texto} fontWeight={700} fontSize={tamEtiqueta} fill={C.tinta}>{b.etiqueta}</text>
           </g>
         );
