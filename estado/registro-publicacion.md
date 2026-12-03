@@ -251,3 +251,5 @@
 - 2026-12-02T18:01:29.244Z · am20261202-1730-vox-programa-primero: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-02T20:00:43.803Z · am20261202-1930-vox-querella-uco v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgdXOa4BSwo/
 - 2026-12-02T20:00:48.032Z · am20261202-1930-vox-querella-uco: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-03T12:30:47.295Z · 091-inflacion-baja-precios-no v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgfIh9wua4K/
+- 2026-12-03T12:30:48.693Z · 091-inflacion-baja-precios-no: TikTok ERROR:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
