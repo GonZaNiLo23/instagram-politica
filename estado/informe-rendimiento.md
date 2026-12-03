@@ -1,45 +1,46 @@
-# Informe de rendimiento 2026-12-02 (miércoles)
+# Informe de rendimiento 2026-12-03 (jueves)
 
-**Fuente:** `publicado/metricas-api/2026-12-02.json` (leído 05:03 UTC = 06:03 Madrid; 177 publicaciones, +5 frente a las 172 de ayer). **TikTok no está en la API: n/d.** Retención a 3 s, % visto y seguidores ganados por pieza: n/d. No se estima nada.
+**Fuente:** `publicado/metricas-api/2026-12-03.json` (leído 07:36 UTC = 08:36 Madrid; 183 publicaciones, +6 frente a las 177 de ayer). **TikTok no está en la API: n/d.** Retención a 3 s, % visto y seguidores ganados por pieza: n/d. No se estima nada.
 
 ## Resumen
-- **Qué funciona:** nada nuevo. Las 5 piezas del 1-12 arrancan en 80–150 visual. (mediana ≈ 112) a 11–16 h. Lo único con tiempo medio alto es el Al minuto de Alvise (13,2 y 10,5 s), no así el resto.
-- **Qué no funciona:** 088 (baja por enfermedad, Servicio público) tiene 80–108 visual. y 2,6–4,6 s: de lo más flojo de la semana. 087 (IVA alquiler, Bolsillo) 112 visual. y 4,6 s a 16 h: el patrón «consecuencia directa en el bolsillo» (082/083/084) no se repite (n = 1 nueva). 0 guardados y 0 compartidos en las 5 piezas. **Duplicados en IG: 088 y am-Alvise (2 Reels cada uno, a 10 y 6 s de diferencia).**
-- **Qué probar:** con 085/086/087/088 sin repetir el patrón (n = 4 en contra frente a 3 a favor), mirar a 72 h qué tenían de distinto 083/084 (quizá el formato o el día) antes de fijar regla.
+- **Qué funciona:** nada nuevo. Las 6 publicaciones del 2-12 arrancan en 118–141 visual. (mediana ≈ 132) a 11–21 h; el mayor tiempo medio es el Al minuto de Ainhoa García Flórez (12,3 s).
+- **Qué no funciona:** 090 (Constitución, 4 reformas, Curiosidad) 118–127 visual. y 5,4–8,1 s: no despega como curiosidad. 0 compartidos y 1 guardado en las 6 publicaciones. **Duplicados en IG otra vez: 090 y am-Garriga (2 Reels cada uno).**
+- **Qué probar:** esperar a las 72 h de 085–088 (cumplen hoy-mañana) y comparar con 082/083/084 antes de fijar regla sobre «cifra en el gancho».
 
 ## Seguidores
-- Instagram: **70** (API), **+0** en 24 h; +0 en 7 días frente al 25-11 (70). Desde el 25-10 (23): +47 en 38 días ≈ 1,2/día.
+- Instagram: **70** (API), **+0** en 24 h y en 7 días (70 el 26-11). Desde el 25-10 (23): +47 en 39 días ≈ 1,2/día.
 - TikTok: n/d (último dato: 40 el 27-10). Suma no calculable.
-- Hitos de la tabla (10.000 del 16-11 y 50.000 del 7-12) fuera de alcance: ritmo ≈ 1,2/día.
+- Hitos: 10.000 (16-11) y 50.000 (7-12) fuera de alcance; el de 50.000 vence en 4 días con 70.
 
-## Piezas nuevas (Instagram, publicadas el 1-12)
+## Piezas nuevas (Instagram, publicadas el 2-12)
 | Pieza | Edad | Visual. | T. medio | Guard.+comp. | Likes | Coment. |
 |---|---|---|---|---|---|---|
-| 087 IVA alquiler 30 noches, flash (13:30) | 16 h | 112 | 4,6 s | 0+0 | 0 | 0 |
-| 088 baja médica base, flash (19:00) | 11 h | 80 | 4,6 s | 0+0 | 0 | 0 |
-| 088 duplicado 2.º Reel (19:00) | 11 h | 108 | 2,6 s | 0+0 | 1 | 0 |
-| am-Alvise ley electoral tras el 29N (19:01) | 11 h | 149 | 10,5 s | 0+0 | 0 | 0 |
-| am-Alvise duplicado 2.º Reel (19:01) | 11 h | 150 | 13,2 s | 0+0 | 1 | 0 |
+| am-Ainhoa García Flórez, Vox-PP (11:00) | 21 h | 137 | 12,3 s | 0+0 | 0 | 0 |
+| 090 Constitución 4 reformas, flash (19:00) | 13 h | 127 | 8,1 s | 0+0 | 0 | 0 |
+| 090 duplicado 2.º Reel (19:00) | 13 h | 118 | 5,4 s | 1+0 | 0 | 0 |
+| am-Garriga programa primero (19:01) | 13 h | 141 | 9,6 s | 0+0 | 1 | 1 |
+| am-Garriga duplicado 2.º Reel (19:01) | 13 h | 125 | 7,5 s | 0+0 | 0 | 3 |
+| am-Vox querella UCO (21:00) | 11 h | 138 | 8,0 s | 0+0 | 2 | 1 |
 
-Piezas anteriores que se mueven (30-11): 086 2.º Reel 140 → 152 y original 136 → 143; resto +1–3. 083 2.º Reel 1.341 → 1.342. Todas aplanadas.
-Total de las 177 publicaciones: 86.384 visual. (+632 en 24 h); guardados+compartidos acumulados: 384 (4,4 por 1.000).
+Piezas anteriores que se mueven (1-12): 088 original 80 → 121 y 2.º Reel 108 → 111; am-Alvise 150 → 155 y 149 → 149; 087 112 → 112. Todas aplanadas.
+Total de las 183 publicaciones: 87.225 visual. (+841 en 24 h); guardados+compartidos acumulados: 385 (4,4 por 1.000).
 
 ## Ranking (indicios; n por grupo)
-- **Flashes de bolsillo personal con cifra (082/083/084, n = 3):** 346–1.342 visual., 7,3–10,1 s.
-- **Flashes recientes 085/086/087/088 (n = 4 piezas, 6 Reels):** 80–152 visual., 2,6–7,9 s: en o bajo la mediana.
-- **Al minuto (n = 1 hoy):** Alvise 149–150 visual., 10,5–13,2 s: mayor tiempo medio, sin conversión.
+- **Al minuto (n = 3 hoy):** 137–141 visual., 8,0–12,3 s: tiempo medio superior al de los flashes, sin guardados ni compartidos.
+- **Flash 090 curiosidad (n = 1 pieza, 2 Reels):** 118–127 visual., 5,4–8,1 s.
+- **Flashes 085–090 (n = 6 piezas):** 80–152 visual. y 2,6–8,1 s frente a 082/083/084 (n = 3): 346–1.342 visual.
 
 ## Recomendaciones
-1. No programar más flashes de cifra sin comprobar a 72 h qué distingue 082/083/084 (n = 3) de 085–088 (n = 4).
-2. Al minuto: tiempo medio 9–13 s pero ≈ 150 visual.; priorizar medidas con impacto directo en el ciudadano.
-3. Arreglar los Reels duplicados en IG (hoy 088 y am-Alvise; casi cada jornada).
+1. No fijar la regla «cifra en el gancho» hasta ver 72 h de 085–088 (n = 4 en contra, 3 a favor).
+2. Al minuto: mejor tiempo medio (8–13 s) pero ≈ 140 visual.; priorizar medidas con impacto directo en el ciudadano.
+3. Arreglar los Reels duplicados en IG (hoy 090 y am-Garriga; casi cada jornada).
 4. Recalibrar con la persona usuaria las fechas de hitos (≈ 1,2 seguidores/día); la alerta de estrategia sigue vigente.
 
 ## Lecciones de las métricas
-Sin regla nueva en `feedback/`: el patrón «cifra en el gancho» queda contradicho por 085–088 (n = 4) frente a 082/083/084 (n = 3); falta edad de 72 h.
+Sin regla nueva en `feedback/`: ningún patrón nuevo con n ≥ 3 respaldado por datos a edad comparable.
 
 ## Alertas
-- Publicación duplicada en IG: 088 (19:00, 19:00) y am-Alvise (19:01, 19:01).
-- Alerta de estrategia vigente (< 50 % de la ruta desde hace cinco semanas).
+- Publicación duplicada en IG: 090 (19:00, 19:00) y am-Garriga (19:01, 19:01).
+- Alerta de estrategia vigente (< 50 % de la ruta desde hace cinco semanas); el hito de 50.000 vence el 7-12.
 - Seguidores estancados en 70 (+0 en 24 h y 7 días).
 - TikTok sin datos desde el 27-10.
