@@ -488,3 +488,4 @@
 - 2026-12-03 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:30Z con 0 candidatos); sin publicación.
 - 2026-12-03 15:27 UTC (publicación 16:00 Madrid) · 2 · @vox_es (Buxadé, ampliación de la querella contra Sánchez y Bolaños, 88 s; viral 25,6) · descartado: mismo tema que la pieza am20261202-1930-vox-querella-uco; la frase central acusa de «organización criminal» sin estar probado ni juzgado (no pasa la autocomprobación); viral muy bajo; sin publicación
 - 2026-12-03 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:31Z con 0 candidatos); sin publicación.
+- 2026-12-03 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:30Z con 0 candidatos); sin publicación.
