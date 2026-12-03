@@ -94,5 +94,6 @@
 - [nube, 2026-12-01] Rutina claude.ai: red igual (curl 000). Informe y salida en ~3 min, sin subagentes. Huecos del 2 y 3-12 para produccion.yml.
 - 2026-12-01 produccion.yml: 2 piezas en ~1 h; buscador antes de guionistas; revisor de guion halló datos falsos (ámbito 'nacionales', Formentera ya estrenado): pedir a guionista comprobar si condiciones aplazadas ya se cumplieron.
 - [nube, 2026-12-02] Rutina claude.ai: red igual (curl 000). Informe y salida en ~3 min, sin subagentes. Huecos del 3-12 para produccion.yml.
+- [nube, 2026-12-03] Rutina claude.ai: red igual (curl 000). Informe y salida en ~3 min, sin subagentes. Huecos del 4-12 para produccion.yml; 089 en error en IG (container), avisado.
 - 2026-12-02: buscador-temas repitió un tema ya hecho (066); comprobar títulos antes de encargar. Guionista sin Bash: verifica cuentas tú con node.
 - 2026-12-02 (2.ª pasada nube, 23:24): hoy y mañana ya cubiertos; solo cola + git pull, sin agentes.
