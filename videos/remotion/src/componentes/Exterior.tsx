@@ -240,8 +240,8 @@ type Relleno = {d0: number; d1: number; en: number; paso?: number};
  */
 export const CalendarioX: React.FC<{
   mes: string; primer: number; dias: number; x?: number; y?: number; cw?: number; ch?: number;
-  rellenos?: Relleno[]; grises?: number[]; aro?: {d: number; en: number}; en?: number; hasta?: number; fuente?: number; diaMin?: number; diaMax?: number; aroPad?: number;
-}> = ({mes, primer, dias, x = 540, y = 520, cw = 98, ch = 62, rellenos = [], grises = [], aro, en = 0, hasta, fuente = 36, diaMin = 1, diaMax, aroPad = 14}) => {
+  rellenos?: Relleno[]; grises?: number[]; aro?: {d: number; en: number}; pin?: {d: number; en: number}; en?: number; hasta?: number; fuente?: number; diaMin?: number; diaMax?: number; aroPad?: number;
+}> = ({mes, primer, dias, x = 540, y = 520, cw = 98, ch = 62, rellenos = [], grises = [], aro, pin, en = 0, hasta, fuente = 36, diaMin = 1, diaMax, aroPad = 14}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = f / fps;
@@ -272,12 +272,25 @@ export const CalendarioX: React.FC<{
     const pul = 1 + 0.08 * Math.sin((t - aro.en) * 7);
     aroEl = <ellipse cx={cx} cy={cy} rx={(cw / 2 + aroPad) * (2 - a) * pul} ry={(ch / 2 + aroPad) * (2 - a) * pul} fill="none" stroke={C.mostaza} strokeWidth={10} opacity={a} />;
   }
+  let pinEl: React.ReactNode = null;
+  if (pin && t >= pin.en) {
+    const cx = left + colDe(pin.d) * cw + cw / 2, cy = top0 + filaDe(pin.d) * ch + ch / 2;
+    const a = easeIO(cl((t - pin.en) / 0.25));
+    pinEl = (
+      <g transform={`translate(${cx + cw * 0.34} ${cy - ch * 0.42 - (1 - a) * 160})`} opacity={Math.min(1, a * 2)}>
+        <path d="M0 0 L-5 34 L5 34 Z" fill={T} transform="translate(0 8) rotate(-18)" />
+        <circle cx={0} cy={-8} r={30} fill="#C0392B" stroke={T} strokeWidth={5} />
+        <circle cx={-10} cy={-18} r={8} fill="#F4ECD8" opacity={0.7} />
+      </g>
+    );
+  }
   return (
     <Capa en={en} hasta={hasta}>
       <text x={x} y={y + 52} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={T}>{mes}</text>
       {['L', 'M', 'X', 'J', 'V', 'S', 'D'].map((l, i) => <text key={i} x={left + i * cw + cw / 2} y={y + 112} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={32} fill={C.piedra}>{l}</text>)}
       {cel}
       {aroEl}
+      {pinEl}
     </Capa>
   );
 };

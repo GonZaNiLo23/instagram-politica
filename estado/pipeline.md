@@ -205,5 +205,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 093 | paga-extra-navidad | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-04 13:30 (cola) | v2 APROBADO 9/10 |
 | 094 | paro-afiliacion-noviembre | 📊 Datos · Bolsillo | Flash | programado | 2 | 2 | 2026-12-04 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-12-03 (produccion.yml):** 4-12 cubierto (093 13:30, 094 19:00). Próximo número libre: 095.
-| 095 | sueldo-ofertas-empleo | ⚙️ Cómo funciona · Bolsillo | Flash | guion aprobado (literales aplicados) → vídeo | 1 | 1 | 2026-12-05 12:00 (previsto) | revisiones/guiones/095-…-v1.md |
+| 095 | sueldo-ofertas-empleo | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-05 12:00 (cola) | v2 APROBADO 9/10 |
 | 096 | abono-transporte-2027 | ⚙️ Cómo funciona · Bolsillo | Flash | guion en ajuste → vídeo | 1 | 1 | 2026-12-05 19:00 (previsto) | revisiones/guiones/096-…-v1.md |

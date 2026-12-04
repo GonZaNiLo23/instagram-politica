@@ -1,0 +1,287 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.91,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "ABONO 2027: ¿Y DESDE JULIO?",
+            "y": 330,
+            "tamano": 88,
+            "en": -1
+          },
+          {
+            "tipo": "cifraGrandeSerie",
+            "valor": "20 %",
+            "y": 820,
+            "tam": 220,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "ABONO 2027: ¿Y DESDE JULIO?",
+          "y": 330,
+          "tamano": 88,
+          "en": -1
+        },
+        {
+          "tipo": "cifraGrandeSerie",
+          "valor": "20 %",
+          "y": 820,
+          "tam": 220,
+          "en": -1
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "?"
+          ],
+          "x": 700,
+          "y": 1000,
+          "tamano": 100,
+          "angulo": -4,
+          "desde": 40,
+          "en": 3.03
+        }
+      ]
+    },
+    {
+      "inicio": 4.3,
+      "fin": 8.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DECRETO‑LEY 45/2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PENDIENTE DE CONVALIDAR",
+          "y": 440,
+          "en": 2.1599999999999997,
+          "tamano": 64
+        },
+        {
+          "tipo": "dib",
+          "nombre": "lista",
+          "x": 540,
+          "y": 800,
+          "tamano": 360,
+          "en": 0.2,
+          "dur": 0.8
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "BOE 25‑11‑2026"
+          ],
+          "x": 540,
+          "y": 960,
+          "tamano": 64,
+          "angulo": -4,
+          "desde": 40,
+          "suave": true,
+          "en": 0.9
+        }
+      ]
+    },
+    {
+      "inicio": 8.7,
+      "fin": 15.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ABONOS GENERALES · ENE–JUN 2027: 20 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "barras": [
+            {
+              "etiqueta": "ENE–JUN",
+              "valor": 20,
+              "prefijo": "",
+              "en": 0.5,
+              "dur": 0.8
+            }
+          ],
+          "max": 30,
+          "base": 1100,
+          "hMax": 420,
+          "w": 220,
+          "centros": [
+            300
+          ],
+          "tamEtiqueta": 64,
+          "vivo": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cercanías: abono 20 €/mes"
+          ],
+          "en": 5.14,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 15.58,
+      "fin": 19.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "JUL–DIC: ESTADO, HASTA 10 PUNTOS MENOS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasVSerie",
+          "barras": [
+            {
+              "etiqueta": "ENE–JUN",
+              "valor": 20,
+              "prefijo": "",
+              "en": -1,
+              "dur": 0.05
+            },
+            {
+              "etiqueta": "JUL–DIC",
+              "valor": 10,
+              "color": "#8D99AE",
+              "sinValor": true,
+              "en": 0.3,
+              "dur": 0.6
+            }
+          ],
+          "tramo": {
+            "barra": 1,
+            "desde": 10,
+            "hasta": 20,
+            "en": 2.3
+          },
+          "max": 30,
+          "base": 1100,
+          "hMax": 420,
+          "w": 220,
+          "centros": [
+            300,
+            700
+          ],
+          "tamEtiqueta": 64,
+          "vivo": true
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "HASTA 10",
+            "PUNTOS MENOS"
+          ],
+          "x": 610,
+          "y": 505,
+          "tamano": 64,
+          "angulo": -4,
+          "desde": 40,
+          "suave": true,
+          "en": 2.3
+        }
+      ]
+    },
+    {
+      "inicio": 19.62,
+      "fin": 26.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DECIDE: CONSEJO DE MINISTROS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TU COMUNIDAD ELIGE: PAGAR O BAJAR",
+          "y": 540,
+          "en": 2,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "PAGAR",
+          "b": "BAJAR",
+          "y": 860,
+          "en": 4.36
+        }
+      ]
+    },
+    {
+      "inicio": 26.7,
+      "fin": 29.85,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿ESTADO O TU COMUNIDAD?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "abSerie",
+          "a": "ESTADO",
+          "b": "COMUNIDAD",
+          "y": 720,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 29.85,
+      "fin": 32.91,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "ABONO 2027: ¿Y DESDE JULIO?",
+          "tamano": 80,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

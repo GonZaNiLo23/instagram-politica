@@ -1,0 +1,423 @@
+{
+  "palabras": [
+    {
+      "t": "Buscas",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "t": "trabajo:",
+      "inicio": 0.44,
+      "fin": 1.28
+    },
+    {
+      "t": "no",
+      "inicio": 1.36,
+      "fin": 1.44
+    },
+    {
+      "t": "pueden",
+      "inicio": 1.52,
+      "fin": 1.76
+    },
+    {
+      "t": "preguntarte",
+      "inicio": 1.84,
+      "fin": 2.32
+    },
+    {
+      "t": "cuánto",
+      "inicio": 2.4,
+      "fin": 2.76
+    },
+    {
+      "t": "cobrabas.",
+      "inicio": 2.8,
+      "fin": 3.44
+    },
+    {
+      "t": "La",
+      "inicio": 3.76,
+      "fin": 3.84
+    },
+    {
+      "t": "oferta",
+      "inicio": 3.92,
+      "fin": 4.32
+    },
+    {
+      "t": "debe",
+      "inicio": 4.48,
+      "fin": 4.72
+    },
+    {
+      "t": "decir",
+      "inicio": 4.8,
+      "fin": 5.04
+    },
+    {
+      "t": "el",
+      "inicio": 5.12,
+      "fin": 5.2
+    },
+    {
+      "t": "sueldo.",
+      "inicio": 5.28,
+      "fin": 5.68
+    },
+    {
+      "t": "La",
+      "inicio": 6,
+      "fin": 6.04
+    },
+    {
+      "t": "oferta",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "t": "tiene",
+      "inicio": 6.64,
+      "fin": 6.88
+    },
+    {
+      "t": "que",
+      "inicio": 6.96,
+      "fin": 7
+    },
+    {
+      "t": "incluir",
+      "inicio": 7.04,
+      "fin": 7.44
+    },
+    {
+      "t": "la",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "t": "retribución",
+      "inicio": 7.68,
+      "fin": 8.24
+    },
+    {
+      "t": "inicial",
+      "inicio": 8.32,
+      "fin": 8.72
+    },
+    {
+      "t": "del",
+      "inicio": 8.8,
+      "fin": 8.88
+    },
+    {
+      "t": "puesto.",
+      "inicio": 8.96,
+      "fin": 9.52
+    },
+    {
+      "t": "Lo",
+      "inicio": 9.68,
+      "fin": 9.76
+    },
+    {
+      "t": "manda",
+      "inicio": 9.88,
+      "fin": 10
+    },
+    {
+      "t": "un",
+      "inicio": 10.04,
+      "fin": 10.08
+    },
+    {
+      "t": "decreto-ley",
+      "inicio": 10.16,
+      "fin": 10.72
+    },
+    {
+      "t": "en",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "t": "vigor",
+      "inicio": 10.88,
+      "fin": 11.12
+    },
+    {
+      "t": "desde",
+      "inicio": 11.2,
+      "fin": 11.44
+    },
+    {
+      "t": "el",
+      "inicio": 11.48,
+      "fin": 11.52
+    },
+    {
+      "t": "diecinueve",
+      "inicio": 11.6,
+      "fin": 12.08
+    },
+    {
+      "t": "de",
+      "inicio": 12.16,
+      "fin": 12.24
+    },
+    {
+      "t": "noviembre.",
+      "inicio": 12.32,
+      "fin": 12.96
+    },
+    {
+      "t": "Y",
+      "inicio": 13.12,
+      "fin": 13.16
+    },
+    {
+      "t": "en",
+      "inicio": 13.2,
+      "fin": 13.24
+    },
+    {
+      "t": "la",
+      "inicio": 13.28,
+      "fin": 13.32
+    },
+    {
+      "t": "entrevista,",
+      "inicio": 13.36,
+      "fin": 14.16
+    },
+    {
+      "t": "no",
+      "inicio": 14.24,
+      "fin": 14.32
+    },
+    {
+      "t": "pueden",
+      "inicio": 14.4,
+      "fin": 14.72
+    },
+    {
+      "t": "hacerte",
+      "inicio": 14.773,
+      "fin": 15.04
+    },
+    {
+      "t": "preguntas",
+      "inicio": 15.12,
+      "fin": 15.6
+    },
+    {
+      "t": "sobre",
+      "inicio": 15.64,
+      "fin": 15.84
+    },
+    {
+      "t": "tu",
+      "inicio": 15.92,
+      "fin": 16
+    },
+    {
+      "t": "historial",
+      "inicio": 16.16,
+      "fin": 16.48
+    },
+    {
+      "t": "retributivo.",
+      "inicio": 16.56,
+      "fin": 17.36
+    },
+    {
+      "t": "Ojo:",
+      "inicio": 17.52,
+      "fin": 18.16
+    },
+    {
+      "t": "es",
+      "inicio": 18.24,
+      "fin": 18.32
+    },
+    {
+      "t": "la",
+      "inicio": 18.4,
+      "fin": 18.48
+    },
+    {
+      "t": "retribución",
+      "inicio": 18.56,
+      "fin": 19.12
+    },
+    {
+      "t": "inicial,",
+      "inicio": 19.36,
+      "fin": 20.24
+    },
+    {
+      "t": "no",
+      "inicio": 20.32,
+      "fin": 20.4
+    },
+    {
+      "t": "todo",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "t": "lo",
+      "inicio": 20.84,
+      "fin": 20.88
+    },
+    {
+      "t": "que",
+      "inicio": 20.96,
+      "fin": 21
+    },
+    {
+      "t": "acabarás",
+      "inicio": 21.04,
+      "fin": 21.44
+    },
+    {
+      "t": "cobrando.",
+      "inicio": 21.52,
+      "fin": 22.24
+    },
+    {
+      "t": "Además,",
+      "inicio": 22.32,
+      "fin": 22.8
+    },
+    {
+      "t": "el",
+      "inicio": 22.88,
+      "fin": 22.96
+    },
+    {
+      "t": "anuncio",
+      "inicio": 23.04,
+      "fin": 23.36
+    },
+    {
+      "t": "debe",
+      "inicio": 23.4,
+      "fin": 23.6
+    },
+    {
+      "t": "ser",
+      "inicio": 23.68,
+      "fin": 23.76
+    },
+    {
+      "t": "neutro",
+      "inicio": 23.92,
+      "fin": 24.24
+    },
+    {
+      "t": "en",
+      "inicio": 24.32,
+      "fin": 24.4
+    },
+    {
+      "t": "cuanto",
+      "inicio": 24.44,
+      "fin": 24.64
+    },
+    {
+      "t": "al",
+      "inicio": 24.72,
+      "fin": 24.8
+    },
+    {
+      "t": "género.",
+      "inicio": 24.88,
+      "fin": 25.6
+    },
+    {
+      "t": "¿Dirías",
+      "inicio": 25.653,
+      "fin": 26
+    },
+    {
+      "t": "tu",
+      "inicio": 26.04,
+      "fin": 26.08
+    },
+    {
+      "t": "sueldo",
+      "inicio": 26.16,
+      "fin": 26.4
+    },
+    {
+      "t": "anterior",
+      "inicio": 26.48,
+      "fin": 26.88
+    },
+    {
+      "t": "si",
+      "inicio": 26.96,
+      "fin": 27.04
+    },
+    {
+      "t": "te",
+      "inicio": 27.08,
+      "fin": 27.12
+    },
+    {
+      "t": "lo",
+      "inicio": 27.2,
+      "fin": 27.28
+    },
+    {
+      "t": "piden,",
+      "inicio": 27.36,
+      "fin": 27.84
+    },
+    {
+      "t": "o",
+      "inicio": 27.88,
+      "fin": 27.92
+    },
+    {
+      "t": "te",
+      "inicio": 28,
+      "fin": 28.04
+    },
+    {
+      "t": "lo",
+      "inicio": 28.08,
+      "fin": 28.16
+    },
+    {
+      "t": "guardarías?",
+      "inicio": 28.28,
+      "fin": 29.28
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 29.32,
+      "fin": 29.76
+    },
+    {
+      "t": "para",
+      "inicio": 29.84,
+      "fin": 30
+    },
+    {
+      "t": "estar",
+      "inicio": 30.12,
+      "fin": 30.24
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.44,
+      "fin": 31.04
+    }
+  ],
+  "duracion": 31.007347,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}

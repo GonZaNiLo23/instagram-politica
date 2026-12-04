@@ -256,8 +256,9 @@ export const BarrasVSerie: React.FC<{
   tamValor?: number;
   flecha?: {barra: number; hasta: number; en: number; dx?: number; dy0?: number};
   fragmenta?: {barra: number; en: number; n?: number};
+  tramo?: {barra: number; desde: number; hasta: number; en: number};
   vivo?: boolean;
-}> = ({barras, max = 39, base = 1060, hMax = 240, w = 200, centros, tamEtiqueta = 52, hasta, lineaRef, lineasRef, flecha, fragmenta, vivo = false, tamValor = 64}) => {
+}> = ({tramo, barras, max = 39, base = 1060, hMax = 240, w = 200, centros, tamEtiqueta = 52, hasta, lineaRef, lineasRef, flecha, fragmenta, vivo = false, tamValor = 64}) => {
   const {t} = usa();
   const s = useSalida(hasta);
   const cs = centros ?? (barras.length === 2 ? [300, 780] : [190, 540, 830]);
@@ -300,6 +301,7 @@ export const BarrasVSerie: React.FC<{
         );
       })}
       {[...(lineaRef ? [lineaRef] : []), ...(lineasRef ?? [])].map((lr, li) => { const e = ease(t, lr.en, lr.en + 0.5); const y = base - alto(lr.valor); return <g key={li}><line x1={SEGURA.izq} y1={y} x2={SEGURA.izq + (SEGURA.ancho) * e} y2={y} stroke={lr.color ?? C.teja} strokeWidth={6} strokeDasharray="18 12" />{lr.etiqueta && e > 0.9 ? <text x={SEGURA.izq + 40} y={y - 14} fontFamily={F.cifra} fontWeight={700} fontSize={38} fill={lr.color ?? C.teja}>{lr.etiqueta}</text> : null}</g>; })}
+      {tramo ? (() => { const e = ease(t, tramo.en, tramo.en + 0.5); const cx = barras[tramo.barra].cx ?? cs[tramo.barra]; const y1 = base - alto(tramo.hasta), y0 = base - alto(tramo.desde); return <rect x={cx - w / 2} y={y1} width={w} height={y0 - y1} fill={C.mostaza} fillOpacity={0.35 * e} stroke={C.tinta} strokeWidth={5} strokeDasharray="16 12" opacity={e} />; })() : null}
       {flecha ? (() => {
         const e = ease(t, flecha.en, flecha.en + 0.6);
         const b = barras[flecha.barra];

@@ -1,0 +1,451 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.01,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "NO PUEDEN PREGUNTARTE TU SUELDO ANTERIOR",
+            "y": 330,
+            "tamano": 98,
+            "en": -1
+          },
+          {
+            "tipo": "bocadilloL",
+            "lineas": [
+              "¿CUÁNTO",
+              "COBRABAS ANTES?"
+            ],
+            "x": 540,
+            "y": 1000,
+            "ancho": 740,
+            "colaX": 300,
+            "colaY": 1190,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "NO PUEDEN PREGUNTARTE TU SUELDO ANTERIOR",
+          "y": 330,
+          "tamano": 98,
+          "en": -1
+        },
+        {
+          "tipo": "bocadilloL",
+          "lineas": [
+            "¿CUÁNTO",
+            "COBRABAS ANTES?"
+          ],
+          "x": 540,
+          "y": 1060,
+          "ancho": 740,
+          "colaX": 300,
+          "colaY": 1250,
+          "en": -1
+        },
+        {
+          "tipo": "caja",
+          "x": 110,
+          "y": 1120,
+          "ancho": 840,
+          "alto": 16,
+          "color": "#C0392B",
+          "opacidad": 1,
+          "en": 0.7
+        },
+        {
+          "tipo": "caja",
+          "x": 110,
+          "y": 790,
+          "ancho": 840,
+          "alto": 170,
+          "color": "#14213D",
+          "opacidad": 1,
+          "en": 0
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SALARIO: ___",
+          "y": 825,
+          "en": 0,
+          "tamano": 80,
+          "color": "#F4ECD8",
+          "hasta": 1,
+          "izq": 150,
+          "ancho": 780
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SALARIO: ___",
+          "y": 825,
+          "en": 1.4,
+          "tamano": 80,
+          "color": "#F4ECD8",
+          "hasta": 2.4,
+          "izq": 150,
+          "ancho": 780
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SALARIO: ___",
+          "y": 825,
+          "en": 2.8,
+          "tamano": 80,
+          "color": "#F4ECD8",
+          "hasta": 3.8,
+          "izq": 150,
+          "ancho": 780
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SALARIO: ___",
+          "y": 825,
+          "en": 4.199999999999999,
+          "tamano": 80,
+          "color": "#F4ECD8",
+          "hasta": 5.199999999999999,
+          "izq": 150,
+          "ancho": 780
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE"
+          ],
+          "en": -1,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.9,
+      "fin": 13.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Oferta = retribución inicial",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO",
+          "y": 470,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.6799999999999997,
+          "pastilla": "tinta",
+          "color": "#F4ECD8"
+        },
+        {
+          "tipo": "caja",
+          "x": 110,
+          "y": 740,
+          "ancho": 840,
+          "alto": 240,
+          "color": "#14213D",
+          "opacidad": 1,
+          "en": 0.05,
+          "hasta": 3.6799999999999997
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SALARIO: 28.000 €",
+          "y": 830,
+          "en": 0.2,
+          "tamano": 76,
+          "hasta": 3.6799999999999997,
+          "color": "#F4ECD8",
+          "izq": 140,
+          "ancho": 800
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Real Decreto‑ley 39/2026",
+          "y": 470,
+          "en": 3.73,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "En vigor: 19‑11‑2026",
+          "y": 560,
+          "en": 4.08,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "NOVIEMBRE",
+          "primer": 6,
+          "dias": 30,
+          "x": 540,
+          "y": 650,
+          "cw": 118,
+          "ch": 100,
+          "fuente": 52,
+          "diaMin": 15,
+          "en": 3.73,
+          "aro": {
+            "d": 19,
+            "en": 4.98
+          },
+          "pin": {
+            "d": 19,
+            "en": 4.98
+          }
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "BOE"
+          ],
+          "x": 640,
+          "y": 1080,
+          "tamano": 64,
+          "angulo": 6,
+          "desde": 40,
+          "en": 4.279999999999999
+        }
+      ]
+    },
+    {
+      "inicio": 13.02,
+      "fin": 17.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Entrevista: sin preguntas sobre tu historial retributivo",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "bocadilloL",
+          "lineas": [
+            "¿CUÁNTO",
+            "COBRABAS?"
+          ],
+          "x": 330,
+          "y": 830,
+          "ancho": 460,
+          "colaX": 280,
+          "colaY": 960,
+          "en": 0.3
+        },
+        {
+          "tipo": "bocadilloL",
+          "lineas": [
+            "…"
+          ],
+          "x": 760,
+          "y": 830,
+          "ancho": 240,
+          "colaX": 770,
+          "colaY": 960,
+          "en": 0.3
+        },
+        {
+          "tipo": "icono",
+          "nombre": "aspa",
+          "x": 560,
+          "y": 740,
+          "tamano": 150,
+          "en": 1.2799999999999998
+        },
+        {
+          "tipo": "icono",
+          "nombre": "busto",
+          "x": 270,
+          "y": 1070,
+          "tamano": 340,
+          "en": 0.1,
+          "latido": [
+            1.5,
+            4
+          ]
+        },
+        {
+          "tipo": "icono",
+          "nombre": "busto",
+          "x": 760,
+          "y": 1070,
+          "tamano": 340,
+          "en": 0.1,
+          "latido": [
+            1.5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 17.42,
+      "fin": 22.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Retribución inicial ≠ todo lo que cobrarás",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "caja",
+          "x": 60,
+          "y": 800,
+          "ancho": 300,
+          "alto": 200,
+          "color": "#2B2B2B",
+          "opacidad": 1,
+          "en": 0.1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Retribución inicial",
+          "y": 1030,
+          "en": 0.1,
+          "tamano": 64,
+          "izq": 60,
+          "ancho": 380
+        },
+        {
+          "tipo": "caja",
+          "x": 400,
+          "y": 840,
+          "ancho": 150,
+          "alto": 160,
+          "color": "#E8B923",
+          "opacidad": 0.6,
+          "en": 3.1
+        },
+        {
+          "tipo": "caja",
+          "x": 580,
+          "y": 740,
+          "ancho": 150,
+          "alto": 260,
+          "color": "#E8B923",
+          "opacidad": 0.6,
+          "en": 3.5
+        },
+        {
+          "tipo": "caja",
+          "x": 760,
+          "y": 620,
+          "ancho": 150,
+          "alto": 380,
+          "color": "#E8B923",
+          "opacidad": 0.6,
+          "en": 3.9
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Subidas futuras",
+          "y": 1030,
+          "en": 3.1,
+          "tamano": 64,
+          "izq": 560,
+          "ancho": 380
+        }
+      ]
+    },
+    {
+      "inicio": 22.22,
+      "fin": 25.55,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Anuncio: neutro en género",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Personal de sala",
+          "y": 560,
+          "en": 0.9,
+          "tamano": 64
+        },
+        {
+          "tipo": "dib",
+          "nombre": "lista",
+          "x": 540,
+          "y": 950,
+          "tamano": 440,
+          "en": 0.1,
+          "dur": 0.8,
+          "latido": [
+            1.5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 25.55,
+      "fin": 29.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿Lo dirías o te lo guardarías?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "LO DIRÍA",
+          "b": "ME LO GUARDO",
+          "y": 800,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 29.22,
+      "fin": 32.01,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿LO DIRÍAS O TE LO GUARDARÍAS?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
