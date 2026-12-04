@@ -497,3 +497,4 @@
 - 2026-12-04 13:26 UTC · 2 · @vox_es (ig-18135226627704345, Buxadé sobre procesos judiciales del PSOE, 60,7 s; viral 12,8) · descartado: viral muy bajo; tema judicial ya tratado y riesgo de acusaciones no probadas; sin publicación
 - 2026-12-04 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:29Z con 0 candidatos); sin publicación.
 - 2026-12-04 17:27 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 0 candidatos); sin publicación.
+- 2026-12-04 19:26 UTC (publicación 20:00 Madrid) · 2 · @vox_es (ig-18101500541388968, «¡Misión cumplida!», 36 s; viral 152,9) · descartado: solo 4 s de habla («¡Se va!», «¡Porque le hemos echado todos juntos!») sin decir quién se va ni por qué; no se entiende sin contexto y no hay forma de verificar el hecho; sin publicación
