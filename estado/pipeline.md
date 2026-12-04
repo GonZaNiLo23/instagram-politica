@@ -206,4 +206,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 094 | paro-afiliacion-noviembre | 📊 Datos · Bolsillo | Flash | programado | 2 | 2 | 2026-12-04 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-12-03 (produccion.yml):** 4-12 cubierto (093 13:30, 094 19:00). Próximo número libre: 095.
 | 095 | sueldo-ofertas-empleo | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-05 12:00 (cola) | v2 APROBADO 9/10 |
-| 096 | abono-transporte-2027 | ⚙️ Cómo funciona · Bolsillo | Flash | guion en ajuste → vídeo | 1 | 1 | 2026-12-05 19:00 (previsto) | revisiones/guiones/096-…-v1.md |
+| 096 | abono-transporte-2027 | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 4 | 2026-12-05 19:00 (cola) | v4 APROBADO 9/10; recomprobar convalidación |
+**2026-12-04 (produccion.yml):** 5-12 cubierto (095 12:00, 096 19:00). Próximo número libre: 097. Informe en estado/informe-produccion-2026-12-04.md.

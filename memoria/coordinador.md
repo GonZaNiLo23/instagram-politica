@@ -98,3 +98,4 @@
 - 2026-12-02: buscador-temas repitió un tema ya hecho (066); comprobar títulos antes de encargar. Guionista sin Bash: verifica cuentas tú con node.
 - 2026-12-02 (2.ª pasada nube, 23:24): hoy y mañana ya cubiertos; solo cola + git pull, sin agentes.
 - 2026-12-03 produccion.yml: 2 piezas en ~1 h; el buscador propuso un titular falso (paga extra 'sin SS'): el guionista lo verificó y reformuló. Aplicar literales del revisor por SendMessage al guionista ahorró 2.ª revisión.
+- 2026-12-04: pedir al generador que los sellos animados entren con fade (opción suave) y medir x>960 en fotogramas de entrada: 096 costó 4 versiones por eso. Pasar --voz solo si cambia el texto.
