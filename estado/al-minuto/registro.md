@@ -492,3 +492,4 @@
 - 2026-12-04 05:26 UTC (publicación 06:00 Madrid): sin candidatos (radar generado 05:31Z con 0 candidatos); sin publicación.
 - 2026-12-04 07:26 UTC (publicación 08:00-09:00 Madrid): sin candidatos (radar generado 07:28Z con 0 candidatos); sin publicación.
 - 2026-12-04 09:28 UTC (publicación 10:00 Madrid) · 3 · @vox_es (Ainhoa García Flórez, «no empezamos de cero», tramos 0–19,38 y 32,52–35,9 s; viral 43,6; subtítulos cotejados con la transcripción, «dobernar»→«gobernar»; solo se atribuyen sus palabras, sin acusaciones nuestras; tema tratado el 02-12, hace más de 6 h) · publicado am20261204-0930-vox-no-empezamos-de-cero
+- 2026-12-04 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:28Z con 0 candidatos); sin publicación.
