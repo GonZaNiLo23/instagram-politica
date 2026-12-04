@@ -255,3 +255,5 @@
 - 2026-12-03T12:30:48.693Z · 091-inflacion-baja-precios-no: TikTok ERROR:     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
 - 2026-12-03T18:01:05.562Z · 092-euribor-hipoteca v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgfuS7jvETk/
 - 2026-12-03T18:01:08.548Z · 092-euribor-hipoteca: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-04T10:00:42.319Z · am20261204-0930-vox-no-empezamos-de-cero v1: PUBLICADA en Instagram https://www.instagram.com/reel/DghcJvXuGGu/
+- 2026-12-04T10:00:45.760Z · am20261204-0930-vox-no-empezamos-de-cero: TikTok en la bandeja de borradores (falta publicarlo desde la app)
