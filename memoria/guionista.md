@@ -135,4 +135,8 @@
 
 - [paga extra, LGSS art. 147, 093 2026-12-03] boe.es/diario_boe/txt.php?id=BOE-A-2015-11724 con WebFetch offset 310000 da el art. 147.1 literal ("se prorratearán a lo largo de los doce meses"); act.php no llega. Orden PJC/297/2026 (BOE-A-2026-7296): tipos trabajador 4,70+1,55+0,10+0,15 = 6,50 % (arts. 4.a, 33.2, 16), base máx. 5.101,20 (art. 2.1) en offset 0/100000. El "no lleva SS" de la propuesta era falso: cotiza prorrateada. Sin primaria sobre el recibo de la extra.
 
+- [RDL 45/2026 abono, 096 2026-12-04] BOE-A-2026-24703 con WebFetch: art. 3 y 8.c) en offset 0; disp. adicional sexta y final 4.ª (vigor 26-11) en offset 100000 (resumen, no literal). Convalidación (Diputación Permanente) no localizada el 4-12; nota Transportes mar-24112026-1321 abre.
+
+- [RDL 39/2026, ofertas de empleo, 095 2026-12-04] BOE-A-2026-24121 con WebFetch: offset 0 = preámbulo (neutralidad de género, historial retributivo); offset 100000 = art. g) literal y vigor (18-11 → 19-11). El resumen no da cuantías LISOS ni convenio/rango. BOE-A-2023-5366 NO es la Ley de Empleo (es la 15/2022): busca su id antes.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
