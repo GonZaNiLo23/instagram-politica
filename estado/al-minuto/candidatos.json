@@ -1,5 +1,79 @@
 {
- "generado": "2026-12-04T17:29:32.965Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2026-12-04T19:28:30.562Z",
+ "total_detectados": 1,
+ "candidatos": [
+  {
+   "id": "ig-18101500541388968",
+   "fuente": "instagram",
+   "cuenta": "@vox_es",
+   "nombre": "VOX 🇪🇸",
+   "espacio": "afin",
+   "seguidores": 1352269,
+   "fecha": "2026-12-04T19:04:04+0000",
+   "horas": 0.4,
+   "me_gusta": 962,
+   "comentarios": 36,
+   "viral": 152.9,
+   "enlace": "https://www.instagram.com/reel/DgiaTk6x7-E/",
+   "texto": "Lo hemos conseguido gracias a vosotros.\n\n¡MISIÓN CUMPLIDA!",
+   "credito": "Vídeo: @vox_es",
+   "duracion": 36.3,
+   "archivo": "ig-18101500541388968.mp4",
+   "frases": [
+    {
+     "inicio": 28.53,
+     "fin": 29.15,
+     "texto": "¡Se va!"
+    },
+    {
+     "inicio": 31.36,
+     "fin": 33.32,
+     "texto": "¡Porque le hemos echado todos juntos!"
+    }
+   ],
+   "palabras": [
+    {
+     "t": "¡Se",
+     "inicio": 28.53,
+     "fin": 28.87
+    },
+    {
+     "t": "va!",
+     "inicio": 28.87,
+     "fin": 29.15
+    },
+    {
+     "t": "¡Porque",
+     "inicio": 31.36,
+     "fin": 31.88
+    },
+    {
+     "t": "le",
+     "inicio": 31.88,
+     "fin": 32.04
+    },
+    {
+     "t": "hemos",
+     "inicio": 32.04,
+     "fin": 32.2
+    },
+    {
+     "t": "echado",
+     "inicio": 32.2,
+     "fin": 32.68
+    },
+    {
+     "t": "todos",
+     "inicio": 32.68,
+     "fin": 32.94
+    },
+    {
+     "t": "juntos!",
+     "inicio": 32.94,
+     "fin": 33.32
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
