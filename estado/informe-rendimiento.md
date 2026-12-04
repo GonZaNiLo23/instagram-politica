@@ -1,46 +1,42 @@
-# Informe de rendimiento 2026-12-03 (jueves)
+# Informe de rendimiento 2026-12-04 (viernes)
 
-**Fuente:** `publicado/metricas-api/2026-12-03.json` (leído 07:36 UTC = 08:36 Madrid; 183 publicaciones, +6 frente a las 177 de ayer). **TikTok no está en la API: n/d.** Retención a 3 s, % visto y seguidores ganados por pieza: n/d. No se estima nada.
+**Fuente:** `publicado/metricas-api/2026-12-04.json` (leído 07:02 UTC = 08:02 Madrid; 185 publicaciones, +2 frente a las 183 de ayer). **TikTok no está en la API: n/d.** Retención a 3 s, % visto y seguidores ganados por pieza: n/d (la API devuelve `follows` = null). No se estima nada.
 
 ## Resumen
-- **Qué funciona:** nada nuevo. Las 6 publicaciones del 2-12 arrancan en 118–141 visual. (mediana ≈ 132) a 11–21 h; el mayor tiempo medio es el Al minuto de Ainhoa García Flórez (12,3 s).
-- **Qué no funciona:** 090 (Constitución, 4 reformas, Curiosidad) 118–127 visual. y 5,4–8,1 s: no despega como curiosidad. 0 compartidos y 1 guardado en las 6 publicaciones. **Duplicados en IG otra vez: 090 y am-Garriga (2 Reels cada uno).**
-- **Qué probar:** esperar a las 72 h de 085–088 (cumplen hoy-mañana) y comparar con 082/083/084 antes de fijar regla sobre «cifra en el gancho».
+- **Qué funciona:** nada nuevo. Las 2 publicaciones del 3-12 arrancan bajas: 091 (inflación baja, Datos y mitos) 117 visual. y 9,1 s a 18 h; 092 (Euríbor) 64 visual. y 6,6 s a 13 h (aún joven).
+- **Qué no funciona:** 0 guardados y 0 compartidos en las 2 piezas nuevas; el conjunto de las 185 publicaciones suma 385 guardados+compartidos, **sin cambios en 24 h**. Las piezas del 2-12 avanzan solo +1 a +14 visual. en un día (aplanadas).
+- **Qué probar:** comparar 091/092 a las 72 h con 085–090 antes de fijar regla; seguir con el gancho de cifra solo como hipótesis (n insuficiente).
 
 ## Seguidores
-- Instagram: **70** (API), **+0** en 24 h y en 7 días (70 el 26-11). Desde el 25-10 (23): +47 en 39 días ≈ 1,2/día.
+- Instagram: **70** (API), **+0** en 24 h y en 7 días. Desde el 25-10 (23): +47 en 40 días ≈ 1,2/día.
 - TikTok: n/d (último dato: 40 el 27-10). Suma no calculable.
-- Hitos: 10.000 (16-11) y 50.000 (7-12) fuera de alcance; el de 50.000 vence en 4 días con 70.
+- Hito 50.000 (vence el 7-12) fuera de alcance; el de 100.000 provisional (4-1-2027) también.
 
-## Piezas nuevas (Instagram, publicadas el 2-12)
+## Piezas nuevas (Instagram, publicadas el 3-12)
 | Pieza | Edad | Visual. | T. medio | Guard.+comp. | Likes | Coment. |
 |---|---|---|---|---|---|---|
-| am-Ainhoa García Flórez, Vox-PP (11:00) | 21 h | 137 | 12,3 s | 0+0 | 0 | 0 |
-| 090 Constitución 4 reformas, flash (19:00) | 13 h | 127 | 8,1 s | 0+0 | 0 | 0 |
-| 090 duplicado 2.º Reel (19:00) | 13 h | 118 | 5,4 s | 1+0 | 0 | 0 |
-| am-Garriga programa primero (19:01) | 13 h | 141 | 9,6 s | 0+0 | 1 | 1 |
-| am-Garriga duplicado 2.º Reel (19:01) | 13 h | 125 | 7,5 s | 0+0 | 0 | 3 |
-| am-Vox querella UCO (21:00) | 11 h | 138 | 8,0 s | 0+0 | 2 | 1 |
+| 091 inflación baja, precios no (13:30) | 18 h | 117 | 9,1 s | 0+0 | 0 | 0 |
+| 092 Euríbor hipoteca (19:00) | 13 h | 64 | 6,6 s | 0+0 | 0 | 0 |
 
-Piezas anteriores que se mueven (1-12): 088 original 80 → 121 y 2.º Reel 108 → 111; am-Alvise 150 → 155 y 149 → 149; 087 112 → 112. Todas aplanadas.
-Total de las 183 publicaciones: 87.225 visual. (+841 en 24 h); guardados+compartidos acumulados: 385 (4,4 por 1.000).
+Piezas anteriores (cambio 3-12 → 4-12, visual.): am-Vox querella 138 → 142; am-Garriga 141 → 141 y 125 → 128; 090 127 → 136 y 118 → 120; am-Ainhoa 137 → 140; am-Alvise 155 → 156. Todas aplanadas.
+Total de las 185 publicaciones: 87.434 visual. (+209 en 24 h; el día anterior +841); guardados+compartidos acumulados: 385 (4,4 por 1.000).
 
 ## Ranking (indicios; n por grupo)
-- **Al minuto (n = 3 hoy):** 137–141 visual., 8,0–12,3 s: tiempo medio superior al de los flashes, sin guardados ni compartidos.
-- **Flash 090 curiosidad (n = 1 pieza, 2 Reels):** 118–127 visual., 5,4–8,1 s.
-- **Flashes 085–090 (n = 6 piezas):** 80–152 visual. y 2,6–8,1 s frente a 082/083/084 (n = 3): 346–1.342 visual.
+- **Flashes 091–092 (n = 2):** 64–117 visual., 6,6–9,1 s; por debajo de 085–090 (n = 6: 80–152).
+- **Al minuto del 2-12 (n = 3):** 140–142 visual., 8,0–12,1 s a 35–45 h: el mejor tiempo medio de la cuenta, sin guardados ni compartidos.
+- Tiempo medio por 1.000 visual. no se calcula (no hay seguidores por pieza).
 
 ## Recomendaciones
-1. No fijar la regla «cifra en el gancho» hasta ver 72 h de 085–088 (n = 4 en contra, 3 a favor).
-2. Al minuto: mejor tiempo medio (8–13 s) pero ≈ 140 visual.; priorizar medidas con impacto directo en el ciudadano.
-3. Arreglar los Reels duplicados en IG (hoy 090 y am-Garriga; casi cada jornada).
+1. No fijar regla sobre «cifra en el gancho» ni sobre Euríbor/inflación hasta las 72 h de 091/092 (n = 2).
+2. Al minuto: mantener; tiempo medio 8–12 s es lo mejor de la cuenta, pero ≈ 140 visual.
+3. Corregir los Reels duplicados en IG (090, am-Garriga; casi cada jornada) para no diluir alcance.
 4. Recalibrar con la persona usuaria las fechas de hitos (≈ 1,2 seguidores/día); la alerta de estrategia sigue vigente.
 
 ## Lecciones de las métricas
-Sin regla nueva en `feedback/`: ningún patrón nuevo con n ≥ 3 respaldado por datos a edad comparable.
+Sin regla nueva en `feedback/`: ningún patrón nuevo con n ≥ 3 a edad comparable.
 
 ## Alertas
-- Publicación duplicada en IG: 090 (19:00, 19:00) y am-Garriga (19:01, 19:01).
+- Publicación duplicada en IG: 090 (19:00) y am-Garriga (19:01) siguen con 2 Reels.
 - Alerta de estrategia vigente (< 50 % de la ruta desde hace cinco semanas); el hito de 50.000 vence el 7-12.
-- Seguidores estancados en 70 (+0 en 24 h y 7 días).
+- Seguidores estancados en 70 (+0 en 24 h y 7 días); 092 Euríbor con solo 64 visual. a 13 h (el más bajo del mes junto a 004).
 - TikTok sin datos desde el 27-10.
