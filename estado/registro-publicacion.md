@@ -259,3 +259,5 @@
 - 2026-12-04T10:00:45.760Z · am20261204-0930-vox-no-empezamos-de-cero: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-04T12:31:10.325Z · 093-paga-extra-navidad v2: PUBLICADA en Instagram https://www.instagram.com/reel/DghtU6IqA7h/
 - 2026-12-04T12:31:13.530Z · 093-paga-extra-navidad: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-04T18:00:46.441Z · 094-paro-afiliacion-noviembre v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgiTF4HMvb4/
+- 2026-12-04T18:00:48.864Z · 094-paro-afiliacion-noviembre: TikTok en la bandeja de borradores (falta publicarlo desde la app)
