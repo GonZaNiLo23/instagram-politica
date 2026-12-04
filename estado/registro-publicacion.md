@@ -257,3 +257,5 @@
 - 2026-12-03T18:01:08.548Z · 092-euribor-hipoteca: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-04T10:00:42.319Z · am20261204-0930-vox-no-empezamos-de-cero v1: PUBLICADA en Instagram https://www.instagram.com/reel/DghcJvXuGGu/
 - 2026-12-04T10:00:45.760Z · am20261204-0930-vox-no-empezamos-de-cero: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-04T12:31:10.325Z · 093-paga-extra-navidad v2: PUBLICADA en Instagram https://www.instagram.com/reel/DghtU6IqA7h/
+- 2026-12-04T12:31:13.530Z · 093-paga-extra-navidad: TikTok en la bandeja de borradores (falta publicarlo desde la app)
