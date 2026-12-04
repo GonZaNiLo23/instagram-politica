@@ -1,5 +1,554 @@
 {
- "generado": "2026-12-04T07:28:32.374Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2026-12-04T09:27:49.165Z",
+ "total_detectados": 1,
+ "candidatos": [
+  {
+   "id": "ig-17955744045345390",
+   "fuente": "instagram",
+   "cuenta": "@vox_es",
+   "nombre": "VOX 🇪🇸",
+   "espacio": "afin",
+   "seguidores": 1351243,
+   "fecha": "2026-12-04T08:53:13+0000",
+   "horas": 0.6,
+   "me_gusta": 326,
+   "comentarios": 7,
+   "viral": 43.6,
+   "enlace": "https://www.instagram.com/reel/DghUZMcRAPl/",
+   "texto": "🔴 ainhoagarciaflorez sobre las negociaciones con el PP:\n\n“No empezamos de cero. VOX lleva más de mil documentos: programas estructurales, leyes, decretos... porque más allá de la política de cara, hay mucho trabajo técnico detrás”.",
+   "credito": "Vídeo: @vox_es",
+   "duracion": 36.4,
+   "archivo": "ig-17955744045345390.mp4",
+   "frases": [
+    {
+     "inicio": 0,
+     "fin": 4.3,
+     "texto": "adelantaros que no empezamos de cero, que hay mucho recorrido."
+    },
+    {
+     "inicio": 4.38,
+     "fin": 7.38,
+     "texto": "Hablamos de que Vox lleva más de mil documentos"
+    },
+    {
+     "inicio": 7.38,
+     "fin": 11.26,
+     "texto": "desde programas estructurales a leyes, a decretos,"
+    },
+    {
+     "inicio": 11.54,
+     "fin": 15.22,
+     "texto": "porque más allá de la política de cara"
+    },
+    {
+     "inicio": 15.22,
+     "fin": 17.24,
+     "texto": "que pueden ver los españoles,"
+    },
+    {
+     "inicio": 17.38,
+     "fin": 19.38,
+     "texto": "también hay mucho trabajo técnico detrás"
+    },
+    {
+     "inicio": 19.38,
+     "fin": 23.26,
+     "texto": "y eso está desde reuniones mantenidas"
+    },
+    {
+     "inicio": 23.26,
+     "fin": 25.74,
+     "texto": "con los principales agentes de la sociedad,"
+    },
+    {
+     "inicio": 25.98,
+     "fin": 27.22,
+     "texto": "de la economía de nuestro país"
+    },
+    {
+     "inicio": 27.22,
+     "fin": 30.32,
+     "texto": "y sobre todo también con nuestros aliados internacionales,"
+    },
+    {
+     "inicio": 30.42,
+     "fin": 32.44,
+     "texto": "sobre todo nuestros amigos europeos."
+    },
+    {
+     "inicio": 32.52,
+     "fin": 34.36,
+     "texto": "Vox está preparado para dobernar por tanto."
+    },
+    {
+     "inicio": 34.38,
+     "fin": 35.9,
+     "texto": "Por supuesto, Vox es un partido de gobierno."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "adelantaros",
+     "inicio": 0,
+     "fin": 0.88
+    },
+    {
+     "t": "que",
+     "inicio": 0.88,
+     "fin": 1.26
+    },
+    {
+     "t": "no",
+     "inicio": 1.26,
+     "fin": 1.9
+    },
+    {
+     "t": "empezamos",
+     "inicio": 1.9,
+     "fin": 2.3
+    },
+    {
+     "t": "de",
+     "inicio": 2.3,
+     "fin": 2.52
+    },
+    {
+     "t": "cero,",
+     "inicio": 2.52,
+     "fin": 2.8
+    },
+    {
+     "t": "que",
+     "inicio": 2.9,
+     "fin": 3
+    },
+    {
+     "t": "hay",
+     "inicio": 3,
+     "fin": 3.2
+    },
+    {
+     "t": "mucho",
+     "inicio": 3.2,
+     "fin": 3.68
+    },
+    {
+     "t": "recorrido.",
+     "inicio": 3.68,
+     "fin": 4.3
+    },
+    {
+     "t": "Hablamos",
+     "inicio": 4.38,
+     "fin": 4.68
+    },
+    {
+     "t": "de",
+     "inicio": 4.68,
+     "fin": 5.2
+    },
+    {
+     "t": "que",
+     "inicio": 5.2,
+     "fin": 5.3
+    },
+    {
+     "t": "Vox",
+     "inicio": 5.3,
+     "fin": 5.48
+    },
+    {
+     "t": "lleva",
+     "inicio": 5.48,
+     "fin": 5.78
+    },
+    {
+     "t": "más",
+     "inicio": 5.78,
+     "fin": 6.2
+    },
+    {
+     "t": "de",
+     "inicio": 6.2,
+     "fin": 6.36
+    },
+    {
+     "t": "mil",
+     "inicio": 6.36,
+     "fin": 6.62
+    },
+    {
+     "t": "documentos",
+     "inicio": 6.62,
+     "fin": 7.38
+    },
+    {
+     "t": "desde",
+     "inicio": 7.38,
+     "fin": 7.58
+    },
+    {
+     "t": "programas",
+     "inicio": 7.58,
+     "fin": 8.4
+    },
+    {
+     "t": "estructurales",
+     "inicio": 8.4,
+     "fin": 9.32
+    },
+    {
+     "t": "a",
+     "inicio": 9.32,
+     "fin": 9.66
+    },
+    {
+     "t": "leyes,",
+     "inicio": 9.66,
+     "fin": 10.08
+    },
+    {
+     "t": "a",
+     "inicio": 10.54,
+     "fin": 10.54
+    },
+    {
+     "t": "decretos,",
+     "inicio": 10.54,
+     "fin": 11.26
+    },
+    {
+     "t": "porque",
+     "inicio": 11.54,
+     "fin": 11.84
+    },
+    {
+     "t": "más",
+     "inicio": 11.84,
+     "fin": 12.16
+    },
+    {
+     "t": "allá",
+     "inicio": 12.16,
+     "fin": 12.38
+    },
+    {
+     "t": "de",
+     "inicio": 12.38,
+     "fin": 12.52
+    },
+    {
+     "t": "la",
+     "inicio": 12.52,
+     "fin": 12.62
+    },
+    {
+     "t": "política",
+     "inicio": 12.62,
+     "fin": 13.18
+    },
+    {
+     "t": "de",
+     "inicio": 13.18,
+     "fin": 14.06
+    },
+    {
+     "t": "cara",
+     "inicio": 14.06,
+     "fin": 15.22
+    },
+    {
+     "t": "que",
+     "inicio": 15.22,
+     "fin": 15.96
+    },
+    {
+     "t": "pueden",
+     "inicio": 15.96,
+     "fin": 16.46
+    },
+    {
+     "t": "ver",
+     "inicio": 16.46,
+     "fin": 16.62
+    },
+    {
+     "t": "los",
+     "inicio": 16.62,
+     "fin": 16.78
+    },
+    {
+     "t": "españoles,",
+     "inicio": 16.78,
+     "fin": 17.24
+    },
+    {
+     "t": "también",
+     "inicio": 17.38,
+     "fin": 17.56
+    },
+    {
+     "t": "hay",
+     "inicio": 17.56,
+     "fin": 17.72
+    },
+    {
+     "t": "mucho",
+     "inicio": 17.72,
+     "fin": 18.04
+    },
+    {
+     "t": "trabajo",
+     "inicio": 18.04,
+     "fin": 18.38
+    },
+    {
+     "t": "técnico",
+     "inicio": 18.38,
+     "fin": 18.92
+    },
+    {
+     "t": "detrás",
+     "inicio": 18.92,
+     "fin": 19.38
+    },
+    {
+     "t": "y",
+     "inicio": 19.38,
+     "fin": 20.2
+    },
+    {
+     "t": "eso",
+     "inicio": 20.2,
+     "fin": 20.82
+    },
+    {
+     "t": "está",
+     "inicio": 20.82,
+     "fin": 21.22
+    },
+    {
+     "t": "desde",
+     "inicio": 21.22,
+     "fin": 21.82
+    },
+    {
+     "t": "reuniones",
+     "inicio": 21.82,
+     "fin": 22.68
+    },
+    {
+     "t": "mantenidas",
+     "inicio": 22.68,
+     "fin": 23.26
+    },
+    {
+     "t": "con",
+     "inicio": 23.26,
+     "fin": 23.5
+    },
+    {
+     "t": "los",
+     "inicio": 23.5,
+     "fin": 23.64
+    },
+    {
+     "t": "principales",
+     "inicio": 23.64,
+     "fin": 24.12
+    },
+    {
+     "t": "agentes",
+     "inicio": 24.12,
+     "fin": 24.56
+    },
+    {
+     "t": "de",
+     "inicio": 24.56,
+     "fin": 25.18
+    },
+    {
+     "t": "la",
+     "inicio": 25.18,
+     "fin": 25.4
+    },
+    {
+     "t": "sociedad,",
+     "inicio": 25.4,
+     "fin": 25.74
+    },
+    {
+     "t": "de",
+     "inicio": 25.98,
+     "fin": 26.02
+    },
+    {
+     "t": "la",
+     "inicio": 26.02,
+     "fin": 26.08
+    },
+    {
+     "t": "economía",
+     "inicio": 26.08,
+     "fin": 26.52
+    },
+    {
+     "t": "de",
+     "inicio": 26.52,
+     "fin": 26.64
+    },
+    {
+     "t": "nuestro",
+     "inicio": 26.64,
+     "fin": 26.8
+    },
+    {
+     "t": "país",
+     "inicio": 26.8,
+     "fin": 27.22
+    },
+    {
+     "t": "y",
+     "inicio": 27.22,
+     "fin": 27.6
+    },
+    {
+     "t": "sobre",
+     "inicio": 27.6,
+     "fin": 27.76
+    },
+    {
+     "t": "todo",
+     "inicio": 27.76,
+     "fin": 28.02
+    },
+    {
+     "t": "también",
+     "inicio": 28.02,
+     "fin": 28.4
+    },
+    {
+     "t": "con",
+     "inicio": 28.4,
+     "fin": 28.6
+    },
+    {
+     "t": "nuestros",
+     "inicio": 28.6,
+     "fin": 28.9
+    },
+    {
+     "t": "aliados",
+     "inicio": 28.9,
+     "fin": 29.44
+    },
+    {
+     "t": "internacionales,",
+     "inicio": 29.44,
+     "fin": 30.32
+    },
+    {
+     "t": "sobre",
+     "inicio": 30.42,
+     "fin": 30.48
+    },
+    {
+     "t": "todo",
+     "inicio": 30.48,
+     "fin": 30.78
+    },
+    {
+     "t": "nuestros",
+     "inicio": 30.78,
+     "fin": 31.3
+    },
+    {
+     "t": "amigos",
+     "inicio": 31.3,
+     "fin": 31.76
+    },
+    {
+     "t": "europeos.",
+     "inicio": 31.76,
+     "fin": 32.44
+    },
+    {
+     "t": "Vox",
+     "inicio": 32.52,
+     "fin": 32.78
+    },
+    {
+     "t": "está",
+     "inicio": 32.78,
+     "fin": 32.96
+    },
+    {
+     "t": "preparado",
+     "inicio": 32.96,
+     "fin": 33.44
+    },
+    {
+     "t": "para",
+     "inicio": 33.44,
+     "fin": 33.6
+    },
+    {
+     "t": "dobernar",
+     "inicio": 33.6,
+     "fin": 34
+    },
+    {
+     "t": "por",
+     "inicio": 34,
+     "fin": 34.22
+    },
+    {
+     "t": "tanto.",
+     "inicio": 34.22,
+     "fin": 34.36
+    },
+    {
+     "t": "Por",
+     "inicio": 34.38,
+     "fin": 34.46
+    },
+    {
+     "t": "supuesto,",
+     "inicio": 34.46,
+     "fin": 34.76
+    },
+    {
+     "t": "Vox",
+     "inicio": 34.96,
+     "fin": 35.1
+    },
+    {
+     "t": "es",
+     "inicio": 35.1,
+     "fin": 35.22
+    },
+    {
+     "t": "un",
+     "inicio": 35.22,
+     "fin": 35.34
+    },
+    {
+     "t": "partido",
+     "inicio": 35.34,
+     "fin": 35.54
+    },
+    {
+     "t": "de",
+     "inicio": 35.54,
+     "fin": 35.68
+    },
+    {
+     "t": "gobierno.",
+     "inicio": 35.68,
+     "fin": 35.9
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
