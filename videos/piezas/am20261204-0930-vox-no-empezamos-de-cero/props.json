@@ -1,0 +1,101 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 26.26,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 22.76,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 22.76,
+          "fundidoFin": 22.76
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "VOX: NO EMPEZAMOS DE CERO CON EL PP",
+          "fecha": "4 DIC",
+          "credito": "Vídeo: @vox_es"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 2.9,
+              "texto": "Adelantaros que no empezamos de cero,"
+            },
+            {
+              "inicio": 2.9,
+              "fin": 4.3,
+              "texto": "que hay mucho recorrido."
+            },
+            {
+              "inicio": 4.38,
+              "fin": 7.38,
+              "texto": "Hablamos de que Vox lleva más de mil documentos"
+            },
+            {
+              "inicio": 7.38,
+              "fin": 11.26,
+              "texto": "desde programas estructurales, a leyes, a decretos,"
+            },
+            {
+              "inicio": 11.54,
+              "fin": 15.22,
+              "texto": "porque más allá de la política de cara"
+            },
+            {
+              "inicio": 15.22,
+              "fin": 17.3,
+              "texto": "que pueden ver los españoles,"
+            },
+            {
+              "inicio": 17.38,
+              "fin": 19.38,
+              "texto": "también hay mucho trabajo técnico detrás"
+            },
+            {
+              "inicio": 19.38,
+              "fin": 21.22,
+              "texto": "Vox está preparado para gobernar por tanto."
+            },
+            {
+              "inicio": 21.24,
+              "fin": 22.76,
+              "texto": "Por supuesto, Vox es un partido de gobierno."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 22.76,
+      "fin": 26.26,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Vox dice que llega preparado para gobernar",
+          "tamano": 84,
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261204-0930-vox-no-empezamos-de-cero",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
