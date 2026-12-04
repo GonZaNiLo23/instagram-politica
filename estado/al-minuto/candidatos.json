@@ -1,76 +1,1316 @@
 {
- "generado": "2026-12-04T19:28:30.562Z",
+ "generado": "2026-12-04T23:18:27.617Z",
  "total_detectados": 1,
  "candidatos": [
   {
-   "id": "ig-18101500541388968",
+   "id": "ig-18108131837379620",
    "fuente": "instagram",
-   "cuenta": "@vox_es",
-   "nombre": "VOX 🇪🇸",
+   "cuenta": "@isabeldiazayuso",
+   "nombre": "Isabel Díaz Ayuso",
    "espacio": "afin",
-   "seguidores": 1352269,
-   "fecha": "2026-12-04T19:04:04+0000",
-   "horas": 0.4,
-   "me_gusta": 962,
-   "comentarios": 36,
-   "viral": 152.9,
-   "enlace": "https://www.instagram.com/reel/DgiaTk6x7-E/",
-   "texto": "Lo hemos conseguido gracias a vosotros.\n\n¡MISIÓN CUMPLIDA!",
-   "credito": "Vídeo: @vox_es",
-   "duracion": 36.3,
-   "archivo": "ig-18101500541388968.mp4",
+   "seguidores": 1160207,
+   "fecha": "2026-12-04T20:06:32+0000",
+   "horas": 3.2,
+   "me_gusta": 2400,
+   "comentarios": 91,
+   "viral": 69.6,
+   "enlace": "https://www.instagram.com/reel/DgihP8kotR7/",
+   "texto": "No tengamos miedo. Nos tenemos los unos a los otros. Feliz 48 Aniversario de la Constitución Española. 🇪🇸",
+   "credito": "Vídeo: @isabeldiazayuso",
+   "duracion": 105,
+   "archivo": "ig-18108131837379620.mp4",
    "frases": [
     {
-     "inicio": 28.53,
-     "fin": 29.15,
-     "texto": "¡Se va!"
+     "inicio": 0.72,
+     "fin": 11.56,
+     "texto": "Como cada año celebramos la Constitución en la Comunidad de Madrid, en esta casa que todo lo ve y que de todos los españoles se ocupa."
     },
     {
-     "inicio": 31.36,
-     "fin": 33.32,
-     "texto": "¡Porque le hemos echado todos juntos!"
+     "inicio": 12.26,
+     "fin": 19.56,
+     "texto": "Madrid tiene una misión específica, ser la Espina dorsal de España, porque está hecha de todas las formas de ser español."
+    },
+    {
+     "inicio": 20.1,
+     "fin": 28.86,
+     "texto": "Madrid, como el rey y como la Constitución, tiene la voluntad de no ser de nadie, en particular, para ser de todos en general."
+    },
+    {
+     "inicio": 28.86,
+     "fin": 37.22,
+     "texto": "Por eso nuestra Constitución es un texto fundamental. Fue fruto de la voluntad de vivir en concordio sin renunciar al consenso mayoritario."
+    },
+    {
+     "inicio": 37.58,
+     "fin": 49.76,
+     "texto": "Sin embargo, nuestra Constitución y nuestras instituciones han atravesado momentos muy delicados en los que ha peligrado su continuidad, debido a la deslealtad y al propósito de ruptura de todo lo construyendo."
+    },
+    {
+     "inicio": 49.98,
+     "fin": 55.06,
+     "texto": "Afortunadamente, España se ha vuelto a dar una oportunidad y hoy corren vientas de cambio."
+    },
+    {
+     "inicio": 55.06,
+     "fin": 63.42,
+     "texto": "Es momento de volver a nuestros mejores capítulos para reiniciar esta España de siglos, corrientes, mestizaje, sensibilidades."
+    },
+    {
+     "inicio": 63.84,
+     "fin": 73.82,
+     "texto": "Somos herederos universales del Quijote, cubra del liberalismo español, tierra de los mejores artistas, intelectuales, ingenieros, profesionales, filósofos y navegantes,"
+    },
+    {
+     "inicio": 74.62,
+     "fin": 76.66,
+     "texto": "que además han sanchado los límites del mundo conocido."
+    },
+    {
+     "inicio": 77.42,
+     "fin": 80.62,
+     "texto": "No tengamos miedo al futuro, porque nos tenemos unos a otros."
+    },
+    {
+     "inicio": 81.42,
+     "fin": 95.08,
+     "texto": "Aquí estará siempre este Madrid, que todo lo ve, que todo lo oye y que nunca fallará a su cita cada vez que el pueblo español lo necesite por la libertad y por esta nación de siglos."
+    },
+    {
+     "inicio": 95.58,
+     "fin": 102.78,
+     "texto": "Digan conmigo, viva la Constitución, viva el rey, viva España. Muchas gracias."
     }
    ],
    "palabras": [
     {
-     "t": "¡Se",
-     "inicio": 28.53,
-     "fin": 28.87
+     "t": "Como",
+     "inicio": 0.72,
+     "fin": 1.72
     },
     {
-     "t": "va!",
-     "inicio": 28.87,
-     "fin": 29.15
+     "t": "cada",
+     "inicio": 1.72,
+     "fin": 2.14
     },
     {
-     "t": "¡Porque",
-     "inicio": 31.36,
-     "fin": 31.88
+     "t": "año",
+     "inicio": 2.14,
+     "fin": 2.42
     },
     {
-     "t": "le",
-     "inicio": 31.88,
-     "fin": 32.04
+     "t": "celebramos",
+     "inicio": 2.42,
+     "fin": 3.18
     },
     {
-     "t": "hemos",
-     "inicio": 32.04,
-     "fin": 32.2
+     "t": "la",
+     "inicio": 3.18,
+     "fin": 3.58
     },
     {
-     "t": "echado",
-     "inicio": 32.2,
-     "fin": 32.68
+     "t": "Constitución",
+     "inicio": 3.58,
+     "fin": 4.38
+    },
+    {
+     "t": "en",
+     "inicio": 4.38,
+     "fin": 5.34
+    },
+    {
+     "t": "la",
+     "inicio": 5.34,
+     "fin": 5.44
+    },
+    {
+     "t": "Comunidad",
+     "inicio": 5.44,
+     "fin": 5.78
+    },
+    {
+     "t": "de",
+     "inicio": 5.78,
+     "fin": 5.88
+    },
+    {
+     "t": "Madrid,",
+     "inicio": 5.88,
+     "fin": 6.1
+    },
+    {
+     "t": "en",
+     "inicio": 6.7,
+     "fin": 6.9
+    },
+    {
+     "t": "esta",
+     "inicio": 6.9,
+     "fin": 7.08
+    },
+    {
+     "t": "casa",
+     "inicio": 7.08,
+     "fin": 7.36
+    },
+    {
+     "t": "que",
+     "inicio": 7.36,
+     "fin": 7.72
+    },
+    {
+     "t": "todo",
+     "inicio": 7.72,
+     "fin": 7.92
+    },
+    {
+     "t": "lo",
+     "inicio": 7.92,
+     "fin": 8.1
+    },
+    {
+     "t": "ve",
+     "inicio": 8.1,
+     "fin": 8.22
+    },
+    {
+     "t": "y",
+     "inicio": 8.22,
+     "fin": 9.22
+    },
+    {
+     "t": "que",
+     "inicio": 9.22,
+     "fin": 9.52
+    },
+    {
+     "t": "de",
+     "inicio": 9.52,
+     "fin": 9.88
     },
     {
      "t": "todos",
-     "inicio": 32.68,
-     "fin": 32.94
+     "inicio": 9.88,
+     "fin": 10.14
     },
     {
-     "t": "juntos!",
-     "inicio": 32.94,
-     "fin": 33.32
+     "t": "los",
+     "inicio": 10.14,
+     "fin": 10.38
+    },
+    {
+     "t": "españoles",
+     "inicio": 10.38,
+     "fin": 10.8
+    },
+    {
+     "t": "se",
+     "inicio": 10.8,
+     "fin": 11.28
+    },
+    {
+     "t": "ocupa.",
+     "inicio": 11.28,
+     "fin": 11.56
+    },
+    {
+     "t": "Madrid",
+     "inicio": 12.26,
+     "fin": 12.52
+    },
+    {
+     "t": "tiene",
+     "inicio": 12.52,
+     "fin": 12.82
+    },
+    {
+     "t": "una",
+     "inicio": 12.82,
+     "fin": 13.26
+    },
+    {
+     "t": "misión",
+     "inicio": 13.26,
+     "fin": 13.64
+    },
+    {
+     "t": "específica,",
+     "inicio": 13.64,
+     "fin": 14.36
+    },
+    {
+     "t": "ser",
+     "inicio": 14.64,
+     "fin": 14.82
+    },
+    {
+     "t": "la",
+     "inicio": 14.82,
+     "fin": 15.02
+    },
+    {
+     "t": "Espina",
+     "inicio": 15.02,
+     "fin": 15.22
+    },
+    {
+     "t": "dorsal",
+     "inicio": 15.22,
+     "fin": 15.68
+    },
+    {
+     "t": "de",
+     "inicio": 15.68,
+     "fin": 15.78
+    },
+    {
+     "t": "España,",
+     "inicio": 15.78,
+     "fin": 16.1
+    },
+    {
+     "t": "porque",
+     "inicio": 16.56,
+     "fin": 17.4
+    },
+    {
+     "t": "está",
+     "inicio": 17.4,
+     "fin": 17.66
+    },
+    {
+     "t": "hecha",
+     "inicio": 17.66,
+     "fin": 17.9
+    },
+    {
+     "t": "de",
+     "inicio": 17.9,
+     "fin": 18.24
+    },
+    {
+     "t": "todas",
+     "inicio": 18.24,
+     "fin": 18.36
+    },
+    {
+     "t": "las",
+     "inicio": 18.36,
+     "fin": 18.52
+    },
+    {
+     "t": "formas",
+     "inicio": 18.52,
+     "fin": 18.74
+    },
+    {
+     "t": "de",
+     "inicio": 18.74,
+     "fin": 18.94
+    },
+    {
+     "t": "ser",
+     "inicio": 18.94,
+     "fin": 19.16
+    },
+    {
+     "t": "español.",
+     "inicio": 19.16,
+     "fin": 19.56
+    },
+    {
+     "t": "Madrid,",
+     "inicio": 20.1,
+     "fin": 20.46
+    },
+    {
+     "t": "como",
+     "inicio": 20.7,
+     "fin": 21.08
+    },
+    {
+     "t": "el",
+     "inicio": 21.08,
+     "fin": 21.22
+    },
+    {
+     "t": "rey",
+     "inicio": 21.22,
+     "fin": 21.52
+    },
+    {
+     "t": "y",
+     "inicio": 21.52,
+     "fin": 21.82
+    },
+    {
+     "t": "como",
+     "inicio": 21.82,
+     "fin": 21.98
+    },
+    {
+     "t": "la",
+     "inicio": 21.98,
+     "fin": 22.12
+    },
+    {
+     "t": "Constitución,",
+     "inicio": 22.12,
+     "fin": 22.9
+    },
+    {
+     "t": "tiene",
+     "inicio": 23.54,
+     "fin": 23.9
+    },
+    {
+     "t": "la",
+     "inicio": 23.9,
+     "fin": 24.12
+    },
+    {
+     "t": "voluntad",
+     "inicio": 24.12,
+     "fin": 24.76
+    },
+    {
+     "t": "de",
+     "inicio": 24.76,
+     "fin": 25.14
+    },
+    {
+     "t": "no",
+     "inicio": 25.14,
+     "fin": 25.38
+    },
+    {
+     "t": "ser",
+     "inicio": 25.38,
+     "fin": 25.56
+    },
+    {
+     "t": "de",
+     "inicio": 25.56,
+     "fin": 25.66
+    },
+    {
+     "t": "nadie,",
+     "inicio": 25.66,
+     "fin": 25.92
+    },
+    {
+     "t": "en",
+     "inicio": 26.16,
+     "fin": 26.42
+    },
+    {
+     "t": "particular,",
+     "inicio": 26.42,
+     "fin": 26.84
+    },
+    {
+     "t": "para",
+     "inicio": 27.4,
+     "fin": 27.94
+    },
+    {
+     "t": "ser",
+     "inicio": 27.94,
+     "fin": 28.1
+    },
+    {
+     "t": "de",
+     "inicio": 28.1,
+     "fin": 28.22
+    },
+    {
+     "t": "todos",
+     "inicio": 28.22,
+     "fin": 28.38
+    },
+    {
+     "t": "en",
+     "inicio": 28.38,
+     "fin": 28.56
+    },
+    {
+     "t": "general.",
+     "inicio": 28.56,
+     "fin": 28.86
+    },
+    {
+     "t": "Por",
+     "inicio": 28.86,
+     "fin": 29.96
+    },
+    {
+     "t": "eso",
+     "inicio": 29.96,
+     "fin": 30.08
+    },
+    {
+     "t": "nuestra",
+     "inicio": 30.08,
+     "fin": 30.36
+    },
+    {
+     "t": "Constitución",
+     "inicio": 30.36,
+     "fin": 31.02
+    },
+    {
+     "t": "es",
+     "inicio": 31.02,
+     "fin": 31.54
+    },
+    {
+     "t": "un",
+     "inicio": 31.54,
+     "fin": 31.68
+    },
+    {
+     "t": "texto",
+     "inicio": 31.68,
+     "fin": 31.8
+    },
+    {
+     "t": "fundamental.",
+     "inicio": 31.8,
+     "fin": 32.34
+    },
+    {
+     "t": "Fue",
+     "inicio": 32.92,
+     "fin": 33.12
+    },
+    {
+     "t": "fruto",
+     "inicio": 33.12,
+     "fin": 33.36
+    },
+    {
+     "t": "de",
+     "inicio": 33.36,
+     "fin": 33.5
+    },
+    {
+     "t": "la",
+     "inicio": 33.5,
+     "fin": 33.56
+    },
+    {
+     "t": "voluntad",
+     "inicio": 33.56,
+     "fin": 33.9
+    },
+    {
+     "t": "de",
+     "inicio": 33.9,
+     "fin": 34
+    },
+    {
+     "t": "vivir",
+     "inicio": 34,
+     "fin": 34.14
+    },
+    {
+     "t": "en",
+     "inicio": 34.14,
+     "fin": 34.28
+    },
+    {
+     "t": "concordio",
+     "inicio": 34.28,
+     "fin": 34.94
+    },
+    {
+     "t": "sin",
+     "inicio": 34.94,
+     "fin": 35.56
+    },
+    {
+     "t": "renunciar",
+     "inicio": 35.56,
+     "fin": 36.02
+    },
+    {
+     "t": "al",
+     "inicio": 36.02,
+     "fin": 36.18
+    },
+    {
+     "t": "consenso",
+     "inicio": 36.18,
+     "fin": 36.54
+    },
+    {
+     "t": "mayoritario.",
+     "inicio": 36.54,
+     "fin": 37.22
+    },
+    {
+     "t": "Sin",
+     "inicio": 37.58,
+     "fin": 37.66
+    },
+    {
+     "t": "embargo,",
+     "inicio": 37.66,
+     "fin": 37.9
+    },
+    {
+     "t": "nuestra",
+     "inicio": 38,
+     "fin": 38.18
+    },
+    {
+     "t": "Constitución",
+     "inicio": 38.18,
+     "fin": 38.98
+    },
+    {
+     "t": "y",
+     "inicio": 38.98,
+     "fin": 39.14
+    },
+    {
+     "t": "nuestras",
+     "inicio": 39.14,
+     "fin": 39.42
+    },
+    {
+     "t": "instituciones",
+     "inicio": 39.42,
+     "fin": 40.18
+    },
+    {
+     "t": "han",
+     "inicio": 40.18,
+     "fin": 41.12
+    },
+    {
+     "t": "atravesado",
+     "inicio": 41.12,
+     "fin": 41.6
+    },
+    {
+     "t": "momentos",
+     "inicio": 41.6,
+     "fin": 41.82
+    },
+    {
+     "t": "muy",
+     "inicio": 41.82,
+     "fin": 42.1
+    },
+    {
+     "t": "delicados",
+     "inicio": 42.1,
+     "fin": 42.68
+    },
+    {
+     "t": "en",
+     "inicio": 42.68,
+     "fin": 43.36
+    },
+    {
+     "t": "los",
+     "inicio": 43.36,
+     "fin": 43.46
+    },
+    {
+     "t": "que",
+     "inicio": 43.46,
+     "fin": 43.72
+    },
+    {
+     "t": "ha",
+     "inicio": 43.72,
+     "fin": 44.2
+    },
+    {
+     "t": "peligrado",
+     "inicio": 44.2,
+     "fin": 44.56
+    },
+    {
+     "t": "su",
+     "inicio": 44.56,
+     "fin": 44.78
+    },
+    {
+     "t": "continuidad,",
+     "inicio": 44.78,
+     "fin": 45.48
+    },
+    {
+     "t": "debido",
+     "inicio": 45.68,
+     "fin": 45.98
+    },
+    {
+     "t": "a",
+     "inicio": 45.98,
+     "fin": 46.18
+    },
+    {
+     "t": "la",
+     "inicio": 46.18,
+     "fin": 46.22
+    },
+    {
+     "t": "deslealtad",
+     "inicio": 46.22,
+     "fin": 46.74
+    },
+    {
+     "t": "y",
+     "inicio": 46.74,
+     "fin": 47.34
+    },
+    {
+     "t": "al",
+     "inicio": 47.34,
+     "fin": 47.44
+    },
+    {
+     "t": "propósito",
+     "inicio": 47.44,
+     "fin": 47.82
+    },
+    {
+     "t": "de",
+     "inicio": 47.82,
+     "fin": 47.98
+    },
+    {
+     "t": "ruptura",
+     "inicio": 47.98,
+     "fin": 48.44
+    },
+    {
+     "t": "de",
+     "inicio": 48.44,
+     "fin": 48.82
+    },
+    {
+     "t": "todo",
+     "inicio": 48.82,
+     "fin": 48.98
+    },
+    {
+     "t": "lo",
+     "inicio": 48.98,
+     "fin": 49.14
+    },
+    {
+     "t": "construyendo.",
+     "inicio": 49.14,
+     "fin": 49.76
+    },
+    {
+     "t": "Afortunadamente,",
+     "inicio": 49.98,
+     "fin": 50.56
+    },
+    {
+     "t": "España",
+     "inicio": 50.92,
+     "fin": 51.4
+    },
+    {
+     "t": "se",
+     "inicio": 51.4,
+     "fin": 51.56
+    },
+    {
+     "t": "ha",
+     "inicio": 51.56,
+     "fin": 51.62
+    },
+    {
+     "t": "vuelto",
+     "inicio": 51.62,
+     "fin": 51.84
+    },
+    {
+     "t": "a",
+     "inicio": 51.84,
+     "fin": 51.94
+    },
+    {
+     "t": "dar",
+     "inicio": 51.94,
+     "fin": 52.32
+    },
+    {
+     "t": "una",
+     "inicio": 52.32,
+     "fin": 52.62
+    },
+    {
+     "t": "oportunidad",
+     "inicio": 52.62,
+     "fin": 53.26
+    },
+    {
+     "t": "y",
+     "inicio": 53.26,
+     "fin": 53.7
+    },
+    {
+     "t": "hoy",
+     "inicio": 53.7,
+     "fin": 53.82
+    },
+    {
+     "t": "corren",
+     "inicio": 53.82,
+     "fin": 54.24
+    },
+    {
+     "t": "vientas",
+     "inicio": 54.24,
+     "fin": 54.7
+    },
+    {
+     "t": "de",
+     "inicio": 54.7,
+     "fin": 54.8
+    },
+    {
+     "t": "cambio.",
+     "inicio": 54.8,
+     "fin": 55.06
+    },
+    {
+     "t": "Es",
+     "inicio": 55.06,
+     "fin": 55.62
+    },
+    {
+     "t": "momento",
+     "inicio": 55.62,
+     "fin": 55.86
+    },
+    {
+     "t": "de",
+     "inicio": 55.86,
+     "fin": 56.04
+    },
+    {
+     "t": "volver",
+     "inicio": 56.04,
+     "fin": 56.32
+    },
+    {
+     "t": "a",
+     "inicio": 56.32,
+     "fin": 56.78
+    },
+    {
+     "t": "nuestros",
+     "inicio": 56.78,
+     "fin": 56.94
+    },
+    {
+     "t": "mejores",
+     "inicio": 56.94,
+     "fin": 57.38
+    },
+    {
+     "t": "capítulos",
+     "inicio": 57.38,
+     "fin": 57.9
+    },
+    {
+     "t": "para",
+     "inicio": 57.9,
+     "fin": 58.46
+    },
+    {
+     "t": "reiniciar",
+     "inicio": 58.46,
+     "fin": 59.26
+    },
+    {
+     "t": "esta",
+     "inicio": 59.26,
+     "fin": 59.5
+    },
+    {
+     "t": "España",
+     "inicio": 59.5,
+     "fin": 59.82
+    },
+    {
+     "t": "de",
+     "inicio": 59.82,
+     "fin": 60
+    },
+    {
+     "t": "siglos,",
+     "inicio": 60,
+     "fin": 60.46
+    },
+    {
+     "t": "corrientes,",
+     "inicio": 60.76,
+     "fin": 61.66
+    },
+    {
+     "t": "mestizaje,",
+     "inicio": 61.82,
+     "fin": 62.32
+    },
+    {
+     "t": "sensibilidades.",
+     "inicio": 62.68,
+     "fin": 63.42
+    },
+    {
+     "t": "Somos",
+     "inicio": 63.84,
+     "fin": 64
+    },
+    {
+     "t": "herederos",
+     "inicio": 64,
+     "fin": 64.34
+    },
+    {
+     "t": "universales",
+     "inicio": 64.34,
+     "fin": 64.86
+    },
+    {
+     "t": "del",
+     "inicio": 64.86,
+     "fin": 65.04
+    },
+    {
+     "t": "Quijote,",
+     "inicio": 65.04,
+     "fin": 65.46
+    },
+    {
+     "t": "cubra",
+     "inicio": 65.92,
+     "fin": 66.2
+    },
+    {
+     "t": "del",
+     "inicio": 66.2,
+     "fin": 66.32
+    },
+    {
+     "t": "liberalismo",
+     "inicio": 66.32,
+     "fin": 66.76
+    },
+    {
+     "t": "español,",
+     "inicio": 66.76,
+     "fin": 67.1
+    },
+    {
+     "t": "tierra",
+     "inicio": 67.76,
+     "fin": 67.94
+    },
+    {
+     "t": "de",
+     "inicio": 67.94,
+     "fin": 68.18
+    },
+    {
+     "t": "los",
+     "inicio": 68.18,
+     "fin": 68.3
+    },
+    {
+     "t": "mejores",
+     "inicio": 68.3,
+     "fin": 68.6
+    },
+    {
+     "t": "artistas,",
+     "inicio": 68.6,
+     "fin": 69.18
+    },
+    {
+     "t": "intelectuales,",
+     "inicio": 69.26,
+     "fin": 70.04
+    },
+    {
+     "t": "ingenieros,",
+     "inicio": 70.1,
+     "fin": 70.54
+    },
+    {
+     "t": "profesionales,",
+     "inicio": 70.68,
+     "fin": 71.56
+    },
+    {
+     "t": "filósofos",
+     "inicio": 72,
+     "fin": 72.74
+    },
+    {
+     "t": "y",
+     "inicio": 72.74,
+     "fin": 73.32
+    },
+    {
+     "t": "navegantes,",
+     "inicio": 73.32,
+     "fin": 73.82
+    },
+    {
+     "t": "que",
+     "inicio": 74.62,
+     "fin": 74.64
+    },
+    {
+     "t": "además",
+     "inicio": 74.64,
+     "fin": 74.9
+    },
+    {
+     "t": "han",
+     "inicio": 74.9,
+     "fin": 75.04
+    },
+    {
+     "t": "sanchado",
+     "inicio": 75.04,
+     "fin": 75.34
+    },
+    {
+     "t": "los",
+     "inicio": 75.34,
+     "fin": 75.54
+    },
+    {
+     "t": "límites",
+     "inicio": 75.54,
+     "fin": 75.84
+    },
+    {
+     "t": "del",
+     "inicio": 75.84,
+     "fin": 76
+    },
+    {
+     "t": "mundo",
+     "inicio": 76,
+     "fin": 76.14
+    },
+    {
+     "t": "conocido.",
+     "inicio": 76.14,
+     "fin": 76.66
+    },
+    {
+     "t": "No",
+     "inicio": 77.42,
+     "fin": 77.96
+    },
+    {
+     "t": "tengamos",
+     "inicio": 77.96,
+     "fin": 78.24
+    },
+    {
+     "t": "miedo",
+     "inicio": 78.24,
+     "fin": 78.4
+    },
+    {
+     "t": "al",
+     "inicio": 78.4,
+     "fin": 78.5
+    },
+    {
+     "t": "futuro,",
+     "inicio": 78.5,
+     "fin": 78.76
+    },
+    {
+     "t": "porque",
+     "inicio": 79.1,
+     "fin": 79.58
+    },
+    {
+     "t": "nos",
+     "inicio": 79.58,
+     "fin": 79.72
+    },
+    {
+     "t": "tenemos",
+     "inicio": 79.72,
+     "fin": 80
+    },
+    {
+     "t": "unos",
+     "inicio": 80,
+     "fin": 80.22
+    },
+    {
+     "t": "a",
+     "inicio": 80.22,
+     "fin": 80.4
+    },
+    {
+     "t": "otros.",
+     "inicio": 80.4,
+     "fin": 80.62
+    },
+    {
+     "t": "Aquí",
+     "inicio": 81.42,
+     "fin": 81.76
+    },
+    {
+     "t": "estará",
+     "inicio": 81.76,
+     "fin": 82.18
+    },
+    {
+     "t": "siempre",
+     "inicio": 82.18,
+     "fin": 82.56
+    },
+    {
+     "t": "este",
+     "inicio": 82.56,
+     "fin": 83.2
+    },
+    {
+     "t": "Madrid,",
+     "inicio": 83.2,
+     "fin": 83.44
+    },
+    {
+     "t": "que",
+     "inicio": 83.6,
+     "fin": 83.64
+    },
+    {
+     "t": "todo",
+     "inicio": 83.64,
+     "fin": 83.82
+    },
+    {
+     "t": "lo",
+     "inicio": 83.82,
+     "fin": 83.98
+    },
+    {
+     "t": "ve,",
+     "inicio": 83.98,
+     "fin": 84.1
+    },
+    {
+     "t": "que",
+     "inicio": 84.84,
+     "fin": 85.06
+    },
+    {
+     "t": "todo",
+     "inicio": 85.06,
+     "fin": 85.28
+    },
+    {
+     "t": "lo",
+     "inicio": 85.28,
+     "fin": 85.5
+    },
+    {
+     "t": "oye",
+     "inicio": 85.5,
+     "fin": 85.74
+    },
+    {
+     "t": "y",
+     "inicio": 85.74,
+     "fin": 86.78
+    },
+    {
+     "t": "que",
+     "inicio": 86.78,
+     "fin": 86.86
+    },
+    {
+     "t": "nunca",
+     "inicio": 86.86,
+     "fin": 87.02
+    },
+    {
+     "t": "fallará",
+     "inicio": 87.02,
+     "fin": 87.88
+    },
+    {
+     "t": "a",
+     "inicio": 87.88,
+     "fin": 88.28
+    },
+    {
+     "t": "su",
+     "inicio": 88.28,
+     "fin": 88.42
+    },
+    {
+     "t": "cita",
+     "inicio": 88.42,
+     "fin": 88.68
+    },
+    {
+     "t": "cada",
+     "inicio": 88.68,
+     "fin": 88.82
+    },
+    {
+     "t": "vez",
+     "inicio": 88.82,
+     "fin": 89.16
+    },
+    {
+     "t": "que",
+     "inicio": 89.16,
+     "fin": 89.46
+    },
+    {
+     "t": "el",
+     "inicio": 89.46,
+     "fin": 89.62
+    },
+    {
+     "t": "pueblo",
+     "inicio": 89.62,
+     "fin": 89.88
+    },
+    {
+     "t": "español",
+     "inicio": 89.88,
+     "fin": 90.8
+    },
+    {
+     "t": "lo",
+     "inicio": 90.8,
+     "fin": 91.42
+    },
+    {
+     "t": "necesite",
+     "inicio": 91.42,
+     "fin": 91.86
+    },
+    {
+     "t": "por",
+     "inicio": 91.86,
+     "fin": 92.4
+    },
+    {
+     "t": "la",
+     "inicio": 92.4,
+     "fin": 92.5
+    },
+    {
+     "t": "libertad",
+     "inicio": 92.5,
+     "fin": 93.08
+    },
+    {
+     "t": "y",
+     "inicio": 93.08,
+     "fin": 94.02
+    },
+    {
+     "t": "por",
+     "inicio": 94.02,
+     "fin": 94.22
+    },
+    {
+     "t": "esta",
+     "inicio": 94.22,
+     "fin": 94.38
+    },
+    {
+     "t": "nación",
+     "inicio": 94.38,
+     "fin": 94.6
+    },
+    {
+     "t": "de",
+     "inicio": 94.6,
+     "fin": 94.78
+    },
+    {
+     "t": "siglos.",
+     "inicio": 94.78,
+     "fin": 95.08
+    },
+    {
+     "t": "Digan",
+     "inicio": 95.58,
+     "fin": 95.76
+    },
+    {
+     "t": "conmigo,",
+     "inicio": 95.76,
+     "fin": 96.12
+    },
+    {
+     "t": "viva",
+     "inicio": 96.88,
+     "fin": 97.04
+    },
+    {
+     "t": "la",
+     "inicio": 97.04,
+     "fin": 97.14
+    },
+    {
+     "t": "Constitución,",
+     "inicio": 97.14,
+     "fin": 97.88
+    },
+    {
+     "t": "viva",
+     "inicio": 98.2,
+     "fin": 98.58
+    },
+    {
+     "t": "el",
+     "inicio": 98.58,
+     "fin": 99.34
+    },
+    {
+     "t": "rey,",
+     "inicio": 99.34,
+     "fin": 99.84
+    },
+    {
+     "t": "viva",
+     "inicio": 100.68,
+     "fin": 100.92
+    },
+    {
+     "t": "España.",
+     "inicio": 100.92,
+     "fin": 101.2
+    },
+    {
+     "t": "Muchas",
+     "inicio": 102.48,
+     "fin": 102.54
+    },
+    {
+     "t": "gracias.",
+     "inicio": 102.54,
+     "fin": 102.78
     }
    ],
    "habla": true
