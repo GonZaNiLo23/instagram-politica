@@ -222,7 +222,7 @@ export const BarraFigurasSerie: React.FC<{n?: number; y?: number; en?: number; d
 };
 
 /** Dos botones apilados A / B (pregunta final). */
-export const AbSerie: React.FC<{a: string; b: string; c?: string; y?: number; en?: number; hasta?: number}> = ({a, b, c, y = 880, en = 0, hasta}) => {
+export const AbSerie: React.FC<{neutro?: boolean; a: string; b: string; c?: string; y?: number; en?: number; hasta?: number}> = ({neutro = false, a, b, c, y = 880, en = 0, hasta}) => {
   const {t} = usa();
   const s = useSalida(hasta);
   const ka = ease(t, en, en + 0.4);
@@ -236,7 +236,7 @@ export const AbSerie: React.FC<{a: string; b: string; c?: string; y?: number; en
       <text x={SEGURA.izq + 130} y={76} fontFamily={F.titular} fontSize={64} fill={fg}>{texto}</text>
     </g>
   );
-  return lienzo(<g>{fila('A', a, y, ka, C.teja, C.crema)}{fila('B', b, y + 124, kb, C.turquesa, C.crema)}{c ? fila('C', c, y + 248, kc, C.mostaza, C.tinta) : null}</g>, s);
+  return lienzo(<g>{fila('A', a, y, ka, neutro ? C.tinta : C.teja, C.crema)}{fila('B', b, y + 124, kb, neutro ? C.tinta : C.turquesa, C.crema)}{c ? fila('C', c, y + 248, kc, C.mostaza, C.tinta) : null}</g>, s);
 };
 
 

@@ -114,3 +114,5 @@
 - [095 v2] Vuelta de 2 bloqueantes de etiquetas/gancho: comprobar + loudnorm + hstack de control-N.png (360) + 1 tira de 6 frames (n=3,45,140,550,640,150; crop 250–1450) bastan; BORDE ausente. (095, 2026-12-04)
 - [098] Pieza 'flash' cajetillaT/escaleraT/barraImpT: control-N.png + comprobar + loudnorm + 1 hoja 8x1 (crop 250–1700, drawbox x=320) + portada con drawbox x=960 bastan; el gancho de portada de 104 px en 2 líneas llega a x≈1025 sin aviso. (098, 2026-12-05)
 - [098 v2] Vuelta de 2 bloqueantes (portada, nota añadida): comprobar + loudnorm + hoja 8x1 + portada con drawbox + control-4 bastan (3 llamadas). (098, 2026-12-05)
+- [097] Pieza 'flash' rejilla100Ref/abSerie: el sello de 56 px entra grande y cruza x=960 en la entrada (21,3 s; aviso BORDE real, reposo OK); abSerie pinta A en terracota y B en turquesa (no neutral). Tira hstack de 6 frames (crop 250–1500, 360 px) + comprobar + loudnorm bastan. (097, 2026-12-05)
+- [097 v2] Vuelta de sello+color A/B: comprobar + loudnorm + 1 tira hstack de 5 frames (n=636–780, crop 250–1500, 360 px, drawbox x=320) + portada con drawbox bastan (2 llamadas). (097, 2026-12-05)

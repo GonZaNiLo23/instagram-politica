@@ -38,10 +38,10 @@
           },
           {
             "tipo": "rejilla100Ref",
-            "x": 350,
-            "y": 800,
-            "paso": 38,
-            "tam": 30,
+            "x": 330,
+            "y": 790,
+            "paso": 42,
+            "tam": 34,
             "en": -1,
             "dibuja": 0.1,
             "fondo": true,
@@ -79,10 +79,10 @@
         },
         {
           "tipo": "rejilla100Ref",
-          "x": 350,
-          "y": 800,
-          "paso": 38,
-          "tam": 30,
+          "x": 330,
+          "y": 790,
+          "paso": 42,
+          "tam": 34,
           "en": -1,
           "dibuja": 2.4,
           "fondo": true
@@ -231,7 +231,7 @@
           "tamano": 56,
           "angulo": -4,
           "fondo": "#2A9D8F",
-          "desde": 40,
+          "suave": true,
           "en": 3.38
         },
         {
@@ -258,6 +258,7 @@
         },
         {
           "tipo": "abSerie",
+          "neutro": true,
           "a": "88 %",
           "b": "59 %",
           "y": 760,

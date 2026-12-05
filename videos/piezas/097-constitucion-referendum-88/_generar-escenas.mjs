@@ -23,7 +23,7 @@ esc(0, b2, {fondo: 'crema'}, [
   gancho,
   {tipo: 'golpeRef', y: 480, en: 1.5},
   rot('SÍ A LA CONSTITUCIÓN', 700, 0.8),
-  {tipo: 'rejilla100Ref', x: 350, y: 800, paso: 38, tam: 30, en: -1, dibuja: 2.4, fondo: true},
+  {tipo: 'rejilla100Ref', x: 330, y: 790, paso: 42, tam: 34, en: -1, dibuja: 2.4, fondo: true},
   nota(['Fuente: BOE, 22-12-1978'], -1),
 ]);
 esc(b2, b3, {fondo: 'crema'}, [
@@ -42,12 +42,12 @@ esc(b4, b5, {fondo: 'crema'}, [
   rot(`SOBRE VOTANTES: 88${NB}%`, 330, 0.05),
   {tipo: 'rejilla100Ref', x: 80, y: 600, paso: 54, tam: 46, en: -5, dibuja: 0.1, llenaEn: -9, llenaDur: 0.1, apagaEn: 0.2, marco: -5, encoge: 0.5,
     etq: [{txt: '59 de 67', y: 680, tam: 56, en: 1.2}, {txt: `→${NB}88${NB}%`, y: 760, tam: 56, en: 1.5}]},
-  {tipo: 'selloTexto', lineas: ['LAS DOS,', 'CIERTAS'], x: 750, y: 920, tamano: 56, angulo: -4, fondo: '#2A9D8F', desde: 40, en: rel(b4, 59)},
+  {tipo: 'selloTexto', lineas: ['LAS DOS,', 'CIERTAS'], x: 750, y: 920, tamano: 56, angulo: -4, fondo: '#2A9D8F', suave: true, en: rel(b4, 59)},
   nota(['Fuente: BOE-A-1978-30906 · cálculo propio'], 0.4),
 ]);
 esc(b5, b7, {fondo: 'crema'}, [
   rot(`¿88${NB}%${NB}O 59${NB}%?`, 330, 0.05),
-  {tipo: 'abSerie', a: '88 %', b: '59 %', y: 760, en: 0.4},
+  {tipo: 'abSerie', neutro: true, a: '88 %', b: '59 %', y: 760, en: 0.4},
   rot('Fuentes en la descripción', 1010, 1.4),
 ]);
 esc(b7, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
@@ -58,7 +58,7 @@ const portada = {escenas: [{inicio: 0, fin: 3, fondo: 'crema', sinMarca: true, c
   gancho,
   {tipo: 'golpeRef', y: 480, en: -1},
   rot('SÍ A LA CONSTITUCIÓN', 700, -1),
-  {tipo: 'rejilla100Ref', x: 350, y: 800, paso: 38, tam: 30, en: -1, dibuja: 0.1, fondo: true, llenaEn: -9, llenaDur: 0.1},
+  {tipo: 'rejilla100Ref', x: 330, y: 790, paso: 42, tam: 34, en: -1, dibuja: 0.1, fondo: true, llenaEn: -9, llenaDur: 0.1},
 ]}]};
 const out = {plantilla: 'flash', duracion: DUR, portadaSegundo: 1.5, marca: '@loquepasaenunminuto', subSinHuerfanas: true, subDy: 80, musica: {pista: 'wallpaper.mp3', volumen: -16}, portada, escenas: ESC};
 fs.writeFileSync(path.join(dir, 'escenas.json'), JSON.stringify(out, null, 2));

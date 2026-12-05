@@ -100,3 +100,4 @@
 - 2026-12-03 produccion.yml: 2 piezas en ~1 h; el buscador propuso un titular falso (paga extra 'sin SS'): el guionista lo verificó y reformuló. Aplicar literales del revisor por SendMessage al guionista ahorró 2.ª revisión.
 - 2026-12-04: pedir al generador que los sellos animados entren con fade (opción suave) y medir x>960 en fotogramas de entrada: 096 costó 4 versiones por eso. Pasar --voz solo si cambia el texto.
 - [nube, 2026-12-05] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. 6-12 para produccion.yml; 096 con comprobación de convalidación pendiente.
+- 2026-12-05 produccion.yml: 2 piezas ~1 h; el revisor de guion subió el gancho de 3/5 a 5/5 con literales; v1 de vídeo falló por sellos cruzando x=960 en la entrada (usar fade).
