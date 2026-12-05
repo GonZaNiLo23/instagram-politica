@@ -263,3 +263,5 @@
 - 2026-12-04T18:00:48.864Z · 094-paro-afiliacion-noviembre: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-05T11:00:54.100Z · 095-sueldo-ofertas-empleo v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgkH0gXzn6j/
 - 2026-12-05T11:00:57.559Z · 095-sueldo-ofertas-empleo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-05T18:00:50.659Z · 096-abono-transporte-2027 v4: PUBLICADA en Instagram https://www.instagram.com/reel/Dgk34NONwb6/
+- 2026-12-05T18:00:55.011Z · 096-abono-transporte-2027: TikTok en la bandeja de borradores (falta publicarlo desde la app)
