@@ -502,3 +502,4 @@
 - 2026-12-05 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:27Z con 0 candidatos); sin publicación.
 - 2026-12-05 11:26 UTC (publicación 13:00 Madrid): sin candidatos (radar generado 11:28Z con 0 candidatos); sin publicación.
 - 2026-12-05 13:26 UTC (publicación 14:00 Madrid) · 2 · @psoe (intervención en acto/congreso del PSOE, 117 s, letanía «nos tendrán en frente»; viral 405,4) · descartado: oradora no identificada en el reel, discurso interno de partido sin medida ni declaración noticiable, transcripción con errores (catalán/gallego); no se puede atribuir con seguridad; sin publicación
+- 2026-12-05 15:30 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:28Z con 0 candidatos); sin publicación.
