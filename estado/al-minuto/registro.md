@@ -499,3 +499,4 @@
 - 2026-12-04 17:27 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 0 candidatos); sin publicación.
 - 2026-12-04 19:26 UTC (publicación 20:00 Madrid) · 2 · @vox_es (ig-18101500541388968, «¡Misión cumplida!», 36 s; viral 152,9) · descartado: solo 4 s de habla («¡Se va!», «¡Porque le hemos echado todos juntos!») sin decir quién se va ni por qué; no se entiende sin contexto y no hay forma de verificar el hecho; sin publicación
 - 2026-12-05 07:30 UTC (publicación 10:00 Madrid): sin candidatos (radar devolvió 0). Sin publicación.
+- 2026-12-05 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:27Z con 0 candidatos); sin publicación.
