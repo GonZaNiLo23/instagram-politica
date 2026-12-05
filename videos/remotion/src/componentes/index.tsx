@@ -57,6 +57,7 @@ import {REGISTRO_ESPERA} from './Espera';
 import {REGISTRO_PUENTE} from './Puente';
 import {REGISTRO_FESTIVOS} from './Festivos';
 import {REGISTRO_REFORMAS} from './Reformas';
+import {REGISTRO_REFERENDUM} from './Referendum';
 import {REGISTRO_041} from './Serie2';
 import {REGISTRO_049} from './Pib';
 import {REGISTRO_065} from './Epa';
@@ -65,6 +66,7 @@ import {REGISTRO_033} from './Casa';
 import {REGISTRO_067} from './Dni';
 import {REGISTRO_077} from './Guarderia';
 import {REGISTRO_078} from './Fp';
+import {REGISTRO_098} from './Tabaco';
 import {REGISTRO_083} from './Gordo';
 import {REGISTRO_086} from './Salario';
 import {REGISTRO_080} from './Iva';
@@ -181,6 +183,7 @@ export const REGISTRO: Record<string, React.FC<any>> = {
   ...REGISTRO_PUENTE,
   ...REGISTRO_FESTIVOS,
   ...REGISTRO_REFORMAS,
+  ...REGISTRO_REFERENDUM,
   ...REGISTRO_041,
   ...REGISTRO_049,
   ...REGISTRO_065,
@@ -189,6 +192,7 @@ export const REGISTRO: Record<string, React.FC<any>> = {
   ...REGISTRO_067,
   ...REGISTRO_077,
   ...REGISTRO_078,
+  ...REGISTRO_098,
   ...REGISTRO_083,
   ...REGISTRO_086,
   ...REGISTRO_080,

@@ -1,0 +1,215 @@
+{
+  "plantilla": "flash",
+  "duracion": 28.64,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "4,60 €: 3,80 SON IMPUESTOS",
+            "y": 330,
+            "tamano": 104,
+            "en": -1
+          },
+          {
+            "tipo": "cajetillaT",
+            "x": 540,
+            "y": 1250,
+            "w": 340,
+            "h": 460,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "4,60 €",
+          "y": 330,
+          "tamano": 140,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿CUÁNTO ES DEL ESTADO?",
+          "y": 520,
+          "en": -1,
+          "tamano": 72
+        },
+        {
+          "tipo": "cajetillaT",
+          "x": 540,
+          "y": 1190,
+          "w": 300,
+          "h": 400,
+          "en": -1
+        }
+      ]
+    },
+    {
+      "inicio": 4.86,
+      "fin": 11.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Cajetilla de 20 · BOE 5-12",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Más cara: 10,75 €",
+          "y": 510,
+          "en": 3.54,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Península e Illes Balears",
+          "y": 600,
+          "en": 0.9,
+          "tamano": 64
+        },
+        {
+          "tipo": "escaleraT",
+          "base": 1170,
+          "enB": 0.2,
+          "enA": 3.7
+        }
+      ]
+    },
+    {
+      "inicio": 11.14,
+      "fin": 17.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "FIJA: fabricante o importador",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Ley 13/1998, art. 4",
+          "y": 510,
+          "en": 2.6999999999999997,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PUBLICA: Comisionado",
+          "y": 600,
+          "en": 3.62,
+          "tamano": 64
+        },
+        {
+          "tipo": "fabricaT",
+          "y": 1160,
+          "en": 0.2,
+          "enF": 3.3200000000000003,
+          "enD": 5.220000000000001
+        }
+      ]
+    },
+    {
+      "inicio": 17.7,
+      "fin": 22.75,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "IMPUESTOS: 3,80 de 4,60 €",
+          "y": 330,
+          "en": 1.84,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraImpT",
+          "y": 960,
+          "enTramo": 2.14
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 660,
+          "y": 560,
+          "tamano": 64,
+          "angulo": 6,
+          "desde": 40,
+          "suave": true,
+          "en": 3.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio · Ley 38/1992, art. 60 + IVA 21 %"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.75,
+      "fin": 25.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿Fabricante o Estado?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "FABRICANTE",
+          "b": "ESTADO",
+          "y": 800,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 25.86,
+      "fin": 28.64,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿FABRICANTE O ESTADO?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

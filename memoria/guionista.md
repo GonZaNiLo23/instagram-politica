@@ -139,4 +139,8 @@
 
 - [RDL 39/2026, ofertas de empleo, 095 2026-12-04] BOE-A-2026-24121 con WebFetch: offset 0 = preámbulo (neutralidad de género, historial retributivo); offset 100000 = art. g) literal y vigor (18-11 → 19-11). El resumen no da cuantías LISOS ni convenio/rango. BOE-A-2023-5366 NO es la Ley de Empleo (es la 15/2022): busca su id antes.
 
+- [tabaco, PVP, 098 2026-12-05] BOE-A-2026-25576 abre con WebFetch (listas casi semanales: 24440, 25025). "4,60–10,75" vale solo para cajetillas de 20 (cigarrillos llegan a 12,75; cigarros a 90). Art. 4.2 Ley 13/1998 (BOE-A-1998-10407, act.php): fabricante/importador fija, Comisionado publica; sin precios anteriores no hay "sube/baja".
+
+- [referéndum 1978, 097 2026-12-05] Primaria: BOE-A-1978-30906 (resumen JEC, BOE 22-12-1978, pág. 28934): WebFetch del PDF boe.es/boe/dias/1978/12/22/pdfs/A28934-28934.pdf lo guarda y Read lo lee con la tabla por provincia (26.632.180 / 17.873.301 / 15.706.078 / 1.400.505 / 632.902 / 133.786). juntaelectoralcentral.es da 403 y el Congreso redirige sin tabla. El RD es 2550/1978 (la propuesta decía 2560). Ourense 39,4 % y Toledo 77,8 % de participación (cálculo propio); el "4 de cada 10 no votó" era falso (32,9 %).
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)

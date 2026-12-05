@@ -1,0 +1,291 @@
+{
+  "plantilla": "flash",
+  "duracion": 29.45,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "88 % DE SÍES",
+            "y": 330,
+            "tamano": 120,
+            "en": -1
+          },
+          {
+            "tipo": "golpeRef",
+            "y": 480,
+            "en": -1
+          },
+          {
+            "tipo": "rotulo",
+            "texto": "SÍ A LA CONSTITUCIÓN",
+            "y": 700,
+            "en": -1,
+            "tamano": 64
+          },
+          {
+            "tipo": "rejilla100Ref",
+            "x": 350,
+            "y": 800,
+            "paso": 38,
+            "tam": 30,
+            "en": -1,
+            "dibuja": 0.1,
+            "fondo": true,
+            "llenaEn": -9,
+            "llenaDur": 0.1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "88 % DE SÍES",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "golpeRef",
+          "y": 480,
+          "en": 1.5
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SÍ A LA CONSTITUCIÓN",
+          "y": 700,
+          "en": 0.8,
+          "tamano": 64
+        },
+        {
+          "tipo": "rejilla100Ref",
+          "x": 350,
+          "y": 800,
+          "paso": 38,
+          "tam": 30,
+          "en": -1,
+          "dibuja": 2.4,
+          "fondo": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE, 22-12-1978"
+          ],
+          "en": -1,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.22,
+      "fin": 11.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "REFERÉNDUM 6‑12‑1978",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barrasRef",
+          "y": 560,
+          "en": 0.2,
+          "enA": 1.88,
+          "enB": 4.7700000000000005
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Junta Electoral Central, BOE 22-12-1978"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.38,
+      "fin": 17.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SOBRE EL CENSO: 59 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.79
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO VOTÓ: 33 %",
+          "y": 330,
+          "en": 3.89,
+          "tamano": 64
+        },
+        {
+          "tipo": "rejilla100Ref",
+          "x": 80,
+          "y": 600,
+          "paso": 54,
+          "tam": 46,
+          "en": 0.1,
+          "dibuja": 0.9,
+          "llenaEn": 1.9,
+          "llenaDur": 2,
+          "parpEn": 5.5600000000000005,
+          "titulo": true,
+          "marco": 3.22,
+          "leyenda": 1,
+          "etq": [
+            {
+              "txt": "59 de 100",
+              "y": 1070,
+              "tam": 56,
+              "en": 3.42
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Redondeado a casillas enteras",
+            "Fuente: BOE-A-1978-30906 · cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 17.9,
+      "fin": 22.97,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SOBRE VOTANTES: 88 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rejilla100Ref",
+          "x": 80,
+          "y": 600,
+          "paso": 54,
+          "tam": 46,
+          "en": -5,
+          "dibuja": 0.1,
+          "llenaEn": -9,
+          "llenaDur": 0.1,
+          "apagaEn": 0.2,
+          "marco": -5,
+          "encoge": 0.5,
+          "etq": [
+            {
+              "txt": "59 de 67",
+              "y": 680,
+              "tam": 56,
+              "en": 1.2
+            },
+            {
+              "txt": "→ 88 %",
+              "y": 760,
+              "tam": 56,
+              "en": 1.5
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "LAS DOS,",
+            "CIERTAS"
+          ],
+          "x": 750,
+          "y": 920,
+          "tamano": 56,
+          "angulo": -4,
+          "fondo": "#2A9D8F",
+          "desde": 40,
+          "en": 3.38
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE-A-1978-30906 · cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.97,
+      "fin": 26.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿88 % O 59 %?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "88 %",
+          "b": "59 %",
+          "y": 760,
+          "en": 0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Fuentes en la descripción",
+          "y": 1010,
+          "en": 1.4,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 26.58,
+      "fin": 29.45,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿88 % O 59 %?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
