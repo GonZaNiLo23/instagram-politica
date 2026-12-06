@@ -265,3 +265,5 @@
 - 2026-12-05T11:00:57.559Z · 095-sueldo-ofertas-empleo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-05T18:00:50.659Z · 096-abono-transporte-2027 v4: PUBLICADA en Instagram https://www.instagram.com/reel/Dgk34NONwb6/
 - 2026-12-05T18:00:55.011Z · 096-abono-transporte-2027: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-06T11:00:53.505Z · 097-constitucion-referendum-88 v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgmsntZA_AL/
+- 2026-12-06T11:00:56.700Z · 097-constitucion-referendum-88: TikTok en la bandeja de borradores (falta publicarlo desde la app)
