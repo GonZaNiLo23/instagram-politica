@@ -267,3 +267,5 @@
 - 2026-12-05T18:00:55.011Z · 096-abono-transporte-2027: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-06T11:00:53.505Z · 097-constitucion-referendum-88 v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgmsntZA_AL/
 - 2026-12-06T11:00:56.700Z · 097-constitucion-referendum-88: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-06T14:01:02.155Z · am20261206-1330-sanchez-transicion-ejemplar v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgnBNKMsD1E/
+- 2026-12-06T14:01:05.881Z · am20261206-1330-sanchez-transicion-ejemplar: TikTok en la bandeja de borradores (falta publicarlo desde la app)
