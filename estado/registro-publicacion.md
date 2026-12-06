@@ -269,3 +269,5 @@
 - 2026-12-06T11:00:56.700Z · 097-constitucion-referendum-88: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-06T14:01:02.155Z · am20261206-1330-sanchez-transicion-ejemplar v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgnBNKMsD1E/
 - 2026-12-06T14:01:05.881Z · am20261206-1330-sanchez-transicion-ejemplar: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-06T18:00:48.334Z · 098-precios-tabaco-boe v2: PUBLICADA en Instagram https://www.instagram.com/reel/Dgncrq_O0j_/
+- 2026-12-06T18:00:51.073Z · 098-precios-tabaco-boe: TikTok en la bandeja de borradores (falta publicarlo desde la app)
