@@ -213,3 +213,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 097 | constitucion-referendum-88 | 💡 Curiosidad · Cómo funciona | Flash | programado | 1 | 2 | 2026-12-06 12:00 (cola) | v2 APROBADO 9/10 |
 **2026-12-05 (produccion.yml):** 6-12 cubierto (097 12:00, 098 19:00). Próximo número libre: 099.
 | 100 | pasillo-emergencia-atasco | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-12-07 19:00 (cola) | v1 APROBADO 9/10 |
+| 099 | luz-festivo-8-diciembre | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 1 | 2026-12-07 13:30 (cola) | v1 APROBADO 9/10 |
+**2026-12-06 (produccion.yml):** 7-12 cubierto (099 13:30, 100 19:00). Próximo número libre: 101.

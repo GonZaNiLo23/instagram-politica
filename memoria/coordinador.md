@@ -103,3 +103,4 @@
 - 2026-12-05 produccion.yml: 2 piezas ~1 h; el revisor de guion subió el gancho de 3/5 a 5/5 con literales; v1 de vídeo falló por sellos cruzando x=960 en la entrada (usar fade).
 - 2026-12-05: si hoy y mañana ya están en cola, basta comprobar cola/programado-hoy e informar (0 agentes).
 - [nube, 2026-12-06] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. 7-12 para produccion.yml.
+- 2026-12-06 produccion.yml: 2 piezas (099, 100) en ~1 h con 2 en paralelo; buscador con fuentes primarias abiertas ahorró verificación; literales por SendMessage sin 2.ª revisión.
