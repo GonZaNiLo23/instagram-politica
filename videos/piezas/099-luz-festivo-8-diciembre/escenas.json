@@ -1,0 +1,320 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.07,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "VALLE 24 H: MARTES 8",
+            "y": 340,
+            "tamano": 120,
+            "en": -1
+          },
+          {
+            "tipo": "relojValle",
+            "x": 540,
+            "y": 960,
+            "r": 250,
+            "en": -1,
+            "patron": "verde",
+            "horas": true,
+            "centro": "24 H"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 3.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "VALLE 24 H: MARTES 8",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Peaje 2.0TD (hasta 15 kW)",
+          "y": 640,
+          "en": -1,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojValle",
+          "x": 380,
+          "y": 950,
+          "r": 180,
+          "en": -1,
+          "pop": true,
+          "patron": "verde",
+          "horas": true
+        },
+        {
+          "tipo": "relojValle",
+          "x": 800,
+          "y": 950,
+          "r": 100,
+          "en": 2.6999999999999997,
+          "patron": "gris",
+          "etiqueta": "HOY"
+        }
+      ]
+    },
+    {
+      "inicio": 3.82,
+      "fin": 6.78,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LABORABLE: VALLE 0‑8 H",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojValle",
+          "x": 540,
+          "y": 880,
+          "r": 215,
+          "en": 0.05,
+          "patron": "lab",
+          "barrido": 1,
+          "horas": true,
+          "leyenda": 0.9
+        }
+      ]
+    },
+    {
+      "inicio": 6.78,
+      "fin": 14.78,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CNMC · Circular 3/2020, art. 7.3",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojValle",
+          "x": 540,
+          "y": 740,
+          "r": 140,
+          "en": -1,
+          "patron": "lab",
+          "horas": true,
+          "cambia": {
+            "en": 2.4,
+            "patron": "verde"
+          }
+        },
+        {
+          "tipo": "casillasValle",
+          "y": 960,
+          "en": 0,
+          "tiempos": [
+            3.5,
+            5.58,
+            6.46
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 14.78,
+      "fin": 19.6,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "BOE 2026: «FIESTA NACIONAL NO SUSTITUIBLE»",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calPuente",
+          "y": 620,
+          "filas": 2,
+          "cw": 118,
+          "ch": 120,
+          "en": 0.05,
+          "zoom": false,
+          "late7": false,
+          "sin7": true,
+          "verde8": true,
+          "mar8": 0.66
+        },
+        {
+          "tipo": "casillasValle",
+          "y": 1040,
+          "en": 0.2,
+          "tiempos": [
+            1.8800000000000001,
+            3,
+            4.04
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "fecha fija: 8‑12"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 19.6,
+      "fin": 21.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LUNES 7: FESTIVO EN 10 TERRITORIOS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaPuente",
+          "x": 80,
+          "y": 580,
+          "esc": 0.34,
+          "en": 0.05,
+          "cajaEn": 0.3,
+          "festEn": 0.4,
+          "paso": 0.15,
+          "restoEn": 99,
+          "leyenda": 1.8,
+          "contador": {
+            "valor": "10",
+            "etiqueta": "festivo",
+            "color": "#2A9D8F",
+            "en": 0.5
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Festivo el 7‑12 (BOE)"
+          ],
+          "en": 0.6,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 21.9,
+      "fin": 24.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SUSTITUIBLE: NO ES VALLE 24 H",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojValle",
+          "x": 540,
+          "y": 880,
+          "r": 215,
+          "en": 0.05,
+          "patron": "lab",
+          "horas": true,
+          "cruz": 0.7
+        }
+      ]
+    },
+    {
+      "inicio": 24.14,
+      "fin": 28.17,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "VALLE = PEAJE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.9900000000000002
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PRECIO = TU CONTRATO",
+          "y": 330,
+          "en": 2.0900000000000003,
+          "tamano": 64
+        },
+        {
+          "tipo": "facturaValle",
+          "y": 640,
+          "en": 0.15,
+          "valleEn": 0.72,
+          "energiaEn": 2.0900000000000003,
+          "contratoEn": 3.14
+        }
+      ]
+    },
+    {
+      "inicio": 28.17,
+      "fin": 31.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿MEDIODÍA O MADRUGADA?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "a": "MEDIODÍA",
+          "b": "MADRUGADA",
+          "y": 800,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "inicio": 31.18,
+      "fin": 34.07,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿MEDIODÍA O MADRUGADA?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

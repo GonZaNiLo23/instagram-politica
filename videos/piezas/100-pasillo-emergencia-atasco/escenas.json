@@ -1,0 +1,220 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.79,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "ATASCO: ABRE EL PASILLO",
+            "y": 330,
+            "tamano": 104,
+            "en": -1
+          },
+          {
+            "tipo": "autoviaP",
+            "carriles": 2,
+            "y0": 700,
+            "y1": 1190,
+            "enAbre": -5
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 3.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "ATASCO EN AUTOVÍA",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PASILLO OBLIGATORIO",
+          "y": 640,
+          "en": -1,
+          "tamano": 80
+        },
+        {
+          "tipo": "autoviaP",
+          "carriles": 2,
+          "y0": 800,
+          "y1": 1190,
+          "enAbre": 1,
+          "zoom": 1.1
+        }
+      ]
+    },
+    {
+      "inicio": 3.74,
+      "fin": 8.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 CARRILES: PASILLO EN EL CENTRO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "autoviaP",
+          "carriles": 2,
+          "y0": 640,
+          "y1": 1190,
+          "enAbre": 0.2,
+          "amb": 2.86,
+          "flechas": true
+        }
+      ]
+    },
+    {
+      "inicio": 8.54,
+      "fin": 13.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "3 O MÁS: ENTRE IZQUIERDO Y CONTIGUO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "autoviaP",
+          "carriles": 3,
+          "y0": 640,
+          "y1": 1190,
+          "enAbre": 0.8200000000000001,
+          "amb": 2.14,
+          "flechas": true
+        }
+      ]
+    },
+    {
+      "inicio": 13.42,
+      "fin": 16.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "AUTOPISTAS Y AUTOVÍAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "autoviaP",
+          "carriles": 3,
+          "y0": 560,
+          "y1": 1190,
+          "avanza": true
+        }
+      ]
+    },
+    {
+      "inicio": 16.62,
+      "fin": 20.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ART. 32 · EN VIGOR DESDE EL 1-10-2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "normaP",
+          "y": 880,
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 20.46,
+      "fin": 26.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "MARTES 8 · 16:00–23:00",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojP",
+          "cx": 540,
+          "cy": 720,
+          "r": 220,
+          "en": 0.3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "FUENTE: DGT"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.62,
+      "fin": 29.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿POR DÓNDE SE ABRE?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "autoviaP",
+          "carriles": 3,
+          "y0": 640,
+          "y1": 1190,
+          "signo": true
+        }
+      ]
+    },
+    {
+      "inicio": 29.94,
+      "fin": 32.79,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿POR DÓNDE SE ABRE?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

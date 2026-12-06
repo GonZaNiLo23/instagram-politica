@@ -1,0 +1,433 @@
+{
+  "palabras": [
+    {
+      "t": "Atasco",
+      "inicio": 0,
+      "fin": 0.48
+    },
+    {
+      "t": "en",
+      "inicio": 0.52,
+      "fin": 0.56
+    },
+    {
+      "t": "autovía:",
+      "inicio": 0.64,
+      "fin": 1.44
+    },
+    {
+      "t": "abrir",
+      "inicio": 1.52,
+      "fin": 1.76
+    },
+    {
+      "t": "pasillo",
+      "inicio": 1.84,
+      "fin": 2.32
+    },
+    {
+      "t": "es",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "t": "obligatorio.",
+      "inicio": 2.72,
+      "fin": 3.44
+    },
+    {
+      "t": "Con",
+      "inicio": 3.84,
+      "fin": 3.92
+    },
+    {
+      "t": "dos",
+      "inicio": 4,
+      "fin": 4.08
+    },
+    {
+      "t": "carriles,",
+      "inicio": 4.16,
+      "fin": 4.8
+    },
+    {
+      "t": "cada",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "t": "coche",
+      "inicio": 5.12,
+      "fin": 5.36
+    },
+    {
+      "t": "se",
+      "inicio": 5.44,
+      "fin": 5.52
+    },
+    {
+      "t": "orilla",
+      "inicio": 5.6,
+      "fin": 5.92
+    },
+    {
+      "t": "a",
+      "inicio": 5.96,
+      "fin": 6
+    },
+    {
+      "t": "su",
+      "inicio": 6.08,
+      "fin": 6.16
+    },
+    {
+      "t": "lado.",
+      "inicio": 6.2,
+      "fin": 6.64
+    },
+    {
+      "t": "Pasillo,",
+      "inicio": 6.8,
+      "fin": 7.44
+    },
+    {
+      "t": "en",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "t": "el",
+      "inicio": 7.64,
+      "fin": 7.68
+    },
+    {
+      "t": "centro.",
+      "inicio": 7.76,
+      "fin": 8.24
+    },
+    {
+      "t": "Con",
+      "inicio": 8.64,
+      "fin": 8.72
+    },
+    {
+      "t": "tres",
+      "inicio": 8.8,
+      "fin": 9.04
+    },
+    {
+      "t": "o",
+      "inicio": 9.067,
+      "fin": 9.093
+    },
+    {
+      "t": "más,",
+      "inicio": 9.12,
+      "fin": 9.52
+    },
+    {
+      "t": "el",
+      "inicio": 9.56,
+      "fin": 9.6
+    },
+    {
+      "t": "carril",
+      "inicio": 9.68,
+      "fin": 10
+    },
+    {
+      "t": "izquierdo",
+      "inicio": 10.08,
+      "fin": 10.48
+    },
+    {
+      "t": "va",
+      "inicio": 10.56,
+      "fin": 10.64
+    },
+    {
+      "t": "a",
+      "inicio": 10.68,
+      "fin": 10.72
+    },
+    {
+      "t": "la",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "t": "izquierda.",
+      "inicio": 10.88,
+      "fin": 11.44
+    },
+    {
+      "t": "El",
+      "inicio": 11.68,
+      "fin": 11.76
+    },
+    {
+      "t": "resto,",
+      "inicio": 11.84,
+      "fin": 12.4
+    },
+    {
+      "t": "a",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "t": "la",
+      "inicio": 12.52,
+      "fin": 12.56
+    },
+    {
+      "t": "derecha.",
+      "inicio": 12.64,
+      "fin": 13.12
+    },
+    {
+      "t": "Vale",
+      "inicio": 13.52,
+      "fin": 13.76
+    },
+    {
+      "t": "cuando",
+      "inicio": 13.84,
+      "fin": 14
+    },
+    {
+      "t": "la",
+      "inicio": 14.08,
+      "fin": 14.16
+    },
+    {
+      "t": "fila",
+      "inicio": 14.24,
+      "fin": 14.4
+    },
+    {
+      "t": "va",
+      "inicio": 14.48,
+      "fin": 14.56
+    },
+    {
+      "t": "a",
+      "inicio": 14.64,
+      "fin": 14.72
+    },
+    {
+      "t": "paso",
+      "inicio": 14.8,
+      "fin": 15.04
+    },
+    {
+      "t": "de",
+      "inicio": 15.08,
+      "fin": 15.12
+    },
+    {
+      "t": "peatón",
+      "inicio": 15.2,
+      "fin": 15.68
+    },
+    {
+      "t": "o",
+      "inicio": 15.76,
+      "fin": 15.84
+    },
+    {
+      "t": "parada.",
+      "inicio": 15.92,
+      "fin": 16.64
+    },
+    {
+      "t": "Lo",
+      "inicio": 16.72,
+      "fin": 16.8
+    },
+    {
+      "t": "fija",
+      "inicio": 16.84,
+      "fin": 17.04
+    },
+    {
+      "t": "el",
+      "inicio": 17.08,
+      "fin": 17.12
+    },
+    {
+      "t": "artículo",
+      "inicio": 17.2,
+      "fin": 17.6
+    },
+    {
+      "t": "32",
+      "inicio": 17.68,
+      "fin": 17.92
+    },
+    {
+      "t": "del",
+      "inicio": 18,
+      "fin": 18.48
+    },
+    {
+      "t": "Reglamento",
+      "inicio": 18.56,
+      "fin": 19.12
+    },
+    {
+      "t": "de",
+      "inicio": 19.16,
+      "fin": 19.2
+    },
+    {
+      "t": "Circulación.",
+      "inicio": 19.28,
+      "fin": 20.48
+    },
+    {
+      "t": "Mañana,",
+      "inicio": 20.56,
+      "fin": 21.12
+    },
+    {
+      "t": "vuelta",
+      "inicio": 21.16,
+      "fin": 21.44
+    },
+    {
+      "t": "del",
+      "inicio": 21.52,
+      "fin": 21.68
+    },
+    {
+      "t": "puente:",
+      "inicio": 21.72,
+      "fin": 22.4
+    },
+    {
+      "t": "tráfico",
+      "inicio": 22.44,
+      "fin": 22.72
+    },
+    {
+      "t": "intenso",
+      "inicio": 22.8,
+      "fin": 23.2
+    },
+    {
+      "t": "entre",
+      "inicio": 23.32,
+      "fin": 23.44
+    },
+    {
+      "t": "las",
+      "inicio": 23.52,
+      "fin": 23.68
+    },
+    {
+      "t": "dieciséis",
+      "inicio": 23.76,
+      "fin": 24.16
+    },
+    {
+      "t": "y",
+      "inicio": 24.24,
+      "fin": 24.32
+    },
+    {
+      "t": "las",
+      "inicio": 24.4,
+      "fin": 24.48
+    },
+    {
+      "t": "veintitrés,",
+      "inicio": 24.56,
+      "fin": 25.28
+    },
+    {
+      "t": "según",
+      "inicio": 25.36,
+      "fin": 25.52
+    },
+    {
+      "t": "la",
+      "inicio": 25.6,
+      "fin": 25.68
+    },
+    {
+      "t": "DGT.",
+      "inicio": 25.72,
+      "fin": 26.64
+    },
+    {
+      "t": "Tres",
+      "inicio": 26.72,
+      "fin": 26.8
+    },
+    {
+      "t": "carriles:",
+      "inicio": 26.96,
+      "fin": 27.76
+    },
+    {
+      "t": "¿sabrías",
+      "inicio": 27.787,
+      "fin": 28.24
+    },
+    {
+      "t": "por",
+      "inicio": 28.32,
+      "fin": 28.4
+    },
+    {
+      "t": "dónde",
+      "inicio": 28.44,
+      "fin": 28.64
+    },
+    {
+      "t": "se",
+      "inicio": 28.72,
+      "fin": 28.8
+    },
+    {
+      "t": "abre",
+      "inicio": 28.84,
+      "fin": 28.96
+    },
+    {
+      "t": "el",
+      "inicio": 29.04,
+      "fin": 29.12
+    },
+    {
+      "t": "pasillo?",
+      "inicio": 29.2,
+      "fin": 30
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.04,
+      "fin": 30.56
+    },
+    {
+      "t": "para",
+      "inicio": 30.64,
+      "fin": 30.72
+    },
+    {
+      "t": "estar",
+      "inicio": 30.88,
+      "fin": 31.04
+    },
+    {
+      "t": "informado.",
+      "inicio": 31.24,
+      "fin": 31.84
+    }
+  ],
+  "duracion": 31.79102,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}

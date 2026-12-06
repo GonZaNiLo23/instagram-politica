@@ -143,4 +143,8 @@
 
 - [referéndum 1978, 097 2026-12-05] Primaria: BOE-A-1978-30906 (resumen JEC, BOE 22-12-1978, pág. 28934): WebFetch del PDF boe.es/boe/dias/1978/12/22/pdfs/A28934-28934.pdf lo guarda y Read lo lee con la tabla por provincia (26.632.180 / 17.873.301 / 15.706.078 / 1.400.505 / 632.902 / 133.786). juntaelectoralcentral.es da 403 y el Congreso redirige sin tabla. El RD es 2550/1978 (la propuesta decía 2560). Ourense 39,4 % y Toledo 77,8 % de participación (cálculo propio); el "4 de cada 10 no votó" era falso (32,9 %).
 
+- [carril de emergencia, RD 518/2026, 100 2026-12-06] BOE-A-2026-13889 (RD 24-6-2026, BOE 26-6, vigor 1-10) abre con WebFetch; pide el art. 32 por apartados (32.1 retención, 2 carriles = centro, 3+ = entre el izquierdo y el contiguo; no fija multa). Nota DGT 3-12 (dgt.es/comunicacion/notas-de-prensa/20261203-operacion-especial-trafico-constitucion-inmaculada/) abre; no dice "pasillo" ni multas. BOE-A-2026-518 no es esta norma.
+
+- [luz, valle, Circular 3/2020, 099 2026-12-06] boe.es/diario_boe/txt.php?id=BOE-A-2020-1066 con WebFetch: art. 7.3 (2.0TD: P1 10–14/18–22, P3 0–8; valle 24 h en sábados, domingos, 6-ene y festivos nacionales "con exclusión tanto de los festivos sustituibles como de los que no tienen fecha fija"). Pide la cita en fragmentos. No lista fechas ni dice dónde cae un festivo excluido. Calendario 2026: 8-D = * en 19 columnas; 7-D = ** en 10 (Read sobre el PDF guardado).
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)

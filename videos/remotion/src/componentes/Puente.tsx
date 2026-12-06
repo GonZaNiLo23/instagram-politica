@@ -29,9 +29,9 @@ const CLARO = '#D6D2C8';
 /* ------------------------------------------------------------------ Calendario */
 export const CalPuente: React.FC<{
   y?: number; filas?: number; cw?: number; ch?: number; en?: number; hasta?: number; zoom?: boolean;
-  late7?: boolean; marca6?: number; flecha?: number; desvio?: number; mar8?: number; todos7?: boolean;
+  late7?: boolean; sin7?: boolean; verde8?: boolean; marca6?: number; flecha?: number; desvio?: number; mar8?: number; todos7?: boolean;
   reduce?: {en: number; dur: number; esc: number; dy: number};
-}> = ({y = 560, filas = 5, cw = 116, ch = 96, en = 0, hasta, zoom = false, late7 = true, marca6 = -1, flecha = -1, desvio = -1, mar8 = -1, reduce}) => {
+}> = ({y = 560, filas = 5, cw = 116, ch = 96, en = 0, hasta, zoom = false, late7 = true, sin7 = false, verde8 = false, marca6 = -1, flecha = -1, desvio = -1, mar8 = -1, reduce}) => {
   const {t} = usa();
   const s = useSalida(hasta);
   const cx0 = 540 - (7 * cw) / 2 - 10; // centrado en x≈530
@@ -50,8 +50,8 @@ export const CalPuente: React.FC<{
   const maxD = Math.min(31, filas * 7 - 1);
   for (let d = 1; d <= maxD; d++) {
     const [cx, cy] = cen(d);
-    const es7 = d === 7, es6 = d === 6 && marca6 >= 0 && t >= marca6, es8 = d === 8 && mar8 >= 0 && t >= mar8;
-    const fill = es7 || es8 ? C.mostaza : es6 ? C.piedra : C.crema;
+    const es7 = d === 7 && !sin7, es6 = d === 6 && marca6 >= 0 && t >= marca6, es8 = d === 8 && mar8 >= 0 && t >= mar8;
+    const fill = es8 && verde8 ? C.turquesa : es7 || es8 ? C.mostaza : es6 ? C.piedra : C.crema;
     const k = es7 ? pul : es8 ? 1 + 0.05 * Math.sin((t - mar8) * 6.5) : 1;
     cel.push(
       <g key={d} transform={`translate(${cx} ${cy}) scale(${k}) translate(${-cx} ${-cy})`}>
