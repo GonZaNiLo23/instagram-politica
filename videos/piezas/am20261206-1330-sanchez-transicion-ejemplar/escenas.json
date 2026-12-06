@@ -1,0 +1,115 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 31.7,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "sinVoz": true,
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 28.2,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "fundidoFin": 28.2,
+     "zoom": [
+      1,
+      1.04
+     ],
+     "dur": 28.2
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "SÁNCHEZ PROMETE UNA TRANSICIÓN EJEMPLAR",
+     "fecha": "6 DIC",
+     "credito": "Vídeo: @sanchezcastejon"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 2.1,
+       "texto": "Como dije hace una semana,"
+      },
+      {
+       "inicio": 2.1,
+       "fin": 3.4,
+       "texto": "bueno pues a nadie le gusta"
+      },
+      {
+       "inicio": 3.4,
+       "fin": 4.74,
+       "texto": "perder unas elecciones,"
+      },
+      {
+       "inicio": 5.46,
+       "fin": 7.5,
+       "texto": "pero creo que es importante también recordar"
+      },
+      {
+       "inicio": 7.5,
+       "fin": 8.76,
+       "texto": "que eso es consustancial"
+      },
+      {
+       "inicio": 8.76,
+       "fin": 13.2,
+       "texto": "a un régimen democrático como el que nosotros tenemos,"
+      },
+      {
+       "inicio": 13.58,
+       "fin": 16.0,
+       "texto": "donde los cambios de gobierno son la norma"
+      },
+      {
+       "inicio": 16.0,
+       "fin": 18.26,
+       "texto": "y por tanto no son la excepción."
+      },
+      {
+       "inicio": 18.26,
+       "fin": 20.0,
+       "texto": "Y como he dicho y he manifestado"
+      },
+      {
+       "inicio": 20.0,
+       "fin": 21.2,
+       "texto": "desde el primer minuto,"
+      },
+      {
+       "inicio": 21.2,
+       "fin": 24.2,
+       "texto": "haremos una transición absolutamente ejemplar"
+      },
+      {
+       "inicio": 24.2,
+       "fin": 26.3,
+       "texto": "como corresponde a una gran democracia"
+      },
+      {
+       "inicio": 26.3,
+       "fin": 28.2,
+       "texto": "como es la democracia española."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 28.2,
+   "fin": 31.7,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Sánchez promete una transición ejemplar tras perder las elecciones",
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ]
+}

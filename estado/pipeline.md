@@ -215,3 +215,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 100 | pasillo-emergencia-atasco | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-12-07 19:00 (cola) | v1 APROBADO 9/10 |
 | 099 | luz-festivo-8-diciembre | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 1 | 2026-12-07 13:30 (cola) | v1 APROBADO 9/10 |
 **2026-12-06 (produccion.yml):** 7-12 cubierto (099 13:30, 100 19:00). Próximo número libre: 101.
+| am20261206-1330 | sanchez-transicion-ejemplar | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-06 14:00 | sin revisores (decisión 2026-10-29) |
