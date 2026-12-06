@@ -512,3 +512,4 @@
 - 2026-12-06 13:26 UTC (publicación 14:00 Madrid) · 5 · @sanchezcastejon (ig-18152134627586624, declaración tras perder las elecciones, tramos 6,2–24,46 y 195,48–205,42 s; viral 1157,3; subtítulos cotejados con la transcripción; solo se atribuyen sus palabras, sin acusaciones nuestras; tema nuevo) · publicado am20261206-1330-sanchez-transicion-ejemplar
 - 2026-12-06 13:26 UTC · 3 · @alviseperez (ig-17935929051163470, Congreso, 102,7 s; viral 754,2) · descartado: un envío por hora; contiene acusaciones y descalificaciones a medios y personas sin pruebas
 - 2026-12-06 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:28Z con 0 candidatos); sin publicación.
+- 2026-12-06 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 0 candidatos); sin publicación.
