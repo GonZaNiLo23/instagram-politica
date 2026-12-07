@@ -1,0 +1,686 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.87,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "3 HORAS TARDE: DESDE 250 €",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "panelV",
+            "y": 900,
+            "en": -1,
+            "tacha": -1,
+            "nueva": -1,
+            "pastilla": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "TU VUELO: 3 H TARDE",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "precioV",
+          "pre": "DESDE",
+          "texto": "250 €",
+          "y": 630,
+          "en": -1
+        },
+        {
+          "tipo": "panelV",
+          "y": 890,
+          "tacha": 0.1,
+          "nueva": 0.7,
+          "pastilla": 1.2
+        }
+      ]
+    },
+    {
+      "inicio": 5.18,
+      "fin": 10.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "COMPENSACIÓN SEGÚN KILÓMETROS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "anillosV",
+          "en": 0.05,
+          "a": 1.26,
+          "b": 2.46,
+          "c": 3.6199999999999997
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Your Europe (UE)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.42,
+      "fin": 14.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "600 €: +3.500 KM Y 4 H",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "anillosV",
+          "en": -1,
+          "a": -1,
+          "b": -1,
+          "c": -1,
+          "solo": true,
+          "columna": false
+        },
+        {
+          "tipo": "relojV",
+          "x": 790,
+          "y": 840,
+          "r": 150,
+          "en": 0.05,
+          "h0": 3,
+          "h1": 4,
+          "sube": 3.42,
+          "dur": 1.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Vuelos desde o hacia fuera de la UE"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 14.54,
+      "fin": 18.33,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CUENTA LA LLEGADA AL DESTINO FINAL",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "trayectoV",
+          "y": 780,
+          "en": 0.05,
+          "llega": 1.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Vuelos desde la UE, o hacia la UE con aerolínea europea"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 18.33,
+      "fin": 22.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CAUSA EXTRAORDINARIA E INEVITABLE: NO PAGA",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "balanzaV",
+          "y": 640,
+          "en": 0.05,
+          "prueba": 3.4899999999999998
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "CIRCUNSTANCIA",
+            "EXTRAORDINARIA"
+          ],
+          "y": 1000,
+          "x": 540,
+          "tamano": 64,
+          "en": 1.19,
+          "suave": true,
+          "angulo": -3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Circunstancias extraordinarias (Your Europe)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.66,
+      "fin": 25.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "REFORMA UE: MANTIENE 3 H Y CUANTÍAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojV",
+          "x": 800,
+          "y": 580,
+          "r": 80,
+          "en": 0.05,
+          "h0": 3,
+          "h1": 3,
+          "sube": 0,
+          "dur": 0.1
+        },
+        {
+          "tipo": "anillosV",
+          "en": 0.05,
+          "a": 0.4,
+          "b": 0.7,
+          "c": 1,
+          "cy": 900
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Comisión Europea, 15-6-2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 25.1,
+      "fin": 28.19,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "HOY RIGE EL REGLAMENTO DE 2004",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetasV",
+          "y": 560,
+          "en": 0.1,
+          "segunda": 2.08
+        }
+      ]
+    },
+    {
+      "inicio": 28.19,
+      "fin": 32.87,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿RECLAMARÍAS O LO DEJARÍAS PASAR?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "panelV",
+          "y": 760,
+          "en": -1,
+          "tacha": 0.2,
+          "nueva": 0.7,
+          "pastilla": 1.1,
+          "fondoPastilla": "#F4EFE6"
+        }
+      ]
+    }
+  ],
+  "id": "102-vuelo-retraso-reclamar",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Tu",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "vuelo",
+      "inicio": 0.2,
+      "fin": 0.48
+    },
+    {
+      "t": "llega",
+      "inicio": 0.53,
+      "fin": 0.72
+    },
+    {
+      "t": "tres",
+      "inicio": 0.88,
+      "fin": 1.12
+    },
+    {
+      "t": "horas",
+      "inicio": 1.2,
+      "fin": 1.44
+    },
+    {
+      "t": "tarde.",
+      "inicio": 1.52,
+      "fin": 2
+    },
+    {
+      "t": "Te",
+      "inicio": 2.16,
+      "fin": 2.24
+    },
+    {
+      "t": "pueden",
+      "inicio": 2.32,
+      "fin": 2.56
+    },
+    {
+      "t": "deber",
+      "inicio": 2.6,
+      "fin": 2.88
+    },
+    {
+      "t": "desde",
+      "inicio": 3,
+      "fin": 3.2
+    },
+    {
+      "t": "doscientos",
+      "inicio": 3.28,
+      "fin": 3.92
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 3.96,
+      "fin": 4.4
+    },
+    {
+      "t": "euros.",
+      "inicio": 4.48,
+      "fin": 5.2
+    },
+    {
+      "t": "Depende",
+      "inicio": 5.28,
+      "fin": 5.52
+    },
+    {
+      "t": "de",
+      "inicio": 5.56,
+      "fin": 5.6
+    },
+    {
+      "t": "la",
+      "inicio": 5.68,
+      "fin": 5.72
+    },
+    {
+      "t": "distancia:",
+      "inicio": 5.76,
+      "fin": 6.56
+    },
+    {
+      "t": "doscientos",
+      "inicio": 6.64,
+      "fin": 7.04
+    },
+    {
+      "t": "cincuenta,",
+      "inicio": 7.08,
+      "fin": 7.68
+    },
+    {
+      "t": "cuatrocientos",
+      "inicio": 7.84,
+      "fin": 8.56
+    },
+    {
+      "t": "o",
+      "inicio": 8.8,
+      "fin": 8.96
+    },
+    {
+      "t": "seiscientos",
+      "inicio": 9,
+      "fin": 9.6
+    },
+    {
+      "t": "euros.",
+      "inicio": 9.68,
+      "fin": 10.48
+    },
+    {
+      "t": "Seiscientos:",
+      "inicio": 10.52,
+      "fin": 11.52
+    },
+    {
+      "t": "más",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "t": "de",
+      "inicio": 11.76,
+      "fin": 11.84
+    },
+    {
+      "t": "tres",
+      "inicio": 11.92,
+      "fin": 12.08
+    },
+    {
+      "t": "mil",
+      "inicio": 12.24,
+      "fin": 12.32
+    },
+    {
+      "t": "quinientos",
+      "inicio": 12.4,
+      "fin": 12.8
+    },
+    {
+      "t": "kilómetros",
+      "inicio": 12.88,
+      "fin": 13.44
+    },
+    {
+      "t": "y",
+      "inicio": 13.6,
+      "fin": 13.76
+    },
+    {
+      "t": "cuatro",
+      "inicio": 13.84,
+      "fin": 14.16
+    },
+    {
+      "t": "horas",
+      "inicio": 14.24,
+      "fin": 14.4
+    },
+    {
+      "t": "de",
+      "inicio": 14.48,
+      "fin": 14.56
+    },
+    {
+      "t": "retraso.",
+      "inicio": 14.64,
+      "fin": 15.36
+    },
+    {
+      "t": "Cuenta",
+      "inicio": 15.44,
+      "fin": 15.6
+    },
+    {
+      "t": "la",
+      "inicio": 15.68,
+      "fin": 15.72
+    },
+    {
+      "t": "llegada",
+      "inicio": 15.76,
+      "fin": 16.08
+    },
+    {
+      "t": "a",
+      "inicio": 16.12,
+      "fin": 16.16
+    },
+    {
+      "t": "tu",
+      "inicio": 16.24,
+      "fin": 16.32
+    },
+    {
+      "t": "destino",
+      "inicio": 16.44,
+      "fin": 16.72
+    },
+    {
+      "t": "final.",
+      "inicio": 16.8,
+      "fin": 17.44
+    },
+    {
+      "t": "Si",
+      "inicio": 18.28,
+      "fin": 18.32
+    },
+    {
+      "t": "la",
+      "inicio": 18.4,
+      "fin": 18.44
+    },
+    {
+      "t": "aerolínea",
+      "inicio": 18.48,
+      "fin": 18.96
+    },
+    {
+      "t": "prueba",
+      "inicio": 19,
+      "fin": 19.28
+    },
+    {
+      "t": "una",
+      "inicio": 19.36,
+      "fin": 19.44
+    },
+    {
+      "t": "causa",
+      "inicio": 19.52,
+      "fin": 19.76
+    },
+    {
+      "t": "extraordinaria",
+      "inicio": 19.84,
+      "fin": 20.72
+    },
+    {
+      "t": "e",
+      "inicio": 20.8,
+      "fin": 20.88
+    },
+    {
+      "t": "inevitable,",
+      "inicio": 20.96,
+      "fin": 21.84
+    },
+    {
+      "t": "no",
+      "inicio": 21.92,
+      "fin": 22
+    },
+    {
+      "t": "paga.",
+      "inicio": 22.08,
+      "fin": 22.72
+    },
+    {
+      "t": "La",
+      "inicio": 22.76,
+      "fin": 22.8
+    },
+    {
+      "t": "reforma",
+      "inicio": 22.88,
+      "fin": 23.12
+    },
+    {
+      "t": "europea",
+      "inicio": 23.2,
+      "fin": 23.68
+    },
+    {
+      "t": "mantiene",
+      "inicio": 23.72,
+      "fin": 24.08
+    },
+    {
+      "t": "las",
+      "inicio": 24.16,
+      "fin": 24.32
+    },
+    {
+      "t": "tres",
+      "inicio": 24.4,
+      "fin": 24.64
+    },
+    {
+      "t": "horas",
+      "inicio": 24.72,
+      "fin": 24.88
+    },
+    {
+      "t": "y",
+      "inicio": 24.96,
+      "fin": 25
+    },
+    {
+      "t": "las",
+      "inicio": 25.04,
+      "fin": 25.12
+    },
+    {
+      "t": "cuantías,",
+      "inicio": 25.2,
+      "fin": 25.92
+    },
+    {
+      "t": "pero",
+      "inicio": 26.8,
+      "fin": 26.92
+    },
+    {
+      "t": "aún",
+      "inicio": 26.96,
+      "fin": 27.2
+    },
+    {
+      "t": "no",
+      "inicio": 27.28,
+      "fin": 27.36
+    },
+    {
+      "t": "se",
+      "inicio": 27.44,
+      "fin": 27.52
+    },
+    {
+      "t": "aplica.",
+      "inicio": 27.6,
+      "fin": 28.24
+    },
+    {
+      "t": "¿Reclamarías",
+      "inicio": 28.29,
+      "fin": 29.12
+    },
+    {
+      "t": "o",
+      "inicio": 29.16,
+      "fin": 29.2
+    },
+    {
+      "t": "lo",
+      "inicio": 29.28,
+      "fin": 29.36
+    },
+    {
+      "t": "dejarías",
+      "inicio": 29.4,
+      "fin": 29.84
+    },
+    {
+      "t": "pasar?",
+      "inicio": 29.96,
+      "fin": 30.56
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.6,
+      "fin": 31.04
+    },
+    {
+      "t": "para",
+      "inicio": 31.12,
+      "fin": 31.28
+    },
+    {
+      "t": "estar",
+      "inicio": 31.4,
+      "fin": 31.52
+    },
+    {
+      "t": "informado.",
+      "inicio": 31.68,
+      "fin": 32.32
+    }
+  ]
+}

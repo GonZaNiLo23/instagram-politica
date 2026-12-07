@@ -70,7 +70,7 @@ Si llegas a tu destino final con tres horas de retraso, el reglamento europeo vi
 
 ¿Reclamarías o lo dejarías pasar?
 
-Fuentes: Your Europe (Comisión Europea), derechos del pasajero aéreo; Comisión Europea (15-6-2026); Comunidad de Madrid (8-10-2026); Centro Europeo del Consumidor España (26-10-2026). Música: [copiar el crédito del pilar de `videos/musica/LICENCIAS.md`].
+Fuentes: Your Europe (Comisión Europea), derechos del pasajero aéreo; Comisión Europea (15-6-2026); Comunidad de Madrid (8-10-2026); Centro Europeo del Consumidor España (26-10-2026). Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0.
 
 #vuelos #derechosdelpasajero #retraso #tubolsillo #cómofunciona #viajar #Navidad #informacióndeservicio
 

@@ -1,0 +1,295 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.87,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "3 HORAS TARDE: DESDE 250 €",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "panelV",
+            "y": 900,
+            "en": -1,
+            "tacha": -1,
+            "nueva": -1,
+            "pastilla": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "TU VUELO: 3 H TARDE",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "precioV",
+          "pre": "DESDE",
+          "texto": "250 €",
+          "y": 630,
+          "en": -1
+        },
+        {
+          "tipo": "panelV",
+          "y": 890,
+          "tacha": 0.1,
+          "nueva": 0.7,
+          "pastilla": 1.2
+        }
+      ]
+    },
+    {
+      "inicio": 5.18,
+      "fin": 10.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "COMPENSACIÓN SEGÚN KILÓMETROS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "anillosV",
+          "en": 0.05,
+          "a": 1.26,
+          "b": 2.46,
+          "c": 3.6199999999999997
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Your Europe (UE)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.42,
+      "fin": 14.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "600 €: +3.500 KM Y 4 H",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "anillosV",
+          "en": -1,
+          "a": -1,
+          "b": -1,
+          "c": -1,
+          "solo": true,
+          "columna": false
+        },
+        {
+          "tipo": "relojV",
+          "x": 790,
+          "y": 840,
+          "r": 150,
+          "en": 0.05,
+          "h0": 3,
+          "h1": 4,
+          "sube": 3.42,
+          "dur": 1.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Vuelos desde o hacia fuera de la UE"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 14.54,
+      "fin": 18.33,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CUENTA LA LLEGADA AL DESTINO FINAL",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "trayectoV",
+          "y": 780,
+          "en": 0.05,
+          "llega": 1.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Vuelos desde la UE, o hacia la UE con aerolínea europea"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 18.33,
+      "fin": 22.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CAUSA EXTRAORDINARIA E INEVITABLE: NO PAGA",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "balanzaV",
+          "y": 640,
+          "en": 0.05,
+          "prueba": 3.4899999999999998
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "CIRCUNSTANCIA",
+            "EXTRAORDINARIA"
+          ],
+          "y": 1000,
+          "x": 540,
+          "tamano": 64,
+          "en": 1.19,
+          "suave": true,
+          "angulo": -3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Circunstancias extraordinarias (Your Europe)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.66,
+      "fin": 25.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "REFORMA UE: MANTIENE 3 H Y CUANTÍAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojV",
+          "x": 800,
+          "y": 580,
+          "r": 80,
+          "en": 0.05,
+          "h0": 3,
+          "h1": 3,
+          "sube": 0,
+          "dur": 0.1
+        },
+        {
+          "tipo": "anillosV",
+          "en": 0.05,
+          "a": 0.4,
+          "b": 0.7,
+          "c": 1,
+          "cy": 900
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Comisión Europea, 15-6-2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 25.1,
+      "fin": 28.19,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "HOY RIGE EL REGLAMENTO DE 2004",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetasV",
+          "y": 560,
+          "en": 0.1,
+          "segunda": 2.08
+        }
+      ]
+    },
+    {
+      "inicio": 28.19,
+      "fin": 32.87,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿RECLAMARÍAS O LO DEJARÍAS PASAR?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "panelV",
+          "y": 760,
+          "en": -1,
+          "tacha": 0.2,
+          "nueva": 0.7,
+          "pastilla": 1.1,
+          "fondoPastilla": "#F4EFE6"
+        }
+      ]
+    }
+  ]
+}

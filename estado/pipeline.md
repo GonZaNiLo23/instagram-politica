@@ -217,3 +217,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-06 (produccion.yml):** 7-12 cubierto (099 13:30, 100 19:00). Próximo número libre: 101.
 | am20261206-1330 | sanchez-transicion-ejemplar | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-06 14:00 | sin revisores (decisión 2026-10-29) |
 | 101 | baliza-v16-bulo | 📊 Datos y mitos · Servicio público | Flash | programado | 1 | 1 | 2026-12-08 19:00 (cola) | v1 APROBADO 9/10 |
+| 102 | vuelo-retraso-reclamar | 💶 Bolsillo · Servicio público | Flash | programado | 1 | 2 | 2026-12-08 13:30 (cola) | v2 APROBADO 9/10 |
+**2026-12-07 (produccion.yml):** 8-12 cubierto (102 13:30, 101 19:00). 9-12 vacío; reserva: temas/propuestas/2026-12-07.md (ETA Reino Unido, tren). Próximo número libre: 103.
