@@ -118,3 +118,4 @@
 - [097 v2] Vuelta de sello+color A/B: comprobar + loudnorm + 1 tira hstack de 5 frames (n=636–780, crop 250–1500, 360 px, drawbox x=320) + portada con drawbox bastan (2 llamadas). (097, 2026-12-05)
 - [100] Pieza 'flash' autoviaP/normaP/relojP: control-N.png (6, hstack 360 + drawbox x=320) + comprobar + loudnorm + escenas.json bastan (3 llamadas); gancho secundario de 80 px llega a x≈950. (100, 2026-12-06)
 - [099] Pieza 'flash' relojValle/casillasValle/mapaPuente: BORDE a 3,83 s = transición gancho->escena 2 (falso positivo; gancho x≈865). control-N.png + comprobar + loudnorm + 1 tira de 6 frames bastan. Guion en aprobados. (099, 2026-12-06)
+- [101] Pieza 'flash' baliza (fotoB/calendarioX/mapaB/tarjetaB/cifraB): control-N.png (6, hstack 360) + comprobar + loudnorm + 1 tira de 6 frames bastan; '?' de 300 px solapa la foto del cierre; rótulo pegado a la foto en el gancho; cola de cierre ≈ 1 s. Guion en aprobados. (101, 2026-12-07)
