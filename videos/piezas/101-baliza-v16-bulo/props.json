@@ -1,0 +1,780 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.4,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "BALIZA V-16: 80 €, NO 30.000",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "foto",
+            "src": "baliza.png",
+            "forma": "rect",
+            "x": 340,
+            "y": 1000,
+            "ancho": 540,
+            "alto": 440,
+            "zoom": [
+              1.02,
+              1.25
+            ],
+            "dur": 5,
+            "notas": [
+              "Imagen de archivo",
+              "HelpFlash Photos · CC BY-SA 4.0 · Wikimedia Commons"
+            ],
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "SIN V-16: 80 €",
+          "y": 330,
+          "tamano": 130,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TRIÁNGULOS: NO",
+          "y": 690,
+          "en": -1,
+          "tamano": 64
+        },
+        {
+          "tipo": "foto",
+          "src": "baliza.png",
+          "forma": "rect",
+          "x": 340,
+          "y": 975,
+          "ancho": 540,
+          "alto": 440,
+          "zoom": [
+            1.05,
+            1.5
+          ],
+          "dur": 5.7,
+          "notas": [
+            "Imagen de archivo",
+            "HelpFlash Photos · CC BY-SA 4.0 · Wikimedia Commons"
+          ],
+          "en": -1,
+          "pan": [
+            -30,
+            10
+          ]
+        },
+        {
+          "tipo": "trianguloB",
+          "x": 800,
+          "y": 975,
+          "tam": 220,
+          "en": -1,
+          "tacha": 4.0600000000000005
+        }
+      ]
+    },
+    {
+      "inicio": 5.82,
+      "fin": 9.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DESDE EL 1-1-2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.62
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SOLO V-16 CONECTADA",
+          "y": 330,
+          "en": 1.7200000000000002,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "ENERO 2026",
+          "primer": 3,
+          "dias": 31,
+          "x": 540,
+          "y": 560,
+          "cw": 118,
+          "ch": 84,
+          "aro": {
+            "d": 1,
+            "en": 0.6
+          },
+          "rellenos": [
+            {
+              "d0": 1,
+              "d1": 1,
+              "en": 0.8
+            }
+          ],
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "FUENTE: DGT",
+            "Excepción: vehículos matriculados en otros países"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 9.66,
+      "fin": 13.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SE ENCIENDE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ENVÍA TU POSICIÓN A LA DGT",
+          "y": 330,
+          "en": 1.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaB",
+          "x": 100,
+          "y": 540,
+          "esc": 0.42,
+          "en": 0.05,
+          "linea": 1.1
+        }
+      ]
+    },
+    {
+      "inicio": 13.26,
+      "fin": 18.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "BULO: \"30.000 € POR NO LLEVARLA\"",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetaB",
+          "cifra": "30.000 €",
+          "x": 500,
+          "y": 600,
+          "ancho": 800,
+          "en": 0.1,
+          "sello": 3.72
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DGT: 80 €",
+          "y": 1040,
+          "en": 3.74,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 18.3,
+      "fin": 20.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "INFRACCIÓN LEVE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cifraB",
+          "texto": "80 €",
+          "y": 560,
+          "tamano": 260,
+          "en": 0.1,
+          "etiqueta": "LEVE"
+        }
+      ]
+    },
+    {
+      "inicio": 20.34,
+      "fin": 24.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "≈ 2.500 ACTIVACIONES AL DÍA",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaB",
+          "x": 100,
+          "y": 540,
+          "esc": 0.42,
+          "en": 0.05,
+          "nube": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "DGT 3-12-2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 24.66,
+      "fin": 27.79,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "cifraB",
+          "texto": "80 €",
+          "y": 340,
+          "tamano": 230,
+          "en": 0.1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO 30.000",
+          "y": 760,
+          "en": 2.14,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetaB",
+          "cifra": "30.000 €",
+          "x": 500,
+          "y": 860,
+          "ancho": 800,
+          "en": 2.14,
+          "tacha": 2.64
+        }
+      ]
+    },
+    {
+      "inicio": 27.79,
+      "fin": 29.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿LA LLEVAS?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "foto",
+          "src": "baliza.png",
+          "forma": "rect",
+          "x": 480,
+          "y": 900,
+          "ancho": 640,
+          "alto": 522,
+          "zoom": [
+            1.02,
+            1.25
+          ],
+          "dur": 5,
+          "notas": [
+            "Imagen de archivo",
+            "HelpFlash Photos · CC BY-SA 4.0 · Wikimedia Commons"
+          ],
+          "en": 0.05
+        },
+        {
+          "tipo": "cifraB",
+          "texto": "?",
+          "x": 800,
+          "y": 640,
+          "tamano": 300,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 29.62,
+      "fin": 32.4,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿LA LLEVAS?",
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "101-baliza-v16-bulo",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Sin",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "baliza",
+      "inicio": 0.24,
+      "fin": 0.64
+    },
+    {
+      "t": "V-16,",
+      "inicio": 0.8,
+      "fin": 2
+    },
+    {
+      "t": "multa",
+      "inicio": 2.08,
+      "fin": 2.4
+    },
+    {
+      "t": "de",
+      "inicio": 2.44,
+      "fin": 2.48
+    },
+    {
+      "t": "80",
+      "inicio": 2.56,
+      "fin": 2.96
+    },
+    {
+      "t": "euros.",
+      "inicio": 3.04,
+      "fin": 3.52
+    },
+    {
+      "t": "Y",
+      "inicio": 3.84,
+      "fin": 3.88
+    },
+    {
+      "t": "los",
+      "inicio": 3.92,
+      "fin": 4.08
+    },
+    {
+      "t": "triángulos",
+      "inicio": 4.16,
+      "fin": 4.64
+    },
+    {
+      "t": "ya",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "t": "no",
+      "inicio": 5.12,
+      "fin": 5.2
+    },
+    {
+      "t": "valen.",
+      "inicio": 5.28,
+      "fin": 5.76
+    },
+    {
+      "t": "Desde",
+      "inicio": 5.92,
+      "fin": 6.16
+    },
+    {
+      "t": "el",
+      "inicio": 6.2,
+      "fin": 6.24
+    },
+    {
+      "t": "uno",
+      "inicio": 6.32,
+      "fin": 6.4
+    },
+    {
+      "t": "de",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "t": "enero,",
+      "inicio": 6.56,
+      "fin": 6.96
+    },
+    {
+      "t": "solo",
+      "inicio": 7,
+      "fin": 7.2
+    },
+    {
+      "t": "se",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "t": "reconoce",
+      "inicio": 7.44,
+      "fin": 7.84
+    },
+    {
+      "t": "la",
+      "inicio": 7.92,
+      "fin": 8
+    },
+    {
+      "t": "V-16",
+      "inicio": 8.08,
+      "fin": 8.8
+    },
+    {
+      "t": "conectada.",
+      "inicio": 8.88,
+      "fin": 9.6
+    },
+    {
+      "t": "Al",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "t": "encenderla,",
+      "inicio": 9.92,
+      "fin": 10.64
+    },
+    {
+      "t": "manda",
+      "inicio": 10.76,
+      "fin": 10.88
+    },
+    {
+      "t": "tu",
+      "inicio": 10.96,
+      "fin": 11.04
+    },
+    {
+      "t": "posición",
+      "inicio": 11.28,
+      "fin": 11.52
+    },
+    {
+      "t": "a",
+      "inicio": 11.547,
+      "fin": 11.573
+    },
+    {
+      "t": "la",
+      "inicio": 11.6,
+      "fin": 11.68
+    },
+    {
+      "t": "plataforma",
+      "inicio": 11.76,
+      "fin": 12.24
+    },
+    {
+      "t": "de",
+      "inicio": 12.32,
+      "fin": 12.4
+    },
+    {
+      "t": "la",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "t": "DGT.",
+      "inicio": 12.56,
+      "fin": 13.04
+    },
+    {
+      "t": "Un",
+      "inicio": 13.36,
+      "fin": 13.44
+    },
+    {
+      "t": "bulo",
+      "inicio": 13.48,
+      "fin": 13.68
+    },
+    {
+      "t": "dice",
+      "inicio": 13.84,
+      "fin": 14
+    },
+    {
+      "t": "que",
+      "inicio": 14.08,
+      "fin": 14.16
+    },
+    {
+      "t": "no",
+      "inicio": 14.24,
+      "fin": 14.32
+    },
+    {
+      "t": "llevarla",
+      "inicio": 14.4,
+      "fin": 14.72
+    },
+    {
+      "t": "cuesta",
+      "inicio": 14.8,
+      "fin": 15.12
+    },
+    {
+      "t": "hasta",
+      "inicio": 15.2,
+      "fin": 15.36
+    },
+    {
+      "t": "treinta",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "t": "mil",
+      "inicio": 15.92,
+      "fin": 16
+    },
+    {
+      "t": "euros.",
+      "inicio": 16.08,
+      "fin": 16.56
+    },
+    {
+      "t": "La",
+      "inicio": 16.88,
+      "fin": 16.96
+    },
+    {
+      "t": "DGT",
+      "inicio": 17,
+      "fin": 17.36
+    },
+    {
+      "t": "lo",
+      "inicio": 17.4,
+      "fin": 17.44
+    },
+    {
+      "t": "desmiente.",
+      "inicio": 17.52,
+      "fin": 18.24
+    },
+    {
+      "t": "No",
+      "inicio": 18.4,
+      "fin": 18.48
+    },
+    {
+      "t": "llevarla",
+      "inicio": 18.56,
+      "fin": 18.96
+    },
+    {
+      "t": "es",
+      "inicio": 19.12,
+      "fin": 19.28
+    },
+    {
+      "t": "infracción",
+      "inicio": 19.36,
+      "fin": 19.84
+    },
+    {
+      "t": "leve.",
+      "inicio": 19.92,
+      "fin": 20.4
+    },
+    {
+      "t": "La",
+      "inicio": 20.44,
+      "fin": 20.48
+    },
+    {
+      "t": "DGT",
+      "inicio": 20.56,
+      "fin": 20.88
+    },
+    {
+      "t": "cuenta",
+      "inicio": 20.96,
+      "fin": 21.28
+    },
+    {
+      "t": "una",
+      "inicio": 21.36,
+      "fin": 21.44
+    },
+    {
+      "t": "media",
+      "inicio": 21.56,
+      "fin": 21.68
+    },
+    {
+      "t": "cercana",
+      "inicio": 21.76,
+      "fin": 22.16
+    },
+    {
+      "t": "a",
+      "inicio": 22.2,
+      "fin": 22.24
+    },
+    {
+      "t": "dos",
+      "inicio": 22.32,
+      "fin": 22.48
+    },
+    {
+      "t": "mil",
+      "inicio": 22.56,
+      "fin": 22.64
+    },
+    {
+      "t": "quinientas",
+      "inicio": 22.8,
+      "fin": 23.2
+    },
+    {
+      "t": "activaciones",
+      "inicio": 23.36,
+      "fin": 23.84
+    },
+    {
+      "t": "diarias.",
+      "inicio": 23.92,
+      "fin": 24.72
+    },
+    {
+      "t": "Por",
+      "inicio": 24.76,
+      "fin": 24.8
+    },
+    {
+      "t": "no",
+      "inicio": 24.88,
+      "fin": 24.96
+    },
+    {
+      "t": "llevarla,",
+      "inicio": 25.04,
+      "fin": 25.6
+    },
+    {
+      "t": "ochenta",
+      "inicio": 25.72,
+      "fin": 26.08
+    },
+    {
+      "t": "euros,",
+      "inicio": 26.16,
+      "fin": 26.72
+    },
+    {
+      "t": "no",
+      "inicio": 26.8,
+      "fin": 26.88
+    },
+    {
+      "t": "treinta",
+      "inicio": 26.96,
+      "fin": 27.2
+    },
+    {
+      "t": "mil.",
+      "inicio": 27.36,
+      "fin": 27.84
+    },
+    {
+      "t": "¿Tu",
+      "inicio": 27.893,
+      "fin": 28
+    },
+    {
+      "t": "coche",
+      "inicio": 28.08,
+      "fin": 28.32
+    },
+    {
+      "t": "ya",
+      "inicio": 28.4,
+      "fin": 28.56
+    },
+    {
+      "t": "lleva",
+      "inicio": 28.6,
+      "fin": 28.8
+    },
+    {
+      "t": "baliza?",
+      "inicio": 28.88,
+      "fin": 29.68
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 29.72,
+      "fin": 30.16
+    },
+    {
+      "t": "para",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "t": "estar",
+      "inicio": 30.52,
+      "fin": 30.64
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.8,
+      "fin": 31.44
+    }
+  ]
+}

@@ -149,4 +149,6 @@
 
 - [baliza V-16, 101 2026-12-07] dgt.es (nota 25-11-2025 y 3-12-2026) da 404 con WebFetch aunque salga en buscadores; abre la copia de Moncloa (lamoncloa.gob.es/…/paginas/2025/251125-obligacion-baliza-v16-carretera.aspx: 80 €, triángulos no, 1-1-2026; …/Paginas/2026/031226-operacion-especial-trafico-constitucion.aspx: 2.500 activaciones, 300 modelos). El bulo de 30.000 € (FALSO) solo está en interior.gob.es (403): sale en el extracto de WebSearch allowed_domains ["interior.gob.es"].
 
+- [vuelos, retraso, 102 2026-12-07] Your Europe (europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm) abre con WebFetch y da 250/400/600, "más de tres horas" y la excepción literal; EUR-Lex (261/2004) sale vacío y los PDF de Curia/CEC/DOUE salen binarios (CEC se lee con Read: aplicación 23-10-2027). Reforma: Euronews 21-7-2026 abre ("al menos tres horas", mediados de 2027). El 600 exige 4 h fuera de la UE: gancho "desde 250", no "hasta 600".
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)

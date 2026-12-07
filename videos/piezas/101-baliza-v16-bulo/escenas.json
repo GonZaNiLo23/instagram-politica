@@ -1,0 +1,354 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.4,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "BALIZA V-16: 80 €, NO 30.000",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "foto",
+            "src": "baliza.png",
+            "forma": "rect",
+            "x": 340,
+            "y": 1000,
+            "ancho": 540,
+            "alto": 440,
+            "zoom": [
+              1.02,
+              1.25
+            ],
+            "dur": 5,
+            "notas": [
+              "Imagen de archivo",
+              "HelpFlash Photos · CC BY-SA 4.0 · Wikimedia Commons"
+            ],
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "SIN V-16: 80 €",
+          "y": 330,
+          "tamano": 130,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TRIÁNGULOS: NO",
+          "y": 690,
+          "en": -1,
+          "tamano": 64
+        },
+        {
+          "tipo": "foto",
+          "src": "baliza.png",
+          "forma": "rect",
+          "x": 340,
+          "y": 975,
+          "ancho": 540,
+          "alto": 440,
+          "zoom": [
+            1.05,
+            1.5
+          ],
+          "dur": 5.7,
+          "notas": [
+            "Imagen de archivo",
+            "HelpFlash Photos · CC BY-SA 4.0 · Wikimedia Commons"
+          ],
+          "en": -1,
+          "pan": [
+            -30,
+            10
+          ]
+        },
+        {
+          "tipo": "trianguloB",
+          "x": 800,
+          "y": 975,
+          "tam": 220,
+          "en": -1,
+          "tacha": 4.0600000000000005
+        }
+      ]
+    },
+    {
+      "inicio": 5.82,
+      "fin": 9.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DESDE EL 1-1-2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.62
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SOLO V-16 CONECTADA",
+          "y": 330,
+          "en": 1.7200000000000002,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "ENERO 2026",
+          "primer": 3,
+          "dias": 31,
+          "x": 540,
+          "y": 560,
+          "cw": 118,
+          "ch": 84,
+          "aro": {
+            "d": 1,
+            "en": 0.6
+          },
+          "rellenos": [
+            {
+              "d0": 1,
+              "d1": 1,
+              "en": 0.8
+            }
+          ],
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "FUENTE: DGT",
+            "Excepción: vehículos matriculados en otros países"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 9.66,
+      "fin": 13.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SE ENCIENDE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ENVÍA TU POSICIÓN A LA DGT",
+          "y": 330,
+          "en": 1.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaB",
+          "x": 100,
+          "y": 540,
+          "esc": 0.42,
+          "en": 0.05,
+          "linea": 1.1
+        }
+      ]
+    },
+    {
+      "inicio": 13.26,
+      "fin": 18.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "BULO: \"30.000 € POR NO LLEVARLA\"",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetaB",
+          "cifra": "30.000 €",
+          "x": 500,
+          "y": 600,
+          "ancho": 800,
+          "en": 0.1,
+          "sello": 3.72
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DGT: 80 €",
+          "y": 1040,
+          "en": 3.74,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 18.3,
+      "fin": 20.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "INFRACCIÓN LEVE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cifraB",
+          "texto": "80 €",
+          "y": 560,
+          "tamano": 260,
+          "en": 0.1,
+          "etiqueta": "LEVE"
+        }
+      ]
+    },
+    {
+      "inicio": 20.34,
+      "fin": 24.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "≈ 2.500 ACTIVACIONES AL DÍA",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaB",
+          "x": 100,
+          "y": 540,
+          "esc": 0.42,
+          "en": 0.05,
+          "nube": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "DGT 3-12-2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 24.66,
+      "fin": 27.79,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "cifraB",
+          "texto": "80 €",
+          "y": 340,
+          "tamano": 230,
+          "en": 0.1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO 30.000",
+          "y": 760,
+          "en": 2.14,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetaB",
+          "cifra": "30.000 €",
+          "x": 500,
+          "y": 860,
+          "ancho": 800,
+          "en": 2.14,
+          "tacha": 2.64
+        }
+      ]
+    },
+    {
+      "inicio": 27.79,
+      "fin": 29.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿LA LLEVAS?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "foto",
+          "src": "baliza.png",
+          "forma": "rect",
+          "x": 480,
+          "y": 900,
+          "ancho": 640,
+          "alto": 522,
+          "zoom": [
+            1.02,
+            1.25
+          ],
+          "dur": 5,
+          "notas": [
+            "Imagen de archivo",
+            "HelpFlash Photos · CC BY-SA 4.0 · Wikimedia Commons"
+          ],
+          "en": 0.05
+        },
+        {
+          "tipo": "cifraB",
+          "texto": "?",
+          "x": 800,
+          "y": 640,
+          "tamano": 300,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 29.62,
+      "fin": 32.4,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿LA LLEVAS?",
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
