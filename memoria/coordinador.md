@@ -105,3 +105,4 @@
 - [nube, 2026-12-06] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. 7-12 para produccion.yml.
 - 2026-12-06 produccion.yml: 2 piezas (099, 100) en ~1 h con 2 en paralelo; buscador con fuentes primarias abiertas ahorró verificación; literales por SendMessage sin 2.ª revisión.
 - 2026-12-06 (2.ª pasada nube): hoy y mañana cubiertos; solo cola + programado-hoy, sin agentes.
+- [nube, 2026-12-07] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. Huecos 8 y 9-12 para produccion.yml.
