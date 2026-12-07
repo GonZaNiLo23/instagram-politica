@@ -107,3 +107,4 @@
 - 2026-12-06 (2.ª pasada nube): hoy y mañana cubiertos; solo cola + programado-hoy, sin agentes.
 - [nube, 2026-12-07] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. Huecos 8 y 9-12 para produccion.yml.
 - 2026-12-07 produccion.yml: 2 piezas (101, 102) en ~1 h; los literales del revisor al guionista por SendMessage; el generador sin Bash para copiar guion: copiar yo a aprobados/. Revisor de vídeo detectó etiqueta cruzada por cuerdas (usar pastilla).
+- 2026-12-07 (2.ª pasada nube): hoy y mañana cubiertos; solo cola + programado-hoy, sin agentes.
