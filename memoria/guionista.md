@@ -147,4 +147,6 @@
 
 - [luz, valle, Circular 3/2020, 099 2026-12-06] boe.es/diario_boe/txt.php?id=BOE-A-2020-1066 con WebFetch: art. 7.3 (2.0TD: P1 10–14/18–22, P3 0–8; valle 24 h en sábados, domingos, 6-ene y festivos nacionales "con exclusión tanto de los festivos sustituibles como de los que no tienen fecha fija"). Pide la cita en fragmentos. No lista fechas ni dice dónde cae un festivo excluido. Calendario 2026: 8-D = * en 19 columnas; 7-D = ** en 10 (Read sobre el PDF guardado).
 
+- [baliza V-16, 101 2026-12-07] dgt.es (nota 25-11-2025 y 3-12-2026) da 404 con WebFetch aunque salga en buscadores; abre la copia de Moncloa (lamoncloa.gob.es/…/paginas/2025/251125-obligacion-baliza-v16-carretera.aspx: 80 €, triángulos no, 1-1-2026; …/Paginas/2026/031226-operacion-especial-trafico-constitucion.aspx: 2.500 activaciones, 300 modelos). El bulo de 30.000 € (FALSO) solo está en interior.gob.es (403): sale en el extracto de WebSearch allowed_domains ["interior.gob.es"].
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
