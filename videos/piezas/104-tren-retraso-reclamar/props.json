@@ -1,0 +1,731 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.55,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "AVE TARDE: RECLAMA EL 50 %",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "recorte",
+            "src": "ave.png",
+            "x": 540,
+            "y": 880,
+            "ancho": 820,
+            "giro": -2,
+            "desde": "escala",
+            "en": -1,
+            "flota": false
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "AVE: 1 HORA TARDE",
+          "y": 330,
+          "tamano": 110,
+          "en": -1,
+          "hasta": 2.85
+        },
+        {
+          "tipo": "gancho",
+          "texto": "50 % DEL BILLETE",
+          "y": 330,
+          "tamano": 110,
+          "en": 2.95
+        },
+        {
+          "tipo": "recorte",
+          "src": "ave.png",
+          "x": 520,
+          "y": 800,
+          "ancho": 800,
+          "giro": -2,
+          "desde": "escala",
+          "en": 0,
+          "notas": [
+            "AVE, Avlo, Euromed, Intercity · Renfe"
+          ],
+          "credito": "Foto: Bonaventura Leris, CC BY 2.0, Wikimedia Commons"
+        },
+        {
+          "tipo": "relojR",
+          "x": 70,
+          "y": 960,
+          "ancho": 360,
+          "en": -1,
+          "salta": 0.6
+        },
+        {
+          "tipo": "billeteR",
+          "x": 480,
+          "y": 960,
+          "ancho": 420,
+          "alto": 150,
+          "en": -1,
+          "parte": 3,
+          "golpe": 3.1
+        }
+      ]
+    },
+    {
+      "inicio": 4.94,
+      "fin": 8.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "+90 MIN → 100 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "billeteR",
+          "y": 620,
+          "en": 0.1,
+          "a": 0.3,
+          "b": 2.48
+        },
+        {
+          "tipo": "relojR",
+          "x": 330,
+          "y": 880,
+          "ancho": 420,
+          "en": 0.3,
+          "salta": -1,
+          "segunda": 1.38,
+          "ultimo": "1:30"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Renfe, compromiso de puntualidad"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.5,
+      "fin": 13.48,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "MÍNIMO UE: 25 % (1 h) · 50 % (2 h)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "escaleraR",
+          "y": 1090,
+          "en": 0.1,
+          "p1": 1.23,
+          "p2": 3.47
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento (UE) 2021/782, art. 19"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 13.48,
+      "fin": 18.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SIN COMPENSACIÓN: TEMPORAL · CULPA TUYA · TERCEROS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "semaforoR",
+          "y": 640,
+          "en": 0.1,
+          "e1": 3.04,
+          "e2": 3.86,
+          "e3": 4.22,
+          "e4": 2.9
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "La huelga de su personal no cuenta",
+          "y": 940,
+          "en": 2.9,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 18.62,
+      "fin": 23.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SEGÚN RENFE: SIN INDEMNIZACIÓN POR LÍMITES DE VELOCIDAD DE ADIF",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "limiteR",
+          "y": 800,
+          "en": 0.05
+        },
+        {
+          "tipo": "recorte",
+          "src": "ave.png",
+          "x": 330,
+          "y": 1000,
+          "ancho": 520,
+          "giro": -1,
+          "desde": "izquierda",
+          "en": 0.3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Billetes comprados desde 31‑1‑2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.26,
+      "fin": 28.19,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DESDE 24 H TRAS LLEGAR · HASTA 3 MESES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "plazoR",
+          "y": 760,
+          "en": 0.1,
+          "abre": 1.4,
+          "cierra": 3.44
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Plazo de Renfe; UE: 3 meses"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 28.19,
+      "fin": 32.55,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿RECLAMAS O LO DEJAS PASAR?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "billeteR",
+          "x": 90,
+          "y": 780,
+          "ancho": 860,
+          "alto": 140,
+          "en": -1,
+          "a": 0.1,
+          "b": 0.3,
+          "etiquetaA": "",
+          "etiquetaB": ""
+        }
+      ]
+    }
+  ],
+  "id": "104-tren-retraso-reclamar",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Tu",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "AVE",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "t": "llega",
+      "inicio": 0.48,
+      "fin": 0.8
+    },
+    {
+      "t": "una",
+      "inicio": 0.88,
+      "fin": 1.12
+    },
+    {
+      "t": "hora",
+      "inicio": 1.2,
+      "fin": 1.28
+    },
+    {
+      "t": "tarde.",
+      "inicio": 1.44,
+      "fin": 2.08
+    },
+    {
+      "t": "Puedes",
+      "inicio": 2.133,
+      "fin": 2.32
+    },
+    {
+      "t": "reclamar",
+      "inicio": 2.4,
+      "fin": 2.8
+    },
+    {
+      "t": "el",
+      "inicio": 2.88,
+      "fin": 2.96
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 3,
+      "fin": 3.44
+    },
+    {
+      "t": "por",
+      "inicio": 3.6,
+      "fin": 3.68
+    },
+    {
+      "t": "ciento",
+      "inicio": 3.76,
+      "fin": 4
+    },
+    {
+      "t": "del",
+      "inicio": 4.08,
+      "fin": 4.16
+    },
+    {
+      "t": "billete.",
+      "inicio": 4.24,
+      "fin": 4.96
+    },
+    {
+      "t": "Según",
+      "inicio": 5.04,
+      "fin": 5.2
+    },
+    {
+      "t": "Renfe,",
+      "inicio": 5.28,
+      "fin": 5.76
+    },
+    {
+      "t": "con",
+      "inicio": 5.88,
+      "fin": 6
+    },
+    {
+      "t": "más",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "t": "de",
+      "inicio": 6.2,
+      "fin": 6.24
+    },
+    {
+      "t": "noventa",
+      "inicio": 6.32,
+      "fin": 6.56
+    },
+    {
+      "t": "minutos,",
+      "inicio": 6.64,
+      "fin": 7.28
+    },
+    {
+      "t": "el",
+      "inicio": 7.32,
+      "fin": 7.36
+    },
+    {
+      "t": "cien",
+      "inicio": 7.52,
+      "fin": 7.68
+    },
+    {
+      "t": "por",
+      "inicio": 7.76,
+      "fin": 7.92
+    },
+    {
+      "t": "cien.",
+      "inicio": 7.96,
+      "fin": 8.56
+    },
+    {
+      "t": "El",
+      "inicio": 8.6,
+      "fin": 8.64
+    },
+    {
+      "t": "mínimo",
+      "inicio": 8.72,
+      "fin": 8.96
+    },
+    {
+      "t": "europeo:",
+      "inicio": 9.04,
+      "fin": 9.84
+    },
+    {
+      "t": "veinticinco",
+      "inicio": 9.88,
+      "fin": 10.4
+    },
+    {
+      "t": "por",
+      "inicio": 10.48,
+      "fin": 10.56
+    },
+    {
+      "t": "ciento",
+      "inicio": 10.64,
+      "fin": 10.88
+    },
+    {
+      "t": "desde",
+      "inicio": 10.96,
+      "fin": 11.28
+    },
+    {
+      "t": "una",
+      "inicio": 11.36,
+      "fin": 11.52
+    },
+    {
+      "t": "hora,",
+      "inicio": 11.64,
+      "fin": 12.08
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 12.12,
+      "fin": 12.64
+    },
+    {
+      "t": "desde",
+      "inicio": 12.72,
+      "fin": 12.96
+    },
+    {
+      "t": "dos.",
+      "inicio": 13.04,
+      "fin": 13.6
+    },
+    {
+      "t": "Excepciones,",
+      "inicio": 13.68,
+      "fin": 14.56
+    },
+    {
+      "t": "si",
+      "inicio": 14.64,
+      "fin": 14.72
+    },
+    {
+      "t": "la",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "t": "empresa",
+      "inicio": 15,
+      "fin": 15.2
+    },
+    {
+      "t": "lo",
+      "inicio": 15.28,
+      "fin": 15.36
+    },
+    {
+      "t": "prueba:",
+      "inicio": 15.4,
+      "fin": 15.92
+    },
+    {
+      "t": "causas",
+      "inicio": 16,
+      "fin": 16.32
+    },
+    {
+      "t": "como",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "t": "un",
+      "inicio": 16.6,
+      "fin": 16.64
+    },
+    {
+      "t": "temporal",
+      "inicio": 16.72,
+      "fin": 17.2
+    },
+    {
+      "t": "o",
+      "inicio": 17.28,
+      "fin": 17.36
+    },
+    {
+      "t": "un",
+      "inicio": 17.44,
+      "fin": 17.52
+    },
+    {
+      "t": "robo",
+      "inicio": 17.6,
+      "fin": 17.76
+    },
+    {
+      "t": "de",
+      "inicio": 17.84,
+      "fin": 17.92
+    },
+    {
+      "t": "cable.",
+      "inicio": 18,
+      "fin": 18.64
+    },
+    {
+      "t": "Según",
+      "inicio": 18.72,
+      "fin": 18.88
+    },
+    {
+      "t": "Renfe,",
+      "inicio": 18.96,
+      "fin": 19.52
+    },
+    {
+      "t": "no",
+      "inicio": 19.56,
+      "fin": 19.6
+    },
+    {
+      "t": "indemniza",
+      "inicio": 19.68,
+      "fin": 20.24
+    },
+    {
+      "t": "límites",
+      "inicio": 20.32,
+      "fin": 20.72
+    },
+    {
+      "t": "de",
+      "inicio": 20.76,
+      "fin": 20.8
+    },
+    {
+      "t": "velocidad",
+      "inicio": 20.88,
+      "fin": 21.36
+    },
+    {
+      "t": "de",
+      "inicio": 21.4,
+      "fin": 21.44
+    },
+    {
+      "t": "Adif",
+      "inicio": 21.52,
+      "fin": 21.84
+    },
+    {
+      "t": "en",
+      "inicio": 21.92,
+      "fin": 22
+    },
+    {
+      "t": "billetes",
+      "inicio": 22.08,
+      "fin": 22.48
+    },
+    {
+      "t": "desde",
+      "inicio": 22.56,
+      "fin": 22.8
+    },
+    {
+      "t": "finales",
+      "inicio": 22.88,
+      "fin": 23.2
+    },
+    {
+      "t": "de",
+      "inicio": 23.28,
+      "fin": 23.32
+    },
+    {
+      "t": "enero.",
+      "inicio": 23.36,
+      "fin": 24
+    },
+    {
+      "t": "Reclama",
+      "inicio": 24.08,
+      "fin": 24.48
+    },
+    {
+      "t": "desde",
+      "inicio": 24.56,
+      "fin": 24.72
+    },
+    {
+      "t": "veinticuatro",
+      "inicio": 24.76,
+      "fin": 25.28
+    },
+    {
+      "t": "horas",
+      "inicio": 25.36,
+      "fin": 25.6
+    },
+    {
+      "t": "tras",
+      "inicio": 25.68,
+      "fin": 25.84
+    },
+    {
+      "t": "llegar",
+      "inicio": 25.92,
+      "fin": 26.32
+    },
+    {
+      "t": "y",
+      "inicio": 26.36,
+      "fin": 26.4
+    },
+    {
+      "t": "hasta",
+      "inicio": 26.44,
+      "fin": 26.72
+    },
+    {
+      "t": "tres",
+      "inicio": 26.8,
+      "fin": 27.04
+    },
+    {
+      "t": "meses",
+      "inicio": 27.12,
+      "fin": 27.36
+    },
+    {
+      "t": "después.",
+      "inicio": 27.44,
+      "fin": 28.24
+    },
+    {
+      "t": "¿Reclamas",
+      "inicio": 28.293,
+      "fin": 28.88
+    },
+    {
+      "t": "o",
+      "inicio": 29.04,
+      "fin": 29.12
+    },
+    {
+      "t": "lo",
+      "inicio": 29.16,
+      "fin": 29.2
+    },
+    {
+      "t": "dejas",
+      "inicio": 29.28,
+      "fin": 29.52
+    },
+    {
+      "t": "pasar?",
+      "inicio": 29.6,
+      "fin": 30.24
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.28,
+      "fin": 30.72
+    },
+    {
+      "t": "para",
+      "inicio": 30.8,
+      "fin": 30.96
+    },
+    {
+      "t": "estar",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "t": "informado.",
+      "inicio": 31.36,
+      "fin": 32
+    }
+  ]
+}

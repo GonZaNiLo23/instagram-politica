@@ -1,0 +1,290 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.55,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "AVE TARDE: RECLAMA EL 50 %",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "recorte",
+            "src": "ave.png",
+            "x": 540,
+            "y": 880,
+            "ancho": 820,
+            "giro": -2,
+            "desde": "escala",
+            "en": -1,
+            "flota": false
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "AVE: 1 HORA TARDE",
+          "y": 330,
+          "tamano": 110,
+          "en": -1,
+          "hasta": 2.85
+        },
+        {
+          "tipo": "gancho",
+          "texto": "50 % DEL BILLETE",
+          "y": 330,
+          "tamano": 110,
+          "en": 2.95
+        },
+        {
+          "tipo": "recorte",
+          "src": "ave.png",
+          "x": 520,
+          "y": 800,
+          "ancho": 800,
+          "giro": -2,
+          "desde": "escala",
+          "en": 0,
+          "notas": [
+            "AVE, Avlo, Euromed, Intercity · Renfe"
+          ],
+          "credito": "Foto: Bonaventura Leris, CC BY 2.0, Wikimedia Commons"
+        },
+        {
+          "tipo": "relojR",
+          "x": 70,
+          "y": 960,
+          "ancho": 360,
+          "en": -1,
+          "salta": 0.6
+        },
+        {
+          "tipo": "billeteR",
+          "x": 480,
+          "y": 960,
+          "ancho": 420,
+          "alto": 150,
+          "en": -1,
+          "parte": 3,
+          "golpe": 3.1
+        }
+      ]
+    },
+    {
+      "inicio": 4.94,
+      "fin": 8.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "+90 MIN → 100 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "billeteR",
+          "y": 620,
+          "en": 0.1,
+          "a": 0.3,
+          "b": 2.48
+        },
+        {
+          "tipo": "relojR",
+          "x": 330,
+          "y": 880,
+          "ancho": 420,
+          "en": 0.3,
+          "salta": -1,
+          "segunda": 1.38,
+          "ultimo": "1:30"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Renfe, compromiso de puntualidad"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.5,
+      "fin": 13.48,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "MÍNIMO UE: 25 % (1 h) · 50 % (2 h)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "escaleraR",
+          "y": 1090,
+          "en": 0.1,
+          "p1": 1.23,
+          "p2": 3.47
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento (UE) 2021/782, art. 19"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 13.48,
+      "fin": 18.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SIN COMPENSACIÓN: TEMPORAL · CULPA TUYA · TERCEROS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "semaforoR",
+          "y": 640,
+          "en": 0.1,
+          "e1": 3.04,
+          "e2": 3.86,
+          "e3": 4.22,
+          "e4": 2.9
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "La huelga de su personal no cuenta",
+          "y": 940,
+          "en": 2.9,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 18.62,
+      "fin": 23.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SEGÚN RENFE: SIN INDEMNIZACIÓN POR LÍMITES DE VELOCIDAD DE ADIF",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "limiteR",
+          "y": 800,
+          "en": 0.05
+        },
+        {
+          "tipo": "recorte",
+          "src": "ave.png",
+          "x": 330,
+          "y": 1000,
+          "ancho": 520,
+          "giro": -1,
+          "desde": "izquierda",
+          "en": 0.3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Billetes comprados desde 31‑1‑2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.26,
+      "fin": 28.19,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DESDE 24 H TRAS LLEGAR · HASTA 3 MESES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "plazoR",
+          "y": 760,
+          "en": 0.1,
+          "abre": 1.4,
+          "cierra": 3.44
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Plazo de Renfe; UE: 3 meses"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 28.19,
+      "fin": 32.55,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿RECLAMAS O LO DEJAS PASAR?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "billeteR",
+          "x": 90,
+          "y": 780,
+          "ancho": 860,
+          "alto": 140,
+          "en": -1,
+          "a": 0.1,
+          "b": 0.3,
+          "etiquetaA": "",
+          "etiquetaB": ""
+        }
+      ]
+    }
+  ]
+}

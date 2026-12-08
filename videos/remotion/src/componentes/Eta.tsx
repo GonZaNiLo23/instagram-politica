@@ -125,3 +125,17 @@ export const REGISTRO_103: Record<string, React.FC<any>> = {
   familiaEta: FamiliaEta,
   tarjetaEta: TarjetaEta,
 };
+
+export const EjemploEta: React.FC<{x?: number; y?: number; en?: number; hasta?: number}> = ({x = 650, y = 780, en = 0, hasta}) => {
+  const {t} = usa();
+  const s = useSalida(hasta);
+  if (t < en) return null;
+  return lienzo(
+    <g>
+      <rect x={x} y={y} width={290} height={70} rx={14} fill={T} />
+      <text x={x + 145} y={y + 50} fontFamily={F.texto} fontWeight={700} fontSize={44} fill={C.crema} textAnchor="middle">EJEMPLO</text>
+    </g>,
+    s,
+  );
+};
+REGISTRO_103.ejemploEta = EjemploEta;

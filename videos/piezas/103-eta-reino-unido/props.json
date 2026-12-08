@@ -1,6 +1,6 @@
 {
   "plantilla": "flash",
-  "duracion": 34.23,
+  "duracion": 33.93,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -21,15 +21,15 @@
             "tipo": "gancho",
             "texto": "SIN PERMISO, NO EMBARCAS",
             "y": 330,
-            "tamano": 110,
+            "tamano": 100,
             "en": -1
           },
           {
             "tipo": "docDni",
-            "tipoDoc": "pasaporte",
+            "doc": "pasaporte",
             "x": 540,
-            "y": 960,
-            "esc": 1.5,
+            "y": 980,
+            "esc": 2,
             "en": -1
           }
         ]
@@ -46,15 +46,15 @@
           "tipo": "gancho",
           "texto": "SIN PERMISO, NO EMBARCAS",
           "y": 330,
-          "tamano": 120,
+          "tamano": 100,
           "en": -1
         },
         {
           "tipo": "docDni",
-          "tipoDoc": "pasaporte",
+          "doc": "pasaporte",
           "x": 540,
-          "y": 960,
-          "esc": 1.5,
+          "y": 980,
+          "esc": 2,
           "en": -1
         },
         {
@@ -62,7 +62,7 @@
           "lineas": [
             "DENEGADO"
           ],
-          "y": 1000,
+          "y": 1020,
           "x": 540,
           "tamano": 72,
           "en": 4.140000000000001,
@@ -103,7 +103,7 @@
         },
         {
           "tipo": "docDni",
-          "tipoDoc": "pasaporte",
+          "doc": "pasaporte",
           "x": 700,
           "y": 930,
           "esc": 1.3,
@@ -137,7 +137,7 @@
         },
         {
           "tipo": "lineaEta",
-          "y": 800,
+          "y": 960,
           "en": 0.2,
           "dur": 2.2,
           "corte": 0.7
@@ -157,12 +157,18 @@
           "tamano": 64
         },
         {
+          "tipo": "ejemploEta",
+          "x": 650,
+          "y": 790,
+          "en": 0.05
+        },
+        {
           "tipo": "calendarioX",
           "mes": "DICIEMBRE",
           "primer": 1,
           "dias": 31,
           "x": 540,
-          "y": 640,
+          "y": 920,
           "cw": 118,
           "ch": 84,
           "diaMin": 14,
@@ -240,7 +246,7 @@
         },
         {
           "tipo": "docDni",
-          "tipoDoc": "permiso",
+          "doc": "permiso",
           "x": 300,
           "y": 1010,
           "esc": 1,
@@ -248,7 +254,7 @@
         },
         {
           "tipo": "docDni",
-          "tipoDoc": "pasaporte",
+          "doc": "pasaporte",
           "x": 700,
           "y": 1010,
           "esc": 1,
@@ -258,7 +264,7 @@
     },
     {
       "inicio": 28.25,
-      "fin": 34.23,
+      "fin": 33.93,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
@@ -272,7 +278,7 @@
         },
         {
           "tipo": "docDni",
-          "tipoDoc": "pasaporte",
+          "doc": "pasaporte",
           "x": 540,
           "y": 830,
           "esc": 1.2,
