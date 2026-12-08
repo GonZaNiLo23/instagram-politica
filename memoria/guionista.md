@@ -151,4 +151,8 @@
 
 - [vuelos, retraso, 102 2026-12-07] Your Europe (europa.eu/youreurope/citizens/travel/passenger-rights/air/index_es.htm) abre con WebFetch y da 250/400/600, "más de tres horas" y la excepción literal; EUR-Lex (261/2004) sale vacío y los PDF de Curia/CEC/DOUE salen binarios (CEC se lee con Read: aplicación 23-10-2027). Reforma: Euronews 21-7-2026 abre ("al menos tres horas", mediados de 2027). El 600 exige 4 h fuera de la UE: gancho "desde 250", no "hasta 600".
 
+- [ETA Reino Unido, 103 2026-12-08] gov.uk/eta/apply abre con WebFetch (20 £, 2 años o pasaporte, 1 día/hasta 3 laborables); gov.uk/guidance/electronic-travel-authorisation-eta da exenciones, bebés y 6 meses, sin plazos. Exteriores Manchester (16-12-2025) dice 16 £: no usar. Pide cada dato por separado.
+
+- [tren, retraso, 104 2026-12-08] Renfe, renfe.com/es/es/ayuda/compromiso-puntualidad abre con WebFetch: AVE/Avlo/Euromed/Intercity 50 % desde 60 min y 100 % >90 (más que el mínimo UE 25/50); Avant y Regional distintos; exclusión de limitaciones de velocidad en billetes desde 31-1-2026. Reglamento 2021/782: BOE DOUE-L-2021-80625 abre (art. 19.1, 19.7, 19.10 en el primer tramo; EUR-Lex vacío). La propuesta daba "25 %" pero Renfe da el doble en AVE.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
