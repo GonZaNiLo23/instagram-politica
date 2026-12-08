@@ -222,3 +222,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-08 (rutina claude.ai):** sin red; 8-12 cubierto (102, 101); 9-12 vacío para produccion.yml. Próximo número libre: 103.
 | 103 | eta-reino-unido | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 3 | 2026-12-09 13:30 (cola) | v2 9/10 + cola en v3 |
 | 104 | tren-retraso-reclamar | ⚙️ Cómo funciona · Bolsillo | Flash | guion aprobado, en vídeo | 1 | - | 2026-12-09 19:00 (cola) | guion v1 CAMBIOS aplicados; FACUA retirada (no verificada) |
+| am20261208-0926 | vox-impugnar-actas-cera | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-08 10:00 | sin revisores (decisión 2026-10-29) |

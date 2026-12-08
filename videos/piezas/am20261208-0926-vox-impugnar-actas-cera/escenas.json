@@ -1,0 +1,126 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 44.24,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 40.74,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 40.74,
+     "fundidoFin": 40.74
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "VOX IMPUGNARÁ LAS ACTAS CON VOTO CERA",
+     "fecha": "8 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 4.3,
+       "texto": "Basta señalar que Vox va a denunciar y impugnar"
+      },
+      {
+       "inicio": 4.3,
+       "fin": 7.56,
+       "texto": "todas las actas de escrutinio general en"
+      },
+      {
+       "inicio": 7.56,
+       "fin": 9.18,
+       "texto": "todas las provincias de España,"
+      },
+      {
+       "inicio": 9.28,
+       "fin": 12.52,
+       "texto": "donde se ha computado el voto de CERA,"
+      },
+      {
+       "inicio": 12.8,
+       "fin": 14.96,
+       "texto": "a los efectos fundamentalmente de poner de"
+      },
+      {
+       "inicio": 14.96,
+       "fin": 17.26,
+       "texto": "manifiesto, de llamar la atención sobre ese"
+      },
+      {
+       "inicio": 17.26,
+       "fin": 20.26,
+       "texto": "incremento significativo desproporcionado"
+      },
+      {
+       "inicio": 20.26,
+       "fin": 22.8,
+       "texto": "e injustificado en la proporción de votos"
+      },
+      {
+       "inicio": 22.8,
+       "fin": 24.54,
+       "texto": "del Partido Socialista en relación al resto"
+      },
+      {
+       "inicio": 24.54,
+       "fin": 26.66,
+       "texto": "de formaciones políticas y en relación a"
+      },
+      {
+       "inicio": 26.66,
+       "fin": 29.84,
+       "texto": "los procedimientos electorales previos,"
+      },
+      {
+       "inicio": 29.86,
+       "fin": 33.3,
+       "texto": "rompe todo a la cadena estadística que quien"
+      },
+      {
+       "inicio": 33.3,
+       "fin": 36.94,
+       "texto": "pierde las elecciones de forma clara en todas"
+      },
+      {
+       "inicio": 36.94,
+       "fin": 38.3,
+       "texto": "y cada una de las provincias,"
+      },
+      {
+       "inicio": 38.4,
+       "fin": 40.74,
+       "texto": "luego tiene unos incrementos absolutamente desproporcionados."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 40.74,
+   "fin": 44.24,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Vox impugnará las actas con voto CERA",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}
