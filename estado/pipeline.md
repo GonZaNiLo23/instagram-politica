@@ -219,3 +219,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 101 | baliza-v16-bulo | 📊 Datos y mitos · Servicio público | Flash | programado | 1 | 1 | 2026-12-08 19:00 (cola) | v1 APROBADO 9/10 |
 | 102 | vuelo-retraso-reclamar | 💶 Bolsillo · Servicio público | Flash | programado | 1 | 2 | 2026-12-08 13:30 (cola) | v2 APROBADO 9/10 |
 **2026-12-07 (produccion.yml):** 8-12 cubierto (102 13:30, 101 19:00). 9-12 vacío; reserva: temas/propuestas/2026-12-07.md (ETA Reino Unido, tren). Próximo número libre: 103.
+**2026-12-08 (rutina claude.ai):** sin red; 8-12 cubierto (102, 101); 9-12 vacío para produccion.yml. Próximo número libre: 103.
