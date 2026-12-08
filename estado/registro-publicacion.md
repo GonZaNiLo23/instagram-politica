@@ -277,3 +277,5 @@
 - 2026-12-07T18:00:49.873Z · 100-pasillo-emergencia-atasco: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-08T10:00:44.708Z · am20261208-0926-vox-impugnar-actas-cera v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgrvVDmuGHj/
 - 2026-12-08T10:00:47.830Z · am20261208-0926-vox-impugnar-actas-cera: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-08T12:31:03.082Z · 102-vuelo-retraso-reclamar v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgsAf7es-o1/
+- 2026-12-08T12:31:05.602Z · 102-vuelo-retraso-reclamar: TikTok en la bandeja de borradores (falta publicarlo desde la app)
