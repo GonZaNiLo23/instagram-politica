@@ -526,3 +526,4 @@
 - 2026-12-08 09:26 UTC · 3 · @vox_es (ig-18091147160707264 hermano: ig-18091147160707264 no; ig-17969889209981017, repetición electoral en Melilla, 64,9 s; viral 20,5) · descartado: un envío por hora; menciona condena y investigación penal ajenas a verificar
 - 2026-12-08 09:26 UTC · 2 · @vox_es (ig-17997370931848799, comisión de investigación, 78,9 s; viral 27,1) · descartado: demasiado largo y habla de responsabilidades penales no probadas; sin más
 - 2026-12-08 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:29Z con 0 candidatos); sin publicación.
+- 2026-12-08 13:3x UTC (publicación 14:00 Madrid): sin candidatos (radar devolvió 0 detectados)
