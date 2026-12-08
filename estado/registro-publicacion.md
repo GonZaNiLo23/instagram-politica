@@ -275,3 +275,5 @@
 - 2026-12-07T12:30:50.110Z · 099-luz-festivo-8-diciembre: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-07T18:00:47.061Z · 100-pasillo-emergencia-atasco v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgqBeKNMx0G/
 - 2026-12-07T18:00:49.873Z · 100-pasillo-emergencia-atasco: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-08T10:00:44.708Z · am20261208-0926-vox-impugnar-actas-cera v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgrvVDmuGHj/
+- 2026-12-08T10:00:47.830Z · am20261208-0926-vox-impugnar-actas-cera: TikTok en la bandeja de borradores (falta publicarlo desde la app)
