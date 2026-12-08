@@ -1,10 +1,10 @@
 {
   "plantilla": "flash",
-  "duracion": 32.55,
+  "duracion": 33.45,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
-  "subDy": 80,
+  "subDy": 70,
   "musica": {
     "pista": "wallpaper.mp3",
     "volumen": -16
@@ -19,9 +19,9 @@
         "componentes": [
           {
             "tipo": "gancho",
-            "texto": "AVE TARDE: RECLAMA EL 50 %",
+            "texto": "AVE TARDE: RECLAMA EL 50 %",
             "y": 330,
-            "tamano": 110,
+            "tamano": 100,
             "en": -1
           },
           {
@@ -72,21 +72,22 @@
           "notas": [
             "AVE, Avlo, Euromed, Intercity · Renfe"
           ],
-          "credito": "Foto: Bonaventura Leris, CC BY 2.0, Wikimedia Commons"
+          "credito": "Foto: Bonaventura Leris, CC BY 2.0, Wikimedia Commons",
+          "notasTamano": 32
         },
         {
           "tipo": "relojR",
-          "x": 70,
+          "x": 60,
           "y": 960,
-          "ancho": 360,
+          "ancho": 340,
           "en": -1,
           "salta": 0.6
         },
         {
           "tipo": "billeteR",
-          "x": 480,
+          "x": 520,
           "y": 960,
-          "ancho": 420,
+          "ancho": 360,
           "alto": 150,
           "en": -1,
           "parte": 3,
@@ -181,13 +182,13 @@
           "e1": 3.04,
           "e2": 3.86,
           "e3": 4.22,
-          "e4": 2.9
+          "e4": 2.65
         },
         {
           "tipo": "rotulo",
           "texto": "La huelga de su personal no cuenta",
           "y": 940,
-          "en": 2.9,
+          "en": 2.65,
           "tamano": 64
         }
       ]
@@ -260,7 +261,7 @@
     },
     {
       "inicio": 28.19,
-      "fin": 32.55,
+      "fin": 33.45,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
@@ -275,14 +276,19 @@
         {
           "tipo": "billeteR",
           "x": 90,
-          "y": 780,
+          "y": 650,
           "ancho": 860,
           "alto": 140,
           "en": -1,
           "a": 0.1,
-          "b": 0.3,
-          "etiquetaA": "",
-          "etiquetaB": ""
+          "b": 0.3
+        },
+        {
+          "tipo": "abSerie",
+          "a": "A · RECLAMAR",
+          "b": "B · LO DEJO",
+          "y": 840,
+          "en": 0.4
         }
       ]
     }

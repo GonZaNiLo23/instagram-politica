@@ -71,12 +71,13 @@ export const BilleteR: React.FC<{x?: number; y?: number; ancho?: number; alto?: 
         <>
           <g transform={`translate(${-sep} 0)`}>
             <rect x={x} y={y} width={w1} height={alto} rx={22} fill={C.mostaza} stroke={T} strokeWidth={8} />
-            <g transform={`translate(${x + w1 / 2} ${y + alto / 2 + 22}) scale(${1 + 0.4 * g})`}>
-              <text textAnchor="middle" fontFamily={F.titular} fontSize={72} fill={T}>50{NB}%</text>
+            <g transform={`translate(${x + w1 / 2} ${y + alto / 2 + 22}) scale(${1 + 0.12 * g})`}>
+              <text textAnchor="middle" fontFamily={F.titular} fontSize={56} fill={T}>50{NB}%</text>
             </g>
           </g>
           <g transform={`translate(${sep} 0) rotate(${sep * 0.15} ${x + w1 * 1.5} ${y + alto})`}>
             <rect x={x + w1} y={y} width={w1} height={alto} rx={22} fill={C.crema} stroke={T} strokeWidth={8} strokeDasharray="14 10" />
+            <circle cx={x + ancho} cy={y + alto / 2} r={20} fill={C.crema} stroke={T} strokeWidth={8} />
           </g>
         </>
       ) : (
@@ -95,8 +96,8 @@ export const BilleteR: React.FC<{x?: number; y?: number; ancho?: number; alto?: 
         </>
       )}
       {/* muescas del billete */}
-      <circle cx={x} cy={y + alto / 2} r={20} fill={C.crema} stroke={T} strokeWidth={8} />
-      <circle cx={x + ancho} cy={y + alto / 2} r={20} fill={C.crema} stroke={T} strokeWidth={8} />
+      {!mitad && <><circle cx={x} cy={y + alto / 2} r={20} fill={C.crema} stroke={T} strokeWidth={8} />
+      <circle cx={x + ancho} cy={y + alto / 2} r={20} fill={C.crema} stroke={T} strokeWidth={8} /></>}
     </g>, s);
 };
 

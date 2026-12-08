@@ -13,8 +13,8 @@ import {Notas} from './Notas';
  */
 export const Recorte: React.FC<{
   src: string; x?: number; y?: number; ancho?: number; giro?: number; desde?: 'abajo' | 'izquierda' | 'derecha' | 'escala';
-  flota?: boolean; contorno?: number; en?: number; hasta?: number; credito?: string; notas?: string[]; sobre?: 'claro' | 'oscuro';
-}> = ({src, x = 540, y = 820, ancho = 820, giro = -3, desde = 'abajo', flota = true, contorno = 10, en = 0, hasta, credito, notas = [], sobre = 'claro'}) => {
+  flota?: boolean; contorno?: number; en?: number; hasta?: number; credito?: string; notasTamano?: number; notas?: string[]; sobre?: 'claro' | 'oscuro';
+}> = ({src, x = 540, y = 820, ancho = 820, giro = -3, desde = 'abajo', flota = true, contorno = 10, en = 0, hasta, credito, notasTamano = 36, notas = [], sobre = 'claro'}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = useSalida(hasta);
@@ -41,7 +41,7 @@ export const Recorte: React.FC<{
           opacity: Math.min(1, p * 1.5) * s,
         }}
       />
-      {lineas.length ? <Notas lineas={lineas} sobre={sobre} en={en} hasta={hasta} /> : null}
+      {lineas.length ? <Notas lineas={lineas} sobre={sobre} en={en} hasta={hasta} tamano={notasTamano} /> : null}
     </>
   );
 };
