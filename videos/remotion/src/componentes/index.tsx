@@ -71,6 +71,7 @@ import {REGISTRO_098} from './Tabaco';
 import {REGISTRO_100} from './Pasillo';
 import {REGISTRO_101} from './Baliza';
 import {REGISTRO_102} from './Vuelo';
+import {REGISTRO_103} from './Eta';
 import {REGISTRO_083} from './Gordo';
 import {REGISTRO_086} from './Salario';
 import {REGISTRO_080} from './Iva';
@@ -201,6 +202,7 @@ export const REGISTRO: Record<string, React.FC<any>> = {
   ...REGISTRO_100,
   ...REGISTRO_101,
   ...REGISTRO_102,
+  ...REGISTRO_103,
   ...REGISTRO_083,
   ...REGISTRO_086,
   ...REGISTRO_080,

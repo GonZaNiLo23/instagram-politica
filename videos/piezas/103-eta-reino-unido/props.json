@@ -1,0 +1,718 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.23,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "SIN PERMISO, NO EMBARCAS",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "docDni",
+            "tipoDoc": "pasaporte",
+            "x": 540,
+            "y": 960,
+            "esc": 1.5,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "SIN PERMISO, NO EMBARCAS",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 540,
+          "y": 960,
+          "esc": 1.5,
+          "en": -1
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DENEGADO"
+          ],
+          "y": 1000,
+          "x": 540,
+          "tamano": 72,
+          "en": 4.140000000000001,
+          "suave": true,
+          "angulo": -6,
+          "fondo": "#C8553D"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Pasaporte español, no residentes"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.42,
+      "fin": 9.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ETA = autorización electrónica de viaje",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cifraGrandeSerie",
+          "valor": "20 £",
+          "sub": "(gov.uk)",
+          "y": 560,
+          "tam": 150,
+          "en": 1.9599999999999997,
+          "pill": true
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 700,
+          "y": 930,
+          "esc": 1.3,
+          "en": 0.1,
+          "marca": "tick",
+          "marcaEn": 1,
+          "marcaDx": 0,
+          "marcaDy": 190
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: GOV.UK"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 9.9,
+      "fin": 12.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 años o hasta que caduque el pasaporte",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaEta",
+          "y": 800,
+          "en": 0.2,
+          "dur": 2.2,
+          "corte": 0.7
+        }
+      ]
+    },
+    {
+      "inicio": 12.86,
+      "fin": 17.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Respuesta: 1 día, hasta 3 laborables",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "DICIEMBRE",
+          "primer": 1,
+          "dias": 31,
+          "x": 540,
+          "y": 640,
+          "cw": 118,
+          "ch": 84,
+          "diaMin": 14,
+          "diaMax": 20,
+          "en": 0.1,
+          "rellenos": [
+            {
+              "d0": 14,
+              "d1": 14,
+              "en": 1.76,
+              "paso": 0.1
+            },
+            {
+              "d0": 15,
+              "d1": 16,
+              "en": 3.36,
+              "paso": 0.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 17.9,
+      "fin": 23.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Cada viajero, bebés incluidos",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "familiaEta",
+          "y": 780,
+          "en": 0.3,
+          "suma": 3.88
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "4 × 20 £ = 80 £ (cálculo propio, sin reembolso)"
+          ],
+          "en": 0.9,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.7,
+      "fin": 28.25,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "tarjetaEta",
+          "lineas": [
+            "Permiso para vivir,",
+            "trabajar o estudiar"
+          ],
+          "y": 330,
+          "en": 0.05,
+          "tick": 3.52
+        },
+        {
+          "tipo": "tarjetaEta",
+          "lineas": [
+            "Pasaporte británico",
+            "o irlandés"
+          ],
+          "y": 640,
+          "en": 2.1799999999999997,
+          "tick": 0.5
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "permiso",
+          "x": 300,
+          "y": 1010,
+          "esc": 1,
+          "en": 0.4
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 700,
+          "y": 1010,
+          "esc": 1,
+          "en": 2.28
+        }
+      ]
+    },
+    {
+      "inicio": 28.25,
+      "fin": 34.23,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿CON MARGEN O A ÚLTIMA HORA?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 540,
+          "y": 830,
+          "esc": 1.2,
+          "en": -1,
+          "marca": "tick",
+          "marcaEn": 0.4,
+          "marcaDy": 170
+        }
+      ]
+    }
+  ],
+  "id": "103-eta-reino-unido",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Pasaporte",
+      "inicio": 0,
+      "fin": 0.48
+    },
+    {
+      "t": "español,",
+      "inicio": 0.56,
+      "fin": 1.28
+    },
+    {
+      "t": "vuelo",
+      "inicio": 1.36,
+      "fin": 1.627
+    },
+    {
+      "t": "a",
+      "inicio": 1.653,
+      "fin": 1.68
+    },
+    {
+      "t": "Londres.",
+      "inicio": 1.72,
+      "fin": 2.36
+    },
+    {
+      "t": "Sin",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "t": "un",
+      "inicio": 2.68,
+      "fin": 2.72
+    },
+    {
+      "t": "permiso",
+      "inicio": 2.8,
+      "fin": 3.2
+    },
+    {
+      "t": "de",
+      "inicio": 3.24,
+      "fin": 3.28
+    },
+    {
+      "t": "veinte",
+      "inicio": 3.32,
+      "fin": 3.52
+    },
+    {
+      "t": "libras,",
+      "inicio": 3.6,
+      "fin": 4.16
+    },
+    {
+      "t": "no",
+      "inicio": 4.24,
+      "fin": 4.32
+    },
+    {
+      "t": "embarcas.",
+      "inicio": 4.4,
+      "fin": 5.24
+    },
+    {
+      "t": "Es",
+      "inicio": 5.52,
+      "fin": 5.68
+    },
+    {
+      "t": "la",
+      "inicio": 5.92,
+      "fin": 6
+    },
+    {
+      "t": "ETA:",
+      "inicio": 6.08,
+      "fin": 6.8
+    },
+    {
+      "t": "una",
+      "inicio": 6.88,
+      "fin": 6.96
+    },
+    {
+      "t": "autorización",
+      "inicio": 7.08,
+      "fin": 7.6
+    },
+    {
+      "t": "electrónica",
+      "inicio": 7.68,
+      "fin": 8.32
+    },
+    {
+      "t": "ligada",
+      "inicio": 8.44,
+      "fin": 8.72
+    },
+    {
+      "t": "a",
+      "inicio": 8.76,
+      "fin": 8.8
+    },
+    {
+      "t": "tu",
+      "inicio": 8.88,
+      "fin": 8.96
+    },
+    {
+      "t": "pasaporte.",
+      "inicio": 9.04,
+      "fin": 9.8
+    },
+    {
+      "t": "Vale",
+      "inicio": 10,
+      "fin": 10.24
+    },
+    {
+      "t": "dos",
+      "inicio": 10.32,
+      "fin": 10.4
+    },
+    {
+      "t": "años",
+      "inicio": 10.48,
+      "fin": 10.88
+    },
+    {
+      "t": "o",
+      "inicio": 10.96,
+      "fin": 11.04
+    },
+    {
+      "t": "hasta",
+      "inicio": 11.08,
+      "fin": 11.28
+    },
+    {
+      "t": "que",
+      "inicio": 11.36,
+      "fin": 11.44
+    },
+    {
+      "t": "caduque",
+      "inicio": 11.52,
+      "fin": 11.84
+    },
+    {
+      "t": "el",
+      "inicio": 11.88,
+      "fin": 11.92
+    },
+    {
+      "t": "pasaporte.",
+      "inicio": 12,
+      "fin": 12.76
+    },
+    {
+      "t": "La",
+      "inicio": 12.96,
+      "fin": 13.04
+    },
+    {
+      "t": "respuesta",
+      "inicio": 13.28,
+      "fin": 13.52
+    },
+    {
+      "t": "llega",
+      "inicio": 13.56,
+      "fin": 13.76
+    },
+    {
+      "t": "normalmente",
+      "inicio": 13.84,
+      "fin": 14.4
+    },
+    {
+      "t": "en",
+      "inicio": 14.48,
+      "fin": 14.56
+    },
+    {
+      "t": "un",
+      "inicio": 14.6,
+      "fin": 14.64
+    },
+    {
+      "t": "día,",
+      "inicio": 14.72,
+      "fin": 15.12
+    },
+    {
+      "t": "pero",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "t": "puede",
+      "inicio": 15.36,
+      "fin": 15.6
+    },
+    {
+      "t": "tardar",
+      "inicio": 15.64,
+      "fin": 15.92
+    },
+    {
+      "t": "hasta",
+      "inicio": 15.96,
+      "fin": 16.16
+    },
+    {
+      "t": "tres",
+      "inicio": 16.32,
+      "fin": 16.56
+    },
+    {
+      "t": "días",
+      "inicio": 16.64,
+      "fin": 16.88
+    },
+    {
+      "t": "laborables.",
+      "inicio": 16.96,
+      "fin": 17.6
+    },
+    {
+      "t": "La",
+      "inicio": 18,
+      "fin": 18.08
+    },
+    {
+      "t": "necesita",
+      "inicio": 18.12,
+      "fin": 18.64
+    },
+    {
+      "t": "cada",
+      "inicio": 18.72,
+      "fin": 18.88
+    },
+    {
+      "t": "viajero,",
+      "inicio": 18.96,
+      "fin": 19.6
+    },
+    {
+      "t": "bebés",
+      "inicio": 19.68,
+      "fin": 20
+    },
+    {
+      "t": "incluidos:",
+      "inicio": 20.12,
+      "fin": 20.88
+    },
+    {
+      "t": "una",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "t": "familia",
+      "inicio": 21.12,
+      "fin": 21.44
+    },
+    {
+      "t": "de",
+      "inicio": 21.52,
+      "fin": 21.6
+    },
+    {
+      "t": "cuatro",
+      "inicio": 21.68,
+      "fin": 21.92
+    },
+    {
+      "t": "paga",
+      "inicio": 22.08,
+      "fin": 22.32
+    },
+    {
+      "t": "ochenta",
+      "inicio": 22.48,
+      "fin": 22.88
+    },
+    {
+      "t": "libras.",
+      "inicio": 22.96,
+      "fin": 23.76
+    },
+    {
+      "t": "Quien",
+      "inicio": 23.8,
+      "fin": 23.92
+    },
+    {
+      "t": "tenga",
+      "inicio": 24,
+      "fin": 24.16
+    },
+    {
+      "t": "permiso",
+      "inicio": 24.24,
+      "fin": 24.64
+    },
+    {
+      "t": "para",
+      "inicio": 24.72,
+      "fin": 24.8
+    },
+    {
+      "t": "vivir,",
+      "inicio": 24.88,
+      "fin": 25.36
+    },
+    {
+      "t": "trabajar",
+      "inicio": 25.4,
+      "fin": 25.84
+    },
+    {
+      "t": "o",
+      "inicio": 26,
+      "fin": 26.04
+    },
+    {
+      "t": "estudiar",
+      "inicio": 26.08,
+      "fin": 26.48
+    },
+    {
+      "t": "allí,",
+      "inicio": 26.56,
+      "fin": 26.96
+    },
+    {
+      "t": "no",
+      "inicio": 27.04,
+      "fin": 27.12
+    },
+    {
+      "t": "la",
+      "inicio": 27.2,
+      "fin": 27.28
+    },
+    {
+      "t": "necesita.",
+      "inicio": 27.32,
+      "fin": 28.32
+    },
+    {
+      "t": "¿La",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "t": "pedirías",
+      "inicio": 28.48,
+      "fin": 28.96
+    },
+    {
+      "t": "con",
+      "inicio": 29.04,
+      "fin": 29.12
+    },
+    {
+      "t": "semanas",
+      "inicio": 29.2,
+      "fin": 29.52
+    },
+    {
+      "t": "de",
+      "inicio": 29.56,
+      "fin": 29.6
+    },
+    {
+      "t": "margen",
+      "inicio": 29.68,
+      "fin": 30.08
+    },
+    {
+      "t": "o",
+      "inicio": 30.24,
+      "fin": 30.32
+    },
+    {
+      "t": "a",
+      "inicio": 30.36,
+      "fin": 30.4
+    },
+    {
+      "t": "última",
+      "inicio": 30.48,
+      "fin": 30.8
+    },
+    {
+      "t": "hora?",
+      "inicio": 30.88,
+      "fin": 31.52
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 31.56,
+      "fin": 32.08
+    },
+    {
+      "t": "para",
+      "inicio": 32.16,
+      "fin": 32.24
+    },
+    {
+      "t": "estar",
+      "inicio": 32.36,
+      "fin": 32.48
+    },
+    {
+      "t": "informado.",
+      "inicio": 32.56,
+      "fin": 33.28
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.23,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "SIN PERMISO, NO EMBARCAS",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "docDni",
+            "tipoDoc": "pasaporte",
+            "x": 540,
+            "y": 960,
+            "esc": 1.5,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "SIN PERMISO, NO EMBARCAS",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 540,
+          "y": 960,
+          "esc": 1.5,
+          "en": -1
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DENEGADO"
+          ],
+          "y": 1000,
+          "x": 540,
+          "tamano": 72,
+          "en": 4.140000000000001,
+          "suave": true,
+          "angulo": -6,
+          "fondo": "#C8553D"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Pasaporte español, no residentes"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.42,
+      "fin": 9.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ETA = autorización electrónica de viaje",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cifraGrandeSerie",
+          "valor": "20 £",
+          "sub": "(gov.uk)",
+          "y": 560,
+          "tam": 150,
+          "en": 1.9599999999999997,
+          "pill": true
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 700,
+          "y": 930,
+          "esc": 1.3,
+          "en": 0.1,
+          "marca": "tick",
+          "marcaEn": 1,
+          "marcaDx": 0,
+          "marcaDy": 190
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: GOV.UK"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 9.9,
+      "fin": 12.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 años o hasta que caduque el pasaporte",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaEta",
+          "y": 800,
+          "en": 0.2,
+          "dur": 2.2,
+          "corte": 0.7
+        }
+      ]
+    },
+    {
+      "inicio": 12.86,
+      "fin": 17.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Respuesta: 1 día, hasta 3 laborables",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "DICIEMBRE",
+          "primer": 1,
+          "dias": 31,
+          "x": 540,
+          "y": 640,
+          "cw": 118,
+          "ch": 84,
+          "diaMin": 14,
+          "diaMax": 20,
+          "en": 0.1,
+          "rellenos": [
+            {
+              "d0": 14,
+              "d1": 14,
+              "en": 1.76,
+              "paso": 0.1
+            },
+            {
+              "d0": 15,
+              "d1": 16,
+              "en": 3.36,
+              "paso": 0.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 17.9,
+      "fin": 23.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Cada viajero, bebés incluidos",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "familiaEta",
+          "y": 780,
+          "en": 0.3,
+          "suma": 3.88
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "4 × 20 £ = 80 £ (cálculo propio, sin reembolso)"
+          ],
+          "en": 0.9,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.7,
+      "fin": 28.25,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "tarjetaEta",
+          "lineas": [
+            "Permiso para vivir,",
+            "trabajar o estudiar"
+          ],
+          "y": 330,
+          "en": 0.05,
+          "tick": 3.52
+        },
+        {
+          "tipo": "tarjetaEta",
+          "lineas": [
+            "Pasaporte británico",
+            "o irlandés"
+          ],
+          "y": 640,
+          "en": 2.1799999999999997,
+          "tick": 0.5
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "permiso",
+          "x": 300,
+          "y": 1010,
+          "esc": 1,
+          "en": 0.4
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 700,
+          "y": 1010,
+          "esc": 1,
+          "en": 2.28
+        }
+      ]
+    },
+    {
+      "inicio": 28.25,
+      "fin": 34.23,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿CON MARGEN O A ÚLTIMA HORA?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "docDni",
+          "tipoDoc": "pasaporte",
+          "x": 540,
+          "y": 830,
+          "esc": 1.2,
+          "en": -1,
+          "marca": "tick",
+          "marcaEn": 0.4,
+          "marcaDy": 170
+        }
+      ]
+    }
+  ]
+}
