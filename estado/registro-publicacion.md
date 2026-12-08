@@ -279,3 +279,5 @@
 - 2026-12-08T10:00:47.830Z · am20261208-0926-vox-impugnar-actas-cera: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-08T12:31:03.082Z · 102-vuelo-retraso-reclamar v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgsAf7es-o1/
 - 2026-12-08T12:31:05.602Z · 102-vuelo-retraso-reclamar: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-08T18:00:51.316Z · 101-baliza-v16-bulo v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgsmQ4pTKTt/
+- 2026-12-08T18:00:54.452Z · 101-baliza-v16-bulo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
