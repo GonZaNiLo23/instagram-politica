@@ -155,4 +155,8 @@
 
 - [tren, retraso, 104 2026-12-08] Renfe, renfe.com/es/es/ayuda/compromiso-puntualidad abre con WebFetch: AVE/Avlo/Euromed/Intercity 50 % desde 60 min y 100 % >90 (más que el mínimo UE 25/50); Avant y Regional distintos; exclusión de limitaciones de velocidad en billetes desde 31-1-2026. Reglamento 2021/782: BOE DOUE-L-2021-80625 abre (art. 19.1, 19.7, 19.10 en el primer tramo; EUR-Lex vacío). La propuesta daba "25 %" pero Renfe da el doble en AVE.
 
+- [garantía 3 años, TRLGDCU, 106 2026-12-09] BOE-A-2007-20555 con WebFetch offset 300000: arts. 120–122 (120.1 "tres años desde la entrega"; 121.1–2 presunción 2 años, prueba "sobre el empresario"; 122 suspensión). Arts. 123/126 caen en offset 400000 (no leídos). Tique: comunidad.madrid/consumo/garantia-proteccion-compras ("fundamental e imprescindible conservar el tique o factura"). Commons no devolvió fotos útiles de cajas de regalo: usé vectorial.
+
+- [Lotería, décimo, 105 2026-12-09] loteriasyapuestas.es (dossier, normativa, listas, ayuda) da 403 a WebFetch; sí abren: BOE RD 1136/1979 (BOE-A-1979-12628, art. 1: tres meses) y comunidad.madrid/consumo/loteria-navidad-todo-lo-hay-saber (3 meses, fotocopia por persona, capturas WhatsApp, aviso a Loterías + denuncia, 2.000 €). hacienda.gob.es/DocLeyes no responde. Conteo "desde el día siguiente" (23-3 en 2026) solo vía extractos de WebSearch allowed_domains ["loteriasyapuestas.es"].
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
