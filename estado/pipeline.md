@@ -224,3 +224,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 104 | tren-retraso-reclamar | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 3 | 2026-12-09 19:00 (cola) | v3 APROBADO 9/10 |
 | am20261208-0926 | vox-impugnar-actas-cera | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-08 10:00 | sin revisores (decisión 2026-10-29) |
 **2026-12-08 (produccion.yml):** 9-12 cubierto (103 13:30, 104 19:00). Próximo número libre: 105.
+**2026-12-09 (rutina claude.ai):** sin red; 9-12 cubierto (103, 104); 10-12 vacío para produccion.yml. Próximo número libre: 105.

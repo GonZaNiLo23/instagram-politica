@@ -110,3 +110,4 @@
 - 2026-12-07 (2.ª pasada nube): hoy y mañana cubiertos; solo cola + programado-hoy, sin agentes.
 - [nube, 2026-12-08] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. 9-12 para produccion.yml.
 - 2026-12-08: el generador no abre los fotogramas; el revisor sí. Pedirle mirar pie/crédito a 3–5 s con subtítulo de 2 líneas ahorra una vuelta.
+- [nube, 2026-12-09] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. 10-12 para produccion.yml.
