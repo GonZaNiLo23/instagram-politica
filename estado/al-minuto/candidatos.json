@@ -1,5 +1,9668 @@
 {
- "generado": "2026-12-09T13:29:13.948Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2026-12-09T15:31:07.046Z",
+ "total_detectados": 4,
+ "candidatos": [
+  {
+   "id": "ig-17868268980692399",
+   "fuente": "instagram",
+   "cuenta": "@psoe",
+   "nombre": "PSOE",
+   "espacio": "otros",
+   "seguidores": 351388,
+   "fecha": "2026-12-09T14:49:22+0000",
+   "horas": 0.7,
+   "me_gusta": 910,
+   "comentarios": 70,
+   "viral": 429.4,
+   "enlace": "https://www.instagram.com/reel/Dgu05l8AeSy/",
+   "texto": "#AhoraMásQueNunca se necesita al Partido Socialista 🌹❤️",
+   "credito": "Vídeo: @psoe",
+   "duracion": 48.1,
+   "archivo": "ig-17868268980692399.mp4",
+   "frases": [
+    {
+     "inicio": 0,
+     "fin": 7.24,
+     "texto": "Termino por algo que para mí es fundamental, que es agradecer a las 11 mujeres a parte de"
+    },
+    {
+     "inicio": 7.24,
+     "fin": 14.2,
+     "texto": "mí y a los 10 hombres que forman parte de esta comisión gestora, que sabemos que cogemos"
+    },
+    {
+     "inicio": 14.2,
+     "fin": 19.34,
+     "texto": "las riendas del partido en un momento complejo, que es un momento apasionante y que yo les"
+    },
+    {
+     "inicio": 19.34,
+     "fin": 24.54,
+     "texto": "digo algo que creo firmemente. Ahora, más que nunca, se necesita el partido socialista"
+    },
+    {
+     "inicio": 24.54,
+     "fin": 30.84,
+     "texto": "y más que nunca el partido socialista estará en la situación que le ha pedido la ciudadanía,"
+    },
+    {
+     "inicio": 30.84,
+     "fin": 41.44,
+     "texto": "pero con fuerza, con coraje, con garra y evidentemente con trabajando intensamente para resguardar todo"
+    },
+    {
+     "inicio": 41.44,
+     "fin": 46.68,
+     "texto": "que hemos conseguido, pero para que este Gobierno de derecha y de extrema derecha dure"
+    },
+    {
+     "inicio": 46.68,
+     "fin": 47.6,
+     "texto": "lo menos posible."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "Termino",
+     "inicio": 0,
+     "fin": 0.28
+    },
+    {
+     "t": "por",
+     "inicio": 0.28,
+     "fin": 0.76
+    },
+    {
+     "t": "algo",
+     "inicio": 0.76,
+     "fin": 1.1
+    },
+    {
+     "t": "que",
+     "inicio": 1.1,
+     "fin": 1.22
+    },
+    {
+     "t": "para",
+     "inicio": 1.22,
+     "fin": 1.38
+    },
+    {
+     "t": "mí",
+     "inicio": 1.38,
+     "fin": 1.52
+    },
+    {
+     "t": "es",
+     "inicio": 1.52,
+     "fin": 1.64
+    },
+    {
+     "t": "fundamental,",
+     "inicio": 1.64,
+     "fin": 2.12
+    },
+    {
+     "t": "que",
+     "inicio": 2.6,
+     "fin": 2.74
+    },
+    {
+     "t": "es",
+     "inicio": 2.74,
+     "fin": 2.86
+    },
+    {
+     "t": "agradecer",
+     "inicio": 2.86,
+     "fin": 3.54
+    },
+    {
+     "t": "a",
+     "inicio": 3.54,
+     "fin": 4.14
+    },
+    {
+     "t": "las",
+     "inicio": 4.14,
+     "fin": 4.56
+    },
+    {
+     "t": "11",
+     "inicio": 4.56,
+     "fin": 5.88
+    },
+    {
+     "t": "mujeres",
+     "inicio": 5.88,
+     "fin": 6.6
+    },
+    {
+     "t": "a",
+     "inicio": 6.6,
+     "fin": 6.9
+    },
+    {
+     "t": "parte",
+     "inicio": 6.9,
+     "fin": 7.08
+    },
+    {
+     "t": "de",
+     "inicio": 7.08,
+     "fin": 7.24
+    },
+    {
+     "t": "mí",
+     "inicio": 7.24,
+     "fin": 7.4
+    },
+    {
+     "t": "y",
+     "inicio": 7.4,
+     "fin": 7.6
+    },
+    {
+     "t": "a",
+     "inicio": 7.6,
+     "fin": 7.68
+    },
+    {
+     "t": "los",
+     "inicio": 7.68,
+     "fin": 7.86
+    },
+    {
+     "t": "10",
+     "inicio": 7.86,
+     "fin": 8.06
+    },
+    {
+     "t": "hombres",
+     "inicio": 8.06,
+     "fin": 8.42
+    },
+    {
+     "t": "que",
+     "inicio": 8.42,
+     "fin": 8.84
+    },
+    {
+     "t": "forman",
+     "inicio": 8.84,
+     "fin": 9.2
+    },
+    {
+     "t": "parte",
+     "inicio": 9.2,
+     "fin": 9.68
+    },
+    {
+     "t": "de",
+     "inicio": 9.68,
+     "fin": 10.2
+    },
+    {
+     "t": "esta",
+     "inicio": 10.2,
+     "fin": 10.44
+    },
+    {
+     "t": "comisión",
+     "inicio": 10.44,
+     "fin": 11.04
+    },
+    {
+     "t": "gestora,",
+     "inicio": 11.04,
+     "fin": 11.7
+    },
+    {
+     "t": "que",
+     "inicio": 12,
+     "fin": 12.12
+    },
+    {
+     "t": "sabemos",
+     "inicio": 12.12,
+     "fin": 12.56
+    },
+    {
+     "t": "que",
+     "inicio": 12.56,
+     "fin": 13.4
+    },
+    {
+     "t": "cogemos",
+     "inicio": 13.4,
+     "fin": 14.2
+    },
+    {
+     "t": "las",
+     "inicio": 14.2,
+     "fin": 14.36
+    },
+    {
+     "t": "riendas",
+     "inicio": 14.36,
+     "fin": 14.72
+    },
+    {
+     "t": "del",
+     "inicio": 14.72,
+     "fin": 14.9
+    },
+    {
+     "t": "partido",
+     "inicio": 14.9,
+     "fin": 15.2
+    },
+    {
+     "t": "en",
+     "inicio": 15.2,
+     "fin": 15.44
+    },
+    {
+     "t": "un",
+     "inicio": 15.44,
+     "fin": 15.52
+    },
+    {
+     "t": "momento",
+     "inicio": 15.52,
+     "fin": 15.84
+    },
+    {
+     "t": "complejo,",
+     "inicio": 15.84,
+     "fin": 16.58
+    },
+    {
+     "t": "que",
+     "inicio": 16.72,
+     "fin": 16.86
+    },
+    {
+     "t": "es",
+     "inicio": 16.86,
+     "fin": 16.94
+    },
+    {
+     "t": "un",
+     "inicio": 16.94,
+     "fin": 17.04
+    },
+    {
+     "t": "momento",
+     "inicio": 17.04,
+     "fin": 17.34
+    },
+    {
+     "t": "apasionante",
+     "inicio": 17.34,
+     "fin": 18.16
+    },
+    {
+     "t": "y",
+     "inicio": 18.16,
+     "fin": 18.7
+    },
+    {
+     "t": "que",
+     "inicio": 18.7,
+     "fin": 18.82
+    },
+    {
+     "t": "yo",
+     "inicio": 18.82,
+     "fin": 19.06
+    },
+    {
+     "t": "les",
+     "inicio": 19.06,
+     "fin": 19.34
+    },
+    {
+     "t": "digo",
+     "inicio": 19.34,
+     "fin": 19.52
+    },
+    {
+     "t": "algo",
+     "inicio": 19.52,
+     "fin": 19.76
+    },
+    {
+     "t": "que",
+     "inicio": 19.76,
+     "fin": 19.96
+    },
+    {
+     "t": "creo",
+     "inicio": 19.96,
+     "fin": 20.3
+    },
+    {
+     "t": "firmemente.",
+     "inicio": 20.3,
+     "fin": 21.16
+    },
+    {
+     "t": "Ahora,",
+     "inicio": 21.64,
+     "fin": 21.92
+    },
+    {
+     "t": "más",
+     "inicio": 22.08,
+     "fin": 22.18
+    },
+    {
+     "t": "que",
+     "inicio": 22.18,
+     "fin": 22.38
+    },
+    {
+     "t": "nunca,",
+     "inicio": 22.38,
+     "fin": 22.66
+    },
+    {
+     "t": "se",
+     "inicio": 22.88,
+     "fin": 23.08
+    },
+    {
+     "t": "necesita",
+     "inicio": 23.08,
+     "fin": 23.5
+    },
+    {
+     "t": "el",
+     "inicio": 23.5,
+     "fin": 23.64
+    },
+    {
+     "t": "partido",
+     "inicio": 23.64,
+     "fin": 23.84
+    },
+    {
+     "t": "socialista",
+     "inicio": 23.84,
+     "fin": 24.54
+    },
+    {
+     "t": "y",
+     "inicio": 24.54,
+     "fin": 24.94
+    },
+    {
+     "t": "más",
+     "inicio": 24.94,
+     "fin": 25.1
+    },
+    {
+     "t": "que",
+     "inicio": 25.1,
+     "fin": 25.26
+    },
+    {
+     "t": "nunca",
+     "inicio": 25.26,
+     "fin": 25.54
+    },
+    {
+     "t": "el",
+     "inicio": 25.54,
+     "fin": 26.02
+    },
+    {
+     "t": "partido",
+     "inicio": 26.02,
+     "fin": 26.34
+    },
+    {
+     "t": "socialista",
+     "inicio": 26.34,
+     "fin": 27.06
+    },
+    {
+     "t": "estará",
+     "inicio": 27.06,
+     "fin": 28.24
+    },
+    {
+     "t": "en",
+     "inicio": 28.24,
+     "fin": 28.52
+    },
+    {
+     "t": "la",
+     "inicio": 28.52,
+     "fin": 28.62
+    },
+    {
+     "t": "situación",
+     "inicio": 28.62,
+     "fin": 29.04
+    },
+    {
+     "t": "que",
+     "inicio": 29.04,
+     "fin": 29.34
+    },
+    {
+     "t": "le",
+     "inicio": 29.34,
+     "fin": 29.48
+    },
+    {
+     "t": "ha",
+     "inicio": 29.48,
+     "fin": 29.58
+    },
+    {
+     "t": "pedido",
+     "inicio": 29.58,
+     "fin": 29.9
+    },
+    {
+     "t": "la",
+     "inicio": 29.9,
+     "fin": 30.02
+    },
+    {
+     "t": "ciudadanía,",
+     "inicio": 30.02,
+     "fin": 30.84
+    },
+    {
+     "t": "pero",
+     "inicio": 30.84,
+     "fin": 31.08
+    },
+    {
+     "t": "con",
+     "inicio": 31.08,
+     "fin": 31.22
+    },
+    {
+     "t": "fuerza,",
+     "inicio": 31.22,
+     "fin": 31.6
+    },
+    {
+     "t": "con",
+     "inicio": 32.14,
+     "fin": 32.16
+    },
+    {
+     "t": "coraje,",
+     "inicio": 32.16,
+     "fin": 32.66
+    },
+    {
+     "t": "con",
+     "inicio": 33.22,
+     "fin": 33.28
+    },
+    {
+     "t": "garra",
+     "inicio": 33.28,
+     "fin": 34.02
+    },
+    {
+     "t": "y",
+     "inicio": 34.02,
+     "fin": 34.26
+    },
+    {
+     "t": "evidentemente",
+     "inicio": 34.26,
+     "fin": 35.24
+    },
+    {
+     "t": "con",
+     "inicio": 35.24,
+     "fin": 35.7
+    },
+    {
+     "t": "trabajando",
+     "inicio": 35.7,
+     "fin": 36.92
+    },
+    {
+     "t": "intensamente",
+     "inicio": 36.92,
+     "fin": 38.04
+    },
+    {
+     "t": "para",
+     "inicio": 38.04,
+     "fin": 40.28
+    },
+    {
+     "t": "resguardar",
+     "inicio": 40.28,
+     "fin": 41.28
+    },
+    {
+     "t": "todo",
+     "inicio": 41.28,
+     "fin": 41.44
+    },
+    {
+     "t": "que",
+     "inicio": 41.44,
+     "fin": 41.66
+    },
+    {
+     "t": "hemos",
+     "inicio": 41.66,
+     "fin": 41.98
+    },
+    {
+     "t": "conseguido,",
+     "inicio": 41.98,
+     "fin": 42.96
+    },
+    {
+     "t": "pero",
+     "inicio": 42.96,
+     "fin": 43.3
+    },
+    {
+     "t": "para",
+     "inicio": 43.3,
+     "fin": 43.6
+    },
+    {
+     "t": "que",
+     "inicio": 43.6,
+     "fin": 43.76
+    },
+    {
+     "t": "este",
+     "inicio": 43.76,
+     "fin": 44
+    },
+    {
+     "t": "Gobierno",
+     "inicio": 44,
+     "fin": 44.64
+    },
+    {
+     "t": "de",
+     "inicio": 44.64,
+     "fin": 45
+    },
+    {
+     "t": "derecha",
+     "inicio": 45,
+     "fin": 45.38
+    },
+    {
+     "t": "y",
+     "inicio": 45.38,
+     "fin": 45.46
+    },
+    {
+     "t": "de",
+     "inicio": 45.46,
+     "fin": 45.54
+    },
+    {
+     "t": "extrema",
+     "inicio": 45.54,
+     "fin": 45.76
+    },
+    {
+     "t": "derecha",
+     "inicio": 45.76,
+     "fin": 46.26
+    },
+    {
+     "t": "dure",
+     "inicio": 46.26,
+     "fin": 46.68
+    },
+    {
+     "t": "lo",
+     "inicio": 46.68,
+     "fin": 46.96
+    },
+    {
+     "t": "menos",
+     "inicio": 46.96,
+     "fin": 47.18
+    },
+    {
+     "t": "posible.",
+     "inicio": 47.18,
+     "fin": 47.6
+    }
+   ],
+   "habla": true
+  },
+  {
+   "id": "ig-18082538909435633",
+   "fuente": "instagram",
+   "cuenta": "@vox_es",
+   "nombre": "VOX 🇪🇸",
+   "espacio": "afin",
+   "seguidores": 1360186,
+   "fecha": "2026-12-09T14:13:36+0000",
+   "horas": 1.3,
+   "me_gusta": 817,
+   "comentarios": 45,
+   "viral": 51.6,
+   "enlace": "https://www.instagram.com/reel/DguxCf0op3R/",
+   "texto": "🔴 ainhoagarciaflorez anuncia que VOX ha impugnado el resultado del voto extranjero, el resultado del voto CERA en todas las provincias donde ya ha sido computado y el resultado de Melilla. \n\n“Existen ciertas dudas sobre lo ocurrido allí”.",
+   "credito": "Vídeo: @vox_es",
+   "duracion": 49.8,
+   "archivo": "ig-18082538909435633.mp4",
+   "frases": [
+    {
+     "inicio": 0,
+     "fin": 3.72,
+     "texto": "Vox ha impugnado el resultado del voto extranjero,"
+    },
+    {
+     "inicio": 3.84,
+     "fin": 6.7,
+     "texto": "el resultado del voto CERA en todas las provincias"
+    },
+    {
+     "inicio": 6.7,
+     "fin": 8.66,
+     "texto": "donde ya ha sido computado"
+    },
+    {
+     "inicio": 8.66,
+     "fin": 12.14,
+     "texto": "y además ha impugnado el resultado de Melilla."
+    },
+    {
+     "inicio": 12.24,
+     "fin": 15,
+     "texto": "Existen ciertas dudas sobre lo que ha ocurrido allí."
+    },
+    {
+     "inicio": 15.36,
+     "fin": 17.68,
+     "texto": "De hecho, la intención de voto del Partido Socialista"
+    },
+    {
+     "inicio": 17.68,
+     "fin": 21.78,
+     "texto": "con respecto al año 2023 creció un 188%."
+    },
+    {
+     "inicio": 22.16,
+     "fin": 25.24,
+     "texto": "Ha habido mesas electorales donde prácticamente han alcanzado"
+    },
+    {
+     "inicio": 25.24,
+     "fin": 26.88,
+     "texto": "el 100% de la participación"
+    },
+    {
+     "inicio": 26.88,
+     "fin": 30.36,
+     "texto": "con una candidatura a más del 93%."
+    },
+    {
+     "inicio": 30.36,
+     "fin": 33.94,
+     "texto": "Y es que además existen antecedentes"
+    },
+    {
+     "inicio": 33.94,
+     "fin": 36.8,
+     "texto": "en la ciudad autónoma de Melilla de Fraude Electoral."
+    },
+    {
+     "inicio": 36.94,
+     "fin": 40.68,
+     "texto": "En el año 90 tuvo que repetirse las elecciones"
+    },
+    {
+     "inicio": 40.68,
+     "fin": 44.04,
+     "texto": "y ahora mismo hay abierta una investigación"
+    },
+    {
+     "inicio": 44.04,
+     "fin": 47.26,
+     "texto": "por el posible compro de votos"
+    },
+    {
+     "inicio": 47.26,
+     "fin": 49.36,
+     "texto": "de las elecciones del año de 2023."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "Vox",
+     "inicio": 0,
+     "fin": 0.32
+    },
+    {
+     "t": "ha",
+     "inicio": 0.32,
+     "fin": 0.48
+    },
+    {
+     "t": "impugnado",
+     "inicio": 0.48,
+     "fin": 1.04
+    },
+    {
+     "t": "el",
+     "inicio": 1.04,
+     "fin": 1.9
+    },
+    {
+     "t": "resultado",
+     "inicio": 1.9,
+     "fin": 2.66
+    },
+    {
+     "t": "del",
+     "inicio": 2.66,
+     "fin": 2.94
+    },
+    {
+     "t": "voto",
+     "inicio": 2.94,
+     "fin": 3.18
+    },
+    {
+     "t": "extranjero,",
+     "inicio": 3.18,
+     "fin": 3.72
+    },
+    {
+     "t": "el",
+     "inicio": 3.84,
+     "fin": 3.84
+    },
+    {
+     "t": "resultado",
+     "inicio": 3.84,
+     "fin": 4.22
+    },
+    {
+     "t": "del",
+     "inicio": 4.22,
+     "fin": 4.48
+    },
+    {
+     "t": "voto",
+     "inicio": 4.48,
+     "fin": 4.8
+    },
+    {
+     "t": "CERA",
+     "inicio": 4.8,
+     "fin": 5.28
+    },
+    {
+     "t": "en",
+     "inicio": 5.28,
+     "fin": 5.66
+    },
+    {
+     "t": "todas",
+     "inicio": 5.66,
+     "fin": 5.82
+    },
+    {
+     "t": "las",
+     "inicio": 5.82,
+     "fin": 6.14
+    },
+    {
+     "t": "provincias",
+     "inicio": 6.14,
+     "fin": 6.7
+    },
+    {
+     "t": "donde",
+     "inicio": 6.7,
+     "fin": 6.92
+    },
+    {
+     "t": "ya",
+     "inicio": 6.92,
+     "fin": 7.3
+    },
+    {
+     "t": "ha",
+     "inicio": 7.3,
+     "fin": 7.38
+    },
+    {
+     "t": "sido",
+     "inicio": 7.38,
+     "fin": 7.58
+    },
+    {
+     "t": "computado",
+     "inicio": 7.58,
+     "fin": 8.66
+    },
+    {
+     "t": "y",
+     "inicio": 8.66,
+     "fin": 9.04
+    },
+    {
+     "t": "además",
+     "inicio": 9.04,
+     "fin": 9.26
+    },
+    {
+     "t": "ha",
+     "inicio": 9.26,
+     "fin": 9.48
+    },
+    {
+     "t": "impugnado",
+     "inicio": 9.48,
+     "fin": 10.14
+    },
+    {
+     "t": "el",
+     "inicio": 10.14,
+     "fin": 10.48
+    },
+    {
+     "t": "resultado",
+     "inicio": 10.48,
+     "fin": 11.1
+    },
+    {
+     "t": "de",
+     "inicio": 11.1,
+     "fin": 11.76
+    },
+    {
+     "t": "Melilla.",
+     "inicio": 11.76,
+     "fin": 12.14
+    },
+    {
+     "t": "Existen",
+     "inicio": 12.24,
+     "fin": 12.64
+    },
+    {
+     "t": "ciertas",
+     "inicio": 12.64,
+     "fin": 13.22
+    },
+    {
+     "t": "dudas",
+     "inicio": 13.22,
+     "fin": 13.54
+    },
+    {
+     "t": "sobre",
+     "inicio": 13.54,
+     "fin": 13.78
+    },
+    {
+     "t": "lo",
+     "inicio": 13.78,
+     "fin": 13.98
+    },
+    {
+     "t": "que",
+     "inicio": 13.98,
+     "fin": 14.14
+    },
+    {
+     "t": "ha",
+     "inicio": 14.14,
+     "fin": 14.32
+    },
+    {
+     "t": "ocurrido",
+     "inicio": 14.32,
+     "fin": 14.78
+    },
+    {
+     "t": "allí.",
+     "inicio": 14.78,
+     "fin": 15
+    },
+    {
+     "t": "De",
+     "inicio": 15.36,
+     "fin": 15.52
+    },
+    {
+     "t": "hecho,",
+     "inicio": 15.52,
+     "fin": 15.76
+    },
+    {
+     "t": "la",
+     "inicio": 15.92,
+     "fin": 15.98
+    },
+    {
+     "t": "intención",
+     "inicio": 15.98,
+     "fin": 16.36
+    },
+    {
+     "t": "de",
+     "inicio": 16.36,
+     "fin": 16.5
+    },
+    {
+     "t": "voto",
+     "inicio": 16.5,
+     "fin": 16.7
+    },
+    {
+     "t": "del",
+     "inicio": 16.7,
+     "fin": 16.84
+    },
+    {
+     "t": "Partido",
+     "inicio": 16.84,
+     "fin": 17.12
+    },
+    {
+     "t": "Socialista",
+     "inicio": 17.12,
+     "fin": 17.68
+    },
+    {
+     "t": "con",
+     "inicio": 17.68,
+     "fin": 18.04
+    },
+    {
+     "t": "respecto",
+     "inicio": 18.04,
+     "fin": 18.34
+    },
+    {
+     "t": "al",
+     "inicio": 18.34,
+     "fin": 18.58
+    },
+    {
+     "t": "año",
+     "inicio": 18.58,
+     "fin": 18.74
+    },
+    {
+     "t": "2023",
+     "inicio": 18.74,
+     "fin": 19.44
+    },
+    {
+     "t": "creció",
+     "inicio": 19.44,
+     "fin": 20.24
+    },
+    {
+     "t": "un",
+     "inicio": 20.24,
+     "fin": 20.4
+    },
+    {
+     "t": "188%.",
+     "inicio": 20.4,
+     "fin": 21.78
+    },
+    {
+     "t": "Ha",
+     "inicio": 22.16,
+     "fin": 22.48
+    },
+    {
+     "t": "habido",
+     "inicio": 22.48,
+     "fin": 22.62
+    },
+    {
+     "t": "mesas",
+     "inicio": 22.62,
+     "fin": 23.06
+    },
+    {
+     "t": "electorales",
+     "inicio": 23.06,
+     "fin": 23.62
+    },
+    {
+     "t": "donde",
+     "inicio": 23.62,
+     "fin": 23.86
+    },
+    {
+     "t": "prácticamente",
+     "inicio": 23.86,
+     "fin": 24.48
+    },
+    {
+     "t": "han",
+     "inicio": 24.48,
+     "fin": 24.78
+    },
+    {
+     "t": "alcanzado",
+     "inicio": 24.78,
+     "fin": 25.24
+    },
+    {
+     "t": "el",
+     "inicio": 25.24,
+     "fin": 25.42
+    },
+    {
+     "t": "100",
+     "inicio": 25.42,
+     "fin": 25.62
+    },
+    {
+     "t": "%",
+     "inicio": 25.62,
+     "fin": 25.94
+    },
+    {
+     "t": "de",
+     "inicio": 25.94,
+     "fin": 26.1
+    },
+    {
+     "t": "la",
+     "inicio": 26.1,
+     "fin": 26.18
+    },
+    {
+     "t": "participación",
+     "inicio": 26.18,
+     "fin": 26.88
+    },
+    {
+     "t": "con",
+     "inicio": 26.88,
+     "fin": 27.38
+    },
+    {
+     "t": "una",
+     "inicio": 27.38,
+     "fin": 27.58
+    },
+    {
+     "t": "candidatura",
+     "inicio": 27.58,
+     "fin": 28.2
+    },
+    {
+     "t": "a",
+     "inicio": 28.2,
+     "fin": 28.48
+    },
+    {
+     "t": "más",
+     "inicio": 28.48,
+     "fin": 28.62
+    },
+    {
+     "t": "del",
+     "inicio": 28.62,
+     "fin": 28.78
+    },
+    {
+     "t": "93%.",
+     "inicio": 28.78,
+     "fin": 30.36
+    },
+    {
+     "t": "Y",
+     "inicio": 30.36,
+     "fin": 31.3
+    },
+    {
+     "t": "es",
+     "inicio": 31.3,
+     "fin": 31.42
+    },
+    {
+     "t": "que",
+     "inicio": 31.42,
+     "fin": 31.52
+    },
+    {
+     "t": "además",
+     "inicio": 31.52,
+     "fin": 31.76
+    },
+    {
+     "t": "existen",
+     "inicio": 31.76,
+     "fin": 33.24
+    },
+    {
+     "t": "antecedentes",
+     "inicio": 33.24,
+     "fin": 33.94
+    },
+    {
+     "t": "en",
+     "inicio": 33.94,
+     "fin": 34.2
+    },
+    {
+     "t": "la",
+     "inicio": 34.2,
+     "fin": 34.28
+    },
+    {
+     "t": "ciudad",
+     "inicio": 34.28,
+     "fin": 34.46
+    },
+    {
+     "t": "autónoma",
+     "inicio": 34.46,
+     "fin": 35.12
+    },
+    {
+     "t": "de",
+     "inicio": 35.12,
+     "fin": 35.34
+    },
+    {
+     "t": "Melilla",
+     "inicio": 35.34,
+     "fin": 35.88
+    },
+    {
+     "t": "de",
+     "inicio": 35.88,
+     "fin": 36.06
+    },
+    {
+     "t": "Fraude",
+     "inicio": 36.06,
+     "fin": 36.38
+    },
+    {
+     "t": "Electoral.",
+     "inicio": 36.38,
+     "fin": 36.8
+    },
+    {
+     "t": "En",
+     "inicio": 36.94,
+     "fin": 37
+    },
+    {
+     "t": "el",
+     "inicio": 37,
+     "fin": 37.08
+    },
+    {
+     "t": "año",
+     "inicio": 37.08,
+     "fin": 37.22
+    },
+    {
+     "t": "90",
+     "inicio": 37.22,
+     "fin": 37.48
+    },
+    {
+     "t": "tuvo",
+     "inicio": 37.48,
+     "fin": 38.14
+    },
+    {
+     "t": "que",
+     "inicio": 38.14,
+     "fin": 38.38
+    },
+    {
+     "t": "repetirse",
+     "inicio": 38.38,
+     "fin": 39.22
+    },
+    {
+     "t": "las",
+     "inicio": 39.22,
+     "fin": 40.08
+    },
+    {
+     "t": "elecciones",
+     "inicio": 40.08,
+     "fin": 40.68
+    },
+    {
+     "t": "y",
+     "inicio": 40.68,
+     "fin": 41.24
+    },
+    {
+     "t": "ahora",
+     "inicio": 41.24,
+     "fin": 41.4
+    },
+    {
+     "t": "mismo",
+     "inicio": 41.4,
+     "fin": 41.72
+    },
+    {
+     "t": "hay",
+     "inicio": 41.72,
+     "fin": 42.06
+    },
+    {
+     "t": "abierta",
+     "inicio": 42.06,
+     "fin": 42.96
+    },
+    {
+     "t": "una",
+     "inicio": 42.96,
+     "fin": 43.22
+    },
+    {
+     "t": "investigación",
+     "inicio": 43.22,
+     "fin": 44.04
+    },
+    {
+     "t": "por",
+     "inicio": 44.04,
+     "fin": 44.34
+    },
+    {
+     "t": "el",
+     "inicio": 44.34,
+     "fin": 44.44
+    },
+    {
+     "t": "posible",
+     "inicio": 44.44,
+     "fin": 44.82
+    },
+    {
+     "t": "compro",
+     "inicio": 44.82,
+     "fin": 45.76
+    },
+    {
+     "t": "de",
+     "inicio": 45.76,
+     "fin": 45.92
+    },
+    {
+     "t": "votos",
+     "inicio": 45.92,
+     "fin": 47.26
+    },
+    {
+     "t": "de",
+     "inicio": 47.26,
+     "fin": 47.68
+    },
+    {
+     "t": "las",
+     "inicio": 47.68,
+     "fin": 47.82
+    },
+    {
+     "t": "elecciones",
+     "inicio": 47.82,
+     "fin": 48.22
+    },
+    {
+     "t": "del",
+     "inicio": 48.22,
+     "fin": 48.44
+    },
+    {
+     "t": "año",
+     "inicio": 48.44,
+     "fin": 48.58
+    },
+    {
+     "t": "de",
+     "inicio": 48.58,
+     "fin": 48.74
+    },
+    {
+     "t": "2023.",
+     "inicio": 48.74,
+     "fin": 49.36
+    }
+   ],
+   "habla": true
+  },
+  {
+   "id": "moncloa-091226-rueda-prensa-ministros",
+   "fuente": "moncloa",
+   "cuenta": "La Moncloa",
+   "espacio": "gobierno",
+   "fecha": "2026-12-09T15:31:07.046Z",
+   "viral": 50,
+   "enlace": "https://www.lamoncloa.gob.es/multimedia/videos/consejoministros/Paginas/2026/091226-rueda-prensa-ministros.aspx",
+   "texto": "La Moncloa. Rueda de prensa tras el Consejo de Ministros: Elma Saiz | 09/12/2026 [Vídeos/Consejo de Ministros]",
+   "credito": "Vídeo: La Moncloa",
+   "duracion": 600.1,
+   "archivo": "moncloa-091226-rueda-prensa-ministros.mp4",
+   "frases": [
+    {
+     "inicio": 18.5,
+     "fin": 23.94,
+     "texto": "¿Qué tal? Buenos días a todos. Muchas gracias por acudir a esta rueda de prensa. Espero que"
+    },
+    {
+     "inicio": 23.94,
+     "fin": 29.6,
+     "texto": "hayan podido descansar estos días, aunque la actualidad política está siendo intensa"
+    },
+    {
+     "inicio": 29.6,
+     "fin": 32.3,
+     "texto": "nocesa, así que supongo que han estado trabajando también algunos de ustedes."
+    },
+    {
+     "inicio": 32.74,
+     "fin": 37.32,
+     "texto": "El Gobierno de España ha decidido, en su reunión de este miércoles, del Consejo de"
+    },
+    {
+     "inicio": 37.32,
+     "fin": 43.2,
+     "texto": "Ministros, impugnar ante el Tribunal Constitucional dos convocatorias de ayudas culturales de"
+    },
+    {
+     "inicio": 43.2,
+     "fin": 48.96,
+     "texto": "Castilla y León al considerar, que podrían vulnerar hasta cuatro artículos de la Constitución"
+    },
+    {
+     "inicio": 48.96,
+     "fin": 53.82,
+     "texto": "Española, al considerar, efectivamente, que determinadas cláusulas restringen la libertad"
+    },
+    {
+     "inicio": 53.82,
+     "fin": 62.54,
+     "texto": "ideológica, la libertad de expresión y la creación artística. ¿Sí? ¿Se escucha bien? Muy"
+    },
+    {
+     "inicio": 62.54,
+     "fin": 71.79,
+     "texto": "bajito. Bueno, pues esperamos unos segundos y así, si quieren, recomienzo con esta impugnación."
+    },
+    {
+     "inicio": 71.93,
+     "fin": 75.01,
+     "texto": "Ahora sí que se escucha bien, ¿verdad? Bueno, les decía que hemos decidido,"
+    },
+    {
+     "inicio": 75.01,
+     "fin": 80.61,
+     "texto": "en su reunión de este miércoles, del Consejo de Ministros impugnar ante el Tribunal Constitucional"
+    },
+    {
+     "inicio": 80.61,
+     "fin": 84.87,
+     "texto": "dos convocatorias de ayudas culturales de Castilla y León, que podrían vulnerar hasta"
+    },
+    {
+     "inicio": 84.87,
+     "fin": 89.69,
+     "texto": "cuatro artículos de la Constitución Española, al considerar que determinadas cláusulas restringen"
+    },
+    {
+     "inicio": 89.69,
+     "fin": 95.15,
+     "texto": "la libertad ideológica, la libertad de expresión y la creación artística. La impugnación"
+    },
+    {
+     "inicio": 95.15,
+     "fin": 99.95,
+     "texto": "afecta a las exigencias de neutralidad institucional y ausencia de adoctrinamiento"
+    },
+    {
+     "inicio": 99.95,
+     "fin": 104.45,
+     "texto": "ideológico que aparecen en las convocatorias de la Consejería de Cultura, Turismo"
+    },
+    {
+     "inicio": 104.45,
+     "fin": 112.25,
+     "texto": "y Deportes, el 7 de octubre de 2026, para cortometrajes, largometrajes, documentales, ficción y pilotos"
+    },
+    {
+     "inicio": 112.25,
+     "fin": 116.87,
+     "texto": "de series de animación y televisión. Los motivos de inconstitucionalidad que se alegan son"
+    },
+    {
+     "inicio": 116.87,
+     "fin": 121.71,
+     "texto": "los siguientes. Se establece un deber a los beneficiarios en relación con la ejecución"
+    },
+    {
+     "inicio": 121.71,
+     "fin": 126.41,
+     "texto": "de la subvención que implica, de facto, la exclusión de la financiación pública"
+    },
+    {
+     "inicio": 126.41,
+     "fin": 130.49,
+     "texto": "de ciertas producciones artísticas. Según era, entre otros, la libertad de creación"
+    },
+    {
+     "inicio": 130.49,
+     "fin": 135.77,
+     "texto": "artística en conexión con la libertad ideológica, la libertad de expresión, la igualdad y no"
+    },
+    {
+     "inicio": 135.77,
+     "fin": 140.59,
+     "texto": "discriminación por opinión política y el mandato de promover el acceso a la cultura."
+    },
+    {
+     "inicio": 141.45,
+     "fin": 147.61,
+     "texto": "Una democracia plural debe proteger también las expresiones culturales incómodas, críticas o"
+    },
+    {
+     "inicio": 147.61,
+     "fin": 152.71,
+     "texto": "discrepantes. La Administración Pública no puede utilizar las subvenciones para establecer"
+    },
+    {
+     "inicio": 152.71,
+     "fin": 158.25,
+     "texto": "filtros ideológicos que, en la práctica, condicionen qué historia se pueden contar,"
+    },
+    {
+     "inicio": 158.25,
+     "fin": 164.13,
+     "texto": "qué obras pueden recibir financiación o qué expresiones artísticas tienen cabida."
+    },
+    {
+     "inicio": 165.11,
+     "fin": 170.13,
+     "texto": "En relación con la situación de Ceuta, pasando a otra cuestión, saben que esta misma mañana hemos"
+    },
+    {
+     "inicio": 170.13,
+     "fin": 175.13,
+     "texto": "celebrado el comité especializado de la situación sobre Ceuta y quiero compartir también los"
+    },
+    {
+     "inicio": 175.13,
+     "fin": 181.91,
+     "texto": "últimos datos actualizados a 7 de diciembre. Desde el pasado 30 de julio, 7.487 personas"
+    },
+    {
+     "inicio": 181.91,
+     "fin": 187.17,
+     "texto": "adultas han pasado por el dispositivo de triaje, son 173 más que en el último balance."
+    },
+    {
+     "inicio": 187.76,
+     "fin": 194.41,
+     "texto": "En cuanto a los retornos, las expulsiones y las devoluciones, la cifra acumulada asciende a 18.793"
+    },
+    {
+     "inicio": 194.41,
+     "fin": 201.15,
+     "texto": "personas, de ellas 17.850 y 3 han regresado voluntariamente a Marruecos desde el 10 de agosto,"
+    },
+    {
+     "inicio": 201.57,
+     "fin": 207.39,
+     "texto": "332 han sido expulsadas y 608 han sido objeto de devolución. En cuanto a los recursos de"
+    },
+    {
+     "inicio": 207.39,
+     "fin": 213.51,
+     "texto": "acogida, dispone el estado actualmente de 5.899 plazas de las que se encuentran ocupadas"
+    },
+    {
+     "inicio": 213.51,
+     "fin": 221.33,
+     "texto": "3.974. Respecto a los menores, el sistema de protección de Ceuta atiende actualmente a 3.896"
+    },
+    {
+     "inicio": 221.33,
+     "fin": 228.59,
+     "texto": "niños y niñas y adolescentes. Hasta la fecha 407 han sido reúbicados en Península, 191"
+    },
+    {
+     "inicio": 228.59,
+     "fin": 233.03,
+     "texto": "mediante procedimientos de la agrupación familiar y otros 216 en distintas comunidades autónomas"
+    },
+    {
+     "inicio": 233.03,
+     "fin": 238.71,
+     "texto": "en aplicación de, como saben, la reforma de la Lídea Estranjería. Estos datos vienen a"
+    },
+    {
+     "inicio": 238.71,
+     "fin": 243.35,
+     "texto": "demostrar el trabajo que se sigue realizando para atender la situación en Ceuta, reforzando"
+    },
+    {
+     "inicio": 243.35,
+     "fin": 247.95,
+     "texto": "los recursos disponibles y avanzando en esa respuesta coordinada necesaria entre distintas"
+    },
+    {
+     "inicio": 247.95,
+     "fin": 254.07,
+     "texto": "administraciones. Antes de concluir, me gustaría destacar que el Gobierno de España en funciones"
+    },
+    {
+     "inicio": 254.07,
+     "fin": 259.39,
+     "texto": "está cumpliendo escurpulosamente con la legalidad vigente y con lo que establece"
+    },
+    {
+     "inicio": 259.39,
+     "fin": 266.31,
+     "texto": "la Ley 50-1997 del Gobierno. Desde el primer momento, el presidente en funciones,"
+    },
+    {
+     "inicio": 266.31,
+     "fin": 272.45,
+     "texto": "Pedro Sánchez, ha asegurado que el traspaso de poderes sería ejemplar y todos los departamentos"
+    },
+    {
+     "inicio": 272.45,
+     "fin": 279.27,
+     "texto": "ministeriales trabajamos para que así sea. Los cambios de Gobierno son la norma y no"
+    },
+    {
+     "inicio": 279.27,
+     "fin": 284.21,
+     "texto": "una excepción en un sistema democrático como el español. Este Gobierno ha demostrado"
+    },
+    {
+     "inicio": 284.21,
+     "fin": 289.61,
+     "texto": "siempre una profunda convicción democrática y un compromiso claro con España. Y este"
+    },
+    {
+     "inicio": 289.61,
+     "fin": 295.69,
+     "texto": "traspaso, lo dijimos desde el primer momento, no va a ser una excepción. Hay que recordar"
+    },
+    {
+     "inicio": 295.69,
+     "fin": 299.57,
+     "texto": "que las responsabilidades y límites de un Gobierno en funciones no las establecen ni"
+    },
+    {
+     "inicio": 299.57,
+     "fin": 306.37,
+     "texto": "el gobierno entrante ni el gobierno saliente, lo establece el marco legal vigente. Por tanto,"
+    },
+    {
+     "inicio": 306.49,
+     "fin": 311.17,
+     "texto": "no vamos a atender peticiones que excedan de ese marco jurídico o que pongan en tela"
+    },
+    {
+     "inicio": 311.17,
+     "fin": 316.93,
+     "texto": "de juicio el buen hacer de las instituciones y del conjunto de trabajadores y trabajadoras"
+    },
+    {
+     "inicio": 316.93,
+     "fin": 321.27,
+     "texto": "públicas. Por este motivo no comprendemos las exigencias sobre un traspaso al que"
+    },
+    {
+     "inicio": 321.27,
+     "fin": 326.41,
+     "texto": "ya nos hemos comprometido a realizar de manera ejemplar y como no puede ser de otra manera"
+    },
+    {
+     "inicio": 326.41,
+     "fin": 331.47,
+     "texto": "con altura de miras, una actitud que lamentablemente no hemos encontrado en la oposición a lo largo"
+    },
+    {
+     "inicio": 331.47,
+     "fin": 335.87,
+     "texto": "de estos años de legislatura. Quedó sí, ahora ya, a su disposición para cualquier"
+    },
+    {
+     "inicio": 335.87,
+     "fin": 336.23,
+     "texto": "pregunta."
+    },
+    {
+     "inicio": 342.42,
+     "fin": 347.22,
+     "texto": "Gracias, portavoz. Quería saber si ya hay fecha para la reunión pentiente entre"
+    },
+    {
+     "inicio": 347.88,
+     "fin": 353.76,
+     "texto": "Sánchez y Alberto Núñez Feijo. Y llevamos semanas preguntándole por el posible"
+    },
+    {
+     "inicio": 353.76,
+     "fin": 359.96,
+     "texto": "indulto al exfiscal general, el PP les ha pedido que no lo hagan. Quería saber cuándo tienen"
+    },
+    {
+     "inicio": 359.96,
+     "fin": 364.42,
+     "texto": "previsto tomar la decisión. Y por último, acabamos de saber que Vox ha presentado recursos"
+    },
+    {
+     "inicio": 364.42,
+     "fin": 370.42,
+     "texto": "en todas las juntas electorales provinciales por el voto CERA a favor según Vox del Partido"
+    },
+    {
+     "inicio": 370.42,
+     "fin": 372.68,
+     "texto": "Socialista. Quería una valoración. Gracias."
+    },
+    {
+     "inicio": 373.72,
+     "fin": 378.46,
+     "texto": "Bueno, como saben yo traigo esta mesa y a contar y a compartir con ustedes los"
+    },
+    {
+     "inicio": 378.46,
+     "fin": 382.58,
+     "texto": "asuntos que se abordan el Consejo de Ministros y esto es lo que les he contado en el"
+    },
+    {
+     "inicio": 382.58,
+     "fin": 386.36,
+     "texto": "día de hoy. Veremos en los próximos Consejos de Ministros la semana que viene"
+    },
+    {
+     "inicio": 386.36,
+     "fin": 391.26,
+     "texto": "habrá, también el próximo 21 de diciembre y luego ya, como saben a partir del día"
+    },
+    {
+     "inicio": 391.26,
+     "fin": 395.62,
+     "texto": "23 de diciembre, eso ya después de la Constitución de las Cortes no solamente"
+    },
+    {
+     "inicio": 395.62,
+     "fin": 401.86,
+     "texto": "depende del gobierno en funciones. Los gabinetes están trabajando en"
+    },
+    {
+     "inicio": 401.86,
+     "fin": 404.7,
+     "texto": "relación a la reunión que usted es para la que me pregunta, para cuadrar"
+    },
+    {
+     "inicio": 404.7,
+     "fin": 409.7,
+     "texto": "agendas y será en los próximos días, como le digo ya se está trabajando para"
+    },
+    {
+     "inicio": 409.7,
+     "fin": 414.48,
+     "texto": "cuadrar agendas. Y bueno, yo insisto y ya lo he dicho en más de una ocasión, me"
+    },
+    {
+     "inicio": 414.48,
+     "fin": 419.2,
+     "texto": "parece una irresponsabilidad por poner en cuestión el sistema electoral de"
+    },
+    {
+     "inicio": 419.2,
+     "fin": 422.64,
+     "texto": "nuestro país es un sistema absolutamente garantista, es un ejemplo en el"
+    },
+    {
+     "inicio": 422.64,
+     "fin": 426.6,
+     "texto": "mundo y desde luego me parece de una irresponsabilidad manifiesta pero bueno"
+    },
+    {
+     "inicio": 426.6,
+     "fin": 431.92,
+     "texto": "con total tranquilidad es lo que le puedo decir el sentido y a partir de"
+    },
+    {
+     "inicio": 431.92,
+     "fin": 435.76,
+     "texto": "ahí pues que cada uno haga sus procedimientos."
+    },
+    {
+     "inicio": 454.41,
+     "fin": 459.77,
+     "texto": "Sí, buenas tardes, muchas gracias. Ministra, cuando ha dicho que no se van a"
+    },
+    {
+     "inicio": 459.77,
+     "fin": 468.71,
+     "texto": "atender peticiones que excedan, puede concretar alguna petición concreta que le"
+    },
+    {
+     "inicio": 468.71,
+     "fin": 474.27,
+     "texto": "parece al gobierno en funciones que excede y luego qué diferencia hay, aparte de"
+    },
+    {
+     "inicio": 474.27,
+     "fin": 478.35,
+     "texto": "que se ha hecho público, bueno los documentos que se intercambian los"
+    },
+    {
+     "inicio": 478.35,
+     "fin": 482.45,
+     "texto": "gabinetes, qué diferencias hay entre este traspaso de poderes con un"
+    },
+    {
+     "inicio": 482.45,
+     "fin": 485.73,
+     "texto": "intercambio de documentos al que pueda haber, aparte de que se hacen públicos al"
+    },
+    {
+     "inicio": 485.73,
+     "fin": 490.75,
+     "texto": "que pueda haber habido en otros gobiernos, en el último que fue una moción de"
+    },
+    {
+     "inicio": 490.75,
+     "fin": 494.37,
+     "texto": "censura, sino en los anteriores traspasos de poderes con el tiempo para"
+    },
+    {
+     "inicio": 495.27,
+     "fin": 498.61,
+     "texto": "acometer ese traspaso en concreto. Muchas gracias."
+    },
+    {
+     "inicio": 498.99,
+     "fin": 503.27,
+     "texto": "La ley obliga a facilitar el traspaso y es lo que estamos haciendo, este"
+    },
+    {
+     "inicio": 503.27,
+     "fin": 508.35,
+     "texto": "gobierno se va a adecuar escrupulosamente al marco legal que es el"
+    },
+    {
+     "inicio": 508.35,
+     "fin": 512.55,
+     "texto": "que fija efectivamente ese traspaso, pero lo que no torga la ley a ningún"
+    },
+    {
+     "inicio": 512.55,
+     "fin": 518.03,
+     "texto": "partido político es o a sus candidatos al derecho a gobernar de una manera"
+    },
+    {
+     "inicio": 518.03,
+     "fin": 523.19,
+     "texto": "anticipada. Insisto, este gobierno se va a adecuar al marco legalmente"
+    },
+    {
+     "inicio": 523.19,
+     "fin": 527.97,
+     "texto": "establecido con total transparencia y le voy a decir más, fíjese, este"
+    },
+    {
+     "inicio": 527.97,
+     "fin": 533.35,
+     "texto": "gobierno va a dejar un legado que ningún otro gobierno en democracia ha"
+    },
+    {
+     "inicio": 533.35,
+     "fin": 537.17,
+     "texto": "dejado en términos económicos, en términos de derechos, en términos de"
+    },
+    {
+     "inicio": 537.17,
+     "fin": 542.39,
+     "texto": "avances sociales. Y eso es, la actitud, cuando hay un traspaso entre dos"
+    },
+    {
+     "inicio": 542.39,
+     "fin": 545.55,
+     "texto": "partes, la actitud del gobierno saliente desde luego es de total"
+    },
+    {
+     "inicio": 546.13,
+     "fin": 550.69,
+     "texto": "transparencia y efectivamente adecuándonos al marco legal establecido."
+    },
+    {
+     "inicio": 557.9,
+     "fin": 563.54,
+     "texto": "Buenas tardes ministra. Entonces, ¿qué consideran en el gobierno que hay"
+    },
+    {
+     "inicio": 563.54,
+     "fin": 567.72,
+     "texto": "detrás de esa desconfianza del Partido Popular? Ellos, por otro lado, están"
+    },
+    {
+     "inicio": 567.72,
+     "fin": 571.86,
+     "texto": "hablando de deslealtad por la filtración de ese documento, en"
+    },
+    {
+     "inicio": 571.86,
+     "fin": 574.16,
+     "texto": "un momento en el que también paralelamente se están produciendo contactos"
+    },
+    {
+     "inicio": 574.16,
+     "fin": 579.08,
+     "texto": "entre PP y Vox para decarar a la formación de ese posible gobierno, que"
+    },
+    {
+     "inicio": 579.08,
+     "fin": 583.86,
+     "texto": "habría detrás de esa desconfianza para poner el foco en ese documento."
+    },
+    {
+     "inicio": 584,
+     "fin": 587.7,
+     "texto": "Y por otro lado, me gustaría preguntarle si han hecho algún tipo de análisis,"
+    },
+    {
+     "inicio": 587.84,
+     "fin": 591.26,
+     "texto": "algún tipo de reflexión en el gobierno en funciones sobre los resultados"
+    },
+    {
+     "inicio": 592.04,
+     "fin": 595.78,
+     "texto": "en Alemania, el ascenso de la extrema derecha en Alemania."
+    },
+    {
+     "inicio": 595.78,
+     "fin": 599.96,
+     "texto": "Me gustaría saber qué supone para ustedes ese..."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "¿Qué",
+     "inicio": 18.5,
+     "fin": 19.06
+    },
+    {
+     "t": "tal?",
+     "inicio": 19.06,
+     "fin": 19.26
+    },
+    {
+     "t": "Buenos",
+     "inicio": 19.38,
+     "fin": 19.44
+    },
+    {
+     "t": "días",
+     "inicio": 19.44,
+     "fin": 19.82
+    },
+    {
+     "t": "a",
+     "inicio": 19.82,
+     "fin": 20.6
+    },
+    {
+     "t": "todos.",
+     "inicio": 20.6,
+     "fin": 20.88
+    },
+    {
+     "t": "Muchas",
+     "inicio": 21.16,
+     "fin": 21.52
+    },
+    {
+     "t": "gracias",
+     "inicio": 21.52,
+     "fin": 21.8
+    },
+    {
+     "t": "por",
+     "inicio": 21.8,
+     "fin": 22.06
+    },
+    {
+     "t": "acudir",
+     "inicio": 22.06,
+     "fin": 22.32
+    },
+    {
+     "t": "a",
+     "inicio": 22.32,
+     "fin": 22.44
+    },
+    {
+     "t": "esta",
+     "inicio": 22.44,
+     "fin": 22.56
+    },
+    {
+     "t": "rueda",
+     "inicio": 22.56,
+     "fin": 22.76
+    },
+    {
+     "t": "de",
+     "inicio": 22.76,
+     "fin": 22.88
+    },
+    {
+     "t": "prensa.",
+     "inicio": 22.88,
+     "fin": 23.34
+    },
+    {
+     "t": "Espero",
+     "inicio": 23.66,
+     "fin": 23.8
+    },
+    {
+     "t": "que",
+     "inicio": 23.8,
+     "fin": 23.94
+    },
+    {
+     "t": "hayan",
+     "inicio": 23.94,
+     "fin": 24.06
+    },
+    {
+     "t": "podido",
+     "inicio": 24.06,
+     "fin": 24.26
+    },
+    {
+     "t": "descansar",
+     "inicio": 24.26,
+     "fin": 24.82
+    },
+    {
+     "t": "estos",
+     "inicio": 24.82,
+     "fin": 25.08
+    },
+    {
+     "t": "días,",
+     "inicio": 25.08,
+     "fin": 25.4
+    },
+    {
+     "t": "aunque",
+     "inicio": 26.12,
+     "fin": 26.36
+    },
+    {
+     "t": "la",
+     "inicio": 26.36,
+     "fin": 26.96
+    },
+    {
+     "t": "actualidad",
+     "inicio": 26.96,
+     "fin": 27.28
+    },
+    {
+     "t": "política",
+     "inicio": 27.28,
+     "fin": 27.64
+    },
+    {
+     "t": "está",
+     "inicio": 27.64,
+     "fin": 28.1
+    },
+    {
+     "t": "siendo",
+     "inicio": 28.1,
+     "fin": 28.48
+    },
+    {
+     "t": "intensa",
+     "inicio": 28.48,
+     "fin": 29.6
+    },
+    {
+     "t": "nocesa,",
+     "inicio": 29.6,
+     "fin": 30.06
+    },
+    {
+     "t": "así",
+     "inicio": 30.22,
+     "fin": 30.24
+    },
+    {
+     "t": "que",
+     "inicio": 30.24,
+     "fin": 30.38
+    },
+    {
+     "t": "supongo",
+     "inicio": 30.38,
+     "fin": 30.7
+    },
+    {
+     "t": "que",
+     "inicio": 30.7,
+     "fin": 30.82
+    },
+    {
+     "t": "han",
+     "inicio": 30.82,
+     "fin": 30.9
+    },
+    {
+     "t": "estado",
+     "inicio": 30.9,
+     "fin": 31.04
+    },
+    {
+     "t": "trabajando",
+     "inicio": 31.04,
+     "fin": 31.34
+    },
+    {
+     "t": "también",
+     "inicio": 31.34,
+     "fin": 31.64
+    },
+    {
+     "t": "algunos",
+     "inicio": 31.64,
+     "fin": 31.92
+    },
+    {
+     "t": "de",
+     "inicio": 31.92,
+     "fin": 32.02
+    },
+    {
+     "t": "ustedes.",
+     "inicio": 32.02,
+     "fin": 32.3
+    },
+    {
+     "t": "El",
+     "inicio": 32.74,
+     "fin": 32.92
+    },
+    {
+     "t": "Gobierno",
+     "inicio": 32.92,
+     "fin": 33.06
+    },
+    {
+     "t": "de",
+     "inicio": 33.06,
+     "fin": 33.24
+    },
+    {
+     "t": "España",
+     "inicio": 33.24,
+     "fin": 33.56
+    },
+    {
+     "t": "ha",
+     "inicio": 33.56,
+     "fin": 34.52
+    },
+    {
+     "t": "decidido,",
+     "inicio": 34.52,
+     "fin": 35.08
+    },
+    {
+     "t": "en",
+     "inicio": 35.12,
+     "fin": 35.2
+    },
+    {
+     "t": "su",
+     "inicio": 35.2,
+     "fin": 35.3
+    },
+    {
+     "t": "reunión",
+     "inicio": 35.3,
+     "fin": 35.72
+    },
+    {
+     "t": "de",
+     "inicio": 35.72,
+     "fin": 36.26
+    },
+    {
+     "t": "este",
+     "inicio": 36.26,
+     "fin": 36.38
+    },
+    {
+     "t": "miércoles,",
+     "inicio": 36.38,
+     "fin": 36.78
+    },
+    {
+     "t": "del",
+     "inicio": 36.92,
+     "fin": 36.92
+    },
+    {
+     "t": "Consejo",
+     "inicio": 36.92,
+     "fin": 37.16
+    },
+    {
+     "t": "de",
+     "inicio": 37.16,
+     "fin": 37.32
+    },
+    {
+     "t": "Ministros,",
+     "inicio": 37.32,
+     "fin": 37.78
+    },
+    {
+     "t": "impugnar",
+     "inicio": 38.32,
+     "fin": 38.84
+    },
+    {
+     "t": "ante",
+     "inicio": 38.84,
+     "fin": 39.4
+    },
+    {
+     "t": "el",
+     "inicio": 39.4,
+     "fin": 39.46
+    },
+    {
+     "t": "Tribunal",
+     "inicio": 39.46,
+     "fin": 39.72
+    },
+    {
+     "t": "Constitucional",
+     "inicio": 39.72,
+     "fin": 40.32
+    },
+    {
+     "t": "dos",
+     "inicio": 40.32,
+     "fin": 40.76
+    },
+    {
+     "t": "convocatorias",
+     "inicio": 40.76,
+     "fin": 41.64
+    },
+    {
+     "t": "de",
+     "inicio": 41.64,
+     "fin": 42.22
+    },
+    {
+     "t": "ayudas",
+     "inicio": 42.22,
+     "fin": 42.54
+    },
+    {
+     "t": "culturales",
+     "inicio": 42.54,
+     "fin": 43.1
+    },
+    {
+     "t": "de",
+     "inicio": 43.1,
+     "fin": 43.2
+    },
+    {
+     "t": "Castilla",
+     "inicio": 43.2,
+     "fin": 43.54
+    },
+    {
+     "t": "y",
+     "inicio": 43.54,
+     "fin": 43.66
+    },
+    {
+     "t": "León",
+     "inicio": 43.66,
+     "fin": 43.96
+    },
+    {
+     "t": "al",
+     "inicio": 43.96,
+     "fin": 44.68
+    },
+    {
+     "t": "considerar,",
+     "inicio": 44.68,
+     "fin": 45.56
+    },
+    {
+     "t": "que",
+     "inicio": 45.56,
+     "fin": 45.74
+    },
+    {
+     "t": "podrían",
+     "inicio": 45.74,
+     "fin": 46.08
+    },
+    {
+     "t": "vulnerar",
+     "inicio": 46.08,
+     "fin": 46.52
+    },
+    {
+     "t": "hasta",
+     "inicio": 46.52,
+     "fin": 46.76
+    },
+    {
+     "t": "cuatro",
+     "inicio": 46.76,
+     "fin": 47.6
+    },
+    {
+     "t": "artículos",
+     "inicio": 47.6,
+     "fin": 48.08
+    },
+    {
+     "t": "de",
+     "inicio": 48.08,
+     "fin": 48.24
+    },
+    {
+     "t": "la",
+     "inicio": 48.24,
+     "fin": 48.32
+    },
+    {
+     "t": "Constitución",
+     "inicio": 48.32,
+     "fin": 48.96
+    },
+    {
+     "t": "Española,",
+     "inicio": 48.96,
+     "fin": 49.7
+    },
+    {
+     "t": "al",
+     "inicio": 50.26,
+     "fin": 50.26
+    },
+    {
+     "t": "considerar,",
+     "inicio": 50.26,
+     "fin": 50.8
+    },
+    {
+     "t": "efectivamente,",
+     "inicio": 50.8,
+     "fin": 51.26
+    },
+    {
+     "t": "que",
+     "inicio": 51.42,
+     "fin": 51.5
+    },
+    {
+     "t": "determinadas",
+     "inicio": 51.5,
+     "fin": 51.96
+    },
+    {
+     "t": "cláusulas",
+     "inicio": 51.96,
+     "fin": 52.46
+    },
+    {
+     "t": "restringen",
+     "inicio": 52.46,
+     "fin": 53.28
+    },
+    {
+     "t": "la",
+     "inicio": 53.28,
+     "fin": 53.4
+    },
+    {
+     "t": "libertad",
+     "inicio": 53.4,
+     "fin": 53.82
+    },
+    {
+     "t": "ideológica,",
+     "inicio": 53.82,
+     "fin": 54.46
+    },
+    {
+     "t": "la",
+     "inicio": 54.62,
+     "fin": 54.62
+    },
+    {
+     "t": "libertad",
+     "inicio": 54.62,
+     "fin": 54.94
+    },
+    {
+     "t": "de",
+     "inicio": 54.94,
+     "fin": 55.08
+    },
+    {
+     "t": "expresión",
+     "inicio": 55.08,
+     "fin": 55.52
+    },
+    {
+     "t": "y",
+     "inicio": 55.52,
+     "fin": 56.72
+    },
+    {
+     "t": "la",
+     "inicio": 56.72,
+     "fin": 56.98
+    },
+    {
+     "t": "creación",
+     "inicio": 56.98,
+     "fin": 57.34
+    },
+    {
+     "t": "artística.",
+     "inicio": 57.34,
+     "fin": 58.02
+    },
+    {
+     "t": "¿Sí?",
+     "inicio": 59.68,
+     "fin": 60.3
+    },
+    {
+     "t": "¿Se",
+     "inicio": 60.44,
+     "fin": 60.5
+    },
+    {
+     "t": "escucha",
+     "inicio": 60.5,
+     "fin": 60.84
+    },
+    {
+     "t": "bien?",
+     "inicio": 60.84,
+     "fin": 61.02
+    },
+    {
+     "t": "Muy",
+     "inicio": 61.92,
+     "fin": 62.54
+    },
+    {
+     "t": "bajito.",
+     "inicio": 62.54,
+     "fin": 62.92
+    },
+    {
+     "t": "Bueno,",
+     "inicio": 67.05,
+     "fin": 67.13
+    },
+    {
+     "t": "pues",
+     "inicio": 67.25,
+     "fin": 67.29
+    },
+    {
+     "t": "esperamos",
+     "inicio": 67.29,
+     "fin": 67.61
+    },
+    {
+     "t": "unos",
+     "inicio": 67.61,
+     "fin": 67.85
+    },
+    {
+     "t": "segundos",
+     "inicio": 67.85,
+     "fin": 68.23
+    },
+    {
+     "t": "y",
+     "inicio": 68.23,
+     "fin": 68.43
+    },
+    {
+     "t": "así,",
+     "inicio": 68.43,
+     "fin": 68.63
+    },
+    {
+     "t": "si",
+     "inicio": 69.01,
+     "fin": 69.23
+    },
+    {
+     "t": "quieren,",
+     "inicio": 69.23,
+     "fin": 69.47
+    },
+    {
+     "t": "recomienzo",
+     "inicio": 69.61,
+     "fin": 70.15
+    },
+    {
+     "t": "con",
+     "inicio": 70.15,
+     "fin": 70.43
+    },
+    {
+     "t": "esta",
+     "inicio": 70.43,
+     "fin": 71.27
+    },
+    {
+     "t": "impugnación.",
+     "inicio": 71.27,
+     "fin": 71.79
+    },
+    {
+     "t": "Ahora",
+     "inicio": 71.93,
+     "fin": 72.13
+    },
+    {
+     "t": "sí",
+     "inicio": 72.13,
+     "fin": 72.27
+    },
+    {
+     "t": "que",
+     "inicio": 72.27,
+     "fin": 72.35
+    },
+    {
+     "t": "se",
+     "inicio": 72.35,
+     "fin": 72.43
+    },
+    {
+     "t": "escucha",
+     "inicio": 72.43,
+     "fin": 72.71
+    },
+    {
+     "t": "bien,",
+     "inicio": 72.71,
+     "fin": 72.81
+    },
+    {
+     "t": "¿verdad?",
+     "inicio": 72.87,
+     "fin": 73.05
+    },
+    {
+     "t": "Bueno,",
+     "inicio": 73.55,
+     "fin": 73.65
+    },
+    {
+     "t": "les",
+     "inicio": 73.69,
+     "fin": 73.79
+    },
+    {
+     "t": "decía",
+     "inicio": 73.79,
+     "fin": 74.11
+    },
+    {
+     "t": "que",
+     "inicio": 74.11,
+     "fin": 74.33
+    },
+    {
+     "t": "hemos",
+     "inicio": 74.33,
+     "fin": 74.53
+    },
+    {
+     "t": "decidido,",
+     "inicio": 74.53,
+     "fin": 75.01
+    },
+    {
+     "t": "en",
+     "inicio": 75.01,
+     "fin": 75.75
+    },
+    {
+     "t": "su",
+     "inicio": 75.75,
+     "fin": 76.63
+    },
+    {
+     "t": "reunión",
+     "inicio": 76.63,
+     "fin": 76.87
+    },
+    {
+     "t": "de",
+     "inicio": 76.87,
+     "fin": 77.01
+    },
+    {
+     "t": "este",
+     "inicio": 77.01,
+     "fin": 77.17
+    },
+    {
+     "t": "miércoles,",
+     "inicio": 77.17,
+     "fin": 77.51
+    },
+    {
+     "t": "del",
+     "inicio": 77.67,
+     "fin": 77.69
+    },
+    {
+     "t": "Consejo",
+     "inicio": 77.69,
+     "fin": 77.97
+    },
+    {
+     "t": "de",
+     "inicio": 77.97,
+     "fin": 78.11
+    },
+    {
+     "t": "Ministros",
+     "inicio": 78.11,
+     "fin": 78.55
+    },
+    {
+     "t": "impugnar",
+     "inicio": 78.55,
+     "fin": 79.39
+    },
+    {
+     "t": "ante",
+     "inicio": 79.39,
+     "fin": 79.63
+    },
+    {
+     "t": "el",
+     "inicio": 79.63,
+     "fin": 79.75
+    },
+    {
+     "t": "Tribunal",
+     "inicio": 79.75,
+     "fin": 79.95
+    },
+    {
+     "t": "Constitucional",
+     "inicio": 79.95,
+     "fin": 80.61
+    },
+    {
+     "t": "dos",
+     "inicio": 80.61,
+     "fin": 80.81
+    },
+    {
+     "t": "convocatorias",
+     "inicio": 80.81,
+     "fin": 81.45
+    },
+    {
+     "t": "de",
+     "inicio": 81.45,
+     "fin": 81.57
+    },
+    {
+     "t": "ayudas",
+     "inicio": 81.57,
+     "fin": 81.85
+    },
+    {
+     "t": "culturales",
+     "inicio": 81.85,
+     "fin": 82.59
+    },
+    {
+     "t": "de",
+     "inicio": 82.59,
+     "fin": 82.67
+    },
+    {
+     "t": "Castilla",
+     "inicio": 82.67,
+     "fin": 83.05
+    },
+    {
+     "t": "y",
+     "inicio": 83.05,
+     "fin": 83.17
+    },
+    {
+     "t": "León,",
+     "inicio": 83.17,
+     "fin": 83.43
+    },
+    {
+     "t": "que",
+     "inicio": 83.75,
+     "fin": 83.93
+    },
+    {
+     "t": "podrían",
+     "inicio": 83.93,
+     "fin": 84.23
+    },
+    {
+     "t": "vulnerar",
+     "inicio": 84.23,
+     "fin": 84.67
+    },
+    {
+     "t": "hasta",
+     "inicio": 84.67,
+     "fin": 84.87
+    },
+    {
+     "t": "cuatro",
+     "inicio": 84.87,
+     "fin": 85.17
+    },
+    {
+     "t": "artículos",
+     "inicio": 85.17,
+     "fin": 85.57
+    },
+    {
+     "t": "de",
+     "inicio": 85.57,
+     "fin": 85.73
+    },
+    {
+     "t": "la",
+     "inicio": 85.73,
+     "fin": 85.81
+    },
+    {
+     "t": "Constitución",
+     "inicio": 85.81,
+     "fin": 86.29
+    },
+    {
+     "t": "Española,",
+     "inicio": 86.29,
+     "fin": 86.87
+    },
+    {
+     "t": "al",
+     "inicio": 87.43,
+     "fin": 87.57
+    },
+    {
+     "t": "considerar",
+     "inicio": 87.57,
+     "fin": 88.03
+    },
+    {
+     "t": "que",
+     "inicio": 88.03,
+     "fin": 88.11
+    },
+    {
+     "t": "determinadas",
+     "inicio": 88.11,
+     "fin": 88.61
+    },
+    {
+     "t": "cláusulas",
+     "inicio": 88.61,
+     "fin": 89.11
+    },
+    {
+     "t": "restringen",
+     "inicio": 89.11,
+     "fin": 89.69
+    },
+    {
+     "t": "la",
+     "inicio": 89.69,
+     "fin": 89.81
+    },
+    {
+     "t": "libertad",
+     "inicio": 89.81,
+     "fin": 90.17
+    },
+    {
+     "t": "ideológica,",
+     "inicio": 90.17,
+     "fin": 90.81
+    },
+    {
+     "t": "la",
+     "inicio": 91.03,
+     "fin": 91.05
+    },
+    {
+     "t": "libertad",
+     "inicio": 91.05,
+     "fin": 91.39
+    },
+    {
+     "t": "de",
+     "inicio": 91.39,
+     "fin": 91.49
+    },
+    {
+     "t": "expresión",
+     "inicio": 91.49,
+     "fin": 92.01
+    },
+    {
+     "t": "y",
+     "inicio": 92.01,
+     "fin": 92.53
+    },
+    {
+     "t": "la",
+     "inicio": 92.53,
+     "fin": 92.69
+    },
+    {
+     "t": "creación",
+     "inicio": 92.69,
+     "fin": 93.19
+    },
+    {
+     "t": "artística.",
+     "inicio": 93.19,
+     "fin": 94.23
+    },
+    {
+     "t": "La",
+     "inicio": 94.61,
+     "fin": 94.75
+    },
+    {
+     "t": "impugnación",
+     "inicio": 94.75,
+     "fin": 95.15
+    },
+    {
+     "t": "afecta",
+     "inicio": 95.15,
+     "fin": 95.65
+    },
+    {
+     "t": "a",
+     "inicio": 95.65,
+     "fin": 95.73
+    },
+    {
+     "t": "las",
+     "inicio": 95.73,
+     "fin": 95.81
+    },
+    {
+     "t": "exigencias",
+     "inicio": 95.81,
+     "fin": 96.37
+    },
+    {
+     "t": "de",
+     "inicio": 96.37,
+     "fin": 96.51
+    },
+    {
+     "t": "neutralidad",
+     "inicio": 96.51,
+     "fin": 97.03
+    },
+    {
+     "t": "institucional",
+     "inicio": 97.03,
+     "fin": 97.73
+    },
+    {
+     "t": "y",
+     "inicio": 97.73,
+     "fin": 98.09
+    },
+    {
+     "t": "ausencia",
+     "inicio": 98.09,
+     "fin": 98.55
+    },
+    {
+     "t": "de",
+     "inicio": 98.55,
+     "fin": 99.15
+    },
+    {
+     "t": "adoctrinamiento",
+     "inicio": 99.15,
+     "fin": 99.95
+    },
+    {
+     "t": "ideológico",
+     "inicio": 99.95,
+     "fin": 100.83
+    },
+    {
+     "t": "que",
+     "inicio": 100.83,
+     "fin": 101.31
+    },
+    {
+     "t": "aparecen",
+     "inicio": 101.31,
+     "fin": 101.69
+    },
+    {
+     "t": "en",
+     "inicio": 101.69,
+     "fin": 101.83
+    },
+    {
+     "t": "las",
+     "inicio": 101.83,
+     "fin": 101.93
+    },
+    {
+     "t": "convocatorias",
+     "inicio": 101.93,
+     "fin": 102.51
+    },
+    {
+     "t": "de",
+     "inicio": 102.51,
+     "fin": 102.61
+    },
+    {
+     "t": "la",
+     "inicio": 102.61,
+     "fin": 102.69
+    },
+    {
+     "t": "Consejería",
+     "inicio": 102.69,
+     "fin": 103.21
+    },
+    {
+     "t": "de",
+     "inicio": 103.21,
+     "fin": 103.31
+    },
+    {
+     "t": "Cultura,",
+     "inicio": 103.31,
+     "fin": 103.81
+    },
+    {
+     "t": "Turismo",
+     "inicio": 104.15,
+     "fin": 104.45
+    },
+    {
+     "t": "y",
+     "inicio": 104.45,
+     "fin": 104.55
+    },
+    {
+     "t": "Deportes,",
+     "inicio": 104.55,
+     "fin": 105.25
+    },
+    {
+     "t": "el",
+     "inicio": 105.35,
+     "fin": 105.55
+    },
+    {
+     "t": "7",
+     "inicio": 105.55,
+     "fin": 105.77
+    },
+    {
+     "t": "de",
+     "inicio": 105.77,
+     "fin": 105.91
+    },
+    {
+     "t": "octubre",
+     "inicio": 105.91,
+     "fin": 106.21
+    },
+    {
+     "t": "de",
+     "inicio": 106.21,
+     "fin": 106.33
+    },
+    {
+     "t": "2026,",
+     "inicio": 106.33,
+     "fin": 107.05
+    },
+    {
+     "t": "para",
+     "inicio": 107.71,
+     "fin": 107.77
+    },
+    {
+     "t": "cortometrajes,",
+     "inicio": 107.77,
+     "fin": 108.61
+    },
+    {
+     "t": "largometrajes,",
+     "inicio": 108.73,
+     "fin": 109.45
+    },
+    {
+     "t": "documentales,",
+     "inicio": 109.55,
+     "fin": 110.23
+    },
+    {
+     "t": "ficción",
+     "inicio": 110.63,
+     "fin": 111.09
+    },
+    {
+     "t": "y",
+     "inicio": 111.09,
+     "fin": 111.77
+    },
+    {
+     "t": "pilotos",
+     "inicio": 111.77,
+     "fin": 112.25
+    },
+    {
+     "t": "de",
+     "inicio": 112.25,
+     "fin": 112.33
+    },
+    {
+     "t": "series",
+     "inicio": 112.33,
+     "fin": 112.53
+    },
+    {
+     "t": "de",
+     "inicio": 112.53,
+     "fin": 112.71
+    },
+    {
+     "t": "animación",
+     "inicio": 112.71,
+     "fin": 113.23
+    },
+    {
+     "t": "y",
+     "inicio": 113.23,
+     "fin": 113.61
+    },
+    {
+     "t": "televisión.",
+     "inicio": 113.61,
+     "fin": 114.21
+    },
+    {
+     "t": "Los",
+     "inicio": 114.67,
+     "fin": 114.81
+    },
+    {
+     "t": "motivos",
+     "inicio": 114.81,
+     "fin": 115.17
+    },
+    {
+     "t": "de",
+     "inicio": 115.17,
+     "fin": 115.27
+    },
+    {
+     "t": "inconstitucionalidad",
+     "inicio": 115.27,
+     "fin": 116.03
+    },
+    {
+     "t": "que",
+     "inicio": 116.03,
+     "fin": 116.21
+    },
+    {
+     "t": "se",
+     "inicio": 116.21,
+     "fin": 116.35
+    },
+    {
+     "t": "alegan",
+     "inicio": 116.35,
+     "fin": 116.65
+    },
+    {
+     "t": "son",
+     "inicio": 116.65,
+     "fin": 116.87
+    },
+    {
+     "t": "los",
+     "inicio": 116.87,
+     "fin": 117.05
+    },
+    {
+     "t": "siguientes.",
+     "inicio": 117.05,
+     "fin": 117.55
+    },
+    {
+     "t": "Se",
+     "inicio": 117.83,
+     "fin": 117.83
+    },
+    {
+     "t": "establece",
+     "inicio": 117.83,
+     "fin": 118.35
+    },
+    {
+     "t": "un",
+     "inicio": 118.35,
+     "fin": 118.51
+    },
+    {
+     "t": "deber",
+     "inicio": 118.51,
+     "fin": 118.71
+    },
+    {
+     "t": "a",
+     "inicio": 118.71,
+     "fin": 119.23
+    },
+    {
+     "t": "los",
+     "inicio": 119.23,
+     "fin": 119.37
+    },
+    {
+     "t": "beneficiarios",
+     "inicio": 119.37,
+     "fin": 120.43
+    },
+    {
+     "t": "en",
+     "inicio": 120.43,
+     "fin": 120.67
+    },
+    {
+     "t": "relación",
+     "inicio": 120.67,
+     "fin": 120.87
+    },
+    {
+     "t": "con",
+     "inicio": 120.87,
+     "fin": 121.11
+    },
+    {
+     "t": "la",
+     "inicio": 121.11,
+     "fin": 121.23
+    },
+    {
+     "t": "ejecución",
+     "inicio": 121.23,
+     "fin": 121.71
+    },
+    {
+     "t": "de",
+     "inicio": 121.71,
+     "fin": 121.85
+    },
+    {
+     "t": "la",
+     "inicio": 121.85,
+     "fin": 121.97
+    },
+    {
+     "t": "subvención",
+     "inicio": 121.97,
+     "fin": 122.63
+    },
+    {
+     "t": "que",
+     "inicio": 122.63,
+     "fin": 122.81
+    },
+    {
+     "t": "implica,",
+     "inicio": 122.81,
+     "fin": 123.17
+    },
+    {
+     "t": "de",
+     "inicio": 123.23,
+     "fin": 123.31
+    },
+    {
+     "t": "facto,",
+     "inicio": 123.31,
+     "fin": 123.59
+    },
+    {
+     "t": "la",
+     "inicio": 124.25,
+     "fin": 124.35
+    },
+    {
+     "t": "exclusión",
+     "inicio": 124.35,
+     "fin": 125.11
+    },
+    {
+     "t": "de",
+     "inicio": 125.11,
+     "fin": 125.51
+    },
+    {
+     "t": "la",
+     "inicio": 125.51,
+     "fin": 125.59
+    },
+    {
+     "t": "financiación",
+     "inicio": 125.59,
+     "fin": 126.09
+    },
+    {
+     "t": "pública",
+     "inicio": 126.09,
+     "fin": 126.41
+    },
+    {
+     "t": "de",
+     "inicio": 126.41,
+     "fin": 126.67
+    },
+    {
+     "t": "ciertas",
+     "inicio": 126.67,
+     "fin": 127.11
+    },
+    {
+     "t": "producciones",
+     "inicio": 127.11,
+     "fin": 127.53
+    },
+    {
+     "t": "artísticas.",
+     "inicio": 127.53,
+     "fin": 128.29
+    },
+    {
+     "t": "Según",
+     "inicio": 128.59,
+     "fin": 129.07
+    },
+    {
+     "t": "era,",
+     "inicio": 129.07,
+     "fin": 129.25
+    },
+    {
+     "t": "entre",
+     "inicio": 129.27,
+     "fin": 129.43
+    },
+    {
+     "t": "otros,",
+     "inicio": 129.43,
+     "fin": 129.63
+    },
+    {
+     "t": "la",
+     "inicio": 129.77,
+     "fin": 129.79
+    },
+    {
+     "t": "libertad",
+     "inicio": 129.79,
+     "fin": 130.15
+    },
+    {
+     "t": "de",
+     "inicio": 130.15,
+     "fin": 130.27
+    },
+    {
+     "t": "creación",
+     "inicio": 130.27,
+     "fin": 130.49
+    },
+    {
+     "t": "artística",
+     "inicio": 130.49,
+     "fin": 131.17
+    },
+    {
+     "t": "en",
+     "inicio": 131.17,
+     "fin": 131.51
+    },
+    {
+     "t": "conexión",
+     "inicio": 131.51,
+     "fin": 132.29
+    },
+    {
+     "t": "con",
+     "inicio": 132.29,
+     "fin": 132.43
+    },
+    {
+     "t": "la",
+     "inicio": 132.43,
+     "fin": 132.53
+    },
+    {
+     "t": "libertad",
+     "inicio": 132.53,
+     "fin": 132.87
+    },
+    {
+     "t": "ideológica,",
+     "inicio": 132.87,
+     "fin": 133.47
+    },
+    {
+     "t": "la",
+     "inicio": 133.61,
+     "fin": 133.61
+    },
+    {
+     "t": "libertad",
+     "inicio": 133.61,
+     "fin": 133.91
+    },
+    {
+     "t": "de",
+     "inicio": 133.91,
+     "fin": 134.01
+    },
+    {
+     "t": "expresión,",
+     "inicio": 134.01,
+     "fin": 134.49
+    },
+    {
+     "t": "la",
+     "inicio": 134.63,
+     "fin": 134.65
+    },
+    {
+     "t": "igualdad",
+     "inicio": 134.65,
+     "fin": 135.17
+    },
+    {
+     "t": "y",
+     "inicio": 135.17,
+     "fin": 135.65
+    },
+    {
+     "t": "no",
+     "inicio": 135.65,
+     "fin": 135.77
+    },
+    {
+     "t": "discriminación",
+     "inicio": 135.77,
+     "fin": 136.43
+    },
+    {
+     "t": "por",
+     "inicio": 136.43,
+     "fin": 136.61
+    },
+    {
+     "t": "opinión",
+     "inicio": 136.61,
+     "fin": 136.89
+    },
+    {
+     "t": "política",
+     "inicio": 136.89,
+     "fin": 137.29
+    },
+    {
+     "t": "y",
+     "inicio": 137.29,
+     "fin": 137.99
+    },
+    {
+     "t": "el",
+     "inicio": 137.99,
+     "fin": 138.11
+    },
+    {
+     "t": "mandato",
+     "inicio": 138.11,
+     "fin": 138.57
+    },
+    {
+     "t": "de",
+     "inicio": 138.57,
+     "fin": 138.89
+    },
+    {
+     "t": "promover",
+     "inicio": 138.89,
+     "fin": 139.35
+    },
+    {
+     "t": "el",
+     "inicio": 139.35,
+     "fin": 139.69
+    },
+    {
+     "t": "acceso",
+     "inicio": 139.69,
+     "fin": 139.95
+    },
+    {
+     "t": "a",
+     "inicio": 139.95,
+     "fin": 140.17
+    },
+    {
+     "t": "la",
+     "inicio": 140.17,
+     "fin": 140.23
+    },
+    {
+     "t": "cultura.",
+     "inicio": 140.23,
+     "fin": 140.59
+    },
+    {
+     "t": "Una",
+     "inicio": 141.45,
+     "fin": 141.59
+    },
+    {
+     "t": "democracia",
+     "inicio": 141.59,
+     "fin": 142.17
+    },
+    {
+     "t": "plural",
+     "inicio": 142.17,
+     "fin": 142.67
+    },
+    {
+     "t": "debe",
+     "inicio": 142.67,
+     "fin": 143.59
+    },
+    {
+     "t": "proteger",
+     "inicio": 143.59,
+     "fin": 144.07
+    },
+    {
+     "t": "también",
+     "inicio": 144.07,
+     "fin": 144.47
+    },
+    {
+     "t": "las",
+     "inicio": 144.47,
+     "fin": 144.65
+    },
+    {
+     "t": "expresiones",
+     "inicio": 144.65,
+     "fin": 145.03
+    },
+    {
+     "t": "culturales",
+     "inicio": 145.03,
+     "fin": 145.77
+    },
+    {
+     "t": "incómodas,",
+     "inicio": 145.77,
+     "fin": 146.45
+    },
+    {
+     "t": "críticas",
+     "inicio": 146.79,
+     "fin": 147.21
+    },
+    {
+     "t": "o",
+     "inicio": 147.21,
+     "fin": 147.61
+    },
+    {
+     "t": "discrepantes.",
+     "inicio": 147.61,
+     "fin": 148.35
+    },
+    {
+     "t": "La",
+     "inicio": 148.39,
+     "fin": 148.55
+    },
+    {
+     "t": "Administración",
+     "inicio": 148.55,
+     "fin": 149.03
+    },
+    {
+     "t": "Pública",
+     "inicio": 149.03,
+     "fin": 149.41
+    },
+    {
+     "t": "no",
+     "inicio": 149.41,
+     "fin": 150.01
+    },
+    {
+     "t": "puede",
+     "inicio": 150.01,
+     "fin": 150.25
+    },
+    {
+     "t": "utilizar",
+     "inicio": 150.25,
+     "fin": 150.71
+    },
+    {
+     "t": "las",
+     "inicio": 150.71,
+     "fin": 150.93
+    },
+    {
+     "t": "subvenciones",
+     "inicio": 150.93,
+     "fin": 151.49
+    },
+    {
+     "t": "para",
+     "inicio": 151.49,
+     "fin": 152.17
+    },
+    {
+     "t": "establecer",
+     "inicio": 152.17,
+     "fin": 152.71
+    },
+    {
+     "t": "filtros",
+     "inicio": 152.71,
+     "fin": 153.31
+    },
+    {
+     "t": "ideológicos",
+     "inicio": 153.31,
+     "fin": 154.49
+    },
+    {
+     "t": "que,",
+     "inicio": 154.49,
+     "fin": 154.67
+    },
+    {
+     "t": "en",
+     "inicio": 154.73,
+     "fin": 154.73
+    },
+    {
+     "t": "la",
+     "inicio": 154.73,
+     "fin": 154.81
+    },
+    {
+     "t": "práctica,",
+     "inicio": 154.81,
+     "fin": 155.21
+    },
+    {
+     "t": "condicionen",
+     "inicio": 156.17,
+     "fin": 156.77
+    },
+    {
+     "t": "qué",
+     "inicio": 156.77,
+     "fin": 156.99
+    },
+    {
+     "t": "historia",
+     "inicio": 156.99,
+     "fin": 157.39
+    },
+    {
+     "t": "se",
+     "inicio": 157.39,
+     "fin": 157.63
+    },
+    {
+     "t": "pueden",
+     "inicio": 157.63,
+     "fin": 157.87
+    },
+    {
+     "t": "contar,",
+     "inicio": 157.87,
+     "fin": 158.25
+    },
+    {
+     "t": "qué",
+     "inicio": 158.25,
+     "fin": 158.89
+    },
+    {
+     "t": "obras",
+     "inicio": 158.89,
+     "fin": 159.21
+    },
+    {
+     "t": "pueden",
+     "inicio": 159.21,
+     "fin": 160.27
+    },
+    {
+     "t": "recibir",
+     "inicio": 160.27,
+     "fin": 160.59
+    },
+    {
+     "t": "financiación",
+     "inicio": 160.59,
+     "fin": 161.29
+    },
+    {
+     "t": "o",
+     "inicio": 161.29,
+     "fin": 161.57
+    },
+    {
+     "t": "qué",
+     "inicio": 161.57,
+     "fin": 161.75
+    },
+    {
+     "t": "expresiones",
+     "inicio": 161.75,
+     "fin": 162.35
+    },
+    {
+     "t": "artísticas",
+     "inicio": 162.35,
+     "fin": 163.05
+    },
+    {
+     "t": "tienen",
+     "inicio": 163.05,
+     "fin": 163.71
+    },
+    {
+     "t": "cabida.",
+     "inicio": 163.71,
+     "fin": 164.13
+    },
+    {
+     "t": "En",
+     "inicio": 165.11,
+     "fin": 165.17
+    },
+    {
+     "t": "relación",
+     "inicio": 165.17,
+     "fin": 165.35
+    },
+    {
+     "t": "con",
+     "inicio": 165.35,
+     "fin": 165.63
+    },
+    {
+     "t": "la",
+     "inicio": 165.63,
+     "fin": 165.73
+    },
+    {
+     "t": "situación",
+     "inicio": 165.73,
+     "fin": 166.07
+    },
+    {
+     "t": "de",
+     "inicio": 166.07,
+     "fin": 166.39
+    },
+    {
+     "t": "Ceuta,",
+     "inicio": 166.39,
+     "fin": 166.89
+    },
+    {
+     "t": "pasando",
+     "inicio": 167.05,
+     "fin": 167.29
+    },
+    {
+     "t": "a",
+     "inicio": 167.29,
+     "fin": 167.45
+    },
+    {
+     "t": "otra",
+     "inicio": 167.45,
+     "fin": 167.57
+    },
+    {
+     "t": "cuestión,",
+     "inicio": 167.57,
+     "fin": 168.01
+    },
+    {
+     "t": "saben",
+     "inicio": 168.71,
+     "fin": 168.91
+    },
+    {
+     "t": "que",
+     "inicio": 168.91,
+     "fin": 169.07
+    },
+    {
+     "t": "esta",
+     "inicio": 169.07,
+     "fin": 169.25
+    },
+    {
+     "t": "misma",
+     "inicio": 169.25,
+     "fin": 169.65
+    },
+    {
+     "t": "mañana",
+     "inicio": 169.65,
+     "fin": 169.93
+    },
+    {
+     "t": "hemos",
+     "inicio": 169.93,
+     "fin": 170.13
+    },
+    {
+     "t": "celebrado",
+     "inicio": 170.13,
+     "fin": 170.73
+    },
+    {
+     "t": "el",
+     "inicio": 170.73,
+     "fin": 170.85
+    },
+    {
+     "t": "comité",
+     "inicio": 170.85,
+     "fin": 171.19
+    },
+    {
+     "t": "especializado",
+     "inicio": 171.19,
+     "fin": 171.89
+    },
+    {
+     "t": "de",
+     "inicio": 171.89,
+     "fin": 172.07
+    },
+    {
+     "t": "la",
+     "inicio": 172.07,
+     "fin": 172.13
+    },
+    {
+     "t": "situación",
+     "inicio": 172.13,
+     "fin": 172.37
+    },
+    {
+     "t": "sobre",
+     "inicio": 172.37,
+     "fin": 172.89
+    },
+    {
+     "t": "Ceuta",
+     "inicio": 172.89,
+     "fin": 173.37
+    },
+    {
+     "t": "y",
+     "inicio": 173.37,
+     "fin": 174.05
+    },
+    {
+     "t": "quiero",
+     "inicio": 174.05,
+     "fin": 174.25
+    },
+    {
+     "t": "compartir",
+     "inicio": 174.25,
+     "fin": 174.63
+    },
+    {
+     "t": "también",
+     "inicio": 174.63,
+     "fin": 174.99
+    },
+    {
+     "t": "los",
+     "inicio": 174.99,
+     "fin": 175.13
+    },
+    {
+     "t": "últimos",
+     "inicio": 175.13,
+     "fin": 175.37
+    },
+    {
+     "t": "datos",
+     "inicio": 175.37,
+     "fin": 175.75
+    },
+    {
+     "t": "actualizados",
+     "inicio": 175.75,
+     "fin": 176.75
+    },
+    {
+     "t": "a",
+     "inicio": 176.75,
+     "fin": 177.11
+    },
+    {
+     "t": "7",
+     "inicio": 177.11,
+     "fin": 177.31
+    },
+    {
+     "t": "de",
+     "inicio": 177.31,
+     "fin": 177.53
+    },
+    {
+     "t": "diciembre.",
+     "inicio": 177.53,
+     "fin": 177.99
+    },
+    {
+     "t": "Desde",
+     "inicio": 178.55,
+     "fin": 178.71
+    },
+    {
+     "t": "el",
+     "inicio": 178.71,
+     "fin": 178.87
+    },
+    {
+     "t": "pasado",
+     "inicio": 178.87,
+     "fin": 178.99
+    },
+    {
+     "t": "30",
+     "inicio": 178.99,
+     "fin": 179.33
+    },
+    {
+     "t": "de",
+     "inicio": 179.33,
+     "fin": 179.55
+    },
+    {
+     "t": "julio,",
+     "inicio": 179.55,
+     "fin": 179.85
+    },
+    {
+     "t": "7",
+     "inicio": 179.93,
+     "fin": 180.01
+    },
+    {
+     "t": ".487",
+     "inicio": 180.01,
+     "fin": 181.37
+    },
+    {
+     "t": "personas",
+     "inicio": 181.37,
+     "fin": 181.91
+    },
+    {
+     "t": "adultas",
+     "inicio": 181.91,
+     "fin": 182.43
+    },
+    {
+     "t": "han",
+     "inicio": 182.43,
+     "fin": 182.59
+    },
+    {
+     "t": "pasado",
+     "inicio": 182.59,
+     "fin": 182.85
+    },
+    {
+     "t": "por",
+     "inicio": 182.85,
+     "fin": 183.61
+    },
+    {
+     "t": "el",
+     "inicio": 183.61,
+     "fin": 183.69
+    },
+    {
+     "t": "dispositivo",
+     "inicio": 183.69,
+     "fin": 184.11
+    },
+    {
+     "t": "de",
+     "inicio": 184.11,
+     "fin": 184.25
+    },
+    {
+     "t": "triaje,",
+     "inicio": 184.25,
+     "fin": 184.67
+    },
+    {
+     "t": "son",
+     "inicio": 184.85,
+     "fin": 184.97
+    },
+    {
+     "t": "173",
+     "inicio": 184.97,
+     "fin": 185.93
+    },
+    {
+     "t": "más",
+     "inicio": 185.93,
+     "fin": 186.19
+    },
+    {
+     "t": "que",
+     "inicio": 186.19,
+     "fin": 186.35
+    },
+    {
+     "t": "en",
+     "inicio": 186.35,
+     "fin": 186.45
+    },
+    {
+     "t": "el",
+     "inicio": 186.45,
+     "fin": 186.55
+    },
+    {
+     "t": "último",
+     "inicio": 186.55,
+     "fin": 186.75
+    },
+    {
+     "t": "balance.",
+     "inicio": 186.75,
+     "fin": 187.17
+    },
+    {
+     "t": "En",
+     "inicio": 187.76,
+     "fin": 188.03
+    },
+    {
+     "t": "cuanto",
+     "inicio": 188.03,
+     "fin": 188.17
+    },
+    {
+     "t": "a",
+     "inicio": 188.17,
+     "fin": 188.33
+    },
+    {
+     "t": "los",
+     "inicio": 188.33,
+     "fin": 188.41
+    },
+    {
+     "t": "retornos,",
+     "inicio": 188.41,
+     "fin": 188.95
+    },
+    {
+     "t": "las",
+     "inicio": 189.07,
+     "fin": 189.15
+    },
+    {
+     "t": "expulsiones",
+     "inicio": 189.15,
+     "fin": 189.89
+    },
+    {
+     "t": "y",
+     "inicio": 189.89,
+     "fin": 190.09
+    },
+    {
+     "t": "las",
+     "inicio": 190.09,
+     "fin": 190.19
+    },
+    {
+     "t": "devoluciones,",
+     "inicio": 190.19,
+     "fin": 190.61
+    },
+    {
+     "t": "la",
+     "inicio": 190.81,
+     "fin": 190.87
+    },
+    {
+     "t": "cifra",
+     "inicio": 190.87,
+     "fin": 191.13
+    },
+    {
+     "t": "acumulada",
+     "inicio": 191.13,
+     "fin": 191.63
+    },
+    {
+     "t": "asciende",
+     "inicio": 191.63,
+     "fin": 192.61
+    },
+    {
+     "t": "a",
+     "inicio": 192.61,
+     "fin": 192.75
+    },
+    {
+     "t": "18",
+     "inicio": 192.75,
+     "fin": 193.11
+    },
+    {
+     "t": ".793",
+     "inicio": 193.11,
+     "fin": 194.41
+    },
+    {
+     "t": "personas,",
+     "inicio": 194.41,
+     "fin": 195.05
+    },
+    {
+     "t": "de",
+     "inicio": 195.45,
+     "fin": 195.79
+    },
+    {
+     "t": "ellas",
+     "inicio": 195.79,
+     "fin": 196.07
+    },
+    {
+     "t": "17",
+     "inicio": 196.07,
+     "fin": 196.95
+    },
+    {
+     "t": ".850",
+     "inicio": 196.95,
+     "fin": 197.91
+    },
+    {
+     "t": "y",
+     "inicio": 197.91,
+     "fin": 198.17
+    },
+    {
+     "t": "3",
+     "inicio": 198.17,
+     "fin": 198.33
+    },
+    {
+     "t": "han",
+     "inicio": 198.33,
+     "fin": 198.51
+    },
+    {
+     "t": "regresado",
+     "inicio": 198.51,
+     "fin": 198.85
+    },
+    {
+     "t": "voluntariamente",
+     "inicio": 198.85,
+     "fin": 199.43
+    },
+    {
+     "t": "a",
+     "inicio": 199.43,
+     "fin": 199.71
+    },
+    {
+     "t": "Marruecos",
+     "inicio": 199.71,
+     "fin": 200.17
+    },
+    {
+     "t": "desde",
+     "inicio": 200.17,
+     "fin": 200.39
+    },
+    {
+     "t": "el",
+     "inicio": 200.39,
+     "fin": 200.57
+    },
+    {
+     "t": "10",
+     "inicio": 200.57,
+     "fin": 200.65
+    },
+    {
+     "t": "de",
+     "inicio": 200.65,
+     "fin": 200.77
+    },
+    {
+     "t": "agosto,",
+     "inicio": 200.77,
+     "fin": 201.15
+    },
+    {
+     "t": "332",
+     "inicio": 201.57,
+     "fin": 202.19
+    },
+    {
+     "t": "han",
+     "inicio": 202.19,
+     "fin": 202.49
+    },
+    {
+     "t": "sido",
+     "inicio": 202.49,
+     "fin": 202.61
+    },
+    {
+     "t": "expulsadas",
+     "inicio": 202.61,
+     "fin": 203.19
+    },
+    {
+     "t": "y",
+     "inicio": 203.19,
+     "fin": 203.89
+    },
+    {
+     "t": "608",
+     "inicio": 203.89,
+     "fin": 204.61
+    },
+    {
+     "t": "han",
+     "inicio": 204.61,
+     "fin": 204.81
+    },
+    {
+     "t": "sido",
+     "inicio": 204.81,
+     "fin": 204.93
+    },
+    {
+     "t": "objeto",
+     "inicio": 204.93,
+     "fin": 205.21
+    },
+    {
+     "t": "de",
+     "inicio": 205.21,
+     "fin": 205.41
+    },
+    {
+     "t": "devolución.",
+     "inicio": 205.41,
+     "fin": 205.91
+    },
+    {
+     "t": "En",
+     "inicio": 206.53,
+     "fin": 206.69
+    },
+    {
+     "t": "cuanto",
+     "inicio": 206.69,
+     "fin": 206.79
+    },
+    {
+     "t": "a",
+     "inicio": 206.79,
+     "fin": 206.95
+    },
+    {
+     "t": "los",
+     "inicio": 206.95,
+     "fin": 206.97
+    },
+    {
+     "t": "recursos",
+     "inicio": 206.97,
+     "fin": 207.19
+    },
+    {
+     "t": "de",
+     "inicio": 207.19,
+     "fin": 207.39
+    },
+    {
+     "t": "acogida,",
+     "inicio": 207.39,
+     "fin": 207.77
+    },
+    {
+     "t": "dispone",
+     "inicio": 208.15,
+     "fin": 208.63
+    },
+    {
+     "t": "el",
+     "inicio": 208.63,
+     "fin": 208.77
+    },
+    {
+     "t": "estado",
+     "inicio": 208.77,
+     "fin": 209.01
+    },
+    {
+     "t": "actualmente",
+     "inicio": 209.01,
+     "fin": 209.63
+    },
+    {
+     "t": "de",
+     "inicio": 209.63,
+     "fin": 209.75
+    },
+    {
+     "t": "5",
+     "inicio": 209.75,
+     "fin": 209.99
+    },
+    {
+     "t": ".899",
+     "inicio": 209.99,
+     "fin": 210.89
+    },
+    {
+     "t": "plazas",
+     "inicio": 210.89,
+     "fin": 211.81
+    },
+    {
+     "t": "de",
+     "inicio": 211.81,
+     "fin": 212.03
+    },
+    {
+     "t": "las",
+     "inicio": 212.03,
+     "fin": 212.15
+    },
+    {
+     "t": "que",
+     "inicio": 212.15,
+     "fin": 212.27
+    },
+    {
+     "t": "se",
+     "inicio": 212.27,
+     "fin": 212.35
+    },
+    {
+     "t": "encuentran",
+     "inicio": 212.35,
+     "fin": 212.75
+    },
+    {
+     "t": "ocupadas",
+     "inicio": 212.75,
+     "fin": 213.51
+    },
+    {
+     "t": "3",
+     "inicio": 213.51,
+     "fin": 214.11
+    },
+    {
+     "t": ".974.",
+     "inicio": 214.11,
+     "fin": 215.85
+    },
+    {
+     "t": "Respecto",
+     "inicio": 216.55,
+     "fin": 216.91
+    },
+    {
+     "t": "a",
+     "inicio": 216.91,
+     "fin": 217.01
+    },
+    {
+     "t": "los",
+     "inicio": 217.01,
+     "fin": 217.09
+    },
+    {
+     "t": "menores,",
+     "inicio": 217.09,
+     "fin": 217.45
+    },
+    {
+     "t": "el",
+     "inicio": 217.69,
+     "fin": 217.69
+    },
+    {
+     "t": "sistema",
+     "inicio": 217.69,
+     "fin": 217.97
+    },
+    {
+     "t": "de",
+     "inicio": 217.97,
+     "fin": 218.11
+    },
+    {
+     "t": "protección",
+     "inicio": 218.11,
+     "fin": 218.43
+    },
+    {
+     "t": "de",
+     "inicio": 218.43,
+     "fin": 218.55
+    },
+    {
+     "t": "Ceuta",
+     "inicio": 218.55,
+     "fin": 218.91
+    },
+    {
+     "t": "atiende",
+     "inicio": 218.91,
+     "fin": 219.31
+    },
+    {
+     "t": "actualmente",
+     "inicio": 219.31,
+     "fin": 219.85
+    },
+    {
+     "t": "a",
+     "inicio": 219.85,
+     "fin": 219.99
+    },
+    {
+     "t": "3",
+     "inicio": 219.99,
+     "fin": 220.13
+    },
+    {
+     "t": ".896",
+     "inicio": 220.13,
+     "fin": 221.33
+    },
+    {
+     "t": "niños",
+     "inicio": 221.33,
+     "fin": 221.73
+    },
+    {
+     "t": "y",
+     "inicio": 221.73,
+     "fin": 221.93
+    },
+    {
+     "t": "niñas",
+     "inicio": 221.93,
+     "fin": 222.27
+    },
+    {
+     "t": "y",
+     "inicio": 222.27,
+     "fin": 222.41
+    },
+    {
+     "t": "adolescentes.",
+     "inicio": 222.41,
+     "fin": 223.19
+    },
+    {
+     "t": "Hasta",
+     "inicio": 223.55,
+     "fin": 223.81
+    },
+    {
+     "t": "la",
+     "inicio": 223.81,
+     "fin": 223.95
+    },
+    {
+     "t": "fecha",
+     "inicio": 223.95,
+     "fin": 224.21
+    },
+    {
+     "t": "407",
+     "inicio": 224.21,
+     "fin": 225.19
+    },
+    {
+     "t": "han",
+     "inicio": 225.19,
+     "fin": 225.79
+    },
+    {
+     "t": "sido",
+     "inicio": 225.79,
+     "fin": 225.97
+    },
+    {
+     "t": "reúbicados",
+     "inicio": 225.97,
+     "fin": 226.57
+    },
+    {
+     "t": "en",
+     "inicio": 226.57,
+     "fin": 226.81
+    },
+    {
+     "t": "Península,",
+     "inicio": 226.81,
+     "fin": 227.37
+    },
+    {
+     "t": "191",
+     "inicio": 227.75,
+     "fin": 228.59
+    },
+    {
+     "t": "mediante",
+     "inicio": 228.59,
+     "fin": 228.87
+    },
+    {
+     "t": "procedimientos",
+     "inicio": 228.87,
+     "fin": 229.35
+    },
+    {
+     "t": "de",
+     "inicio": 229.35,
+     "fin": 229.55
+    },
+    {
+     "t": "la",
+     "inicio": 229.55,
+     "fin": 229.63
+    },
+    {
+     "t": "agrupación",
+     "inicio": 229.63,
+     "fin": 230.01
+    },
+    {
+     "t": "familiar",
+     "inicio": 230.01,
+     "fin": 230.47
+    },
+    {
+     "t": "y",
+     "inicio": 230.47,
+     "fin": 230.65
+    },
+    {
+     "t": "otros",
+     "inicio": 230.65,
+     "fin": 230.79
+    },
+    {
+     "t": "216",
+     "inicio": 230.79,
+     "fin": 231.63
+    },
+    {
+     "t": "en",
+     "inicio": 231.63,
+     "fin": 231.81
+    },
+    {
+     "t": "distintas",
+     "inicio": 231.81,
+     "fin": 232.17
+    },
+    {
+     "t": "comunidades",
+     "inicio": 232.17,
+     "fin": 232.51
+    },
+    {
+     "t": "autónomas",
+     "inicio": 232.51,
+     "fin": 233.03
+    },
+    {
+     "t": "en",
+     "inicio": 233.03,
+     "fin": 233.61
+    },
+    {
+     "t": "aplicación",
+     "inicio": 233.61,
+     "fin": 234.25
+    },
+    {
+     "t": "de,",
+     "inicio": 234.25,
+     "fin": 234.55
+    },
+    {
+     "t": "como",
+     "inicio": 234.83,
+     "fin": 234.99
+    },
+    {
+     "t": "saben,",
+     "inicio": 234.99,
+     "fin": 235.21
+    },
+    {
+     "t": "la",
+     "inicio": 235.35,
+     "fin": 235.39
+    },
+    {
+     "t": "reforma",
+     "inicio": 235.39,
+     "fin": 235.75
+    },
+    {
+     "t": "de",
+     "inicio": 235.75,
+     "fin": 235.85
+    },
+    {
+     "t": "la",
+     "inicio": 235.85,
+     "fin": 235.91
+    },
+    {
+     "t": "Lídea",
+     "inicio": 235.91,
+     "fin": 236.09
+    },
+    {
+     "t": "Estranjería.",
+     "inicio": 236.09,
+     "fin": 236.65
+    },
+    {
+     "t": "Estos",
+     "inicio": 237.11,
+     "fin": 237.39
+    },
+    {
+     "t": "datos",
+     "inicio": 237.39,
+     "fin": 237.61
+    },
+    {
+     "t": "vienen",
+     "inicio": 237.61,
+     "fin": 238.55
+    },
+    {
+     "t": "a",
+     "inicio": 238.55,
+     "fin": 238.71
+    },
+    {
+     "t": "demostrar",
+     "inicio": 238.71,
+     "fin": 239.13
+    },
+    {
+     "t": "el",
+     "inicio": 239.13,
+     "fin": 239.27
+    },
+    {
+     "t": "trabajo",
+     "inicio": 239.27,
+     "fin": 239.55
+    },
+    {
+     "t": "que",
+     "inicio": 239.55,
+     "fin": 239.69
+    },
+    {
+     "t": "se",
+     "inicio": 239.69,
+     "fin": 239.79
+    },
+    {
+     "t": "sigue",
+     "inicio": 239.79,
+     "fin": 240.05
+    },
+    {
+     "t": "realizando",
+     "inicio": 240.05,
+     "fin": 240.61
+    },
+    {
+     "t": "para",
+     "inicio": 240.61,
+     "fin": 240.87
+    },
+    {
+     "t": "atender",
+     "inicio": 240.87,
+     "fin": 241.73
+    },
+    {
+     "t": "la",
+     "inicio": 241.73,
+     "fin": 241.85
+    },
+    {
+     "t": "situación",
+     "inicio": 241.85,
+     "fin": 242.13
+    },
+    {
+     "t": "en",
+     "inicio": 242.13,
+     "fin": 242.33
+    },
+    {
+     "t": "Ceuta,",
+     "inicio": 242.33,
+     "fin": 242.69
+    },
+    {
+     "t": "reforzando",
+     "inicio": 242.91,
+     "fin": 243.35
+    },
+    {
+     "t": "los",
+     "inicio": 243.35,
+     "fin": 243.57
+    },
+    {
+     "t": "recursos",
+     "inicio": 243.57,
+     "fin": 243.93
+    },
+    {
+     "t": "disponibles",
+     "inicio": 243.93,
+     "fin": 244.63
+    },
+    {
+     "t": "y",
+     "inicio": 244.63,
+     "fin": 244.77
+    },
+    {
+     "t": "avanzando",
+     "inicio": 244.77,
+     "fin": 245.17
+    },
+    {
+     "t": "en",
+     "inicio": 245.17,
+     "fin": 245.29
+    },
+    {
+     "t": "esa",
+     "inicio": 245.29,
+     "fin": 245.39
+    },
+    {
+     "t": "respuesta",
+     "inicio": 245.39,
+     "fin": 245.67
+    },
+    {
+     "t": "coordinada",
+     "inicio": 245.67,
+     "fin": 246.41
+    },
+    {
+     "t": "necesaria",
+     "inicio": 246.41,
+     "fin": 247.41
+    },
+    {
+     "t": "entre",
+     "inicio": 247.41,
+     "fin": 247.57
+    },
+    {
+     "t": "distintas",
+     "inicio": 247.57,
+     "fin": 247.95
+    },
+    {
+     "t": "administraciones.",
+     "inicio": 247.95,
+     "fin": 248.71
+    },
+    {
+     "t": "Antes",
+     "inicio": 249.53,
+     "fin": 249.83
+    },
+    {
+     "t": "de",
+     "inicio": 249.83,
+     "fin": 249.95
+    },
+    {
+     "t": "concluir,",
+     "inicio": 249.95,
+     "fin": 250.43
+    },
+    {
+     "t": "me",
+     "inicio": 251.09,
+     "fin": 251.17
+    },
+    {
+     "t": "gustaría",
+     "inicio": 251.17,
+     "fin": 251.35
+    },
+    {
+     "t": "destacar",
+     "inicio": 251.35,
+     "fin": 252.43
+    },
+    {
+     "t": "que",
+     "inicio": 252.43,
+     "fin": 252.75
+    },
+    {
+     "t": "el",
+     "inicio": 252.75,
+     "fin": 252.83
+    },
+    {
+     "t": "Gobierno",
+     "inicio": 252.83,
+     "fin": 252.97
+    },
+    {
+     "t": "de",
+     "inicio": 252.97,
+     "fin": 253.19
+    },
+    {
+     "t": "España",
+     "inicio": 253.19,
+     "fin": 253.43
+    },
+    {
+     "t": "en",
+     "inicio": 253.43,
+     "fin": 253.63
+    },
+    {
+     "t": "funciones",
+     "inicio": 253.63,
+     "fin": 254.07
+    },
+    {
+     "t": "está",
+     "inicio": 254.07,
+     "fin": 254.55
+    },
+    {
+     "t": "cumpliendo",
+     "inicio": 254.55,
+     "fin": 255.31
+    },
+    {
+     "t": "escurpulosamente",
+     "inicio": 255.31,
+     "fin": 256.53
+    },
+    {
+     "t": "con",
+     "inicio": 256.53,
+     "fin": 257.27
+    },
+    {
+     "t": "la",
+     "inicio": 257.27,
+     "fin": 257.35
+    },
+    {
+     "t": "legalidad",
+     "inicio": 257.35,
+     "fin": 257.79
+    },
+    {
+     "t": "vigente",
+     "inicio": 257.79,
+     "fin": 258.23
+    },
+    {
+     "t": "y",
+     "inicio": 258.23,
+     "fin": 258.59
+    },
+    {
+     "t": "con",
+     "inicio": 258.59,
+     "fin": 258.73
+    },
+    {
+     "t": "lo",
+     "inicio": 258.73,
+     "fin": 258.79
+    },
+    {
+     "t": "que",
+     "inicio": 258.79,
+     "fin": 258.89
+    },
+    {
+     "t": "establece",
+     "inicio": 258.89,
+     "fin": 259.39
+    },
+    {
+     "t": "la",
+     "inicio": 259.39,
+     "fin": 259.69
+    },
+    {
+     "t": "Ley",
+     "inicio": 259.69,
+     "fin": 259.89
+    },
+    {
+     "t": "50",
+     "inicio": 259.89,
+     "fin": 260.53
+    },
+    {
+     "t": "-1997",
+     "inicio": 260.53,
+     "fin": 262.33
+    },
+    {
+     "t": "del",
+     "inicio": 262.33,
+     "fin": 263.23
+    },
+    {
+     "t": "Gobierno.",
+     "inicio": 263.23,
+     "fin": 263.59
+    },
+    {
+     "t": "Desde",
+     "inicio": 264.33,
+     "fin": 264.61
+    },
+    {
+     "t": "el",
+     "inicio": 264.61,
+     "fin": 264.77
+    },
+    {
+     "t": "primer",
+     "inicio": 264.77,
+     "fin": 264.85
+    },
+    {
+     "t": "momento,",
+     "inicio": 264.85,
+     "fin": 265.21
+    },
+    {
+     "t": "el",
+     "inicio": 265.29,
+     "fin": 265.35
+    },
+    {
+     "t": "presidente",
+     "inicio": 265.35,
+     "fin": 265.51
+    },
+    {
+     "t": "en",
+     "inicio": 265.51,
+     "fin": 265.81
+    },
+    {
+     "t": "funciones,",
+     "inicio": 265.81,
+     "fin": 266.31
+    },
+    {
+     "t": "Pedro",
+     "inicio": 266.31,
+     "fin": 266.65
+    },
+    {
+     "t": "Sánchez,",
+     "inicio": 266.65,
+     "fin": 266.99
+    },
+    {
+     "t": "ha",
+     "inicio": 267.13,
+     "fin": 267.17
+    },
+    {
+     "t": "asegurado",
+     "inicio": 267.17,
+     "fin": 267.59
+    },
+    {
+     "t": "que",
+     "inicio": 267.59,
+     "fin": 267.73
+    },
+    {
+     "t": "el",
+     "inicio": 267.73,
+     "fin": 267.85
+    },
+    {
+     "t": "traspaso",
+     "inicio": 267.85,
+     "fin": 268.29
+    },
+    {
+     "t": "de",
+     "inicio": 268.29,
+     "fin": 268.59
+    },
+    {
+     "t": "poderes",
+     "inicio": 268.59,
+     "fin": 269.23
+    },
+    {
+     "t": "sería",
+     "inicio": 269.23,
+     "fin": 270.01
+    },
+    {
+     "t": "ejemplar",
+     "inicio": 270.01,
+     "fin": 270.95
+    },
+    {
+     "t": "y",
+     "inicio": 270.95,
+     "fin": 271.35
+    },
+    {
+     "t": "todos",
+     "inicio": 271.35,
+     "fin": 271.59
+    },
+    {
+     "t": "los",
+     "inicio": 271.59,
+     "fin": 271.83
+    },
+    {
+     "t": "departamentos",
+     "inicio": 271.83,
+     "fin": 272.45
+    },
+    {
+     "t": "ministeriales",
+     "inicio": 272.45,
+     "fin": 273.51
+    },
+    {
+     "t": "trabajamos",
+     "inicio": 273.51,
+     "fin": 274.67
+    },
+    {
+     "t": "para",
+     "inicio": 274.67,
+     "fin": 274.97
+    },
+    {
+     "t": "que",
+     "inicio": 274.97,
+     "fin": 275.13
+    },
+    {
+     "t": "así",
+     "inicio": 275.13,
+     "fin": 275.33
+    },
+    {
+     "t": "sea.",
+     "inicio": 275.33,
+     "fin": 275.63
+    },
+    {
+     "t": "Los",
+     "inicio": 276.51,
+     "fin": 276.79
+    },
+    {
+     "t": "cambios",
+     "inicio": 276.79,
+     "fin": 277.01
+    },
+    {
+     "t": "de",
+     "inicio": 277.01,
+     "fin": 277.11
+    },
+    {
+     "t": "Gobierno",
+     "inicio": 277.11,
+     "fin": 277.37
+    },
+    {
+     "t": "son",
+     "inicio": 277.37,
+     "fin": 277.61
+    },
+    {
+     "t": "la",
+     "inicio": 277.61,
+     "fin": 277.79
+    },
+    {
+     "t": "norma",
+     "inicio": 277.79,
+     "fin": 278.89
+    },
+    {
+     "t": "y",
+     "inicio": 278.89,
+     "fin": 279.09
+    },
+    {
+     "t": "no",
+     "inicio": 279.09,
+     "fin": 279.27
+    },
+    {
+     "t": "una",
+     "inicio": 279.27,
+     "fin": 279.73
+    },
+    {
+     "t": "excepción",
+     "inicio": 279.73,
+     "fin": 280.25
+    },
+    {
+     "t": "en",
+     "inicio": 280.25,
+     "fin": 280.39
+    },
+    {
+     "t": "un",
+     "inicio": 280.39,
+     "fin": 280.49
+    },
+    {
+     "t": "sistema",
+     "inicio": 280.49,
+     "fin": 280.77
+    },
+    {
+     "t": "democrático",
+     "inicio": 280.77,
+     "fin": 281.49
+    },
+    {
+     "t": "como",
+     "inicio": 281.49,
+     "fin": 282.13
+    },
+    {
+     "t": "el",
+     "inicio": 282.13,
+     "fin": 282.49
+    },
+    {
+     "t": "español.",
+     "inicio": 282.49,
+     "fin": 282.91
+    },
+    {
+     "t": "Este",
+     "inicio": 283.01,
+     "fin": 283.17
+    },
+    {
+     "t": "Gobierno",
+     "inicio": 283.17,
+     "fin": 283.53
+    },
+    {
+     "t": "ha",
+     "inicio": 283.53,
+     "fin": 283.79
+    },
+    {
+     "t": "demostrado",
+     "inicio": 283.79,
+     "fin": 284.21
+    },
+    {
+     "t": "siempre",
+     "inicio": 284.21,
+     "fin": 284.65
+    },
+    {
+     "t": "una",
+     "inicio": 284.65,
+     "fin": 285.27
+    },
+    {
+     "t": "profunda",
+     "inicio": 285.27,
+     "fin": 285.97
+    },
+    {
+     "t": "convicción",
+     "inicio": 285.97,
+     "fin": 286.53
+    },
+    {
+     "t": "democrática",
+     "inicio": 286.53,
+     "fin": 287.21
+    },
+    {
+     "t": "y",
+     "inicio": 287.21,
+     "fin": 287.73
+    },
+    {
+     "t": "un",
+     "inicio": 287.73,
+     "fin": 287.85
+    },
+    {
+     "t": "compromiso",
+     "inicio": 287.85,
+     "fin": 288.35
+    },
+    {
+     "t": "claro",
+     "inicio": 288.35,
+     "fin": 288.73
+    },
+    {
+     "t": "con",
+     "inicio": 288.73,
+     "fin": 288.95
+    },
+    {
+     "t": "España.",
+     "inicio": 288.95,
+     "fin": 289.35
+    },
+    {
+     "t": "Y",
+     "inicio": 289.45,
+     "fin": 289.49
+    },
+    {
+     "t": "este",
+     "inicio": 289.49,
+     "fin": 289.61
+    },
+    {
+     "t": "traspaso,",
+     "inicio": 289.61,
+     "fin": 290.23
+    },
+    {
+     "t": "lo",
+     "inicio": 290.35,
+     "fin": 290.87
+    },
+    {
+     "t": "dijimos",
+     "inicio": 290.87,
+     "fin": 291.35
+    },
+    {
+     "t": "desde",
+     "inicio": 291.35,
+     "fin": 291.57
+    },
+    {
+     "t": "el",
+     "inicio": 291.57,
+     "fin": 291.69
+    },
+    {
+     "t": "primer",
+     "inicio": 291.69,
+     "fin": 291.87
+    },
+    {
+     "t": "momento,",
+     "inicio": 291.87,
+     "fin": 292.29
+    },
+    {
+     "t": "no",
+     "inicio": 292.73,
+     "fin": 292.93
+    },
+    {
+     "t": "va",
+     "inicio": 292.93,
+     "fin": 293.25
+    },
+    {
+     "t": "a",
+     "inicio": 293.25,
+     "fin": 293.37
+    },
+    {
+     "t": "ser",
+     "inicio": 293.37,
+     "fin": 293.53
+    },
+    {
+     "t": "una",
+     "inicio": 293.53,
+     "fin": 293.69
+    },
+    {
+     "t": "excepción.",
+     "inicio": 293.69,
+     "fin": 294.25
+    },
+    {
+     "t": "Hay",
+     "inicio": 294.93,
+     "fin": 295.23
+    },
+    {
+     "t": "que",
+     "inicio": 295.23,
+     "fin": 295.31
+    },
+    {
+     "t": "recordar",
+     "inicio": 295.31,
+     "fin": 295.69
+    },
+    {
+     "t": "que",
+     "inicio": 295.69,
+     "fin": 295.79
+    },
+    {
+     "t": "las",
+     "inicio": 295.79,
+     "fin": 295.87
+    },
+    {
+     "t": "responsabilidades",
+     "inicio": 295.87,
+     "fin": 296.45
+    },
+    {
+     "t": "y",
+     "inicio": 296.45,
+     "fin": 296.61
+    },
+    {
+     "t": "límites",
+     "inicio": 296.61,
+     "fin": 296.91
+    },
+    {
+     "t": "de",
+     "inicio": 296.91,
+     "fin": 297.03
+    },
+    {
+     "t": "un",
+     "inicio": 297.03,
+     "fin": 297.13
+    },
+    {
+     "t": "Gobierno",
+     "inicio": 297.13,
+     "fin": 297.31
+    },
+    {
+     "t": "en",
+     "inicio": 297.31,
+     "fin": 297.55
+    },
+    {
+     "t": "funciones",
+     "inicio": 297.55,
+     "fin": 297.99
+    },
+    {
+     "t": "no",
+     "inicio": 297.99,
+     "fin": 298.65
+    },
+    {
+     "t": "las",
+     "inicio": 298.65,
+     "fin": 298.85
+    },
+    {
+     "t": "establecen",
+     "inicio": 298.85,
+     "fin": 299.45
+    },
+    {
+     "t": "ni",
+     "inicio": 299.45,
+     "fin": 299.57
+    },
+    {
+     "t": "el",
+     "inicio": 299.57,
+     "fin": 299.65
+    },
+    {
+     "t": "gobierno",
+     "inicio": 299.65,
+     "fin": 299.85
+    },
+    {
+     "t": "entrante",
+     "inicio": 299.85,
+     "fin": 300.51
+    },
+    {
+     "t": "ni",
+     "inicio": 300.51,
+     "fin": 301.11
+    },
+    {
+     "t": "el",
+     "inicio": 301.11,
+     "fin": 301.21
+    },
+    {
+     "t": "gobierno",
+     "inicio": 301.21,
+     "fin": 301.55
+    },
+    {
+     "t": "saliente,",
+     "inicio": 301.55,
+     "fin": 302.09
+    },
+    {
+     "t": "lo",
+     "inicio": 302.75,
+     "fin": 302.93
+    },
+    {
+     "t": "establece",
+     "inicio": 302.93,
+     "fin": 303.35
+    },
+    {
+     "t": "el",
+     "inicio": 303.35,
+     "fin": 303.61
+    },
+    {
+     "t": "marco",
+     "inicio": 303.61,
+     "fin": 304.01
+    },
+    {
+     "t": "legal",
+     "inicio": 304.01,
+     "fin": 304.41
+    },
+    {
+     "t": "vigente.",
+     "inicio": 304.41,
+     "fin": 305.09
+    },
+    {
+     "t": "Por",
+     "inicio": 305.61,
+     "fin": 306.13
+    },
+    {
+     "t": "tanto,",
+     "inicio": 306.13,
+     "fin": 306.37
+    },
+    {
+     "t": "no",
+     "inicio": 306.49,
+     "fin": 306.61
+    },
+    {
+     "t": "vamos",
+     "inicio": 306.61,
+     "fin": 306.83
+    },
+    {
+     "t": "a",
+     "inicio": 306.83,
+     "fin": 307.03
+    },
+    {
+     "t": "atender",
+     "inicio": 307.03,
+     "fin": 307.29
+    },
+    {
+     "t": "peticiones",
+     "inicio": 307.29,
+     "fin": 307.87
+    },
+    {
+     "t": "que",
+     "inicio": 307.87,
+     "fin": 308.21
+    },
+    {
+     "t": "excedan",
+     "inicio": 308.21,
+     "fin": 308.75
+    },
+    {
+     "t": "de",
+     "inicio": 308.75,
+     "fin": 309.15
+    },
+    {
+     "t": "ese",
+     "inicio": 309.15,
+     "fin": 309.27
+    },
+    {
+     "t": "marco",
+     "inicio": 309.27,
+     "fin": 309.53
+    },
+    {
+     "t": "jurídico",
+     "inicio": 309.53,
+     "fin": 310.09
+    },
+    {
+     "t": "o",
+     "inicio": 310.09,
+     "fin": 310.49
+    },
+    {
+     "t": "que",
+     "inicio": 310.49,
+     "fin": 310.61
+    },
+    {
+     "t": "pongan",
+     "inicio": 310.61,
+     "fin": 310.93
+    },
+    {
+     "t": "en",
+     "inicio": 310.93,
+     "fin": 311.05
+    },
+    {
+     "t": "tela",
+     "inicio": 311.05,
+     "fin": 311.17
+    },
+    {
+     "t": "de",
+     "inicio": 311.17,
+     "fin": 311.35
+    },
+    {
+     "t": "juicio",
+     "inicio": 311.35,
+     "fin": 311.75
+    },
+    {
+     "t": "el",
+     "inicio": 311.75,
+     "fin": 312.33
+    },
+    {
+     "t": "buen",
+     "inicio": 312.33,
+     "fin": 312.53
+    },
+    {
+     "t": "hacer",
+     "inicio": 312.53,
+     "fin": 312.87
+    },
+    {
+     "t": "de",
+     "inicio": 312.87,
+     "fin": 313.45
+    },
+    {
+     "t": "las",
+     "inicio": 313.45,
+     "fin": 313.57
+    },
+    {
+     "t": "instituciones",
+     "inicio": 313.57,
+     "fin": 314.27
+    },
+    {
+     "t": "y",
+     "inicio": 314.27,
+     "fin": 314.57
+    },
+    {
+     "t": "del",
+     "inicio": 314.57,
+     "fin": 314.67
+    },
+    {
+     "t": "conjunto",
+     "inicio": 314.67,
+     "fin": 315.01
+    },
+    {
+     "t": "de",
+     "inicio": 315.01,
+     "fin": 315.23
+    },
+    {
+     "t": "trabajadores",
+     "inicio": 315.23,
+     "fin": 315.75
+    },
+    {
+     "t": "y",
+     "inicio": 315.75,
+     "fin": 316.29
+    },
+    {
+     "t": "trabajadoras",
+     "inicio": 316.29,
+     "fin": 316.93
+    },
+    {
+     "t": "públicas.",
+     "inicio": 316.93,
+     "fin": 317.55
+    },
+    {
+     "t": "Por",
+     "inicio": 318.13,
+     "fin": 318.35
+    },
+    {
+     "t": "este",
+     "inicio": 318.35,
+     "fin": 318.49
+    },
+    {
+     "t": "motivo",
+     "inicio": 318.49,
+     "fin": 318.73
+    },
+    {
+     "t": "no",
+     "inicio": 318.73,
+     "fin": 318.97
+    },
+    {
+     "t": "comprendemos",
+     "inicio": 318.97,
+     "fin": 319.49
+    },
+    {
+     "t": "las",
+     "inicio": 319.49,
+     "fin": 319.65
+    },
+    {
+     "t": "exigencias",
+     "inicio": 319.65,
+     "fin": 320.27
+    },
+    {
+     "t": "sobre",
+     "inicio": 320.27,
+     "fin": 320.51
+    },
+    {
+     "t": "un",
+     "inicio": 320.51,
+     "fin": 320.65
+    },
+    {
+     "t": "traspaso",
+     "inicio": 320.65,
+     "fin": 321.03
+    },
+    {
+     "t": "al",
+     "inicio": 321.03,
+     "fin": 321.17
+    },
+    {
+     "t": "que",
+     "inicio": 321.17,
+     "fin": 321.27
+    },
+    {
+     "t": "ya",
+     "inicio": 321.27,
+     "fin": 321.41
+    },
+    {
+     "t": "nos",
+     "inicio": 321.41,
+     "fin": 321.55
+    },
+    {
+     "t": "hemos",
+     "inicio": 321.55,
+     "fin": 321.73
+    },
+    {
+     "t": "comprometido",
+     "inicio": 321.73,
+     "fin": 322.47
+    },
+    {
+     "t": "a",
+     "inicio": 322.47,
+     "fin": 323.05
+    },
+    {
+     "t": "realizar",
+     "inicio": 323.05,
+     "fin": 323.31
+    },
+    {
+     "t": "de",
+     "inicio": 323.31,
+     "fin": 323.49
+    },
+    {
+     "t": "manera",
+     "inicio": 323.49,
+     "fin": 323.65
+    },
+    {
+     "t": "ejemplar",
+     "inicio": 323.65,
+     "fin": 324.35
+    },
+    {
+     "t": "y",
+     "inicio": 324.35,
+     "fin": 325.23
+    },
+    {
+     "t": "como",
+     "inicio": 325.23,
+     "fin": 325.35
+    },
+    {
+     "t": "no",
+     "inicio": 325.35,
+     "fin": 325.47
+    },
+    {
+     "t": "puede",
+     "inicio": 325.47,
+     "fin": 325.65
+    },
+    {
+     "t": "ser",
+     "inicio": 325.65,
+     "fin": 325.89
+    },
+    {
+     "t": "de",
+     "inicio": 325.89,
+     "fin": 326.01
+    },
+    {
+     "t": "otra",
+     "inicio": 326.01,
+     "fin": 326.13
+    },
+    {
+     "t": "manera",
+     "inicio": 326.13,
+     "fin": 326.41
+    },
+    {
+     "t": "con",
+     "inicio": 326.41,
+     "fin": 326.69
+    },
+    {
+     "t": "altura",
+     "inicio": 326.69,
+     "fin": 327.05
+    },
+    {
+     "t": "de",
+     "inicio": 327.05,
+     "fin": 327.25
+    },
+    {
+     "t": "miras,",
+     "inicio": 327.25,
+     "fin": 327.65
+    },
+    {
+     "t": "una",
+     "inicio": 327.75,
+     "fin": 327.83
+    },
+    {
+     "t": "actitud",
+     "inicio": 327.83,
+     "fin": 328.17
+    },
+    {
+     "t": "que",
+     "inicio": 328.17,
+     "fin": 328.31
+    },
+    {
+     "t": "lamentablemente",
+     "inicio": 328.31,
+     "fin": 329.13
+    },
+    {
+     "t": "no",
+     "inicio": 329.13,
+     "fin": 329.85
+    },
+    {
+     "t": "hemos",
+     "inicio": 329.85,
+     "fin": 330.05
+    },
+    {
+     "t": "encontrado",
+     "inicio": 330.05,
+     "fin": 330.57
+    },
+    {
+     "t": "en",
+     "inicio": 330.57,
+     "fin": 330.71
+    },
+    {
+     "t": "la",
+     "inicio": 330.71,
+     "fin": 330.79
+    },
+    {
+     "t": "oposición",
+     "inicio": 330.79,
+     "fin": 331.19
+    },
+    {
+     "t": "a",
+     "inicio": 331.19,
+     "fin": 331.29
+    },
+    {
+     "t": "lo",
+     "inicio": 331.29,
+     "fin": 331.29
+    },
+    {
+     "t": "largo",
+     "inicio": 331.29,
+     "fin": 331.47
+    },
+    {
+     "t": "de",
+     "inicio": 331.47,
+     "fin": 331.59
+    },
+    {
+     "t": "estos",
+     "inicio": 331.59,
+     "fin": 331.71
+    },
+    {
+     "t": "años",
+     "inicio": 331.71,
+     "fin": 331.95
+    },
+    {
+     "t": "de",
+     "inicio": 331.95,
+     "fin": 332.09
+    },
+    {
+     "t": "legislatura.",
+     "inicio": 332.09,
+     "fin": 332.63
+    },
+    {
+     "t": "Quedó",
+     "inicio": 333.17,
+     "fin": 333.53
+    },
+    {
+     "t": "sí,",
+     "inicio": 333.53,
+     "fin": 333.69
+    },
+    {
+     "t": "ahora",
+     "inicio": 333.77,
+     "fin": 333.85
+    },
+    {
+     "t": "ya,",
+     "inicio": 333.85,
+     "fin": 334.05
+    },
+    {
+     "t": "a",
+     "inicio": 334.65,
+     "fin": 334.79
+    },
+    {
+     "t": "su",
+     "inicio": 334.79,
+     "fin": 334.93
+    },
+    {
+     "t": "disposición",
+     "inicio": 334.93,
+     "fin": 335.45
+    },
+    {
+     "t": "para",
+     "inicio": 335.45,
+     "fin": 335.61
+    },
+    {
+     "t": "cualquier",
+     "inicio": 335.61,
+     "fin": 335.87
+    },
+    {
+     "t": "pregunta.",
+     "inicio": 335.87,
+     "fin": 336.23
+    },
+    {
+     "t": "Gracias,",
+     "inicio": 342.42,
+     "fin": 342.96
+    },
+    {
+     "t": "portavoz.",
+     "inicio": 343.28,
+     "fin": 343.64
+    },
+    {
+     "t": "Quería",
+     "inicio": 344.1,
+     "fin": 344.26
+    },
+    {
+     "t": "saber",
+     "inicio": 344.26,
+     "fin": 344.54
+    },
+    {
+     "t": "si",
+     "inicio": 344.54,
+     "fin": 344.7
+    },
+    {
+     "t": "ya",
+     "inicio": 344.7,
+     "fin": 344.84
+    },
+    {
+     "t": "hay",
+     "inicio": 344.84,
+     "fin": 344.94
+    },
+    {
+     "t": "fecha",
+     "inicio": 344.94,
+     "fin": 345.2
+    },
+    {
+     "t": "para",
+     "inicio": 345.2,
+     "fin": 345.4
+    },
+    {
+     "t": "la",
+     "inicio": 345.4,
+     "fin": 345.58
+    },
+    {
+     "t": "reunión",
+     "inicio": 345.58,
+     "fin": 346.02
+    },
+    {
+     "t": "pentiente",
+     "inicio": 346.02,
+     "fin": 346.62
+    },
+    {
+     "t": "entre",
+     "inicio": 346.62,
+     "fin": 347.22
+    },
+    {
+     "t": "Sánchez",
+     "inicio": 347.88,
+     "fin": 348.42
+    },
+    {
+     "t": "y",
+     "inicio": 348.42,
+     "fin": 348.9
+    },
+    {
+     "t": "Alberto",
+     "inicio": 348.9,
+     "fin": 349.18
+    },
+    {
+     "t": "Núñez",
+     "inicio": 349.18,
+     "fin": 349.5
+    },
+    {
+     "t": "Feijo.",
+     "inicio": 349.5,
+     "fin": 349.78
+    },
+    {
+     "t": "Y",
+     "inicio": 350.74,
+     "fin": 350.74
+    },
+    {
+     "t": "llevamos",
+     "inicio": 350.74,
+     "fin": 351.08
+    },
+    {
+     "t": "semanas",
+     "inicio": 351.08,
+     "fin": 351.44
+    },
+    {
+     "t": "preguntándole",
+     "inicio": 351.44,
+     "fin": 352.24
+    },
+    {
+     "t": "por",
+     "inicio": 352.24,
+     "fin": 352.64
+    },
+    {
+     "t": "el",
+     "inicio": 352.64,
+     "fin": 353.28
+    },
+    {
+     "t": "posible",
+     "inicio": 353.28,
+     "fin": 353.76
+    },
+    {
+     "t": "indulto",
+     "inicio": 353.76,
+     "fin": 354.52
+    },
+    {
+     "t": "al",
+     "inicio": 354.52,
+     "fin": 354.8
+    },
+    {
+     "t": "exfiscal",
+     "inicio": 354.8,
+     "fin": 355.26
+    },
+    {
+     "t": "general,",
+     "inicio": 355.26,
+     "fin": 355.76
+    },
+    {
+     "t": "el",
+     "inicio": 356.34,
+     "fin": 356.58
+    },
+    {
+     "t": "PP",
+     "inicio": 356.58,
+     "fin": 356.74
+    },
+    {
+     "t": "les",
+     "inicio": 356.74,
+     "fin": 356.98
+    },
+    {
+     "t": "ha",
+     "inicio": 356.98,
+     "fin": 357.1
+    },
+    {
+     "t": "pedido",
+     "inicio": 357.1,
+     "fin": 357.38
+    },
+    {
+     "t": "que",
+     "inicio": 357.38,
+     "fin": 357.54
+    },
+    {
+     "t": "no",
+     "inicio": 357.54,
+     "fin": 357.68
+    },
+    {
+     "t": "lo",
+     "inicio": 357.68,
+     "fin": 357.78
+    },
+    {
+     "t": "hagan.",
+     "inicio": 357.78,
+     "fin": 358.14
+    },
+    {
+     "t": "Quería",
+     "inicio": 358.4,
+     "fin": 358.86
+    },
+    {
+     "t": "saber",
+     "inicio": 358.86,
+     "fin": 359.06
+    },
+    {
+     "t": "cuándo",
+     "inicio": 359.06,
+     "fin": 359.64
+    },
+    {
+     "t": "tienen",
+     "inicio": 359.64,
+     "fin": 359.96
+    },
+    {
+     "t": "previsto",
+     "inicio": 359.96,
+     "fin": 360.32
+    },
+    {
+     "t": "tomar",
+     "inicio": 360.32,
+     "fin": 360.6
+    },
+    {
+     "t": "la",
+     "inicio": 360.6,
+     "fin": 360.78
+    },
+    {
+     "t": "decisión.",
+     "inicio": 360.78,
+     "fin": 361.26
+    },
+    {
+     "t": "Y",
+     "inicio": 361.44,
+     "fin": 361.44
+    },
+    {
+     "t": "por",
+     "inicio": 361.44,
+     "fin": 361.56
+    },
+    {
+     "t": "último,",
+     "inicio": 361.56,
+     "fin": 361.76
+    },
+    {
+     "t": "acabamos",
+     "inicio": 361.94,
+     "fin": 362.18
+    },
+    {
+     "t": "de",
+     "inicio": 362.18,
+     "fin": 362.32
+    },
+    {
+     "t": "saber",
+     "inicio": 362.32,
+     "fin": 362.5
+    },
+    {
+     "t": "que",
+     "inicio": 362.5,
+     "fin": 362.72
+    },
+    {
+     "t": "Vox",
+     "inicio": 362.72,
+     "fin": 362.92
+    },
+    {
+     "t": "ha",
+     "inicio": 362.92,
+     "fin": 363.62
+    },
+    {
+     "t": "presentado",
+     "inicio": 363.62,
+     "fin": 364.04
+    },
+    {
+     "t": "recursos",
+     "inicio": 364.04,
+     "fin": 364.42
+    },
+    {
+     "t": "en",
+     "inicio": 364.42,
+     "fin": 364.66
+    },
+    {
+     "t": "todas",
+     "inicio": 364.66,
+     "fin": 364.76
+    },
+    {
+     "t": "las",
+     "inicio": 364.76,
+     "fin": 364.94
+    },
+    {
+     "t": "juntas",
+     "inicio": 364.94,
+     "fin": 365.38
+    },
+    {
+     "t": "electorales",
+     "inicio": 365.38,
+     "fin": 366.04
+    },
+    {
+     "t": "provinciales",
+     "inicio": 366.04,
+     "fin": 366.86
+    },
+    {
+     "t": "por",
+     "inicio": 366.86,
+     "fin": 367.08
+    },
+    {
+     "t": "el",
+     "inicio": 367.08,
+     "fin": 367.22
+    },
+    {
+     "t": "voto",
+     "inicio": 367.22,
+     "fin": 367.46
+    },
+    {
+     "t": "CERA",
+     "inicio": 367.46,
+     "fin": 367.8
+    },
+    {
+     "t": "a",
+     "inicio": 367.8,
+     "fin": 367.9
+    },
+    {
+     "t": "favor",
+     "inicio": 367.9,
+     "fin": 368.12
+    },
+    {
+     "t": "según",
+     "inicio": 368.12,
+     "fin": 368.7
+    },
+    {
+     "t": "Vox",
+     "inicio": 368.7,
+     "fin": 369.16
+    },
+    {
+     "t": "del",
+     "inicio": 369.16,
+     "fin": 370.14
+    },
+    {
+     "t": "Partido",
+     "inicio": 370.14,
+     "fin": 370.42
+    },
+    {
+     "t": "Socialista.",
+     "inicio": 370.42,
+     "fin": 371.04
+    },
+    {
+     "t": "Quería",
+     "inicio": 371.4,
+     "fin": 371.72
+    },
+    {
+     "t": "una",
+     "inicio": 371.72,
+     "fin": 372.06
+    },
+    {
+     "t": "valoración.",
+     "inicio": 372.06,
+     "fin": 372.44
+    },
+    {
+     "t": "Gracias.",
+     "inicio": 372.54,
+     "fin": 372.68
+    },
+    {
+     "t": "Bueno,",
+     "inicio": 373.72,
+     "fin": 373.86
+    },
+    {
+     "t": "como",
+     "inicio": 373.98,
+     "fin": 374.08
+    },
+    {
+     "t": "saben",
+     "inicio": 374.08,
+     "fin": 374.44
+    },
+    {
+     "t": "yo",
+     "inicio": 374.44,
+     "fin": 375.82
+    },
+    {
+     "t": "traigo",
+     "inicio": 375.82,
+     "fin": 376.1
+    },
+    {
+     "t": "esta",
+     "inicio": 376.1,
+     "fin": 376.34
+    },
+    {
+     "t": "mesa",
+     "inicio": 376.34,
+     "fin": 376.52
+    },
+    {
+     "t": "y",
+     "inicio": 376.52,
+     "fin": 377.16
+    },
+    {
+     "t": "a",
+     "inicio": 377.16,
+     "fin": 377.26
+    },
+    {
+     "t": "contar",
+     "inicio": 377.26,
+     "fin": 377.48
+    },
+    {
+     "t": "y",
+     "inicio": 377.48,
+     "fin": 377.64
+    },
+    {
+     "t": "a",
+     "inicio": 377.64,
+     "fin": 377.68
+    },
+    {
+     "t": "compartir",
+     "inicio": 377.68,
+     "fin": 377.86
+    },
+    {
+     "t": "con",
+     "inicio": 377.86,
+     "fin": 378.06
+    },
+    {
+     "t": "ustedes",
+     "inicio": 378.06,
+     "fin": 378.26
+    },
+    {
+     "t": "los",
+     "inicio": 378.26,
+     "fin": 378.46
+    },
+    {
+     "t": "asuntos",
+     "inicio": 378.46,
+     "fin": 378.76
+    },
+    {
+     "t": "que",
+     "inicio": 378.76,
+     "fin": 378.88
+    },
+    {
+     "t": "se",
+     "inicio": 378.88,
+     "fin": 379
+    },
+    {
+     "t": "abordan",
+     "inicio": 379,
+     "fin": 379.42
+    },
+    {
+     "t": "el",
+     "inicio": 379.42,
+     "fin": 379.58
+    },
+    {
+     "t": "Consejo",
+     "inicio": 379.58,
+     "fin": 379.86
+    },
+    {
+     "t": "de",
+     "inicio": 379.86,
+     "fin": 379.98
+    },
+    {
+     "t": "Ministros",
+     "inicio": 379.98,
+     "fin": 380.4
+    },
+    {
+     "t": "y",
+     "inicio": 380.4,
+     "fin": 380.62
+    },
+    {
+     "t": "esto",
+     "inicio": 380.62,
+     "fin": 380.82
+    },
+    {
+     "t": "es",
+     "inicio": 380.82,
+     "fin": 381
+    },
+    {
+     "t": "lo",
+     "inicio": 381,
+     "fin": 381.14
+    },
+    {
+     "t": "que",
+     "inicio": 381.14,
+     "fin": 381.22
+    },
+    {
+     "t": "les",
+     "inicio": 381.22,
+     "fin": 381.36
+    },
+    {
+     "t": "he",
+     "inicio": 381.36,
+     "fin": 381.5
+    },
+    {
+     "t": "contado",
+     "inicio": 381.5,
+     "fin": 381.9
+    },
+    {
+     "t": "en",
+     "inicio": 381.9,
+     "fin": 382.46
+    },
+    {
+     "t": "el",
+     "inicio": 382.46,
+     "fin": 382.58
+    },
+    {
+     "t": "día",
+     "inicio": 382.58,
+     "fin": 382.84
+    },
+    {
+     "t": "de",
+     "inicio": 382.84,
+     "fin": 383.34
+    },
+    {
+     "t": "hoy.",
+     "inicio": 383.34,
+     "fin": 383.52
+    },
+    {
+     "t": "Veremos",
+     "inicio": 383.6,
+     "fin": 383.84
+    },
+    {
+     "t": "en",
+     "inicio": 383.84,
+     "fin": 384.06
+    },
+    {
+     "t": "los",
+     "inicio": 384.06,
+     "fin": 384.18
+    },
+    {
+     "t": "próximos",
+     "inicio": 384.18,
+     "fin": 384.56
+    },
+    {
+     "t": "Consejos",
+     "inicio": 384.56,
+     "fin": 384.98
+    },
+    {
+     "t": "de",
+     "inicio": 384.98,
+     "fin": 385.18
+    },
+    {
+     "t": "Ministros",
+     "inicio": 385.18,
+     "fin": 385.62
+    },
+    {
+     "t": "la",
+     "inicio": 385.62,
+     "fin": 385.78
+    },
+    {
+     "t": "semana",
+     "inicio": 385.78,
+     "fin": 386
+    },
+    {
+     "t": "que",
+     "inicio": 386,
+     "fin": 386.18
+    },
+    {
+     "t": "viene",
+     "inicio": 386.18,
+     "fin": 386.36
+    },
+    {
+     "t": "habrá,",
+     "inicio": 386.36,
+     "fin": 387.22
+    },
+    {
+     "t": "también",
+     "inicio": 387.26,
+     "fin": 387.6
+    },
+    {
+     "t": "el",
+     "inicio": 387.6,
+     "fin": 387.84
+    },
+    {
+     "t": "próximo",
+     "inicio": 387.84,
+     "fin": 388.04
+    },
+    {
+     "t": "21",
+     "inicio": 388.04,
+     "fin": 388.74
+    },
+    {
+     "t": "de",
+     "inicio": 388.74,
+     "fin": 388.96
+    },
+    {
+     "t": "diciembre",
+     "inicio": 388.96,
+     "fin": 389.44
+    },
+    {
+     "t": "y",
+     "inicio": 389.44,
+     "fin": 389.76
+    },
+    {
+     "t": "luego",
+     "inicio": 389.76,
+     "fin": 389.9
+    },
+    {
+     "t": "ya,",
+     "inicio": 389.9,
+     "fin": 390.14
+    },
+    {
+     "t": "como",
+     "inicio": 390.22,
+     "fin": 390.48
+    },
+    {
+     "t": "saben",
+     "inicio": 390.48,
+     "fin": 390.68
+    },
+    {
+     "t": "a",
+     "inicio": 390.68,
+     "fin": 390.82
+    },
+    {
+     "t": "partir",
+     "inicio": 390.82,
+     "fin": 390.98
+    },
+    {
+     "t": "del",
+     "inicio": 390.98,
+     "fin": 391.18
+    },
+    {
+     "t": "día",
+     "inicio": 391.18,
+     "fin": 391.26
+    },
+    {
+     "t": "23",
+     "inicio": 391.26,
+     "fin": 391.44
+    },
+    {
+     "t": "de",
+     "inicio": 391.44,
+     "fin": 391.68
+    },
+    {
+     "t": "diciembre,",
+     "inicio": 391.68,
+     "fin": 392.04
+    },
+    {
+     "t": "eso",
+     "inicio": 392.46,
+     "fin": 392.6
+    },
+    {
+     "t": "ya",
+     "inicio": 392.6,
+     "fin": 392.8
+    },
+    {
+     "t": "después",
+     "inicio": 392.8,
+     "fin": 393.68
+    },
+    {
+     "t": "de",
+     "inicio": 393.68,
+     "fin": 393.82
+    },
+    {
+     "t": "la",
+     "inicio": 393.82,
+     "fin": 393.9
+    },
+    {
+     "t": "Constitución",
+     "inicio": 393.9,
+     "fin": 394.26
+    },
+    {
+     "t": "de",
+     "inicio": 394.26,
+     "fin": 394.36
+    },
+    {
+     "t": "las",
+     "inicio": 394.36,
+     "fin": 394.54
+    },
+    {
+     "t": "Cortes",
+     "inicio": 394.54,
+     "fin": 394.96
+    },
+    {
+     "t": "no",
+     "inicio": 394.96,
+     "fin": 395.24
+    },
+    {
+     "t": "solamente",
+     "inicio": 395.24,
+     "fin": 395.62
+    },
+    {
+     "t": "depende",
+     "inicio": 395.62,
+     "fin": 396.04
+    },
+    {
+     "t": "del",
+     "inicio": 396.04,
+     "fin": 396.9
+    },
+    {
+     "t": "gobierno",
+     "inicio": 396.9,
+     "fin": 397.66
+    },
+    {
+     "t": "en",
+     "inicio": 397.66,
+     "fin": 398.18
+    },
+    {
+     "t": "funciones.",
+     "inicio": 398.18,
+     "fin": 398.7
+    },
+    {
+     "t": "Los",
+     "inicio": 399.38,
+     "fin": 399.52
+    },
+    {
+     "t": "gabinetes",
+     "inicio": 399.52,
+     "fin": 400.1
+    },
+    {
+     "t": "están",
+     "inicio": 400.1,
+     "fin": 400.28
+    },
+    {
+     "t": "trabajando",
+     "inicio": 400.28,
+     "fin": 400.82
+    },
+    {
+     "t": "en",
+     "inicio": 400.82,
+     "fin": 401.86
+    },
+    {
+     "t": "relación",
+     "inicio": 401.86,
+     "fin": 402.04
+    },
+    {
+     "t": "a",
+     "inicio": 402.04,
+     "fin": 402.3
+    },
+    {
+     "t": "la",
+     "inicio": 402.3,
+     "fin": 402.36
+    },
+    {
+     "t": "reunión",
+     "inicio": 402.36,
+     "fin": 402.64
+    },
+    {
+     "t": "que",
+     "inicio": 402.64,
+     "fin": 402.76
+    },
+    {
+     "t": "usted",
+     "inicio": 402.76,
+     "fin": 403.08
+    },
+    {
+     "t": "es",
+     "inicio": 403.08,
+     "fin": 403.2
+    },
+    {
+     "t": "para",
+     "inicio": 403.2,
+     "fin": 403.28
+    },
+    {
+     "t": "la",
+     "inicio": 403.28,
+     "fin": 403.36
+    },
+    {
+     "t": "que",
+     "inicio": 403.36,
+     "fin": 403.38
+    },
+    {
+     "t": "me",
+     "inicio": 403.38,
+     "fin": 403.48
+    },
+    {
+     "t": "pregunta,",
+     "inicio": 403.48,
+     "fin": 403.84
+    },
+    {
+     "t": "para",
+     "inicio": 404.18,
+     "fin": 404.34
+    },
+    {
+     "t": "cuadrar",
+     "inicio": 404.34,
+     "fin": 404.7
+    },
+    {
+     "t": "agendas",
+     "inicio": 404.7,
+     "fin": 405.16
+    },
+    {
+     "t": "y",
+     "inicio": 405.16,
+     "fin": 405.64
+    },
+    {
+     "t": "será",
+     "inicio": 405.64,
+     "fin": 405.88
+    },
+    {
+     "t": "en",
+     "inicio": 405.88,
+     "fin": 406.54
+    },
+    {
+     "t": "los",
+     "inicio": 406.54,
+     "fin": 406.64
+    },
+    {
+     "t": "próximos",
+     "inicio": 406.64,
+     "fin": 407.22
+    },
+    {
+     "t": "días,",
+     "inicio": 407.22,
+     "fin": 407.62
+    },
+    {
+     "t": "como",
+     "inicio": 407.82,
+     "fin": 407.96
+    },
+    {
+     "t": "le",
+     "inicio": 407.96,
+     "fin": 408.1
+    },
+    {
+     "t": "digo",
+     "inicio": 408.1,
+     "fin": 408.26
+    },
+    {
+     "t": "ya",
+     "inicio": 408.26,
+     "fin": 408.4
+    },
+    {
+     "t": "se",
+     "inicio": 408.4,
+     "fin": 408.5
+    },
+    {
+     "t": "está",
+     "inicio": 408.5,
+     "fin": 408.64
+    },
+    {
+     "t": "trabajando",
+     "inicio": 408.64,
+     "fin": 409
+    },
+    {
+     "t": "para",
+     "inicio": 409,
+     "fin": 409.7
+    },
+    {
+     "t": "cuadrar",
+     "inicio": 409.7,
+     "fin": 410.02
+    },
+    {
+     "t": "agendas.",
+     "inicio": 410.02,
+     "fin": 410.44
+    },
+    {
+     "t": "Y",
+     "inicio": 410.98,
+     "fin": 410.98
+    },
+    {
+     "t": "bueno,",
+     "inicio": 410.98,
+     "fin": 411.12
+    },
+    {
+     "t": "yo",
+     "inicio": 411.38,
+     "fin": 411.46
+    },
+    {
+     "t": "insisto",
+     "inicio": 411.46,
+     "fin": 411.94
+    },
+    {
+     "t": "y",
+     "inicio": 411.94,
+     "fin": 412.5
+    },
+    {
+     "t": "ya",
+     "inicio": 412.5,
+     "fin": 412.82
+    },
+    {
+     "t": "lo",
+     "inicio": 412.82,
+     "fin": 412.9
+    },
+    {
+     "t": "he",
+     "inicio": 412.9,
+     "fin": 412.96
+    },
+    {
+     "t": "dicho",
+     "inicio": 412.96,
+     "fin": 413.1
+    },
+    {
+     "t": "en",
+     "inicio": 413.1,
+     "fin": 413.22
+    },
+    {
+     "t": "más",
+     "inicio": 413.22,
+     "fin": 413.32
+    },
+    {
+     "t": "de",
+     "inicio": 413.32,
+     "fin": 413.38
+    },
+    {
+     "t": "una",
+     "inicio": 413.38,
+     "fin": 413.48
+    },
+    {
+     "t": "ocasión,",
+     "inicio": 413.48,
+     "fin": 413.9
+    },
+    {
+     "t": "me",
+     "inicio": 414.28,
+     "fin": 414.48
+    },
+    {
+     "t": "parece",
+     "inicio": 414.48,
+     "fin": 414.78
+    },
+    {
+     "t": "una",
+     "inicio": 414.78,
+     "fin": 415.14
+    },
+    {
+     "t": "irresponsabilidad",
+     "inicio": 415.14,
+     "fin": 416.14
+    },
+    {
+     "t": "por",
+     "inicio": 416.14,
+     "fin": 416.34
+    },
+    {
+     "t": "poner",
+     "inicio": 416.34,
+     "fin": 416.78
+    },
+    {
+     "t": "en",
+     "inicio": 416.78,
+     "fin": 416.88
+    },
+    {
+     "t": "cuestión",
+     "inicio": 416.88,
+     "fin": 417.26
+    },
+    {
+     "t": "el",
+     "inicio": 417.26,
+     "fin": 417.82
+    },
+    {
+     "t": "sistema",
+     "inicio": 417.82,
+     "fin": 418.18
+    },
+    {
+     "t": "electoral",
+     "inicio": 418.18,
+     "fin": 418.62
+    },
+    {
+     "t": "de",
+     "inicio": 418.62,
+     "fin": 419.2
+    },
+    {
+     "t": "nuestro",
+     "inicio": 419.2,
+     "fin": 419.36
+    },
+    {
+     "t": "país",
+     "inicio": 419.36,
+     "fin": 419.74
+    },
+    {
+     "t": "es",
+     "inicio": 419.74,
+     "fin": 419.86
+    },
+    {
+     "t": "un",
+     "inicio": 419.86,
+     "fin": 419.96
+    },
+    {
+     "t": "sistema",
+     "inicio": 419.96,
+     "fin": 420.28
+    },
+    {
+     "t": "absolutamente",
+     "inicio": 420.28,
+     "fin": 420.64
+    },
+    {
+     "t": "garantista,",
+     "inicio": 420.64,
+     "fin": 421.52
+    },
+    {
+     "t": "es",
+     "inicio": 421.64,
+     "fin": 421.78
+    },
+    {
+     "t": "un",
+     "inicio": 421.78,
+     "fin": 421.92
+    },
+    {
+     "t": "ejemplo",
+     "inicio": 421.92,
+     "fin": 422.26
+    },
+    {
+     "t": "en",
+     "inicio": 422.26,
+     "fin": 422.54
+    },
+    {
+     "t": "el",
+     "inicio": 422.54,
+     "fin": 422.64
+    },
+    {
+     "t": "mundo",
+     "inicio": 422.64,
+     "fin": 422.9
+    },
+    {
+     "t": "y",
+     "inicio": 422.9,
+     "fin": 423.38
+    },
+    {
+     "t": "desde",
+     "inicio": 423.38,
+     "fin": 423.48
+    },
+    {
+     "t": "luego",
+     "inicio": 423.48,
+     "fin": 423.68
+    },
+    {
+     "t": "me",
+     "inicio": 423.68,
+     "fin": 423.82
+    },
+    {
+     "t": "parece",
+     "inicio": 423.82,
+     "fin": 424.08
+    },
+    {
+     "t": "de",
+     "inicio": 424.08,
+     "fin": 424.26
+    },
+    {
+     "t": "una",
+     "inicio": 424.26,
+     "fin": 424.42
+    },
+    {
+     "t": "irresponsabilidad",
+     "inicio": 424.42,
+     "fin": 425.32
+    },
+    {
+     "t": "manifiesta",
+     "inicio": 425.32,
+     "fin": 425.92
+    },
+    {
+     "t": "pero",
+     "inicio": 425.92,
+     "fin": 426.42
+    },
+    {
+     "t": "bueno",
+     "inicio": 426.42,
+     "fin": 426.6
+    },
+    {
+     "t": "con",
+     "inicio": 426.6,
+     "fin": 427.02
+    },
+    {
+     "t": "total",
+     "inicio": 427.02,
+     "fin": 427.3
+    },
+    {
+     "t": "tranquilidad",
+     "inicio": 427.3,
+     "fin": 428.7
+    },
+    {
+     "t": "es",
+     "inicio": 428.7,
+     "fin": 429.64
+    },
+    {
+     "t": "lo",
+     "inicio": 429.64,
+     "fin": 429.76
+    },
+    {
+     "t": "que",
+     "inicio": 429.76,
+     "fin": 429.84
+    },
+    {
+     "t": "le",
+     "inicio": 429.84,
+     "fin": 429.94
+    },
+    {
+     "t": "puedo",
+     "inicio": 429.94,
+     "fin": 430.1
+    },
+    {
+     "t": "decir",
+     "inicio": 430.1,
+     "fin": 430.4
+    },
+    {
+     "t": "el",
+     "inicio": 430.4,
+     "fin": 430.64
+    },
+    {
+     "t": "sentido",
+     "inicio": 430.64,
+     "fin": 430.96
+    },
+    {
+     "t": "y",
+     "inicio": 430.96,
+     "fin": 431.5
+    },
+    {
+     "t": "a",
+     "inicio": 431.5,
+     "fin": 431.54
+    },
+    {
+     "t": "partir",
+     "inicio": 431.54,
+     "fin": 431.7
+    },
+    {
+     "t": "de",
+     "inicio": 431.7,
+     "fin": 431.92
+    },
+    {
+     "t": "ahí",
+     "inicio": 431.92,
+     "fin": 432.06
+    },
+    {
+     "t": "pues",
+     "inicio": 432.06,
+     "fin": 432.26
+    },
+    {
+     "t": "que",
+     "inicio": 432.26,
+     "fin": 433
+    },
+    {
+     "t": "cada",
+     "inicio": 433,
+     "fin": 434.36
+    },
+    {
+     "t": "uno",
+     "inicio": 434.36,
+     "fin": 434.5
+    },
+    {
+     "t": "haga",
+     "inicio": 434.5,
+     "fin": 434.68
+    },
+    {
+     "t": "sus",
+     "inicio": 434.68,
+     "fin": 434.92
+    },
+    {
+     "t": "procedimientos.",
+     "inicio": 434.92,
+     "fin": 435.76
+    },
+    {
+     "t": "Sí,",
+     "inicio": 454.41,
+     "fin": 454.89
+    },
+    {
+     "t": "buenas",
+     "inicio": 455.01,
+     "fin": 455.09
+    },
+    {
+     "t": "tardes,",
+     "inicio": 455.09,
+     "fin": 455.35
+    },
+    {
+     "t": "muchas",
+     "inicio": 455.43,
+     "fin": 455.53
+    },
+    {
+     "t": "gracias.",
+     "inicio": 455.53,
+     "fin": 455.83
+    },
+    {
+     "t": "Ministra,",
+     "inicio": 456.49,
+     "fin": 457.09
+    },
+    {
+     "t": "cuando",
+     "inicio": 457.41,
+     "fin": 457.45
+    },
+    {
+     "t": "ha",
+     "inicio": 457.45,
+     "fin": 457.59
+    },
+    {
+     "t": "dicho",
+     "inicio": 457.59,
+     "fin": 457.75
+    },
+    {
+     "t": "que",
+     "inicio": 457.75,
+     "fin": 457.97
+    },
+    {
+     "t": "no",
+     "inicio": 457.97,
+     "fin": 459.31
+    },
+    {
+     "t": "se",
+     "inicio": 459.31,
+     "fin": 459.47
+    },
+    {
+     "t": "van",
+     "inicio": 459.47,
+     "fin": 459.59
+    },
+    {
+     "t": "a",
+     "inicio": 459.59,
+     "fin": 459.77
+    },
+    {
+     "t": "atender",
+     "inicio": 459.77,
+     "fin": 460.25
+    },
+    {
+     "t": "peticiones",
+     "inicio": 460.25,
+     "fin": 461.67
+    },
+    {
+     "t": "que",
+     "inicio": 461.67,
+     "fin": 462.21
+    },
+    {
+     "t": "excedan,",
+     "inicio": 462.21,
+     "fin": 463.15
+    },
+    {
+     "t": "puede",
+     "inicio": 463.49,
+     "fin": 464.23
+    },
+    {
+     "t": "concretar",
+     "inicio": 464.23,
+     "fin": 464.79
+    },
+    {
+     "t": "alguna",
+     "inicio": 464.79,
+     "fin": 465.15
+    },
+    {
+     "t": "petición",
+     "inicio": 465.15,
+     "fin": 466.09
+    },
+    {
+     "t": "concreta",
+     "inicio": 466.09,
+     "fin": 467.65
+    },
+    {
+     "t": "que",
+     "inicio": 467.65,
+     "fin": 467.91
+    },
+    {
+     "t": "le",
+     "inicio": 467.91,
+     "fin": 468.71
+    },
+    {
+     "t": "parece",
+     "inicio": 468.71,
+     "fin": 469.23
+    },
+    {
+     "t": "al",
+     "inicio": 469.23,
+     "fin": 469.45
+    },
+    {
+     "t": "gobierno",
+     "inicio": 469.45,
+     "fin": 469.65
+    },
+    {
+     "t": "en",
+     "inicio": 469.65,
+     "fin": 469.87
+    },
+    {
+     "t": "funciones",
+     "inicio": 469.87,
+     "fin": 470.21
+    },
+    {
+     "t": "que",
+     "inicio": 470.21,
+     "fin": 470.47
+    },
+    {
+     "t": "excede",
+     "inicio": 470.47,
+     "fin": 471.05
+    },
+    {
+     "t": "y",
+     "inicio": 471.05,
+     "fin": 471.63
+    },
+    {
+     "t": "luego",
+     "inicio": 471.63,
+     "fin": 471.83
+    },
+    {
+     "t": "qué",
+     "inicio": 471.83,
+     "fin": 472.13
+    },
+    {
+     "t": "diferencia",
+     "inicio": 472.13,
+     "fin": 472.67
+    },
+    {
+     "t": "hay,",
+     "inicio": 472.67,
+     "fin": 473.21
+    },
+    {
+     "t": "aparte",
+     "inicio": 473.45,
+     "fin": 474.17
+    },
+    {
+     "t": "de",
+     "inicio": 474.17,
+     "fin": 474.27
+    },
+    {
+     "t": "que",
+     "inicio": 474.27,
+     "fin": 474.31
+    },
+    {
+     "t": "se",
+     "inicio": 474.31,
+     "fin": 474.43
+    },
+    {
+     "t": "ha",
+     "inicio": 474.43,
+     "fin": 474.49
+    },
+    {
+     "t": "hecho",
+     "inicio": 474.49,
+     "fin": 474.61
+    },
+    {
+     "t": "público,",
+     "inicio": 474.61,
+     "fin": 474.93
+    },
+    {
+     "t": "bueno",
+     "inicio": 475.13,
+     "fin": 475.21
+    },
+    {
+     "t": "los",
+     "inicio": 475.21,
+     "fin": 475.45
+    },
+    {
+     "t": "documentos",
+     "inicio": 475.45,
+     "fin": 476.71
+    },
+    {
+     "t": "que",
+     "inicio": 476.71,
+     "fin": 476.83
+    },
+    {
+     "t": "se",
+     "inicio": 476.83,
+     "fin": 476.95
+    },
+    {
+     "t": "intercambian",
+     "inicio": 476.95,
+     "fin": 477.55
+    },
+    {
+     "t": "los",
+     "inicio": 477.55,
+     "fin": 478.35
+    },
+    {
+     "t": "gabinetes,",
+     "inicio": 478.35,
+     "fin": 478.97
+    },
+    {
+     "t": "qué",
+     "inicio": 479.31,
+     "fin": 479.43
+    },
+    {
+     "t": "diferencias",
+     "inicio": 479.43,
+     "fin": 479.89
+    },
+    {
+     "t": "hay",
+     "inicio": 479.89,
+     "fin": 480.25
+    },
+    {
+     "t": "entre",
+     "inicio": 480.25,
+     "fin": 481.03
+    },
+    {
+     "t": "este",
+     "inicio": 481.03,
+     "fin": 481.29
+    },
+    {
+     "t": "traspaso",
+     "inicio": 481.29,
+     "fin": 481.69
+    },
+    {
+     "t": "de",
+     "inicio": 481.69,
+     "fin": 481.85
+    },
+    {
+     "t": "poderes",
+     "inicio": 481.85,
+     "fin": 482.23
+    },
+    {
+     "t": "con",
+     "inicio": 482.23,
+     "fin": 482.33
+    },
+    {
+     "t": "un",
+     "inicio": 482.33,
+     "fin": 482.45
+    },
+    {
+     "t": "intercambio",
+     "inicio": 482.45,
+     "fin": 482.83
+    },
+    {
+     "t": "de",
+     "inicio": 482.83,
+     "fin": 482.91
+    },
+    {
+     "t": "documentos",
+     "inicio": 482.91,
+     "fin": 483.37
+    },
+    {
+     "t": "al",
+     "inicio": 483.37,
+     "fin": 483.51
+    },
+    {
+     "t": "que",
+     "inicio": 483.51,
+     "fin": 483.69
+    },
+    {
+     "t": "pueda",
+     "inicio": 483.69,
+     "fin": 483.91
+    },
+    {
+     "t": "haber,",
+     "inicio": 483.91,
+     "fin": 484.13
+    },
+    {
+     "t": "aparte",
+     "inicio": 484.17,
+     "fin": 484.53
+    },
+    {
+     "t": "de",
+     "inicio": 484.53,
+     "fin": 484.59
+    },
+    {
+     "t": "que",
+     "inicio": 484.59,
+     "fin": 484.65
+    },
+    {
+     "t": "se",
+     "inicio": 484.65,
+     "fin": 484.79
+    },
+    {
+     "t": "hacen",
+     "inicio": 484.79,
+     "fin": 485.15
+    },
+    {
+     "t": "públicos",
+     "inicio": 485.15,
+     "fin": 485.57
+    },
+    {
+     "t": "al",
+     "inicio": 485.57,
+     "fin": 485.73
+    },
+    {
+     "t": "que",
+     "inicio": 485.73,
+     "fin": 485.87
+    },
+    {
+     "t": "pueda",
+     "inicio": 485.87,
+     "fin": 486.47
+    },
+    {
+     "t": "haber",
+     "inicio": 486.47,
+     "fin": 486.65
+    },
+    {
+     "t": "habido",
+     "inicio": 486.65,
+     "fin": 486.91
+    },
+    {
+     "t": "en",
+     "inicio": 486.91,
+     "fin": 487.21
+    },
+    {
+     "t": "otros",
+     "inicio": 487.21,
+     "fin": 488.05
+    },
+    {
+     "t": "gobiernos,",
+     "inicio": 488.05,
+     "fin": 488.99
+    },
+    {
+     "t": "en",
+     "inicio": 489.11,
+     "fin": 489.21
+    },
+    {
+     "t": "el",
+     "inicio": 489.21,
+     "fin": 489.33
+    },
+    {
+     "t": "último",
+     "inicio": 489.33,
+     "fin": 489.57
+    },
+    {
+     "t": "que",
+     "inicio": 489.57,
+     "fin": 489.73
+    },
+    {
+     "t": "fue",
+     "inicio": 489.73,
+     "fin": 489.89
+    },
+    {
+     "t": "una",
+     "inicio": 489.89,
+     "fin": 490.05
+    },
+    {
+     "t": "moción",
+     "inicio": 490.05,
+     "fin": 490.63
+    },
+    {
+     "t": "de",
+     "inicio": 490.63,
+     "fin": 490.75
+    },
+    {
+     "t": "censura,",
+     "inicio": 490.75,
+     "fin": 491.09
+    },
+    {
+     "t": "sino",
+     "inicio": 491.27,
+     "fin": 491.31
+    },
+    {
+     "t": "en",
+     "inicio": 491.31,
+     "fin": 491.49
+    },
+    {
+     "t": "los",
+     "inicio": 491.49,
+     "fin": 491.57
+    },
+    {
+     "t": "anteriores",
+     "inicio": 491.57,
+     "fin": 491.99
+    },
+    {
+     "t": "traspasos",
+     "inicio": 491.99,
+     "fin": 492.49
+    },
+    {
+     "t": "de",
+     "inicio": 492.49,
+     "fin": 492.59
+    },
+    {
+     "t": "poderes",
+     "inicio": 492.59,
+     "fin": 492.97
+    },
+    {
+     "t": "con",
+     "inicio": 492.97,
+     "fin": 493.11
+    },
+    {
+     "t": "el",
+     "inicio": 493.11,
+     "fin": 493.29
+    },
+    {
+     "t": "tiempo",
+     "inicio": 493.29,
+     "fin": 493.71
+    },
+    {
+     "t": "para",
+     "inicio": 493.71,
+     "fin": 494.37
+    },
+    {
+     "t": "acometer",
+     "inicio": 495.27,
+     "fin": 495.75
+    },
+    {
+     "t": "ese",
+     "inicio": 495.75,
+     "fin": 496.11
+    },
+    {
+     "t": "traspaso",
+     "inicio": 496.11,
+     "fin": 497.05
+    },
+    {
+     "t": "en",
+     "inicio": 497.05,
+     "fin": 497.19
+    },
+    {
+     "t": "concreto.",
+     "inicio": 497.19,
+     "fin": 497.49
+    },
+    {
+     "t": "Muchas",
+     "inicio": 498.17,
+     "fin": 498.35
+    },
+    {
+     "t": "gracias.",
+     "inicio": 498.35,
+     "fin": 498.61
+    },
+    {
+     "t": "La",
+     "inicio": 498.99,
+     "fin": 499.47
+    },
+    {
+     "t": "ley",
+     "inicio": 499.47,
+     "fin": 499.65
+    },
+    {
+     "t": "obliga",
+     "inicio": 499.65,
+     "fin": 499.99
+    },
+    {
+     "t": "a",
+     "inicio": 499.99,
+     "fin": 500.09
+    },
+    {
+     "t": "facilitar",
+     "inicio": 500.09,
+     "fin": 500.53
+    },
+    {
+     "t": "el",
+     "inicio": 500.53,
+     "fin": 500.71
+    },
+    {
+     "t": "traspaso",
+     "inicio": 500.71,
+     "fin": 501.31
+    },
+    {
+     "t": "y",
+     "inicio": 501.31,
+     "fin": 501.89
+    },
+    {
+     "t": "es",
+     "inicio": 501.89,
+     "fin": 502.03
+    },
+    {
+     "t": "lo",
+     "inicio": 502.03,
+     "fin": 502.15
+    },
+    {
+     "t": "que",
+     "inicio": 502.15,
+     "fin": 502.27
+    },
+    {
+     "t": "estamos",
+     "inicio": 502.27,
+     "fin": 502.51
+    },
+    {
+     "t": "haciendo,",
+     "inicio": 502.51,
+     "fin": 502.99
+    },
+    {
+     "t": "este",
+     "inicio": 503.27,
+     "fin": 503.27
+    },
+    {
+     "t": "gobierno",
+     "inicio": 503.27,
+     "fin": 503.79
+    },
+    {
+     "t": "se",
+     "inicio": 503.79,
+     "fin": 504.13
+    },
+    {
+     "t": "va",
+     "inicio": 504.13,
+     "fin": 504.27
+    },
+    {
+     "t": "a",
+     "inicio": 504.27,
+     "fin": 504.39
+    },
+    {
+     "t": "adecuar",
+     "inicio": 504.39,
+     "fin": 504.65
+    },
+    {
+     "t": "escrupulosamente",
+     "inicio": 504.65,
+     "fin": 505.77
+    },
+    {
+     "t": "al",
+     "inicio": 505.77,
+     "fin": 506.43
+    },
+    {
+     "t": "marco",
+     "inicio": 506.43,
+     "fin": 506.89
+    },
+    {
+     "t": "legal",
+     "inicio": 506.89,
+     "fin": 507.47
+    },
+    {
+     "t": "que",
+     "inicio": 507.47,
+     "fin": 508.13
+    },
+    {
+     "t": "es",
+     "inicio": 508.13,
+     "fin": 508.25
+    },
+    {
+     "t": "el",
+     "inicio": 508.25,
+     "fin": 508.35
+    },
+    {
+     "t": "que",
+     "inicio": 508.35,
+     "fin": 508.49
+    },
+    {
+     "t": "fija",
+     "inicio": 508.49,
+     "fin": 508.93
+    },
+    {
+     "t": "efectivamente",
+     "inicio": 508.93,
+     "fin": 509.77
+    },
+    {
+     "t": "ese",
+     "inicio": 509.77,
+     "fin": 509.99
+    },
+    {
+     "t": "traspaso,",
+     "inicio": 509.99,
+     "fin": 510.39
+    },
+    {
+     "t": "pero",
+     "inicio": 510.45,
+     "fin": 510.59
+    },
+    {
+     "t": "lo",
+     "inicio": 510.59,
+     "fin": 510.73
+    },
+    {
+     "t": "que",
+     "inicio": 510.73,
+     "fin": 510.87
+    },
+    {
+     "t": "no",
+     "inicio": 510.87,
+     "fin": 511.03
+    },
+    {
+     "t": "torga",
+     "inicio": 511.03,
+     "fin": 511.49
+    },
+    {
+     "t": "la",
+     "inicio": 511.49,
+     "fin": 512.03
+    },
+    {
+     "t": "ley",
+     "inicio": 512.03,
+     "fin": 512.25
+    },
+    {
+     "t": "a",
+     "inicio": 512.25,
+     "fin": 512.35
+    },
+    {
+     "t": "ningún",
+     "inicio": 512.35,
+     "fin": 512.55
+    },
+    {
+     "t": "partido",
+     "inicio": 512.55,
+     "fin": 512.87
+    },
+    {
+     "t": "político",
+     "inicio": 512.87,
+     "fin": 513.47
+    },
+    {
+     "t": "es",
+     "inicio": 513.47,
+     "fin": 513.83
+    },
+    {
+     "t": "o",
+     "inicio": 513.83,
+     "fin": 514.81
+    },
+    {
+     "t": "a",
+     "inicio": 514.81,
+     "fin": 514.91
+    },
+    {
+     "t": "sus",
+     "inicio": 514.91,
+     "fin": 515.07
+    },
+    {
+     "t": "candidatos",
+     "inicio": 515.07,
+     "fin": 515.67
+    },
+    {
+     "t": "al",
+     "inicio": 515.67,
+     "fin": 516.63
+    },
+    {
+     "t": "derecho",
+     "inicio": 516.63,
+     "fin": 516.87
+    },
+    {
+     "t": "a",
+     "inicio": 516.87,
+     "fin": 517.07
+    },
+    {
+     "t": "gobernar",
+     "inicio": 517.07,
+     "fin": 517.47
+    },
+    {
+     "t": "de",
+     "inicio": 517.47,
+     "fin": 517.61
+    },
+    {
+     "t": "una",
+     "inicio": 517.61,
+     "fin": 517.73
+    },
+    {
+     "t": "manera",
+     "inicio": 517.73,
+     "fin": 518.03
+    },
+    {
+     "t": "anticipada.",
+     "inicio": 518.03,
+     "fin": 518.81
+    },
+    {
+     "t": "Insisto,",
+     "inicio": 519.31,
+     "fin": 519.73
+    },
+    {
+     "t": "este",
+     "inicio": 519.85,
+     "fin": 519.95
+    },
+    {
+     "t": "gobierno",
+     "inicio": 519.95,
+     "fin": 520.15
+    },
+    {
+     "t": "se",
+     "inicio": 520.15,
+     "fin": 520.45
+    },
+    {
+     "t": "va",
+     "inicio": 520.45,
+     "fin": 520.61
+    },
+    {
+     "t": "a",
+     "inicio": 520.61,
+     "fin": 520.79
+    },
+    {
+     "t": "adecuar",
+     "inicio": 520.79,
+     "fin": 521.15
+    },
+    {
+     "t": "al",
+     "inicio": 521.15,
+     "fin": 521.37
+    },
+    {
+     "t": "marco",
+     "inicio": 521.37,
+     "fin": 522.01
+    },
+    {
+     "t": "legalmente",
+     "inicio": 522.01,
+     "fin": 523.19
+    },
+    {
+     "t": "establecido",
+     "inicio": 523.19,
+     "fin": 523.71
+    },
+    {
+     "t": "con",
+     "inicio": 523.71,
+     "fin": 524.31
+    },
+    {
+     "t": "total",
+     "inicio": 524.31,
+     "fin": 524.63
+    },
+    {
+     "t": "transparencia",
+     "inicio": 524.63,
+     "fin": 525.51
+    },
+    {
+     "t": "y",
+     "inicio": 525.51,
+     "fin": 526.03
+    },
+    {
+     "t": "le",
+     "inicio": 526.03,
+     "fin": 526.11
+    },
+    {
+     "t": "voy",
+     "inicio": 526.11,
+     "fin": 526.25
+    },
+    {
+     "t": "a",
+     "inicio": 526.25,
+     "fin": 526.35
+    },
+    {
+     "t": "decir",
+     "inicio": 526.35,
+     "fin": 526.59
+    },
+    {
+     "t": "más,",
+     "inicio": 526.59,
+     "fin": 526.85
+    },
+    {
+     "t": "fíjese,",
+     "inicio": 527.01,
+     "fin": 527.29
+    },
+    {
+     "t": "este",
+     "inicio": 527.73,
+     "fin": 527.97
+    },
+    {
+     "t": "gobierno",
+     "inicio": 527.97,
+     "fin": 528.51
+    },
+    {
+     "t": "va",
+     "inicio": 528.51,
+     "fin": 529.57
+    },
+    {
+     "t": "a",
+     "inicio": 529.57,
+     "fin": 529.69
+    },
+    {
+     "t": "dejar",
+     "inicio": 529.69,
+     "fin": 529.85
+    },
+    {
+     "t": "un",
+     "inicio": 529.85,
+     "fin": 530.03
+    },
+    {
+     "t": "legado",
+     "inicio": 530.03,
+     "fin": 530.33
+    },
+    {
+     "t": "que",
+     "inicio": 530.33,
+     "fin": 530.53
+    },
+    {
+     "t": "ningún",
+     "inicio": 530.53,
+     "fin": 530.83
+    },
+    {
+     "t": "otro",
+     "inicio": 530.83,
+     "fin": 531.03
+    },
+    {
+     "t": "gobierno",
+     "inicio": 531.03,
+     "fin": 531.55
+    },
+    {
+     "t": "en",
+     "inicio": 531.55,
+     "fin": 531.91
+    },
+    {
+     "t": "democracia",
+     "inicio": 531.91,
+     "fin": 532.63
+    },
+    {
+     "t": "ha",
+     "inicio": 532.63,
+     "fin": 533.35
+    },
+    {
+     "t": "dejado",
+     "inicio": 533.35,
+     "fin": 533.85
+    },
+    {
+     "t": "en",
+     "inicio": 533.85,
+     "fin": 534.19
+    },
+    {
+     "t": "términos",
+     "inicio": 534.19,
+     "fin": 534.57
+    },
+    {
+     "t": "económicos,",
+     "inicio": 534.57,
+     "fin": 535.25
+    },
+    {
+     "t": "en",
+     "inicio": 535.41,
+     "fin": 535.47
+    },
+    {
+     "t": "términos",
+     "inicio": 535.47,
+     "fin": 535.81
+    },
+    {
+     "t": "de",
+     "inicio": 535.81,
+     "fin": 535.89
+    },
+    {
+     "t": "derechos,",
+     "inicio": 535.89,
+     "fin": 536.23
+    },
+    {
+     "t": "en",
+     "inicio": 536.67,
+     "fin": 536.77
+    },
+    {
+     "t": "términos",
+     "inicio": 536.77,
+     "fin": 537.07
+    },
+    {
+     "t": "de",
+     "inicio": 537.07,
+     "fin": 537.17
+    },
+    {
+     "t": "avances",
+     "inicio": 537.17,
+     "fin": 537.41
+    },
+    {
+     "t": "sociales.",
+     "inicio": 537.41,
+     "fin": 537.91
+    },
+    {
+     "t": "Y",
+     "inicio": 539.19,
+     "fin": 539.41
+    },
+    {
+     "t": "eso",
+     "inicio": 539.41,
+     "fin": 539.67
+    },
+    {
+     "t": "es,",
+     "inicio": 539.67,
+     "fin": 539.95
+    },
+    {
+     "t": "la",
+     "inicio": 540.23,
+     "fin": 540.37
+    },
+    {
+     "t": "actitud,",
+     "inicio": 540.37,
+     "fin": 540.75
+    },
+    {
+     "t": "cuando",
+     "inicio": 540.93,
+     "fin": 541.15
+    },
+    {
+     "t": "hay",
+     "inicio": 541.15,
+     "fin": 541.39
+    },
+    {
+     "t": "un",
+     "inicio": 541.39,
+     "fin": 541.53
+    },
+    {
+     "t": "traspaso",
+     "inicio": 541.53,
+     "fin": 541.91
+    },
+    {
+     "t": "entre",
+     "inicio": 541.91,
+     "fin": 542.13
+    },
+    {
+     "t": "dos",
+     "inicio": 542.13,
+     "fin": 542.39
+    },
+    {
+     "t": "partes,",
+     "inicio": 542.39,
+     "fin": 542.73
+    },
+    {
+     "t": "la",
+     "inicio": 543.13,
+     "fin": 543.21
+    },
+    {
+     "t": "actitud",
+     "inicio": 543.21,
+     "fin": 543.57
+    },
+    {
+     "t": "del",
+     "inicio": 543.57,
+     "fin": 543.75
+    },
+    {
+     "t": "gobierno",
+     "inicio": 543.75,
+     "fin": 543.99
+    },
+    {
+     "t": "saliente",
+     "inicio": 543.99,
+     "fin": 544.55
+    },
+    {
+     "t": "desde",
+     "inicio": 544.55,
+     "fin": 544.71
+    },
+    {
+     "t": "luego",
+     "inicio": 544.71,
+     "fin": 544.95
+    },
+    {
+     "t": "es",
+     "inicio": 544.95,
+     "fin": 545.07
+    },
+    {
+     "t": "de",
+     "inicio": 545.07,
+     "fin": 545.15
+    },
+    {
+     "t": "total",
+     "inicio": 545.15,
+     "fin": 545.55
+    },
+    {
+     "t": "transparencia",
+     "inicio": 546.13,
+     "fin": 546.69
+    },
+    {
+     "t": "y",
+     "inicio": 546.69,
+     "fin": 547.23
+    },
+    {
+     "t": "efectivamente",
+     "inicio": 547.23,
+     "fin": 547.85
+    },
+    {
+     "t": "adecuándonos",
+     "inicio": 547.85,
+     "fin": 549.01
+    },
+    {
+     "t": "al",
+     "inicio": 549.01,
+     "fin": 549.19
+    },
+    {
+     "t": "marco",
+     "inicio": 549.19,
+     "fin": 549.57
+    },
+    {
+     "t": "legal",
+     "inicio": 549.57,
+     "fin": 550.15
+    },
+    {
+     "t": "establecido.",
+     "inicio": 550.15,
+     "fin": 550.69
+    },
+    {
+     "t": "Buenas",
+     "inicio": 557.9,
+     "fin": 558.46
+    },
+    {
+     "t": "tardes",
+     "inicio": 558.46,
+     "fin": 558.66
+    },
+    {
+     "t": "ministra.",
+     "inicio": 558.66,
+     "fin": 559.04
+    },
+    {
+     "t": "Entonces,",
+     "inicio": 559.62,
+     "fin": 559.96
+    },
+    {
+     "t": "¿qué",
+     "inicio": 560.34,
+     "fin": 561.18
+    },
+    {
+     "t": "consideran",
+     "inicio": 561.18,
+     "fin": 561.98
+    },
+    {
+     "t": "en",
+     "inicio": 561.98,
+     "fin": 562.08
+    },
+    {
+     "t": "el",
+     "inicio": 562.08,
+     "fin": 562.18
+    },
+    {
+     "t": "gobierno",
+     "inicio": 562.18,
+     "fin": 562.42
+    },
+    {
+     "t": "que",
+     "inicio": 562.42,
+     "fin": 563.34
+    },
+    {
+     "t": "hay",
+     "inicio": 563.34,
+     "fin": 563.54
+    },
+    {
+     "t": "detrás",
+     "inicio": 563.54,
+     "fin": 564.08
+    },
+    {
+     "t": "de",
+     "inicio": 564.08,
+     "fin": 564.22
+    },
+    {
+     "t": "esa",
+     "inicio": 564.22,
+     "fin": 564.38
+    },
+    {
+     "t": "desconfianza",
+     "inicio": 564.38,
+     "fin": 565.2
+    },
+    {
+     "t": "del",
+     "inicio": 565.2,
+     "fin": 565.88
+    },
+    {
+     "t": "Partido",
+     "inicio": 565.88,
+     "fin": 566.56
+    },
+    {
+     "t": "Popular?",
+     "inicio": 566.56,
+     "fin": 566.88
+    },
+    {
+     "t": "Ellos,",
+     "inicio": 567.02,
+     "fin": 567.16
+    },
+    {
+     "t": "por",
+     "inicio": 567.22,
+     "fin": 567.34
+    },
+    {
+     "t": "otro",
+     "inicio": 567.34,
+     "fin": 567.46
+    },
+    {
+     "t": "lado,",
+     "inicio": 567.46,
+     "fin": 567.6
+    },
+    {
+     "t": "están",
+     "inicio": 567.68,
+     "fin": 567.72
+    },
+    {
+     "t": "hablando",
+     "inicio": 567.72,
+     "fin": 567.9
+    },
+    {
+     "t": "de",
+     "inicio": 567.9,
+     "fin": 568.2
+    },
+    {
+     "t": "deslealtad",
+     "inicio": 568.2,
+     "fin": 569.46
+    },
+    {
+     "t": "por",
+     "inicio": 569.46,
+     "fin": 569.76
+    },
+    {
+     "t": "la",
+     "inicio": 569.76,
+     "fin": 570.12
+    },
+    {
+     "t": "filtración",
+     "inicio": 570.12,
+     "fin": 570.52
+    },
+    {
+     "t": "de",
+     "inicio": 570.52,
+     "fin": 570.74
+    },
+    {
+     "t": "ese",
+     "inicio": 570.74,
+     "fin": 571.12
+    },
+    {
+     "t": "documento,",
+     "inicio": 571.12,
+     "fin": 571.7
+    },
+    {
+     "t": "en",
+     "inicio": 571.78,
+     "fin": 571.86
+    },
+    {
+     "t": "un",
+     "inicio": 571.86,
+     "fin": 571.9
+    },
+    {
+     "t": "momento",
+     "inicio": 571.9,
+     "fin": 572.1
+    },
+    {
+     "t": "en",
+     "inicio": 572.1,
+     "fin": 572.26
+    },
+    {
+     "t": "el",
+     "inicio": 572.26,
+     "fin": 572.34
+    },
+    {
+     "t": "que",
+     "inicio": 572.34,
+     "fin": 572.42
+    },
+    {
+     "t": "también",
+     "inicio": 572.42,
+     "fin": 572.66
+    },
+    {
+     "t": "paralelamente",
+     "inicio": 572.66,
+     "fin": 573.14
+    },
+    {
+     "t": "se",
+     "inicio": 573.14,
+     "fin": 573.28
+    },
+    {
+     "t": "están",
+     "inicio": 573.28,
+     "fin": 573.4
+    },
+    {
+     "t": "produciendo",
+     "inicio": 573.4,
+     "fin": 573.7
+    },
+    {
+     "t": "contactos",
+     "inicio": 573.7,
+     "fin": 574.16
+    },
+    {
+     "t": "entre",
+     "inicio": 574.16,
+     "fin": 574.3
+    },
+    {
+     "t": "PP",
+     "inicio": 574.3,
+     "fin": 574.52
+    },
+    {
+     "t": "y",
+     "inicio": 574.52,
+     "fin": 575.24
+    },
+    {
+     "t": "Vox",
+     "inicio": 575.24,
+     "fin": 575.4
+    },
+    {
+     "t": "para",
+     "inicio": 575.4,
+     "fin": 575.72
+    },
+    {
+     "t": "decarar",
+     "inicio": 575.72,
+     "fin": 576.46
+    },
+    {
+     "t": "a",
+     "inicio": 576.46,
+     "fin": 576.58
+    },
+    {
+     "t": "la",
+     "inicio": 576.58,
+     "fin": 576.62
+    },
+    {
+     "t": "formación",
+     "inicio": 576.62,
+     "fin": 576.92
+    },
+    {
+     "t": "de",
+     "inicio": 576.92,
+     "fin": 577.06
+    },
+    {
+     "t": "ese",
+     "inicio": 577.06,
+     "fin": 577.18
+    },
+    {
+     "t": "posible",
+     "inicio": 577.18,
+     "fin": 578.28
+    },
+    {
+     "t": "gobierno,",
+     "inicio": 578.28,
+     "fin": 578.78
+    },
+    {
+     "t": "que",
+     "inicio": 579.02,
+     "fin": 579.08
+    },
+    {
+     "t": "habría",
+     "inicio": 579.08,
+     "fin": 579.42
+    },
+    {
+     "t": "detrás",
+     "inicio": 579.42,
+     "fin": 579.7
+    },
+    {
+     "t": "de",
+     "inicio": 579.7,
+     "fin": 579.84
+    },
+    {
+     "t": "esa",
+     "inicio": 579.84,
+     "fin": 580
+    },
+    {
+     "t": "desconfianza",
+     "inicio": 580,
+     "fin": 580.6
+    },
+    {
+     "t": "para",
+     "inicio": 580.6,
+     "fin": 580.76
+    },
+    {
+     "t": "poner",
+     "inicio": 580.76,
+     "fin": 580.96
+    },
+    {
+     "t": "el",
+     "inicio": 580.96,
+     "fin": 581.12
+    },
+    {
+     "t": "foco",
+     "inicio": 581.12,
+     "fin": 581.58
+    },
+    {
+     "t": "en",
+     "inicio": 581.58,
+     "fin": 582.06
+    },
+    {
+     "t": "ese",
+     "inicio": 582.06,
+     "fin": 583.04
+    },
+    {
+     "t": "documento.",
+     "inicio": 583.04,
+     "fin": 583.86
+    },
+    {
+     "t": "Y",
+     "inicio": 584,
+     "fin": 584
+    },
+    {
+     "t": "por",
+     "inicio": 584,
+     "fin": 584.12
+    },
+    {
+     "t": "otro",
+     "inicio": 584.12,
+     "fin": 584.22
+    },
+    {
+     "t": "lado,",
+     "inicio": 584.22,
+     "fin": 584.42
+    },
+    {
+     "t": "me",
+     "inicio": 584.9,
+     "fin": 584.98
+    },
+    {
+     "t": "gustaría",
+     "inicio": 584.98,
+     "fin": 585.18
+    },
+    {
+     "t": "preguntarle",
+     "inicio": 585.18,
+     "fin": 586.18
+    },
+    {
+     "t": "si",
+     "inicio": 586.18,
+     "fin": 586.34
+    },
+    {
+     "t": "han",
+     "inicio": 586.34,
+     "fin": 586.44
+    },
+    {
+     "t": "hecho",
+     "inicio": 586.44,
+     "fin": 586.64
+    },
+    {
+     "t": "algún",
+     "inicio": 586.64,
+     "fin": 586.98
+    },
+    {
+     "t": "tipo",
+     "inicio": 586.98,
+     "fin": 587.14
+    },
+    {
+     "t": "de",
+     "inicio": 587.14,
+     "fin": 587.28
+    },
+    {
+     "t": "análisis,",
+     "inicio": 587.28,
+     "fin": 587.7
+    },
+    {
+     "t": "algún",
+     "inicio": 587.84,
+     "fin": 587.9
+    },
+    {
+     "t": "tipo",
+     "inicio": 587.9,
+     "fin": 588.08
+    },
+    {
+     "t": "de",
+     "inicio": 588.08,
+     "fin": 588.2
+    },
+    {
+     "t": "reflexión",
+     "inicio": 588.2,
+     "fin": 588.58
+    },
+    {
+     "t": "en",
+     "inicio": 588.58,
+     "fin": 588.78
+    },
+    {
+     "t": "el",
+     "inicio": 588.78,
+     "fin": 588.84
+    },
+    {
+     "t": "gobierno",
+     "inicio": 588.84,
+     "fin": 589
+    },
+    {
+     "t": "en",
+     "inicio": 589,
+     "fin": 589.96
+    },
+    {
+     "t": "funciones",
+     "inicio": 589.96,
+     "fin": 590.56
+    },
+    {
+     "t": "sobre",
+     "inicio": 590.56,
+     "fin": 590.78
+    },
+    {
+     "t": "los",
+     "inicio": 590.78,
+     "fin": 590.92
+    },
+    {
+     "t": "resultados",
+     "inicio": 590.92,
+     "fin": 591.26
+    },
+    {
+     "t": "en",
+     "inicio": 592.04,
+     "fin": 592.44
+    },
+    {
+     "t": "Alemania,",
+     "inicio": 592.44,
+     "fin": 592.84
+    },
+    {
+     "t": "el",
+     "inicio": 593.52,
+     "fin": 593.52
+    },
+    {
+     "t": "ascenso",
+     "inicio": 593.52,
+     "fin": 594.44
+    },
+    {
+     "t": "de",
+     "inicio": 594.44,
+     "fin": 594.56
+    },
+    {
+     "t": "la",
+     "inicio": 594.56,
+     "fin": 594.66
+    },
+    {
+     "t": "extrema",
+     "inicio": 594.66,
+     "fin": 594.94
+    },
+    {
+     "t": "derecha",
+     "inicio": 594.94,
+     "fin": 595.26
+    },
+    {
+     "t": "en",
+     "inicio": 595.26,
+     "fin": 595.46
+    },
+    {
+     "t": "Alemania.",
+     "inicio": 595.46,
+     "fin": 595.78
+    },
+    {
+     "t": "Me",
+     "inicio": 595.78,
+     "fin": 596.16
+    },
+    {
+     "t": "gustaría",
+     "inicio": 596.16,
+     "fin": 596.16
+    },
+    {
+     "t": "saber",
+     "inicio": 596.16,
+     "fin": 596.94
+    },
+    {
+     "t": "qué",
+     "inicio": 596.94,
+     "fin": 597.82
+    },
+    {
+     "t": "supone",
+     "inicio": 597.82,
+     "fin": 598.22
+    },
+    {
+     "t": "para",
+     "inicio": 598.22,
+     "fin": 598.4
+    },
+    {
+     "t": "ustedes",
+     "inicio": 598.4,
+     "fin": 598.76
+    },
+    {
+     "t": "ese...",
+     "inicio": 598.76,
+     "fin": 599.96
+    }
+   ],
+   "habla": true
+  },
+  {
+   "id": "ig-18165816019495420",
+   "fuente": "instagram",
+   "cuenta": "@vox_es",
+   "nombre": "VOX 🇪🇸",
+   "espacio": "afin",
+   "seguidores": 1360186,
+   "fecha": "2026-12-09T14:34:27+0000",
+   "horas": 0.9,
+   "me_gusta": 309,
+   "comentarios": 23,
+   "viral": 27.6,
+   "enlace": "https://www.instagram.com/reel/Dguzb4bttZg/",
+   "texto": "🔴 ainhoagarciaflorez insiste en la prioridad de alcanzar un acuerdo programático antes de abordar el reparto de cargos:\n\n“Ahora mismo estamos hablando de acuerdo, de programa, programa y programa y una vez que se ponga fin a ese acuerdo programático hablaremos de quién va a ocupar qué cargos”.",
+   "credito": "Vídeo: @vox_es",
+   "duracion": 37.9,
+   "archivo": "ig-18165816019495420.mp4",
+   "frases": [
+    {
+     "inicio": 0,
+     "fin": 3.98,
+     "texto": "lo que hemos indicado en todo momento es que lo que está sobre la mesa y lo que"
+    },
+    {
+     "inicio": 3.98,
+     "fin": 7.7,
+     "texto": "es prioritario es ese cambio profundo y tranquilo que es lo que han pedido los"
+    },
+    {
+     "inicio": 7.7,
+     "fin": 13.52,
+     "texto": "españoles el 29 de noviembre ahora mismo estamos hablando de acuerdo de"
+    },
+    {
+     "inicio": 13.52,
+     "fin": 19.5,
+     "texto": "programa, programa y programa y una vez que se haga fin, que se ponga fin a ese"
+    },
+    {
+     "inicio": 19.5,
+     "fin": 24.5,
+     "texto": "acuerdo programático hablaremos pues de quién va a ocupar qué cargos"
+    },
+    {
+     "inicio": 24.5,
+     "fin": 29.24,
+     "texto": "ahora mismo para nosotros de verdad lo prioritario es cerrar de forma"
+    },
+    {
+     "inicio": 29.24,
+     "fin": 34.44,
+     "texto": "efectiva y rápida este acuerdo porque además los españoles se merecen un"
+    },
+    {
+     "inicio": 34.44,
+     "fin": 37.72,
+     "texto": "gobierno estable en los próximos cuatro años después de lo que han pedido"
+    }
+   ],
+   "palabras": [
+    {
+     "t": "lo",
+     "inicio": 0,
+     "fin": 0.12
+    },
+    {
+     "t": "que",
+     "inicio": 0.12,
+     "fin": 0.24
+    },
+    {
+     "t": "hemos",
+     "inicio": 0.24,
+     "fin": 0.42
+    },
+    {
+     "t": "indicado",
+     "inicio": 0.42,
+     "fin": 1.12
+    },
+    {
+     "t": "en",
+     "inicio": 1.12,
+     "fin": 1.24
+    },
+    {
+     "t": "todo",
+     "inicio": 1.24,
+     "fin": 1.42
+    },
+    {
+     "t": "momento",
+     "inicio": 1.42,
+     "fin": 1.8
+    },
+    {
+     "t": "es",
+     "inicio": 1.8,
+     "fin": 2.38
+    },
+    {
+     "t": "que",
+     "inicio": 2.38,
+     "fin": 2.48
+    },
+    {
+     "t": "lo",
+     "inicio": 2.48,
+     "fin": 2.6
+    },
+    {
+     "t": "que",
+     "inicio": 2.6,
+     "fin": 2.7
+    },
+    {
+     "t": "está",
+     "inicio": 2.7,
+     "fin": 2.9
+    },
+    {
+     "t": "sobre",
+     "inicio": 2.9,
+     "fin": 3.22
+    },
+    {
+     "t": "la",
+     "inicio": 3.22,
+     "fin": 3.42
+    },
+    {
+     "t": "mesa",
+     "inicio": 3.42,
+     "fin": 3.64
+    },
+    {
+     "t": "y",
+     "inicio": 3.64,
+     "fin": 3.78
+    },
+    {
+     "t": "lo",
+     "inicio": 3.78,
+     "fin": 3.88
+    },
+    {
+     "t": "que",
+     "inicio": 3.88,
+     "fin": 3.98
+    },
+    {
+     "t": "es",
+     "inicio": 3.98,
+     "fin": 4.12
+    },
+    {
+     "t": "prioritario",
+     "inicio": 4.12,
+     "fin": 5.14
+    },
+    {
+     "t": "es",
+     "inicio": 5.14,
+     "fin": 5.32
+    },
+    {
+     "t": "ese",
+     "inicio": 5.32,
+     "fin": 5.46
+    },
+    {
+     "t": "cambio",
+     "inicio": 5.46,
+     "fin": 5.8
+    },
+    {
+     "t": "profundo",
+     "inicio": 5.8,
+     "fin": 6.28
+    },
+    {
+     "t": "y",
+     "inicio": 6.28,
+     "fin": 6.4
+    },
+    {
+     "t": "tranquilo",
+     "inicio": 6.4,
+     "fin": 6.74
+    },
+    {
+     "t": "que",
+     "inicio": 6.74,
+     "fin": 6.88
+    },
+    {
+     "t": "es",
+     "inicio": 6.88,
+     "fin": 6.98
+    },
+    {
+     "t": "lo",
+     "inicio": 6.98,
+     "fin": 7.08
+    },
+    {
+     "t": "que",
+     "inicio": 7.08,
+     "fin": 7.18
+    },
+    {
+     "t": "han",
+     "inicio": 7.18,
+     "fin": 7.3
+    },
+    {
+     "t": "pedido",
+     "inicio": 7.3,
+     "fin": 7.56
+    },
+    {
+     "t": "los",
+     "inicio": 7.56,
+     "fin": 7.7
+    },
+    {
+     "t": "españoles",
+     "inicio": 7.7,
+     "fin": 8.18
+    },
+    {
+     "t": "el",
+     "inicio": 8.18,
+     "fin": 8.38
+    },
+    {
+     "t": "29",
+     "inicio": 8.38,
+     "fin": 8.68
+    },
+    {
+     "t": "de",
+     "inicio": 8.68,
+     "fin": 8.88
+    },
+    {
+     "t": "noviembre",
+     "inicio": 8.88,
+     "fin": 9.32
+    },
+    {
+     "t": "ahora",
+     "inicio": 9.32,
+     "fin": 9.92
+    },
+    {
+     "t": "mismo",
+     "inicio": 9.92,
+     "fin": 10.24
+    },
+    {
+     "t": "estamos",
+     "inicio": 10.24,
+     "fin": 10.64
+    },
+    {
+     "t": "hablando",
+     "inicio": 10.64,
+     "fin": 11.78
+    },
+    {
+     "t": "de",
+     "inicio": 11.78,
+     "fin": 12.18
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 12.18,
+     "fin": 13.12
+    },
+    {
+     "t": "de",
+     "inicio": 13.12,
+     "fin": 13.52
+    },
+    {
+     "t": "programa,",
+     "inicio": 13.52,
+     "fin": 14.3
+    },
+    {
+     "t": "programa",
+     "inicio": 14.56,
+     "fin": 14.98
+    },
+    {
+     "t": "y",
+     "inicio": 14.98,
+     "fin": 15.26
+    },
+    {
+     "t": "programa",
+     "inicio": 15.26,
+     "fin": 15.64
+    },
+    {
+     "t": "y",
+     "inicio": 15.64,
+     "fin": 16.26
+    },
+    {
+     "t": "una",
+     "inicio": 16.26,
+     "fin": 16.44
+    },
+    {
+     "t": "vez",
+     "inicio": 16.44,
+     "fin": 16.76
+    },
+    {
+     "t": "que",
+     "inicio": 16.76,
+     "fin": 16.98
+    },
+    {
+     "t": "se",
+     "inicio": 16.98,
+     "fin": 17.2
+    },
+    {
+     "t": "haga",
+     "inicio": 17.2,
+     "fin": 17.64
+    },
+    {
+     "t": "fin,",
+     "inicio": 17.64,
+     "fin": 18.4
+    },
+    {
+     "t": "que",
+     "inicio": 18.48,
+     "fin": 18.58
+    },
+    {
+     "t": "se",
+     "inicio": 18.58,
+     "fin": 18.72
+    },
+    {
+     "t": "ponga",
+     "inicio": 18.72,
+     "fin": 19
+    },
+    {
+     "t": "fin",
+     "inicio": 19,
+     "fin": 19.22
+    },
+    {
+     "t": "a",
+     "inicio": 19.22,
+     "fin": 19.32
+    },
+    {
+     "t": "ese",
+     "inicio": 19.32,
+     "fin": 19.5
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 19.5,
+     "fin": 19.76
+    },
+    {
+     "t": "programático",
+     "inicio": 19.76,
+     "fin": 20.52
+    },
+    {
+     "t": "hablaremos",
+     "inicio": 20.52,
+     "fin": 21.96
+    },
+    {
+     "t": "pues",
+     "inicio": 21.96,
+     "fin": 22.24
+    },
+    {
+     "t": "de",
+     "inicio": 22.24,
+     "fin": 22.46
+    },
+    {
+     "t": "quién",
+     "inicio": 22.46,
+     "fin": 22.7
+    },
+    {
+     "t": "va",
+     "inicio": 22.7,
+     "fin": 22.9
+    },
+    {
+     "t": "a",
+     "inicio": 22.9,
+     "fin": 22.96
+    },
+    {
+     "t": "ocupar",
+     "inicio": 22.96,
+     "fin": 23.62
+    },
+    {
+     "t": "qué",
+     "inicio": 23.62,
+     "fin": 23.9
+    },
+    {
+     "t": "cargos",
+     "inicio": 23.9,
+     "fin": 24.5
+    },
+    {
+     "t": "ahora",
+     "inicio": 24.5,
+     "fin": 24.76
+    },
+    {
+     "t": "mismo",
+     "inicio": 24.76,
+     "fin": 25.1
+    },
+    {
+     "t": "para",
+     "inicio": 25.1,
+     "fin": 25.32
+    },
+    {
+     "t": "nosotros",
+     "inicio": 25.32,
+     "fin": 25.74
+    },
+    {
+     "t": "de",
+     "inicio": 25.74,
+     "fin": 26
+    },
+    {
+     "t": "verdad",
+     "inicio": 26,
+     "fin": 26.18
+    },
+    {
+     "t": "lo",
+     "inicio": 26.18,
+     "fin": 26.4
+    },
+    {
+     "t": "prioritario",
+     "inicio": 26.4,
+     "fin": 27.6
+    },
+    {
+     "t": "es",
+     "inicio": 27.6,
+     "fin": 28
+    },
+    {
+     "t": "cerrar",
+     "inicio": 28,
+     "fin": 28.76
+    },
+    {
+     "t": "de",
+     "inicio": 28.76,
+     "fin": 28.94
+    },
+    {
+     "t": "forma",
+     "inicio": 28.94,
+     "fin": 29.24
+    },
+    {
+     "t": "efectiva",
+     "inicio": 29.24,
+     "fin": 30.08
+    },
+    {
+     "t": "y",
+     "inicio": 30.08,
+     "fin": 30.2
+    },
+    {
+     "t": "rápida",
+     "inicio": 30.2,
+     "fin": 30.96
+    },
+    {
+     "t": "este",
+     "inicio": 30.96,
+     "fin": 31.32
+    },
+    {
+     "t": "acuerdo",
+     "inicio": 31.32,
+     "fin": 31.82
+    },
+    {
+     "t": "porque",
+     "inicio": 31.82,
+     "fin": 32.14
+    },
+    {
+     "t": "además",
+     "inicio": 32.14,
+     "fin": 32.36
+    },
+    {
+     "t": "los",
+     "inicio": 32.36,
+     "fin": 32.54
+    },
+    {
+     "t": "españoles",
+     "inicio": 32.54,
+     "fin": 33.1
+    },
+    {
+     "t": "se",
+     "inicio": 33.1,
+     "fin": 33.52
+    },
+    {
+     "t": "merecen",
+     "inicio": 33.52,
+     "fin": 34.06
+    },
+    {
+     "t": "un",
+     "inicio": 34.06,
+     "fin": 34.44
+    },
+    {
+     "t": "gobierno",
+     "inicio": 34.44,
+     "fin": 34.72
+    },
+    {
+     "t": "estable",
+     "inicio": 34.72,
+     "fin": 35.28
+    },
+    {
+     "t": "en",
+     "inicio": 35.28,
+     "fin": 35.46
+    },
+    {
+     "t": "los",
+     "inicio": 35.46,
+     "fin": 35.56
+    },
+    {
+     "t": "próximos",
+     "inicio": 35.56,
+     "fin": 36.14
+    },
+    {
+     "t": "cuatro",
+     "inicio": 36.14,
+     "fin": 36.28
+    },
+    {
+     "t": "años",
+     "inicio": 36.28,
+     "fin": 36.62
+    },
+    {
+     "t": "después",
+     "inicio": 36.62,
+     "fin": 36.92
+    },
+    {
+     "t": "de",
+     "inicio": 36.92,
+     "fin": 37.12
+    },
+    {
+     "t": "lo",
+     "inicio": 37.12,
+     "fin": 37.22
+    },
+    {
+     "t": "que",
+     "inicio": 37.22,
+     "fin": 37.28
+    },
+    {
+     "t": "han",
+     "inicio": 37.28,
+     "fin": 37.42
+    },
+    {
+     "t": "pedido",
+     "inicio": 37.42,
+     "fin": 37.72
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
