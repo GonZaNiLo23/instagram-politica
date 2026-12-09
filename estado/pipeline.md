@@ -226,4 +226,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-08 (produccion.yml):** 9-12 cubierto (103 13:30, 104 19:00). Próximo número libre: 105.
 **2026-12-09 (rutina claude.ai):** sin red; 9-12 cubierto (103, 104); 10-12 vacío para produccion.yml. Próximo número libre: 105.
 | 105 | decimo-compartido-whatsapp | ⚙️ Cómo funciona · Bolsillo | Flash | video-render | - | - | 2026-12-10 13:30 (previsto) | de propuestas 2026-12-09 tema 1 |
-| 106 | garantia-3-anos-regalos | ⚙️ Cómo funciona · Bolsillo | Flash | video-render | - | - | 2026-12-10 19:00 (previsto) | de propuestas 2026-12-09 tema 2 |
+| 106 | garantia-3-anos-regalos | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 1 | 2026-12-10 19:00 (cola) | de propuestas 2026-12-09 tema 2 |
