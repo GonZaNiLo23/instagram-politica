@@ -126,3 +126,4 @@
 - [104 v3] Vuelta de pie/crédito tapados y círculo: comprobar + loudnorm + 1 tira hstack de 6 frames (n=40,60,70,95,120,145; crop 250–1700, 360 px, drawbox x=320) bastan (3 llamadas). (104, 2026-12-08)
 - [106] Pieza 'flash' lineaGar/balanzaGar/pideGar + cierre abSerie Guardas/Tiras añadido: comprobar + loudnorm + hoja.png de control + 1 crop del cierre bastan; el tique del cierre solo roza 'Síguenos' en la entrada. Guion en aprobados. (106, 2026-12-09)
 - [105] Pieza 'flash' decimo/burbuja (Decimo.tsx, Garantia.tsx nuevos): control-N.png (6, hstack 360 crop 250–1500 + drawbox x=320) + comprobar + loudnorm bastan (3 llamadas); comprobar OK pero tercio inferior vacío y décimo/porciones poco claros. Guion en aprobados. (105, 2026-12-09)
+- [105 v2] Vuelta de recolocación de iconos/cierre: control-N.png (6, hstack 360 + drawbox x=320) + comprobar + loudnorm bastan (3 llamadas); se aprueba con 9. (105, 2026-12-09)
