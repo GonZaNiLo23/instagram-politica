@@ -56,6 +56,11 @@ export const DecimoD: React.FC<{y: number; cx?: number; w?: number; h?: number; 
   return lienzo(
     <g opacity={k} transform={`translate(0 ${bal})`}>
       <Decimo cx={cx} y={y} w={w} h={h} sep={22 * p} gris={g} />
+      {g > 0.01 ? (
+        <g opacity={g}>
+          <path d={`M${cx - w / 2 + 10} ${y + 10} L${cx + w / 2 - 10} ${y + h - 10} M${cx + w / 2 - 10} ${y + 10} L${cx - w / 2 + 10} ${y + h - 10}`} stroke={C.teja} strokeWidth={26} strokeLinecap="round" />
+        </g>
+      ) : null}
       {g > 0.01 ? <rect x={cx - w / 2 - 30} y={y - 30} width={w + 60} height={h + 60} rx={20} fill={C.crema} opacity={0.35 * g} /> : null}
       {sil > 0.01 ? LET.map((l, i) => {
         const x = cx - w / 2 + (i + 0.5) * (w / 4);
@@ -116,7 +121,7 @@ export const MesesD: React.FC<{y: number; en?: number; llena?: number; tacha?: n
   const {t} = usa();
   const s = useSalida(hasta);
   const k = ease(t, en, en + 0.3);
-  const x0 = 110, w = 270, gap = 10;
+  const x0 = 110, w = 270, gap = 10, H = 150;
   const ta = ease(t, tacha, tacha + 0.4);
   const bal = Math.sin(t * 2.4) * 4;
   return lienzo(
@@ -125,13 +130,13 @@ export const MesesD: React.FC<{y: number; en?: number; llena?: number; tacha?: n
         const f = ease(t, llena + i * 0.5, llena + i * 0.5 + 0.5);
         return (
           <g key={i}>
-            <rect x={x0 + i * (w + gap)} y={y} width={w} height={90} rx={12} fill={C.crema} stroke={C.tinta} strokeWidth={5} />
-            <rect x={x0 + i * (w + gap)} y={y} width={w * f} height={90} rx={12} fill={ta > 0.5 ? C.piedra : C.mostaza} stroke={C.tinta} strokeWidth={5} />
-            <text x={x0 + i * (w + gap) + w / 2} y={y + 132} textAnchor="middle" fontFamily={F.texto} fontWeight={800} fontSize={40} fill={C.tinta}>{`MES ${i + 1}`}</text>
+            <rect x={x0 + i * (w + gap)} y={y} width={w} height={H} rx={12} fill={C.crema} stroke={C.tinta} strokeWidth={5} />
+            <rect x={x0 + i * (w + gap)} y={y} width={w * f} height={H} rx={12} fill={ta > 0.5 ? C.piedra : C.mostaza} stroke={C.tinta} strokeWidth={5} />
+            <text x={x0 + i * (w + gap) + w / 2} y={y + H + 52} textAnchor="middle" fontFamily={F.texto} fontWeight={800} fontSize={44} fill={C.tinta}>{`MES ${i + 1}`}</text>
           </g>
         );
       })}
-      <line x1={x0} y1={y + 45} x2={x0 + (w + gap) * 3 - gap - 30} y2={y + 45} stroke={C.teja} strokeWidth={12} strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - ta)} opacity={ta > 0 ? 1 : 0} />
+      <line x1={x0} y1={y + H / 2} x2={x0 + (w + gap) * 3 - gap - 30} y2={y + H / 2} stroke={C.teja} strokeWidth={26} strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - ta)} opacity={ta > 0 ? 1 : 0} />
     </g>,
     s,
   );
@@ -181,8 +186,12 @@ export const AvisoD: React.FC<{y: number; esc?: number; en?: number; desvanece?:
     <g opacity={k} transform={`translate(0 ${bal})`}>
     <g transform={`translate(480 ${y}) scale(${esc}) translate(-480 ${-y})`}>
       <g opacity={1 - 0.75 * d}>
-        <rect x={90} y={y} width={300} height={190} rx={14} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} />
-        <text x={240} y={y + 118} textAnchor="middle" fontFamily={F.titular} fontSize={88} fill={C.tinta}>?</text>
+        {LET.map((l, i) => (
+          <g key={l} opacity={1 - 0.15 * i * d}>
+            <rect x={90 + (i % 2) * 154} y={y + Math.floor(i / 2) * 98} width={146} height={92} rx={10} fill={C.mostaza} stroke={C.tinta} strokeWidth={5} />
+            <text x={163 + (i % 2) * 154} y={y + 64 + Math.floor(i / 2) * 98} textAnchor="middle" fontFamily={F.titular} fontSize={52} fill={C.tinta}>{l}</text>
+          </g>
+        ))}
       </g>
       <g opacity={a} transform={`translate(${440 - 40 * (1 - a)} ${y + 4})`}>
         <circle cx={100} cy={95} r={90} fill={C.crema} stroke={C.teja} strokeWidth={10} />

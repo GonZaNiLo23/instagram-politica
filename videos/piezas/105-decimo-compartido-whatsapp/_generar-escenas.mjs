@@ -26,30 +26,30 @@ esc(0, b2, {fondo: 'crema'}, [
 ]);
 esc(b2, b3, {fondo: 'crema'}, [
   rot(`DESPUÉS: SE PIERDE EL${NB}PREMIO`, 330, 0.05),
-  {tipo: 'mesesD', y: 690, en: 0.1, llena: 0.2, tacha: 1.5},
-  {tipo: 'decimoD', y: 920, w: 560, h: 250, en: 0.1, parte: -1, gris: 1.9},
+  {tipo: 'mesesD', y: 620, en: 0.1, llena: 0.2, tacha: 1.5},
+  {tipo: 'decimoD', y: 890, w: 640, h: 260, en: 0.1, parte: -1, gris: 1.9},
   nota(['Real Decreto 1136/1979 · Comunidad de Madrid'], 0.4),
 ]);
 esc(b3, b4, {fondo: 'crema'}, [
   rot(`1 DÉCIMO · 4${NB}PARTES`, 330, 0.05),
-  {tipo: 'decimoD', y: 680, w: 640, h: 300, en: 0.1, parte: -1, siluetas: 0.8},
+  {tipo: 'decimoD', y: 560, w: 760, h: 340, en: 0.1, parte: -1, siluetas: 0.8},
 ]);
 esc(b4, b5, {fondo: 'crema', fuente: 'Fuente: Comunidad de Madrid (consumo), 2026'}, [
   rot(`RECOMIENDA: FOTOCOPIA CON LA${NB}PARTE DE CADA${NB}UNO`, 330, 0.05, {hasta: rel(b4, 43) - 0.15}),
   rot(`POR WHATSAPP: CAPTURAS, CHAT Y EL${NB}SÍ DE${NB}TODOS`, 330, rel(b4, 43) - 0.1),
-  {tipo: 'copiaD', y: 780, esc: 1.15, en: 0.1, sale: 0.5, carpeta: rel(b4, 48) - 0.1, hasta: rel(b4, 43) - 0.15},
-  {tipo: 'chatD', y: 860, en: rel(b4, 43) - 0.1, ticks: 0.8, si: 0.5, ancho: 700},
+  {tipo: 'copiaD', y: 720, esc: 1.17, en: 0.1, sale: 0.5, carpeta: rel(b4, 48) - 0.1, hasta: rel(b4, 43) - 0.15},
+  {tipo: 'chatD', y: 960, en: rel(b4, 43) - 0.1, ticks: 0.8, si: 0.5, ancho: 760},
   nota(['Fuente: Comunidad de Madrid (consumo), 2026'], 0.4),
 ]);
 esc(b5, b6, {fondo: 'crema'}, [
   rot(`PERDIDO O ROBADO: DENUNCIA + AVISO A${NB}LOTERÍAS`, 330, 0.05),
-  {tipo: 'avisoD', y: 860, esc: 1.1, en: 0.1, desvanece: 0.3, sello: rel(b5, 60) - 0.1, sobre: rel(b5, 62) - 0.1},
-  nota(['Policía, Guardia Civil o juzgado · con foto o fotocopia del décimo'], 0.5),
+  {tipo: 'avisoD', y: 900, esc: 1.17, en: 0.1, desvanece: 0.3, sello: rel(b5, 60) - 0.1, sobre: rel(b5, 62) - 0.1},
+  nota(['Policía, Guardia Civil o juzgado ·', 'con foto o fotocopia del décimo'], 0.5),
 ]);
 esc(b6, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
   {tipo: 'cierre', frase: `¿PAPEL O${NB}WHATSAPP?`, cta: 'siguenos', tamano: 76, pulso: true, yFrase: 420},
-  {tipo: 'decimoD', y: 640, w: 520, h: 190, en: -1},
-  {tipo: 'abSerie', a: 'PAPEL', b: 'CHAT', y: 860, en: 0.5},
+  {tipo: 'decimoD', y: 630, w: 560, h: 210, en: -1},
+  {tipo: 'abSerie', a: 'PAPEL', b: 'CHAT', y: 900, en: 0.5},
 ]);
 
 const portada = {escenas: [{inicio: 0, fin: 3, fondo: 'crema', sinMarca: true, componentes: [
