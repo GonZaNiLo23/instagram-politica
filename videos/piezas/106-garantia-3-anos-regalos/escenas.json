@@ -1,0 +1,263 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.02,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "REGALOS NUEVOS: 3 AÑOS DE GARANTÍA",
+            "y": 330,
+            "tamano": 88,
+            "en": -1
+          },
+          {
+            "tipo": "lineaGar",
+            "y": 760,
+            "en": -1,
+            "llena": 3,
+            "anios": false,
+            "verdeEn": -1,
+            "grisEn": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "3 AÑOS DE GARANTÍA, NO 2",
+          "y": 330,
+          "tamano": 110,
+          "en": -1
+        },
+        {
+          "tipo": "golpeGar",
+          "y": 900,
+          "en": -1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Compra nueva a un comercio · Fuente: BOE"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.42,
+      "fin": 7.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Plazo: desde la entrega",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaGar",
+          "y": 760,
+          "en": 0.05,
+          "fill": {
+            "de": 0,
+            "a": 3,
+            "en": 0.3,
+            "dur": 2
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 120"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 7.74,
+      "fin": 15.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Años 1–2: presunción a tu favor",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaGar",
+          "y": 600,
+          "en": -1,
+          "llena": 3,
+          "anios": false,
+          "verdeEn": 0.2
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "lo prueba el vendedor",
+          "y": 800,
+          "en": 4.5600000000000005,
+          "tamano": 64
+        },
+        {
+          "tipo": "balanzaGar",
+          "y": 1010,
+          "en": 0.3,
+          "de": 0,
+          "a": -9
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 121"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 15.26,
+      "fin": 18.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Año 3: lo pruebas tú",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaGar",
+          "y": 600,
+          "en": -1,
+          "llena": 3,
+          "anios": false,
+          "verdeEn": -1,
+          "grisEn": 0.2
+        },
+        {
+          "tipo": "balanzaGar",
+          "y": 1010,
+          "en": -1,
+          "ini": -9,
+          "de": -9,
+          "a": 0
+        }
+      ]
+    },
+    {
+      "inicio": 18.38,
+      "fin": 23.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Conserva tique o factura",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaGar",
+          "y": 560,
+          "en": -1,
+          "llena": 3,
+          "anios": false,
+          "verdeEn": -1,
+          "grisEn": -1,
+          "tique": {
+            "en": 0.3,
+            "quita": 2.7,
+            "vuelve": 3.8
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Comunidad de Madrid"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.82,
+      "fin": 26.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "pídelo",
+          "y": 330,
+          "en": 0.6399999999999999,
+          "tamano": 64
+        },
+        {
+          "tipo": "pideGar",
+          "y": 760,
+          "en": 0.05
+        }
+      ]
+    },
+    {
+      "inicio": 26.7,
+      "fin": 32.02,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿GUARDAS EL TIQUE O LO TIRAS?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Guardas",
+          "b": "Tiras",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        },
+        {
+          "tipo": "tiqueGar",
+          "x": 540,
+          "y": 1055,
+          "esc": 0.5,
+          "en": 0.2
+        }
+      ]
+    }
+  ]
+}

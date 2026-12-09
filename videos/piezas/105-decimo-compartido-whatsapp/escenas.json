@@ -1,0 +1,256 @@
+{
+  "plantilla": "flash",
+  "duracion": 31.45,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "DÉCIMO COMPARTIDO: 3 MESES PARA COBRAR",
+            "y": 330,
+            "tamano": 100,
+            "en": -1
+          },
+          {
+            "tipo": "decimoD",
+            "y": 820,
+            "w": 620,
+            "h": 200,
+            "en": -1,
+            "parte": -1
+          },
+          {
+            "tipo": "chatD",
+            "y": 1030,
+            "cifra": "3 MESES",
+            "en": -1,
+            "ancho": 640
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.92,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "DÉCIMO COMPARTIDO: 3 MESES PARA COBRAR",
+          "y": 330,
+          "tamano": 100,
+          "en": -1
+        },
+        {
+          "tipo": "decimoD",
+          "y": 820,
+          "w": 620,
+          "h": 200,
+          "en": -1,
+          "parte": 0.3
+        },
+        {
+          "tipo": "chatD",
+          "y": 1030,
+          "cifra": "3 MESES",
+          "en": -1,
+          "ticks": 0.6,
+          "ancho": 640
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Lotería de Navidad"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.92,
+      "fin": 8.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DESPUÉS: SE PIERDE EL PREMIO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mesesD",
+          "y": 690,
+          "en": 0.1,
+          "llena": 0.2,
+          "tacha": 1.5
+        },
+        {
+          "tipo": "decimoD",
+          "y": 920,
+          "w": 560,
+          "h": 250,
+          "en": 0.1,
+          "parte": -1,
+          "gris": 1.9
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Real Decreto 1136/1979 · Comunidad de Madrid"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.38,
+      "fin": 12.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "1 DÉCIMO · 4 PARTES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "decimoD",
+          "y": 680,
+          "w": 640,
+          "h": 300,
+          "en": 0.1,
+          "parte": -1,
+          "siluetas": 0.8
+        }
+      ]
+    },
+    {
+      "inicio": 12.7,
+      "fin": 21.78,
+      "fondo": "crema",
+      "fuente": "Fuente: Comunidad de Madrid (consumo), 2026",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "RECOMIENDA: FOTOCOPIA CON LA PARTE DE CADA UNO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.1499999999999995
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "POR WHATSAPP: CAPTURAS, CHAT Y EL SÍ DE TODOS",
+          "y": 330,
+          "en": 4.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "copiaD",
+          "y": 780,
+          "esc": 1.15,
+          "en": 0.1,
+          "sale": 0.5,
+          "carpeta": 5.36,
+          "hasta": 4.1499999999999995
+        },
+        {
+          "tipo": "chatD",
+          "y": 860,
+          "en": 4.2,
+          "ticks": 0.8,
+          "si": 0.5,
+          "ancho": 700
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Comunidad de Madrid (consumo), 2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 21.78,
+      "fin": 26.25,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PERDIDO O ROBADO: DENUNCIA + AVISO A LOTERÍAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "avisoD",
+          "y": 860,
+          "esc": 1.1,
+          "en": 0.1,
+          "desvanece": 0.3,
+          "sello": 1.2,
+          "sobre": 1.88
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Policía, Guardia Civil o juzgado · con foto o fotocopia del décimo"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.25,
+      "fin": 31.45,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿PAPEL O WHATSAPP?",
+          "cta": "siguenos",
+          "tamano": 76,
+          "pulso": true,
+          "yFrase": 420
+        },
+        {
+          "tipo": "decimoD",
+          "y": 640,
+          "w": 520,
+          "h": 190,
+          "en": -1
+        },
+        {
+          "tipo": "abSerie",
+          "a": "PAPEL",
+          "b": "CHAT",
+          "y": 860,
+          "en": 0.5
+        }
+      ]
+    }
+  ]
+}

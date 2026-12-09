@@ -1,0 +1,672 @@
+{
+  "plantilla": "flash",
+  "duracion": 31.45,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "DÉCIMO COMPARTIDO: 3 MESES PARA COBRAR",
+            "y": 330,
+            "tamano": 100,
+            "en": -1
+          },
+          {
+            "tipo": "decimoD",
+            "y": 820,
+            "w": 620,
+            "h": 200,
+            "en": -1,
+            "parte": -1
+          },
+          {
+            "tipo": "chatD",
+            "y": 1030,
+            "cifra": "3 MESES",
+            "en": -1,
+            "ancho": 640
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.92,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "DÉCIMO COMPARTIDO: 3 MESES PARA COBRAR",
+          "y": 330,
+          "tamano": 100,
+          "en": -1
+        },
+        {
+          "tipo": "decimoD",
+          "y": 820,
+          "w": 620,
+          "h": 200,
+          "en": -1,
+          "parte": 0.3
+        },
+        {
+          "tipo": "chatD",
+          "y": 1030,
+          "cifra": "3 MESES",
+          "en": -1,
+          "ticks": 0.6,
+          "ancho": 640
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Lotería de Navidad"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.92,
+      "fin": 8.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DESPUÉS: SE PIERDE EL PREMIO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mesesD",
+          "y": 690,
+          "en": 0.1,
+          "llena": 0.2,
+          "tacha": 1.5
+        },
+        {
+          "tipo": "decimoD",
+          "y": 920,
+          "w": 560,
+          "h": 250,
+          "en": 0.1,
+          "parte": -1,
+          "gris": 1.9
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Real Decreto 1136/1979 · Comunidad de Madrid"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.38,
+      "fin": 12.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "1 DÉCIMO · 4 PARTES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "decimoD",
+          "y": 680,
+          "w": 640,
+          "h": 300,
+          "en": 0.1,
+          "parte": -1,
+          "siluetas": 0.8
+        }
+      ]
+    },
+    {
+      "inicio": 12.7,
+      "fin": 21.78,
+      "fondo": "crema",
+      "fuente": "Fuente: Comunidad de Madrid (consumo), 2026",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "RECOMIENDA: FOTOCOPIA CON LA PARTE DE CADA UNO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.1499999999999995
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "POR WHATSAPP: CAPTURAS, CHAT Y EL SÍ DE TODOS",
+          "y": 330,
+          "en": 4.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "copiaD",
+          "y": 780,
+          "esc": 1.15,
+          "en": 0.1,
+          "sale": 0.5,
+          "carpeta": 5.36,
+          "hasta": 4.1499999999999995
+        },
+        {
+          "tipo": "chatD",
+          "y": 860,
+          "en": 4.2,
+          "ticks": 0.8,
+          "si": 0.5,
+          "ancho": 700
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Comunidad de Madrid (consumo), 2026"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 21.78,
+      "fin": 26.25,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PERDIDO O ROBADO: DENUNCIA + AVISO A LOTERÍAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "avisoD",
+          "y": 860,
+          "esc": 1.1,
+          "en": 0.1,
+          "desvanece": 0.3,
+          "sello": 1.2,
+          "sobre": 1.88
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Policía, Guardia Civil o juzgado · con foto o fotocopia del décimo"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.25,
+      "fin": 31.45,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿PAPEL O WHATSAPP?",
+          "cta": "siguenos",
+          "tamano": 76,
+          "pulso": true,
+          "yFrase": 420
+        },
+        {
+          "tipo": "decimoD",
+          "y": 640,
+          "w": 520,
+          "h": 190,
+          "en": -1
+        },
+        {
+          "tipo": "abSerie",
+          "a": "PAPEL",
+          "b": "CHAT",
+          "y": 860,
+          "en": 0.5
+        }
+      ]
+    }
+  ],
+  "id": "105-decimo-compartido-whatsapp",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Décimo",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "t": "compartido",
+      "inicio": 0.48,
+      "fin": 1.04
+    },
+    {
+      "t": "por",
+      "inicio": 1.12,
+      "fin": 1.2
+    },
+    {
+      "t": "WhatsApp:",
+      "inicio": 1.28,
+      "fin": 2.08
+    },
+    {
+      "t": "tres",
+      "inicio": 2.16,
+      "fin": 2.4
+    },
+    {
+      "t": "meses",
+      "inicio": 2.48,
+      "fin": 2.8
+    },
+    {
+      "t": "para",
+      "inicio": 2.88,
+      "fin": 3.04
+    },
+    {
+      "t": "cobrar.",
+      "inicio": 3.12,
+      "fin": 3.6
+    },
+    {
+      "t": "¿Cómo",
+      "inicio": 4,
+      "fin": 4.16
+    },
+    {
+      "t": "pruebas",
+      "inicio": 4.24,
+      "fin": 4.56
+    },
+    {
+      "t": "tu",
+      "inicio": 4.6,
+      "fin": 4.64
+    },
+    {
+      "t": "parte?",
+      "inicio": 4.72,
+      "fin": 5.12
+    },
+    {
+      "t": "Pasado",
+      "inicio": 5.52,
+      "fin": 5.84
+    },
+    {
+      "t": "ese",
+      "inicio": 5.92,
+      "fin": 6
+    },
+    {
+      "t": "plazo,",
+      "inicio": 6.08,
+      "fin": 6.56
+    },
+    {
+      "t": "pierdes",
+      "inicio": 6.6,
+      "fin": 7.04
+    },
+    {
+      "t": "el",
+      "inicio": 7.08,
+      "fin": 7.12
+    },
+    {
+      "t": "derecho",
+      "inicio": 7.2,
+      "fin": 7.52
+    },
+    {
+      "t": "al",
+      "inicio": 7.56,
+      "fin": 7.6
+    },
+    {
+      "t": "premio.",
+      "inicio": 7.68,
+      "fin": 8.08
+    },
+    {
+      "t": "Ojo:",
+      "inicio": 8.48,
+      "fin": 9.04
+    },
+    {
+      "t": "el",
+      "inicio": 9.12,
+      "fin": 9.2
+    },
+    {
+      "t": "décimo",
+      "inicio": 9.24,
+      "fin": 9.6
+    },
+    {
+      "t": "es",
+      "inicio": 9.76,
+      "fin": 10
+    },
+    {
+      "t": "uno",
+      "inicio": 10.08,
+      "fin": 10.32
+    },
+    {
+      "t": "solo,",
+      "inicio": 10.4,
+      "fin": 10.88
+    },
+    {
+      "t": "y",
+      "inicio": 10.92,
+      "fin": 10.96
+    },
+    {
+      "t": "tú",
+      "inicio": 11.04,
+      "fin": 11.12
+    },
+    {
+      "t": "tienes",
+      "inicio": 11.2,
+      "fin": 11.52
+    },
+    {
+      "t": "una",
+      "inicio": 11.76,
+      "fin": 11.92
+    },
+    {
+      "t": "parte.",
+      "inicio": 12,
+      "fin": 12.4
+    },
+    {
+      "t": "La",
+      "inicio": 12.8,
+      "fin": 12.88
+    },
+    {
+      "t": "Comunidad",
+      "inicio": 12.96,
+      "fin": 13.28
+    },
+    {
+      "t": "de",
+      "inicio": 13.32,
+      "fin": 13.36
+    },
+    {
+      "t": "Madrid",
+      "inicio": 13.44,
+      "fin": 13.76
+    },
+    {
+      "t": "recomienda",
+      "inicio": 13.84,
+      "fin": 14.32
+    },
+    {
+      "t": "fotocopiarlo,",
+      "inicio": 14.4,
+      "fin": 15.36
+    },
+    {
+      "t": "con",
+      "inicio": 15.4,
+      "fin": 15.44
+    },
+    {
+      "t": "la",
+      "inicio": 15.52,
+      "fin": 15.6
+    },
+    {
+      "t": "parte",
+      "inicio": 15.68,
+      "fin": 15.92
+    },
+    {
+      "t": "de",
+      "inicio": 16,
+      "fin": 16.08
+    },
+    {
+      "t": "cada",
+      "inicio": 16.16,
+      "fin": 16.32
+    },
+    {
+      "t": "uno.",
+      "inicio": 16.4,
+      "fin": 16.96
+    },
+    {
+      "t": "Y",
+      "inicio": 17,
+      "fin": 17.04
+    },
+    {
+      "t": "si",
+      "inicio": 17.08,
+      "fin": 17.12
+    },
+    {
+      "t": "es",
+      "inicio": 17.2,
+      "fin": 17.28
+    },
+    {
+      "t": "por",
+      "inicio": 17.36,
+      "fin": 17.44
+    },
+    {
+      "t": "WhatsApp,",
+      "inicio": 17.64,
+      "fin": 18
+    },
+    {
+      "t": "guardar",
+      "inicio": 18.16,
+      "fin": 18.4
+    },
+    {
+      "t": "capturas,",
+      "inicio": 18.48,
+      "fin": 19.12
+    },
+    {
+      "t": "conversaciones",
+      "inicio": 19.2,
+      "fin": 20
+    },
+    {
+      "t": "y",
+      "inicio": 20.08,
+      "fin": 20.16
+    },
+    {
+      "t": "el",
+      "inicio": 20.24,
+      "fin": 20.32
+    },
+    {
+      "t": "sí",
+      "inicio": 20.48,
+      "fin": 20.8
+    },
+    {
+      "t": "de",
+      "inicio": 20.84,
+      "fin": 20.88
+    },
+    {
+      "t": "todos.",
+      "inicio": 21.04,
+      "fin": 21.84
+    },
+    {
+      "t": "Y",
+      "inicio": 21.88,
+      "fin": 21.92
+    },
+    {
+      "t": "si",
+      "inicio": 22,
+      "fin": 22.08
+    },
+    {
+      "t": "lo",
+      "inicio": 22.12,
+      "fin": 22.16
+    },
+    {
+      "t": "pierdes:",
+      "inicio": 22.24,
+      "fin": 22.96
+    },
+    {
+      "t": "denuncia",
+      "inicio": 23.08,
+      "fin": 23.52
+    },
+    {
+      "t": "y",
+      "inicio": 23.68,
+      "fin": 23.72
+    },
+    {
+      "t": "avisa",
+      "inicio": 23.76,
+      "fin": 24.08
+    },
+    {
+      "t": "a",
+      "inicio": 24.12,
+      "fin": 24.16
+    },
+    {
+      "t": "Loterías",
+      "inicio": 24.2,
+      "fin": 24.72
+    },
+    {
+      "t": "y",
+      "inicio": 24.8,
+      "fin": 24.853
+    },
+    {
+      "t": "Apuestas",
+      "inicio": 24.907,
+      "fin": 25.2
+    },
+    {
+      "t": "del",
+      "inicio": 25.28,
+      "fin": 25.36
+    },
+    {
+      "t": "Estado.",
+      "inicio": 25.44,
+      "fin": 26.32
+    },
+    {
+      "t": "¿Lo",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "t": "apuntas",
+      "inicio": 26.48,
+      "fin": 26.8
+    },
+    {
+      "t": "en",
+      "inicio": 26.88,
+      "fin": 26.96
+    },
+    {
+      "t": "papel",
+      "inicio": 27.093,
+      "fin": 27.36
+    },
+    {
+      "t": "o",
+      "inicio": 27.44,
+      "fin": 27.52
+    },
+    {
+      "t": "te",
+      "inicio": 27.6,
+      "fin": 27.68
+    },
+    {
+      "t": "fías",
+      "inicio": 27.76,
+      "fin": 28
+    },
+    {
+      "t": "del",
+      "inicio": 28.08,
+      "fin": 28.16
+    },
+    {
+      "t": "WhatsApp?",
+      "inicio": 28.24,
+      "fin": 29.04
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 29.08,
+      "fin": 29.52
+    },
+    {
+      "t": "para",
+      "inicio": 29.6,
+      "fin": 29.76
+    },
+    {
+      "t": "estar",
+      "inicio": 29.88,
+      "fin": 30
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.2,
+      "fin": 30.8
+    }
+  ]
+}

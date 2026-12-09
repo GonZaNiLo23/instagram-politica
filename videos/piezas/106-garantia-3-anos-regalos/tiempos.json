@@ -1,0 +1,448 @@
+{
+  "palabras": [
+    {
+      "t": "Regalos",
+      "inicio": 0,
+      "fin": 0.48
+    },
+    {
+      "t": "nuevos",
+      "inicio": 0.56,
+      "fin": 0.88
+    },
+    {
+      "t": "de",
+      "inicio": 0.92,
+      "fin": 0.96
+    },
+    {
+      "t": "tienda:",
+      "inicio": 1.04,
+      "fin": 1.68
+    },
+    {
+      "t": "tres",
+      "inicio": 1.8,
+      "fin": 1.92
+    },
+    {
+      "t": "años",
+      "inicio": 2.08,
+      "fin": 2.32
+    },
+    {
+      "t": "de",
+      "inicio": 2.4,
+      "fin": 2.44
+    },
+    {
+      "t": "garantía.",
+      "inicio": 2.48,
+      "fin": 3.24
+    },
+    {
+      "t": "¿Qué",
+      "inicio": 3.44,
+      "fin": 3.52
+    },
+    {
+      "t": "papel",
+      "inicio": 3.6,
+      "fin": 3.84
+    },
+    {
+      "t": "necesitas",
+      "inicio": 3.92,
+      "fin": 4.48
+    },
+    {
+      "t": "para",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "t": "usarla?",
+      "inicio": 4.72,
+      "fin": 5.2
+    },
+    {
+      "t": "Se",
+      "inicio": 5.52,
+      "fin": 5.6
+    },
+    {
+      "t": "cuenta",
+      "inicio": 5.68,
+      "fin": 6
+    },
+    {
+      "t": "desde",
+      "inicio": 6.08,
+      "fin": 6.24
+    },
+    {
+      "t": "la",
+      "inicio": 6.32,
+      "fin": 6.36
+    },
+    {
+      "t": "entrega",
+      "inicio": 6.4,
+      "fin": 6.8
+    },
+    {
+      "t": "del",
+      "inicio": 6.84,
+      "fin": 6.88
+    },
+    {
+      "t": "producto.",
+      "inicio": 6.96,
+      "fin": 7.52
+    },
+    {
+      "t": "Los",
+      "inicio": 7.84,
+      "fin": 8
+    },
+    {
+      "t": "dos",
+      "inicio": 8.08,
+      "fin": 8.16
+    },
+    {
+      "t": "primeros",
+      "inicio": 8.24,
+      "fin": 8.56
+    },
+    {
+      "t": "años,",
+      "inicio": 8.64,
+      "fin": 9.12
+    },
+    {
+      "t": "si",
+      "inicio": 9.2,
+      "fin": 9.28
+    },
+    {
+      "t": "aparece",
+      "inicio": 9.32,
+      "fin": 9.6
+    },
+    {
+      "t": "un",
+      "inicio": 9.64,
+      "fin": 9.68
+    },
+    {
+      "t": "defecto,",
+      "inicio": 9.8,
+      "fin": 10.32
+    },
+    {
+      "t": "se",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "t": "presume",
+      "inicio": 10.56,
+      "fin": 10.96
+    },
+    {
+      "t": "que",
+      "inicio": 11.04,
+      "fin": 11.12
+    },
+    {
+      "t": "ya",
+      "inicio": 11.2,
+      "fin": 11.36
+    },
+    {
+      "t": "existía.",
+      "inicio": 11.56,
+      "fin": 12.08
+    },
+    {
+      "t": "Tiene",
+      "inicio": 12.4,
+      "fin": 12.64
+    },
+    {
+      "t": "que",
+      "inicio": 12.68,
+      "fin": 12.72
+    },
+    {
+      "t": "probar",
+      "inicio": 12.8,
+      "fin": 13.04
+    },
+    {
+      "t": "lo",
+      "inicio": 13.12,
+      "fin": 13.2
+    },
+    {
+      "t": "contrario",
+      "inicio": 13.32,
+      "fin": 13.6
+    },
+    {
+      "t": "el",
+      "inicio": 13.68,
+      "fin": 13.76
+    },
+    {
+      "t": "vendedor,",
+      "inicio": 13.8,
+      "fin": 14.48
+    },
+    {
+      "t": "no",
+      "inicio": 14.56,
+      "fin": 14.64
+    },
+    {
+      "t": "tú.",
+      "inicio": 14.72,
+      "fin": 14.96
+    },
+    {
+      "t": "El",
+      "inicio": 15.36,
+      "fin": 15.44
+    },
+    {
+      "t": "tercer",
+      "inicio": 15.52,
+      "fin": 15.76
+    },
+    {
+      "t": "año,",
+      "inicio": 15.84,
+      "fin": 16.24
+    },
+    {
+      "t": "el",
+      "inicio": 16.28,
+      "fin": 16.32
+    },
+    {
+      "t": "defecto",
+      "inicio": 16.4,
+      "fin": 16.8
+    },
+    {
+      "t": "lo",
+      "inicio": 16.88,
+      "fin": 16.96
+    },
+    {
+      "t": "tienes",
+      "inicio": 17.04,
+      "fin": 17.36
+    },
+    {
+      "t": "que",
+      "inicio": 17.4,
+      "fin": 17.44
+    },
+    {
+      "t": "probar",
+      "inicio": 17.52,
+      "fin": 17.76
+    },
+    {
+      "t": "tú.",
+      "inicio": 17.84,
+      "fin": 18.08
+    },
+    {
+      "t": "La",
+      "inicio": 18.48,
+      "fin": 18.56
+    },
+    {
+      "t": "Comunidad",
+      "inicio": 18.64,
+      "fin": 19.04
+    },
+    {
+      "t": "de",
+      "inicio": 19.08,
+      "fin": 19.12
+    },
+    {
+      "t": "Madrid",
+      "inicio": 19.2,
+      "fin": 19.44
+    },
+    {
+      "t": "avisa:",
+      "inicio": 19.6,
+      "fin": 20.4
+    },
+    {
+      "t": "es",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "t": "imprescindible",
+      "inicio": 20.76,
+      "fin": 21.52
+    },
+    {
+      "t": "conservar",
+      "inicio": 21.6,
+      "fin": 22.08
+    },
+    {
+      "t": "el",
+      "inicio": 22.16,
+      "fin": 22.24
+    },
+    {
+      "t": "tique",
+      "inicio": 22.32,
+      "fin": 22.64
+    },
+    {
+      "t": "o",
+      "inicio": 22.8,
+      "fin": 22.84
+    },
+    {
+      "t": "la",
+      "inicio": 22.88,
+      "fin": 22.96
+    },
+    {
+      "t": "factura.",
+      "inicio": 23.04,
+      "fin": 23.52
+    },
+    {
+      "t": "Si",
+      "inicio": 23.92,
+      "fin": 24
+    },
+    {
+      "t": "es",
+      "inicio": 24.08,
+      "fin": 24.16
+    },
+    {
+      "t": "regalo,",
+      "inicio": 24.24,
+      "fin": 24.72
+    },
+    {
+      "t": "pídele",
+      "inicio": 24.76,
+      "fin": 25.04
+    },
+    {
+      "t": "el",
+      "inicio": 25.12,
+      "fin": 25.2
+    },
+    {
+      "t": "tique",
+      "inicio": 25.28,
+      "fin": 25.52
+    },
+    {
+      "t": "a",
+      "inicio": 25.6,
+      "fin": 25.64
+    },
+    {
+      "t": "quien",
+      "inicio": 25.68,
+      "fin": 25.84
+    },
+    {
+      "t": "lo",
+      "inicio": 25.88,
+      "fin": 25.92
+    },
+    {
+      "t": "compró.",
+      "inicio": 26,
+      "fin": 26.4
+    },
+    {
+      "t": "¿Guardas",
+      "inicio": 26.8,
+      "fin": 27.2
+    },
+    {
+      "t": "el",
+      "inicio": 27.24,
+      "fin": 27.28
+    },
+    {
+      "t": "tique",
+      "inicio": 27.36,
+      "fin": 27.6
+    },
+    {
+      "t": "de",
+      "inicio": 27.64,
+      "fin": 27.68
+    },
+    {
+      "t": "los",
+      "inicio": 27.72,
+      "fin": 27.76
+    },
+    {
+      "t": "regalos",
+      "inicio": 27.84,
+      "fin": 28.32
+    },
+    {
+      "t": "o",
+      "inicio": 28.48,
+      "fin": 28.56
+    },
+    {
+      "t": "lo",
+      "inicio": 28.6,
+      "fin": 28.64
+    },
+    {
+      "t": "tiras?",
+      "inicio": 28.72,
+      "fin": 29.52
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 29.56,
+      "fin": 30
+    },
+    {
+      "t": "para",
+      "inicio": 30.08,
+      "fin": 30.24
+    },
+    {
+      "t": "estar",
+      "inicio": 30.36,
+      "fin": 30.48
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.56,
+      "fin": 31.36
+    }
+  ],
+  "duracion": 31.320816,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}
