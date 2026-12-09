@@ -537,3 +537,4 @@
 - 2026-12-09 15:26 UTC · 3 · @vox_es (ig-18082538909435633, impugnación voto CERA y Melilla, 49,8 s; viral 51,6) · descartado: un envío por hora; tema ya publicado el 8-12 y contiene alegaciones de fraude sin probar
 - 2026-12-09 15:26 UTC · 2 · @psoe (ig-17868268980692399, mensaje de partido; viral 429) · descartado: propaganda sin dato ni declaración clara
 - 2026-12-09 15:26 UTC · 2 · La Moncloa (rueda de prensa Elma Saiz, 600 s) · descartado: demasiado largo y sin frase clara identificada
+- 2026-12-09 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 0 candidatos); sin publicación.
