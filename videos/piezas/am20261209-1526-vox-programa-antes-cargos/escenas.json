@@ -1,0 +1,106 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 31.9,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 28.4,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 28.4,
+     "fundidoFin": 28.4
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "VOX PRIORIZA EL PROGRAMA ANTES QUE LOS CARGOS",
+     "fecha": "9 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0.0,
+       "fin": 4.2,
+       "texto": "Ahora mismo estamos hablando de acuerdo de"
+      },
+      {
+       "inicio": 4.2,
+       "fin": 6.94,
+       "texto": "programa, programa y programa"
+      },
+      {
+       "inicio": 6.94,
+       "fin": 9.9,
+       "texto": "y una vez que se haga fin, que se ponga fin"
+      },
+      {
+       "inicio": 9.9,
+       "fin": 12.64,
+       "texto": "a ese acuerdo programático hablaremos"
+      },
+      {
+       "inicio": 12.64,
+       "fin": 15.18,
+       "texto": "pues de quién va a ocupar qué cargos"
+      },
+      {
+       "inicio": 15.18,
+       "fin": 16.86,
+       "texto": "Ahora mismo para nosotros de verdad"
+      },
+      {
+       "inicio": 16.86,
+       "fin": 19.92,
+       "texto": "lo prioritario es cerrar de forma"
+      },
+      {
+       "inicio": 19.92,
+       "fin": 22.82,
+       "texto": "efectiva y rápida este acuerdo porque"
+      },
+      {
+       "inicio": 22.82,
+       "fin": 24.74,
+       "texto": "además los españoles se merecen"
+      },
+      {
+       "inicio": 24.74,
+       "fin": 27.3,
+       "texto": "un gobierno estable en los próximos cuatro años"
+      },
+      {
+       "inicio": 27.3,
+       "fin": 28.4,
+       "texto": "después de lo que han pedido"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 28.4,
+   "fin": 31.9,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Vox: primero el acuerdo de programa, después los cargos",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}

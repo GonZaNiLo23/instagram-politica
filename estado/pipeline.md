@@ -228,3 +228,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 105 | decimo-compartido-whatsapp | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 2 | 2026-12-10 13:30 (cola) | de propuestas 2026-12-09 tema 1 |
 | 106 | garantia-3-anos-regalos | ⚙️ Cómo funciona · Bolsillo | Flash | programado | 1 | 1 | 2026-12-10 19:00 (cola) | de propuestas 2026-12-09 tema 2 |
 **2026-12-09 (produccion.yml):** 10-12 cubierto (105 13:30, 106 19:00). Próximo número libre: 107.
+| 107a | am-vox-programa-antes-cargos | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-09 16:00 | am20261209-1526-vox-programa-antes-cargos |

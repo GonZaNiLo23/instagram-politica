@@ -533,3 +533,7 @@
 - 2026-12-09 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:28Z con 0 candidatos); sin publicación.
 - 2026-12-09 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:28Z con 0 candidatos); sin publicación.
 - 2026-12-09 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:29Z con 0 candidatos); sin publicación.
+- 2026-12-09 15:26 UTC (publicación 16:00 Madrid) · 4 · @vox_es (ig-18165816019495420, Vox prioriza acuerdo de programa antes que cargos, tramo 9,32–37,72 s; viral 27,6; subtítulos cotejados con la transcripción; atribuido a Vox, sin acusaciones; tema nuevo) · publicado am20261209-1526-vox-programa-antes-cargos
+- 2026-12-09 15:26 UTC · 3 · @vox_es (ig-18082538909435633, impugnación voto CERA y Melilla, 49,8 s; viral 51,6) · descartado: un envío por hora; tema ya publicado el 8-12 y contiene alegaciones de fraude sin probar
+- 2026-12-09 15:26 UTC · 2 · @psoe (ig-17868268980692399, mensaje de partido; viral 429) · descartado: propaganda sin dato ni declaración clara
+- 2026-12-09 15:26 UTC · 2 · La Moncloa (rueda de prensa Elma Saiz, 600 s) · descartado: demasiado largo y sin frase clara identificada
