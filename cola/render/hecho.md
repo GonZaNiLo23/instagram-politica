@@ -83,3 +83,4 @@
 - 2026-12-04T09:33:04Z · am20261204-0930-vox-no-empezamos-de-cero v1 · OK · ffprobe: h264 1080x1920 @30/1 · 26.40 s (objetivo 26.26 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-06T13:41:08Z · am20261206-1330-sanchez-transicion-ejemplar v1 · OK · ffprobe: h264 1080x1920 @30/1 · 31.80 s (objetivo 31.7 s) -> OK Volumen integrado: -14.2 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-08T09:36:11Z · am20261208-0926-vox-impugnar-actas-cera v1 · OK · ffprobe: h264 1080x1920 @30/1 · 44.29 s (objetivo 44.24 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-12-09T15:45:50Z · am20261209-1526-vox-programa-antes-cargos v1 · OK · ffprobe: h264 1080x1920 @30/1 · 32.00 s (objetivo 31.9 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
