@@ -26,3 +26,4 @@
 - 2026-12-04: FALLO: GitHub Actions no actualizó estado/mercados/2026-12-04.json tras esperar 20 min (22:16–22:37 Madrid); solo había uno generado a las 11:38 con el IBEX intradía (11:23) y EE. UU. con cierres del 3-dic. No se escriben textos ni se publica historia.
 - 2026-12-07: FALLO: GitHub Actions no dejó estado/mercados/2026-12-07.json tras esperar 20 min (22:16–22:36 Madrid); el último existente es el del 2026-12-05. No se escriben textos ni se publica historia.
 - 2026-12-08: FALLO: GitHub Actions no actualizó estado/mercados/2026-12-08.json tras esperar 20 min (22:16–22:36 Madrid); solo había uno generado a las 08:05 Madrid con cierres del 7-dic (IBEX, EE. UU.). No se escriben textos ni se publica historia.
+- 2026-12-09: FALLO: GitHub Actions no actualizó estado/mercados/2026-12-09.json tras esperar 20 min (22:16–22:36 Madrid); solo había uno generado a las 06:36 Madrid con cierres del 8-dic (IBEX, EE. UU.). No se escriben textos ni se publica historia.
