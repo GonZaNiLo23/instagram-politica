@@ -287,3 +287,5 @@
 - 2026-12-09T16:00:46.891Z · am20261209-1526-vox-programa-antes-cargos: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-09T18:00:44.303Z · 104-tren-retraso-reclamar v3: PUBLICADA en Instagram https://www.instagram.com/reel/DgvLDyYvf9X/
 - 2026-12-09T18:00:47.657Z · 104-tren-retraso-reclamar: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-10T12:30:49.194Z · 105-decimo-compartido-whatsapp v2: PUBLICADA en Instagram https://www.instagram.com/reel/DgxKGE0uMrc/
+- 2026-12-10T12:30:52.021Z · 105-decimo-compartido-whatsapp: TikTok en la bandeja de borradores (falta publicarlo desde la app)
