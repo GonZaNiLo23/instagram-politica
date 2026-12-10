@@ -159,4 +159,8 @@
 
 - [Lotería, décimo, 105 2026-12-09] loteriasyapuestas.es (dossier, normativa, listas, ayuda) da 403 a WebFetch; sí abren: BOE RD 1136/1979 (BOE-A-1979-12628, art. 1: tres meses) y comunidad.madrid/consumo/loteria-navidad-todo-lo-hay-saber (3 meses, fotocopia por persona, capturas WhatsApp, aviso a Loterías + denuncia, 2.000 €). hacienda.gob.es/DocLeyes no responde. Conteo "desde el día siguiente" (23-3 en 2026) solo vía extractos de WebSearch allowed_domains ["loteriasyapuestas.es"].
 
+- [LIRPF rentas en especie, 108 2026-12-10] BOE-A-2006-20764 con WebFetch offset 200000: arts. 42.1, 42.3.a) (comedores) y 43.1–43.2 abren con literales cortos (pídelos por apartado). AEAT irpf-2025/c03-rendimientos-trabajo/rendimientos-trabajo-especie/concepto.html abre, sin cestas ni ingreso a cuenta. Consulta DGT V1905-15 en petete.tributos.hacienda.gob.es carga por JavaScript: sin texto; solo la citan Maldita y Gestores (nivel 3).
+
+- [jurado, LO 5/1995, 107 2026-12-10] boe.es/diario_boe/txt.php?id=BOE-A-1995-12095 con WebFetch offset 0: arts. 8, 12 (7 excusas, numeradas), 13.1, 19.4 y 20 (un solo párrafo, 5 días desde la notificación, ante el Magistrado) y 39.2 (25.000 pts; 100.000–250.000). El offset 100000 no trae el 39. act.php (offset 100000) confirma la nota "LO 8/1995" en el art. 39 (vigor 18-11-1995). Conversión 166,386 pts/€ = cálculo propio.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)

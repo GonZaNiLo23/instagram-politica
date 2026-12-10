@@ -1,0 +1,298 @@
+{
+  "palabras": [
+    {
+      "t": "Tu",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "cesta",
+      "inicio": 0.28,
+      "fin": 0.48
+    },
+    {
+      "t": "de",
+      "inicio": 0.52,
+      "fin": 0.56
+    },
+    {
+      "t": "Navidad",
+      "inicio": 0.64,
+      "fin": 0.96
+    },
+    {
+      "t": "de",
+      "inicio": 1,
+      "fin": 1.04
+    },
+    {
+      "t": "empresa",
+      "inicio": 1.32,
+      "fin": 1.6
+    },
+    {
+      "t": "es",
+      "inicio": 1.68,
+      "fin": 1.84
+    },
+    {
+      "t": "retribución.",
+      "inicio": 2.08,
+      "fin": 2.96
+    },
+    {
+      "t": "¿Y",
+      "inicio": 3.28,
+      "fin": 3.36
+    },
+    {
+      "t": "el",
+      "inicio": 3.4,
+      "fin": 3.44
+    },
+    {
+      "t": "comedor?",
+      "inicio": 3.52,
+      "fin": 4.12
+    },
+    {
+      "t": "Para",
+      "inicio": 4.32,
+      "fin": 4.48
+    },
+    {
+      "t": "la",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "t": "ley",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "t": "del",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "t": "IRPF,",
+      "inicio": 5.24,
+      "fin": 6.2
+    },
+    {
+      "t": "es",
+      "inicio": 6.32,
+      "fin": 6.48
+    },
+    {
+      "t": "renta",
+      "inicio": 6.72,
+      "fin": 7.04
+    },
+    {
+      "t": "en",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "t": "especie.",
+      "inicio": 7.28,
+      "fin": 7.84
+    },
+    {
+      "t": "Es",
+      "inicio": 8.16,
+      "fin": 8.24
+    },
+    {
+      "t": "lo",
+      "inicio": 8.32,
+      "fin": 8.4
+    },
+    {
+      "t": "que",
+      "inicio": 8.44,
+      "fin": 8.48
+    },
+    {
+      "t": "recibes",
+      "inicio": 8.56,
+      "fin": 8.88
+    },
+    {
+      "t": "gratis,",
+      "inicio": 8.96,
+      "fin": 9.6
+    },
+    {
+      "t": "o",
+      "inicio": 9.64,
+      "fin": 9.68
+    },
+    {
+      "t": "más",
+      "inicio": 9.76,
+      "fin": 9.92
+    },
+    {
+      "t": "barato",
+      "inicio": 10,
+      "fin": 10.24
+    },
+    {
+      "t": "que",
+      "inicio": 10.28,
+      "fin": 10.32
+    },
+    {
+      "t": "en",
+      "inicio": 10.36,
+      "fin": 10.4
+    },
+    {
+      "t": "el",
+      "inicio": 10.44,
+      "fin": 10.48
+    },
+    {
+      "t": "mercado,",
+      "inicio": 10.56,
+      "fin": 11.12
+    },
+    {
+      "t": "para",
+      "inicio": 11.2,
+      "fin": 11.28
+    },
+    {
+      "t": "uso",
+      "inicio": 11.36,
+      "fin": 11.6
+    },
+    {
+      "t": "particular.",
+      "inicio": 11.72,
+      "fin": 12.64
+    },
+    {
+      "t": "En",
+      "inicio": 12.72,
+      "fin": 12.8
+    },
+    {
+      "t": "cambio,",
+      "inicio": 12.84,
+      "fin": 13.28
+    },
+    {
+      "t": "los",
+      "inicio": 13.36,
+      "fin": 13.44
+    },
+    {
+      "t": "productos",
+      "inicio": 13.52,
+      "fin": 14
+    },
+    {
+      "t": "rebajados",
+      "inicio": 14.08,
+      "fin": 14.56
+    },
+    {
+      "t": "del",
+      "inicio": 14.64,
+      "fin": 14.72
+    },
+    {
+      "t": "comedor",
+      "inicio": 14.76,
+      "fin": 15.04
+    },
+    {
+      "t": "de",
+      "inicio": 15.08,
+      "fin": 15.12
+    },
+    {
+      "t": "empresa",
+      "inicio": 15.36,
+      "fin": 15.6
+    },
+    {
+      "t": "están",
+      "inicio": 15.68,
+      "fin": 16
+    },
+    {
+      "t": "exentos,",
+      "inicio": 16.12,
+      "fin": 16.96
+    },
+    {
+      "t": "con",
+      "inicio": 17.04,
+      "fin": 17.12
+    },
+    {
+      "t": "condiciones.",
+      "inicio": 17.2,
+      "fin": 18.32
+    },
+    {
+      "t": "¿Prefieres",
+      "inicio": 18.36,
+      "fin": 18.88
+    },
+    {
+      "t": "cesta",
+      "inicio": 19.04,
+      "fin": 19.52
+    },
+    {
+      "t": "o",
+      "inicio": 19.56,
+      "fin": 19.6
+    },
+    {
+      "t": "dinero",
+      "inicio": 19.68,
+      "fin": 20
+    },
+    {
+      "t": "en",
+      "inicio": 20.04,
+      "fin": 20.08
+    },
+    {
+      "t": "Navidad?",
+      "inicio": 20.16,
+      "fin": 20.96
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 20.987,
+      "fin": 21.44
+    },
+    {
+      "t": "para",
+      "inicio": 21.52,
+      "fin": 21.68
+    },
+    {
+      "t": "estar",
+      "inicio": 21.8,
+      "fin": 21.92
+    },
+    {
+      "t": "informado.",
+      "inicio": 22,
+      "fin": 22.72
+    }
+  ],
+  "duracion": 22.674286,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}

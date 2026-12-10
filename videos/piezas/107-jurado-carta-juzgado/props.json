@@ -1,0 +1,684 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.55,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "TE TOCA SER JURADO",
+            "y": 330,
+            "tamano": 120,
+            "en": -1
+          },
+          {
+            "tipo": "sobreJ",
+            "y": 960,
+            "en": -1,
+            "sale": -5
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "TE TOCA SER JURADO",
+          "y": 330,
+          "tamano": 120,
+          "en": -1
+        },
+        {
+          "tipo": "sobreJ",
+          "y": 960,
+          "en": -1,
+          "sale": 0.4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Ley Orgánica 5/1995 del Tribunal del Jurado"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.22,
+      "fin": 8.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SIN JUSTIFICAR: ≈ 150 €",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "balanzaJ",
+          "y": 700,
+          "en": 0.1,
+          "valor": "≈ 150 €",
+          "vTam": 130,
+          "vY": 360,
+          "a": 10,
+          "monedas": 2
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "25.000 PTS → 150,25 €",
+          "y": 1100,
+          "en": 2.86,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "25.000 pesetas (art. 39.2) · conversión: cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.94,
+      "fin": 11.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EXCUSAS (art. 12)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "semaforoJ",
+          "y": 590,
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Lista de 7 excusas: más en el post"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.82,
+      "fin": 13.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "+65 AÑOS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "fichaJ",
+          "icono": "cal",
+          "y": 700,
+          "en": 0.05
+        }
+      ]
+    },
+    {
+      "inicio": 13.98,
+      "fin": 17.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "JURADO EN LOS 4 AÑOS ANTERIORES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "fichaJ",
+          "icono": "arena",
+          "y": 700,
+          "en": 0.1
+        }
+      ]
+    },
+    {
+      "inicio": 17.5,
+      "fin": 22.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "5 DÍAS · CUESTIONARIO · CON JUSTIFICANTES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "cuentaJ",
+          "y": 780,
+          "en": 0.1,
+          "paso": 0.7
+        }
+      ]
+    },
+    {
+      "inicio": 22.54,
+      "fin": 28.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2.ª VEZ: ≈ 600–1.500 €",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": true
+        },
+        {
+          "tipo": "balanzaJ",
+          "y": 700,
+          "en": 0.1,
+          "valor": "≈ 600–1.500 €",
+          "vTam": 80,
+          "vY": 360,
+          "a": 17,
+          "monedas": 5
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Arts. 19.2, 20 y 39.2 · cálculo propio en euros"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 28.38,
+      "fin": 34.55,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿IR O EXCUSARTE?",
+          "tamano": 84,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Ir",
+          "b": "Excusarme",
+          "neutro": true,
+          "y": 640,
+          "en": 0.5
+        },
+        {
+          "tipo": "sobreJ",
+          "y": 1010,
+          "en": 0.2,
+          "sale": 99,
+          "esc": 0.6
+        }
+      ]
+    }
+  ],
+  "id": "107-jurado-carta-juzgado",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Una",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "t": "carta",
+      "inicio": 0.32,
+      "fin": 0.56
+    },
+    {
+      "t": "del",
+      "inicio": 0.64,
+      "fin": 0.72
+    },
+    {
+      "t": "juzgado:",
+      "inicio": 0.8,
+      "fin": 1.6
+    },
+    {
+      "t": "te",
+      "inicio": 1.68,
+      "fin": 1.76
+    },
+    {
+      "t": "toca",
+      "inicio": 1.84,
+      "fin": 2.08
+    },
+    {
+      "t": "ser",
+      "inicio": 2.16,
+      "fin": 2.32
+    },
+    {
+      "t": "jurado.",
+      "inicio": 2.4,
+      "fin": 2.96
+    },
+    {
+      "t": "¿Puedes",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "t": "negarte?",
+      "inicio": 3.52,
+      "fin": 3.92
+    },
+    {
+      "t": "Si",
+      "inicio": 4.32,
+      "fin": 4.4
+    },
+    {
+      "t": "no",
+      "inicio": 4.48,
+      "fin": 4.56
+    },
+    {
+      "t": "te",
+      "inicio": 4.6,
+      "fin": 4.64
+    },
+    {
+      "t": "presentas",
+      "inicio": 4.72,
+      "fin": 5.12
+    },
+    {
+      "t": "sin",
+      "inicio": 5.2,
+      "fin": 5.28
+    },
+    {
+      "t": "justificarlo,",
+      "inicio": 5.36,
+      "fin": 6.24
+    },
+    {
+      "t": "la",
+      "inicio": 6.28,
+      "fin": 6.32
+    },
+    {
+      "t": "multa",
+      "inicio": 6.4,
+      "fin": 6.68
+    },
+    {
+      "t": "es",
+      "inicio": 6.72,
+      "fin": 6.8
+    },
+    {
+      "t": "de",
+      "inicio": 6.88,
+      "fin": 6.92
+    },
+    {
+      "t": "unos",
+      "inicio": 6.96,
+      "fin": 7.2
+    },
+    {
+      "t": "150",
+      "inicio": 7.28,
+      "fin": 7.52
+    },
+    {
+      "t": "euros.",
+      "inicio": 7.68,
+      "fin": 8.64
+    },
+    {
+      "t": "Pero",
+      "inicio": 9.04,
+      "fin": 9.2
+    },
+    {
+      "t": "la",
+      "inicio": 9.24,
+      "fin": 9.28
+    },
+    {
+      "t": "ley",
+      "inicio": 9.36,
+      "fin": 9.6
+    },
+    {
+      "t": "prevé",
+      "inicio": 9.68,
+      "fin": 9.92
+    },
+    {
+      "t": "excusas,",
+      "inicio": 10,
+      "fin": 10.88
+    },
+    {
+      "t": "entre",
+      "inicio": 11,
+      "fin": 11.12
+    },
+    {
+      "t": "ellas:",
+      "inicio": 11.2,
+      "fin": 11.76
+    },
+    {
+      "t": "tener",
+      "inicio": 11.92,
+      "fin": 12.08
+    },
+    {
+      "t": "más",
+      "inicio": 12.24,
+      "fin": 12.4
+    },
+    {
+      "t": "de",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "t": "65",
+      "inicio": 12.56,
+      "fin": 12.88
+    },
+    {
+      "t": "años.",
+      "inicio": 12.96,
+      "fin": 13.84
+    },
+    {
+      "t": "O",
+      "inicio": 14.08,
+      "fin": 14.16
+    },
+    {
+      "t": "haber",
+      "inicio": 14.24,
+      "fin": 14.4
+    },
+    {
+      "t": "ejercido",
+      "inicio": 14.48,
+      "fin": 14.88
+    },
+    {
+      "t": "de",
+      "inicio": 14.96,
+      "fin": 15.04
+    },
+    {
+      "t": "jurado",
+      "inicio": 15.12,
+      "fin": 15.44
+    },
+    {
+      "t": "en",
+      "inicio": 15.48,
+      "fin": 15.52
+    },
+    {
+      "t": "los",
+      "inicio": 15.6,
+      "fin": 15.76
+    },
+    {
+      "t": "cuatro",
+      "inicio": 15.84,
+      "fin": 16.08
+    },
+    {
+      "t": "años",
+      "inicio": 16.24,
+      "fin": 16.4
+    },
+    {
+      "t": "anteriores.",
+      "inicio": 16.48,
+      "fin": 17.2
+    },
+    {
+      "t": "Tienes",
+      "inicio": 17.6,
+      "fin": 17.92
+    },
+    {
+      "t": "cinco",
+      "inicio": 18,
+      "fin": 18.16
+    },
+    {
+      "t": "días",
+      "inicio": 18.32,
+      "fin": 18.56
+    },
+    {
+      "t": "desde",
+      "inicio": 18.64,
+      "fin": 18.8
+    },
+    {
+      "t": "que",
+      "inicio": 18.88,
+      "fin": 18.96
+    },
+    {
+      "t": "recibes",
+      "inicio": 19.04,
+      "fin": 19.36
+    },
+    {
+      "t": "el",
+      "inicio": 19.4,
+      "fin": 19.44
+    },
+    {
+      "t": "cuestionario",
+      "inicio": 19.52,
+      "fin": 20.08
+    },
+    {
+      "t": "para",
+      "inicio": 20.16,
+      "fin": 20.32
+    },
+    {
+      "t": "alegarla,",
+      "inicio": 20.44,
+      "fin": 21.12
+    },
+    {
+      "t": "con",
+      "inicio": 21.2,
+      "fin": 21.28
+    },
+    {
+      "t": "justificantes.",
+      "inicio": 21.36,
+      "fin": 22.24
+    },
+    {
+      "t": "Faltar",
+      "inicio": 22.64,
+      "fin": 22.96
+    },
+    {
+      "t": "de",
+      "inicio": 23,
+      "fin": 23.04
+    },
+    {
+      "t": "nuevo",
+      "inicio": 23.12,
+      "fin": 23.36
+    },
+    {
+      "t": "sin",
+      "inicio": 23.44,
+      "fin": 23.52
+    },
+    {
+      "t": "justificar",
+      "inicio": 23.6,
+      "fin": 24.16
+    },
+    {
+      "t": "sale",
+      "inicio": 24.4,
+      "fin": 24.64
+    },
+    {
+      "t": "más",
+      "inicio": 24.68,
+      "fin": 24.8
+    },
+    {
+      "t": "caro:",
+      "inicio": 24.88,
+      "fin": 25.44
+    },
+    {
+      "t": "de",
+      "inicio": 25.48,
+      "fin": 25.52
+    },
+    {
+      "t": "unos",
+      "inicio": 25.6,
+      "fin": 25.76
+    },
+    {
+      "t": "600",
+      "inicio": 25.84,
+      "fin": 26.48
+    },
+    {
+      "t": "a",
+      "inicio": 26.64,
+      "fin": 26.72
+    },
+    {
+      "t": "1.500",
+      "inicio": 26.88,
+      "fin": 27.6
+    },
+    {
+      "t": "euros.",
+      "inicio": 27.68,
+      "fin": 28.28
+    },
+    {
+      "t": "¿Irías",
+      "inicio": 28.48,
+      "fin": 28.88
+    },
+    {
+      "t": "como",
+      "inicio": 28.96,
+      "fin": 29.04
+    },
+    {
+      "t": "jurado,",
+      "inicio": 29.12,
+      "fin": 29.68
+    },
+    {
+      "t": "o",
+      "inicio": 29.72,
+      "fin": 29.76
+    },
+    {
+      "t": "te",
+      "inicio": 29.92,
+      "fin": 30
+    },
+    {
+      "t": "excusarías",
+      "inicio": 30.12,
+      "fin": 30.72
+    },
+    {
+      "t": "si",
+      "inicio": 30.8,
+      "fin": 30.88
+    },
+    {
+      "t": "pudieras?",
+      "inicio": 30.933,
+      "fin": 31.84
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 31.88,
+      "fin": 32.32
+    },
+    {
+      "t": "para",
+      "inicio": 32.4,
+      "fin": 32.56
+    },
+    {
+      "t": "estar",
+      "inicio": 32.68,
+      "fin": 32.8
+    },
+    {
+      "t": "informado.",
+      "inicio": 32.96,
+      "fin": 33.68
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "plantilla": "flash",
+  "duracion": 23.37,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 80,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "TU CESTA DE EMPRESA: RETRIBUCIÓN",
+            "y": 330,
+            "tamano": 96,
+            "en": -1
+          },
+          {
+            "tipo": "cestaCe",
+            "x": 540,
+            "y": 960,
+            "esc": 1.5,
+            "en": -1,
+            "abreEn": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "CESTA DE EMPRESA = RETRIBUCIÓN",
+          "y": 330,
+          "tamano": 108,
+          "en": -1
+        },
+        {
+          "tipo": "cestaCe",
+          "x": 300,
+          "y": 1070,
+          "esc": 1.05,
+          "en": -1,
+          "abreEn": 0.2
+        },
+        {
+          "tipo": "nominaCe",
+          "y": 740,
+          "en": 0.45
+        },
+        {
+          "tipo": "bandejaCe",
+          "x": 690,
+          "y": 1100,
+          "esc": 1,
+          "en": 3.13,
+          "interroga": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Ley del IRPF, arts. 17 y 42"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.22,
+      "fin": 8.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Renta en especie",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "nominaCe",
+          "y": 780,
+          "en": -1,
+          "pastilla": "EN ESPECIE",
+          "pEn": 0.5
+        },
+        {
+          "tipo": "cestaCe",
+          "x": 300,
+          "y": 1100,
+          "esc": 1.15,
+          "en": -1,
+          "abreEn": -1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Arts. 17.1 y 42.1 LIRPF"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.06,
+      "fin": 12.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Gratis o por debajo del precio normal de mercado",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "preciosCe",
+          "y": 800,
+          "en": 0.7
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "USO",
+            "PARTICULAR"
+          ],
+          "x": 300,
+          "y": 1040,
+          "en": 3.0999999999999996,
+          "suave": true,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 12.62,
+      "fin": 18.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Comedor de empresa: exento, con condiciones",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "semaforoCe",
+          "y": 700,
+          "en": 0.2,
+          "e2": 1.9400000000000002
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 42.3"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 18.26,
+      "fin": 23.37,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿CESTA O DINERO?",
+          "tamano": 84,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Cesta",
+          "b": "Dinero",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        },
+        {
+          "tipo": "cestaCe",
+          "x": 540,
+          "y": 1030,
+          "esc": 0.8,
+          "en": 0.2,
+          "abreEn": 0.5
+        }
+      ]
+    }
+  ]
+}
