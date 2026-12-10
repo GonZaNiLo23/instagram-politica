@@ -291,3 +291,5 @@
 - 2026-12-10T12:30:52.021Z · 105-decimo-compartido-whatsapp: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-10T16:00:47.471Z · am20261210-1526-vox-responde-garamendi v1: PUBLICADA en Instagram https://www.instagram.com/reel/DgxiHsIPj6G/
 - 2026-12-10T16:00:51.661Z · am20261210-1526-vox-responde-garamendi: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-10T18:00:45.913Z · 106-garantia-3-anos-regalos v1: PUBLICADA en Instagram https://www.instagram.com/reel/Dgxv2zKhvhg/
+- 2026-12-10T18:00:48.261Z · 106-garantia-3-anos-regalos: TikTok en la bandeja de borradores (falta publicarlo desde la app)
