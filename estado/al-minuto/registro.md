@@ -539,3 +539,4 @@
 - 2026-12-09 15:26 UTC · 2 · La Moncloa (rueda de prensa Elma Saiz, 600 s) · descartado: demasiado largo y sin frase clara identificada
 - 2026-12-09 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 0 candidatos); sin publicación.
 - 2026-12-09 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:30Z con 0 candidatos); sin publicación.
+- 2026-12-10 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
