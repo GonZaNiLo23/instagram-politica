@@ -545,3 +545,4 @@
 - 2026-12-10 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:29Z con 0 candidatos); sin publicación.
 - 2026-12-10 15:26 UTC (publicación 16:00 Madrid, radar generado 15:30Z) · 4 · @vox_es (ig-18187313593426078, Vox responde a Garamendi/CEOE sobre falta de trabajadores e inmigración, tramo 0–33,06 s; viral 24,1; subtítulos cotejados con la transcripción; cifras atribuidas a Vox en el post, sin acusaciones) · publicado am20261210-1526-vox-responde-garamendi
 - 2026-12-10 15:26 UTC · 3 · @vox_es (ig-17947665258390948, Vox negocia programa para formar Gobierno, 42,9 s; viral 23,5) · descartado: un envío por hora; mismo tema publicado el 9-12
+- 2026-12-10 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:28Z con 0 candidatos); sin publicación.
