@@ -1,6 +1,6 @@
 # 108 · Tu cesta de Navidad de empresa es retribución
 
-- Render: videos/renders/108-cesta-navidad-nomina-v1.mp4 (23,4 s)
+- Render: videos/renders/108-cesta-navidad-nomina-v2.mp4 (24,0 s)
 - Música: wallpaper.mp3 (Kevin MacLeod, CC BY 4.0)
 - Publicación prevista: viernes 2026-12-11, 19:00
 

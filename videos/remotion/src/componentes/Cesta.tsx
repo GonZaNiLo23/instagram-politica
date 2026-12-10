@@ -129,7 +129,7 @@ export const PreciosCe: React.FC<{y?: number; en?: number; hasta?: number}> = ({
   return lienzo(
     <g>
       <g transform={`translate(340 ${y + Math.sin(t * 2.5) * 7})`}><Etiqueta tipo="gratis" k={k1} t={t - en} /></g>
-      <g transform={`translate(730 ${y + 230 + Math.sin(t * 2.5 + 1) * 7})`}><Etiqueta tipo="baja" k={k2} t={t - en} /></g>
+      <g transform={`translate(765 ${y + 230 + Math.sin(t * 2.5 + 1) * 7})`}><Etiqueta tipo="baja" k={k2} t={t - en} /></g>
     </g>,
     s,
   );

@@ -231,3 +231,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 107a | am-vox-programa-antes-cargos | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-09 16:00 | am20261209-1526-vox-programa-antes-cargos |
 **2026-12-10 (rutina claude.ai):** sin red; 10-12 cubierto (105, 106); 11 y 12-12 vacíos para produccion.yml. Próximo número libre: 107.
 | 107 | jurado-carta-juzgado | ⚙️ Cómo funciona · Servicio público | Flash | programado | 1 | 1 | 2026-12-11 13:30 (cola) | v1 APROBADO 9/10 |
+| 108 | cesta-navidad-nomina | 💶 Bolsillo · Cómo funciona | Flash | programado | 1 | 2 | 2026-12-11 19:00 (cola) | v2 APROBADO 9/10 |
+**2026-12-10 (produccion.yml):** 11-12 cubierto (107 13:30, 108 19:00). Próximo número libre: 109. Informe en estado/informe-produccion-2026-12-10.md.

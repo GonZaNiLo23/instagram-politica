@@ -1,6 +1,6 @@
 {
   "plantilla": "flash",
-  "duracion": 23.37,
+  "duracion": 23.97,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -141,7 +141,7 @@
             "PARTICULAR"
           ],
           "x": 300,
-          "y": 1040,
+          "y": 900,
           "en": 3.0999999999999996,
           "suave": true,
           "tamano": 64
@@ -178,7 +178,7 @@
     },
     {
       "inicio": 18.26,
-      "fin": 23.37,
+      "fin": 23.97,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [

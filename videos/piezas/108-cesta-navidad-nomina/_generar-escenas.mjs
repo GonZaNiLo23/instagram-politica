@@ -8,7 +8,7 @@ const t = (i) => T.palabras[i].inicio;
 const r = (x) => +x.toFixed(2);
 const S = (i) => r(t(i) - 0.1);
 const rel = (base, i) => r(t(i) - base);
-const DUR = r(T.duracion + 0.7);
+const DUR = r(T.duracion + 1.3);
 const ESC = [];
 const esc = (a, b, extra, componentes) => ESC.push({inicio: a, fin: b, ...extra, componentes});
 const rot = (texto, y, en = 0.05, o = {}) => ({tipo: 'rotulo', texto, y, en, tamano: 64, ...o});
@@ -33,7 +33,7 @@ esc(b2, b3, {fondo: 'crema'}, [
 esc(b3, b4, {fondo: 'crema'}, [
   rot(`Gratis o por debajo del${NB}precio normal de${NB}mercado`, 330, 0.05),
   {tipo: 'preciosCe', y: 800, en: rel(b3, 24) - 0.2},
-  {tipo: 'selloTexto', lineas: ['USO', 'PARTICULAR'], x: 300, y: 1040, en: rel(b3, 33) - 0.2, suave: true, tamano: 64},
+  {tipo: 'selloTexto', lineas: ['USO', 'PARTICULAR'], x: 300, y: 900, en: rel(b3, 33) - 0.2, suave: true, tamano: 64},
 ]);
 esc(b4, b5, {fondo: 'crema'}, [
   rot(`Comedor de${NB}empresa: exento, con${NB}condiciones`, 330, 0.05),

@@ -113,3 +113,4 @@
 - [nube, 2026-12-09] Rutina claude.ai: red igual (curl 000). Informe y salida, sin subagentes. 10-12 para produccion.yml.
 - 2026-12-09 produccion.yml: 2 piezas (105, 106) en ~1 h; literales de guion por SendMessage sin 2.ª revisión; 105 v1 CAMBIOS por tercio inferior vacío (pedirlo ya en el encargo no bastó: pedir 'contenido hasta y≈1150').
 - [nube, 2026-12-10] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 11 y 12-12 para produccion.yml.
+- 2026-12-10 produccion.yml: 2 piezas (107, 108) ~1 h; el buscador repitió un tema ya hecho (081): comprobar slugs antes de encargar. Literales por SendMessage sin 2.ª vuelta; sello sobre pastilla de subtítulo otra vez (108 v1).
