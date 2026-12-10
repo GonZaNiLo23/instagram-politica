@@ -1,0 +1,96 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 36.56,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 33.06,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 33.06,
+     "fundidoFin": 33.06
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "VOX RESPONDE A GARAMENDI SOBRE LA FALTA DE TRABAJADORES",
+     "fecha": "10 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 3.6,
+       "texto": "Nosotros no opinamos como el señor Garamendi"
+      },
+      {
+       "inicio": 3.6,
+       "fin": 7.5,
+       "texto": "y además los datos están ahí."
+      },
+      {
+       "inicio": 7.5,
+       "fin": 10.3,
+       "texto": "En España tenemos 2 millones y medio de parados."
+      },
+      {
+       "inicio": 10.3,
+       "fin": 16.42,
+       "texto": "Desde el año 2011 más de 1.200.000 personas se han ido de España"
+      },
+      {
+       "inicio": 16.42,
+       "fin": 18.74,
+       "texto": "por una falta de oportunidades."
+      },
+      {
+       "inicio": 18.74,
+       "fin": 22.64,
+       "texto": "Entonces, ante la pregunta de cuándo una empresa ofrece un trabajo"
+      },
+      {
+       "inicio": 22.64,
+       "fin": 25.68,
+       "texto": "y no aparecen trabajadores, quizá la respuesta no es una falta"
+      },
+      {
+       "inicio": 25.68,
+       "fin": 29.5,
+       "texto": "de trabajadores con los datos que acabo de dar, sino una alta precariedad."
+      },
+      {
+       "inicio": 29.5,
+       "fin": 33.06,
+       "texto": "Por lo tanto, no faltan trabajadores sino sobra precariedad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 33.06,
+   "fin": 36.56,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Vox: «no faltan trabajadores, sobra precariedad»",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}
