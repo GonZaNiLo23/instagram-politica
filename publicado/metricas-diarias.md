@@ -4917,3 +4917,212 @@
 | 2026-12-10 (API, 12-10 07:38 UTC) | 009 | Instagram | 2026-10-23 09:07 | 1152 h | 2.362 | 1.850 | 45,4 s | n/d | n/d | 72 | 13 | 11 | 36 | n/d | 71 |
 | 2026-12-10 (API, 12-10 07:38 UTC) | 006 | Instagram | 2026-10-22 18:08 | 1167 h | 432 | 381 | 22,0 s | n/d | n/d | 9 | 0 | 0 | 0 | n/d | 71 |
 | 2026-12-10 (API, 12-10 07:38 UTC) | 004 | Instagram | 2026-10-20 18:08 | 1215 h | 40 | 33 | 10,0 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 106 (garantía 3 años regalos, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-10 19:00 | 7 h | 26 | 21 | 2,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox responde a Garamendi (am20261210-1526) | Instagram | 2026-12-10 17:00 | 9 h | 111 | 101 | 7,8 s | n/d | n/d | 3 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 105 (decimo compartido WhatsApp, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-10 13:30 | 12 h | 83 | 76 | 4,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 104 (tren con retraso, reclamar, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-09 19:00 | 31 h | 112 | 105 | 6,0 s | n/d | n/d | 0 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox programa antes que cargos (am20261209-1526) | Instagram | 2026-12-09 17:00 | 33 h | 141 | 132 | 7,4 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 103 (eta Reino Unido, Cómo funciona · Servicio público, flash) | Instagram | 2026-12-09 14:31 | 35 h | 160 | 144 | 10,0 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 101 duplicado (2.º Reel) | Instagram | 2026-12-08 19:03 | 55 h | 119 | 106 | 8,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 101 (baliza V-16 bulo, Datos y mitos · Servicio público, flash) | Instagram | 2026-12-08 19:00 | 55 h | 111 | 104 | 6,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 102 (vuelo con retraso, reclamar, Bolsillo · Servicio público, flash) | Instagram | 2026-12-08 13:30 | 60 h | 110 | 104 | 5,7 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox impugnar actas CERA (am20261208-0926) | Instagram | 2026-12-08 11:00 | 63 h | 160 | 136 | 15,7 s | n/d | n/d | 2 | 2 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 100 duplicado (2.º Reel) | Instagram | 2026-12-07 19:02 | 79 h | 69 | 60 | 4,6 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 100 (pasillo de emergencia en atasco, Cómo funciona · Servicio público, flash) | Instagram | 2026-12-07 19:00 | 79 h | 109 | 106 | 5,3 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 099 (luz tramo valle festivo 8-12, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-07 13:30 | 84 h | 120 | 110 | 7,0 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 098 duplicado (2.º Reel) | Instagram | 2026-12-06 19:02 | 103 h | 129 | 122 | 6,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 098 (precios tabaco BOE, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-06 19:00 | 103 h | 156 | 143 | 6,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez transición ejemplar (am20261206-1330) | Instagram | 2026-12-06 15:00 | 107 h | 132 | 118 | 9,9 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 097 (Constitución, referéndum 88 %, Curiosidad · Cómo funciona, flash) | Instagram | 2026-12-06 12:00 | 110 h | 199 | 172 | 9,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 096 (abono transporte 2027, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-05 19:00 | 127 h | 74 | 69 | 4,5 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 095 duplicado (2.º Reel) | Instagram | 2026-12-05 12:02 | 134 h | 74 | 67 | 4,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 095 (sueldo anterior en ofertas de empleo, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-05 12:00 | 134 h | 118 | 99 | 4,3 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 094 (paro y afiliación noviembre, Datos · Bolsillo, flash) | Instagram | 2026-12-04 19:02 | 151 h | 131 | 121 | 6,9 s | n/d | n/d | 0 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 094 duplicado (2.º Reel) | Instagram | 2026-12-04 19:00 | 151 h | 33 | 30 | 7,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 093 (paga extra Navidad, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-04 13:32 | 156 h | 244 | 225 | 7,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 093 duplicado (2.º Reel) | Instagram | 2026-12-04 13:31 | 156 h | 118 | 111 | 6,5 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox no empezamos de cero (am20261204-0930) | Instagram | 2026-12-04 11:00 | 159 h | 119 | 113 | 5,9 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 092 (Euríbor hipoteca, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-03 19:00 | 175 h | 110 | 102 | 6,4 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 091 (inflación baja, precios no, Datos y mitos · Bolsillo, flash) | Instagram | 2026-12-03 13:30 | 180 h | 117 | 105 | 9,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox querella UCO (am20261202-1930) | Instagram | 2026-12-02 21:00 | 197 h | 146 | 131 | 8,0 s | n/d | n/d | 2 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Garriga programa primero (am20261202-1730) (duplicado, 2.º Reel) | Instagram | 2026-12-02 19:01 | 199 h | 141 | 122 | 9,6 s | n/d | n/d | 1 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Garriga programa primero (am20261202-1730) (duplicado, 2.º Reel) | Instagram | 2026-12-02 19:01 | 199 h | 129 | 114 | 8,1 s | n/d | n/d | 0 | 3 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 090 (Constitución cuatro reformas, Curiosidad · Cómo funciona, flash) (duplicado, 2.º Reel) | Instagram | 2026-12-02 19:00 | 199 h | 136 | 123 | 8,6 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 090 (Constitución cuatro reformas, Curiosidad · Cómo funciona, flash) (duplicado, 2.º Reel) | Instagram | 2026-12-02 19:00 | 199 h | 120 | 107 | 5,6 s | n/d | n/d | 1 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Ainhoa García Flórez, Vox-PP (am20261202-0930) | Instagram | 2026-12-02 11:00 | 207 h | 142 | 122 | 12,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise ley electoral tras el 29N (am20261201-1730) | Instagram | 2026-12-01 19:01 | 223 h | 156 | 126 | 13,2 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise ley electoral tras el 29N (am20261201-1730) | Instagram | 2026-12-01 19:01 | 223 h | 150 | 129 | 10,4 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 088 (baja médica base, Cómo funciona · Servicio público, flash) | Instagram | 2026-12-01 19:00 | 223 h | 111 | 104 | 2,7 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 088 (baja médica base, Cómo funciona · Servicio público, flash) | Instagram | 2026-12-01 19:00 | 223 h | 123 | 121 | 5,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 087 (IVA alquiler 30 noches, Cómo funciona · Bolsillo, flash) | Instagram | 2026-12-01 13:30 | 228 h | 112 | 102 | 4,6 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 086 (salario mínimo vs precios, Datos, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-30 19:04 | 247 h | 154 | 141 | 8,2 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 086 (salario mínimo vs precios, Datos, flash) | Instagram | 2026-11-30 19:00 | 247 h | 143 | 132 | 7,5 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal dimisión de Sánchez (am20261130-1530) | Instagram | 2026-11-30 17:00 | 249 h | 137 | 117 | 9,1 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal sin ánimo de revancha (am20261130-1330) | Instagram | 2026-11-30 15:00 | 251 h | 148 | 124 | 11,6 s | n/d | n/d | 2 | 0 | 0 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 085 (paro 70 % 180 días, Cómo funciona · Servicio público, flash) | Instagram | 2026-11-30 13:30 | 252 h | 142 | 131 | 7,2 s | n/d | n/d | 0 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise oposición tras 29N (am20261130-0730) | Instagram | 2026-11-30 09:00 | 257 h | 157 | 134 | 11,7 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 083 (gordo Hacienda, Curiosidad · Bolsillo, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-29 19:03 | 271 h | 1.343 | 1.209 | 10,1 s | n/d | n/d | 4 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 083 (gordo Hacienda, Curiosidad · Bolsillo, flash) | Instagram | 2026-11-29 19:00 | 271 h | 186 | 175 | 5,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal jornada electoral 29N: participación masiva (am20261129-1330) | Instagram | 2026-11-29 15:00 | 275 h | 137 | 123 | 7,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 084 (multa DGT pronto pago, Cómo funciona · Bolsillo, flash) | Instagram | 2026-11-29 12:00 | 278 h | 346 | 320 | 7,4 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 082 (puente 7-dic, Servicio público, flash) | Instagram | 2026-11-28 19:01 | 295 h | 652 | 587 | 9,3 s | n/d | n/d | 4 | 0 | 1 | 2 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 081 (devolución 14 días, Bolsillo, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-28 12:04 | 302 h | 111 | 104 | 5,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 081 (devolución 14 días, Bolsillo, flash) | Instagram | 2026-11-28 12:00 | 302 h | 115 | 103 | 5,7 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal vivienda: control de fronteras y menos burocracia (083b) (duplicado, 2.º Reel) | Instagram | 2026-11-27 19:01 | 319 h | 140 | 127 | 8,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal vivienda: control de fronteras y menos burocracia (083b) (duplicado, 2.º Reel) | Instagram | 2026-11-27 19:01 | 319 h | 163 | 143 | 12,3 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 080 (IVA anual autónomos, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-27 19:00 | 319 h | 77 | 78 | 2,7 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 080 (IVA anual autónomos, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-27 19:00 | 319 h | 54 | 52 | 1,9 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 079 (tope 22 % TAE crédito, Cómo funciona, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-27 13:34 | 324 h | 68 | 66 | 3,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 079 (tope 22 % TAE crédito, Cómo funciona, flash) | Instagram | 2026-11-27 13:30 | 324 h | 56 | 53 | 3,5 s | n/d | n/d | 1 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise macrocárcel (083a) | Instagram | 2026-11-27 11:00 | 327 h | 136 | 115 | 10,0 s | n/d | n/d | 5 | 0 | 2 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 078 (FP online presencial, flash) | Instagram | 2026-11-26 19:00 | 343 h | 106 | 102 | 3,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 077 (ratios guardería, Cómo funciona, flash) | Instagram | 2026-11-26 13:30 | 348 h | 203 | 177 | 15,7 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 068 (calendario tras el 29-N, flash, duplicado 2.º Reel) | Instagram | 2026-11-25 19:04 | 367 h | 156 | 144 | 8,0 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 068 (calendario tras el 29-N, flash) | Instagram | 2026-11-25 19:00 | 367 h | 144 | 134 | 8,3 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox tres ejes campaña 29-N (am20261125-1130) | Instagram | 2026-11-25 13:00 | 373 h | 133 | 117 | 8,0 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 067 (DNI digital 29-N, flash) | Instagram | 2026-11-24 19:01 | 391 h | 143 | 138 | 6,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez préstamo público 50.000 € vivienda (076) (duplicado, 2.º Reel) | Instagram | 2026-11-24 17:00 | 393 h | 86 | 77 | 3,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez préstamo público 50.000 € vivienda (076) (duplicado, 2.º Reel) | Instagram | 2026-11-24 17:00 | 393 h | 115 | 106 | 5,0 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox mujeres, cadena perpetua (075) | Instagram | 2026-11-24 15:00 | 395 h | 124 | 112 | 7,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 064 (inflación España–eurozona, flash; publicado con 1 día de retraso) | Instagram | 2026-11-24 13:30 | 396 h | 108 | 103 | 3,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal votar 29-N bajar impuestos y vivienda (074) | Instagram | 2026-11-24 13:00 | 397 h | 168 | 153 | 5,9 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal Palencia: millar fuera del acto (073) | Instagram | 2026-11-23 21:00 | 413 h | 137 | 122 | 5,2 s | n/d | n/d | 4 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 065 (EPA dos titulares, Economía, flash) | Instagram | 2026-11-23 19:03 | 415 h | 120 | 106 | 3,4 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 065 (EPA dos titulares, Economía, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-23 19:00 | 415 h | 109 | 102 | 3,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox querellas por urnas en consulados (072) | Instagram | 2026-11-23 17:00 | 417 h | 131 | 116 | 8,4 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Ayuso neutralidad en las aulas, huelga educativa (071) | Instagram | 2026-11-23 11:00 | 423 h | 141 | 120 | 8,5 s | n/d | n/d | 3 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez impuesto a fortunas > 100 M (070) | Instagram | 2026-11-23 09:00 | 425 h | 146 | 132 | 7,6 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal remigración: vuelta de los jóvenes (069) (duplicado, 2.º Reel) | Instagram | 2026-11-22 19:01 | 439 h | 153 | 134 | 7,5 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal remigración: vuelta de los jóvenes (069) (duplicado, 2.º Reel) | Instagram | 2026-11-22 19:01 | 439 h | 141 | 121 | 8,4 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 063 (salarios vs IPC, Economía, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-22 19:00 | 439 h | 115 | 106 | 3,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 063 (salarios vs IPC, Economía, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-22 19:00 | 439 h | 122 | 107 | 4,0 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal responde a quienes acusan a Vox de odio (068) | Instagram | 2026-11-22 17:00 | 441 h | 147 | 131 | 7,8 s | n/d | n/d | 3 | 3 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox prioridad nacional 29N (067) | Instagram | 2026-11-22 13:00 | 445 h | 127 | 114 | 7,0 s | n/d | n/d | 1 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 062 (alquiler IRAV vs IPC, Economía, flash) | Instagram | 2026-11-22 12:00 | 446 h | 112 | 106 | 2,3 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez votar con fuerza 29N (066) | Instagram | 2026-11-22 11:00 | 447 h | 130 | 119 | 6,4 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez reconocer derechos a migrantes (duplicado, 2.º Reel) | Instagram | 2026-11-21 19:01 | 463 h | 116 | 106 | 4,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez reconocer derechos a migrantes (duplicado, 2.º Reel) | Instagram | 2026-11-21 19:01 | 463 h | 134 | 119 | 6,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 060 (coste elecciones 29-N, Cómo funciona, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-21 19:00 | 463 h | 185 | 167 | 7,5 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 060 (coste elecciones 29-N, Cómo funciona, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-21 19:00 | 463 h | 118 | 106 | 5,5 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal define la remigración | Instagram | 2026-11-21 17:00 | 465 h | 150 | 124 | 11,9 s | n/d | n/d | 0 | 4 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal miedo a los corruptos | Instagram | 2026-11-21 15:00 | 467 h | 152 | 141 | 6,7 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez prórroga impuesto a la banca | Instagram | 2026-11-21 13:00 | 469 h | 121 | 111 | 5,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 061 (jornada de reflexión, Cómo funciona, flash) | Instagram | 2026-11-21 12:00 | 470 h | 127 | 114 | 5,7 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox penas violadores | Instagram | 2026-11-21 11:00 | 471 h | 128 | 117 | 6,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 058 (compraventas vs precios, Economía · Datos, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-20 19:03 | 487 h | 116 | 102 | 2,6 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 058 (compraventas vs precios, Economía · Datos, flash) | Instagram | 2026-11-20 19:00 | 487 h | 104 | 102 | 2,3 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal distancias PP inmigración | Instagram | 2026-11-20 15:01 | 491 h | 168 | 150 | 10,5 s | n/d | n/d | 6 | 0 | 0 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 057 (SMI 2027 e IRPF, Economía, flash) | Instagram | 2026-11-20 13:30 | 492 h | 336 | 308 | 8,7 s | n/d | n/d | 1 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox listas de espera sanidad | Instagram | 2026-11-20 13:00 | 493 h | 1.446 | 1.218 | 10,3 s | n/d | n/d | 35 | 7 | 4 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox cara a cara sin remigración (prioridad nacional) | Instagram | 2026-11-20 09:01 | 497 h | 135 | 124 | 5,6 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-NNGG Valdecarros vivienda | Instagram | 2026-11-20 09:00 | 497 h | 140 | 124 | 8,7 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 056 (8 años vivienda, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-19 19:04 | 511 h | 145 | 131 | 4,7 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 056 (8 años vivienda, flash) | Instagram | 2026-11-19 19:00 | 511 h | 137 | 123 | 5,0 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 045 (debates academia TV, Actualidad · Cómo funciona, flash) | Instagram | 2026-11-19 13:30 | 516 h | 169 | 156 | 7,3 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise IRPF y seguridad | Instagram | 2026-11-19 11:00 | 519 h | 140 | 125 | 8,4 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox remigración billete de vuelta | Instagram | 2026-11-18 21:53 | 532 h | 144 | 134 | 6,7 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 055 (encuestas prohibidas, flash) | Instagram | 2026-11-18 19:00 | 535 h | 140 | 131 | 5,4 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 052 (voto por correo 29-N, Cómo funciona) (duplicado, 2.º Reel) | Instagram | 2026-11-18 13:34 | 540 h | 147 | 137 | 6,0 s | n/d | n/d | 0 | 0 | 0 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 052 (voto por correo 29-N, Cómo funciona) | Instagram | 2026-11-18 13:31 | 540 h | 178 | 163 | 6,4 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox prioridad nacional ayudas | Instagram | 2026-11-18 13:00 | 541 h | 125 | 111 | 4,8 s | n/d | n/d | 3 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 054 (audiencias debates 2008-2023, flash) | Instagram | 2026-11-17 19:00 | 559 h | 286 | 251 | 11,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal fronteras Lanzarote | Instagram | 2026-11-17 17:00 | 561 h | 131 | 112 | 7,1 s | n/d | n/d | 4 | 2 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise impuestos vivienda | Instagram | 2026-11-17 15:00 | 563 h | 154 | 134 | 14,8 s | n/d | n/d | 1 | 0 | 1 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 053 (compra ahora paga después, duplicado, 2.º Reel) | Instagram | 2026-11-17 13:33 | 564 h | 168 | 150 | 7,5 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 053 (compra ahora paga después) | Instagram | 2026-11-17 13:30 | 564 h | 155 | 142 | 5,8 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 051 (IPC comida 4,9 %, flash) | Instagram | 2026-11-16 13:30 | 588 h | 170 | 156 | 4,4 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Garriga jóvenes 29-N | Instagram | 2026-11-15 19:01 | 607 h | 365 | 319 | 10,7 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 050 (8 años inmigración irregular, flash) | Instagram | 2026-11-15 19:00 | 607 h | 160 | 152 | 4,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 050 (8 años inmigración irregular, flash) | Instagram | 2026-11-15 19:00 | 607 h | 178 | 165 | 6,1 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal penas violadores / voto mujeres | Instagram | 2026-11-15 13:00 | 613 h | 1.959 | 1.659 | 8,8 s | n/d | n/d | 145 | 14 | 8 | 21 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 049 (8 años estancamiento, flash) | Instagram | 2026-11-15 12:00 | 614 h | 1.401 | 1.265 | 13,2 s | n/d | n/d | 8 | 0 | 2 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal engañado La Revuelta (duplicado, 2.º Reel) | Instagram | 2026-11-14 19:01 | 631 h | 161 | 146 | 10,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal engañado La Revuelta (duplicado, 2.º Reel) | Instagram | 2026-11-14 19:01 | 631 h | 159 | 133 | 9,9 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 048 (8 años productividad, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-14 19:00 | 631 h | 156 | 141 | 5,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 048 (8 años productividad, flash) (duplicado, 2.º Reel) | Instagram | 2026-11-14 19:00 | 631 h | 174 | 161 | 4,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal sanidad | Instagram | 2026-11-14 17:00 | 633 h | 158 | 145 | 8,3 s | n/d | n/d | 2 | 0 | 0 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-PSOE mayoría progresista | Instagram | 2026-11-14 15:00 | 635 h | 186 | 150 | 9,5 s | n/d | n/d | 0 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal 29 noviembre | Instagram | 2026-11-14 13:01 | 637 h | 168 | 139 | 8,1 s | n/d | n/d | 5 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 047 (8 años pensiones, flash) | Instagram | 2026-11-14 12:00 | 638 h | 212 | 195 | 4,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal repatriación (remigración) | Instagram | 2026-11-14 07:00 | 643 h | 679 | 605 | 12,4 s | n/d | n/d | 20 | 1 | 1 | 2 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 046 (8 años paro juvenil, flash) | Instagram | 2026-11-13 19:03 | 655 h | 194 | 175 | 7,7 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal prioridad nacional | Instagram | 2026-11-13 18:00 | 656 h | 139 | 132 | 5,0 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal movilización Toledo | Instagram | 2026-11-13 16:00 | 658 h | 146 | 134 | 6,1 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 042 (8 años presión fiscal, flash) | Instagram | 2026-11-13 14:10 | 659 h | 209 | 187 | 8,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez violencia digital | Instagram | 2026-11-12 21:00 | 677 h | 179 | 155 | 9,1 s | n/d | n/d | 0 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez decreto vivienda (duplicado, 2.º Reel) | Instagram | 2026-11-12 19:02 | 679 h | 156 | 143 | 6,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez decreto vivienda (duplicado, 2.º Reel) | Instagram | 2026-11-12 19:02 | 679 h | 187 | 165 | 9,8 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 044 (deuda baja/sube) (duplicado, 2.º Reel) | Instagram | 2026-11-12 19:01 | 679 h | 192 | 171 | 4,1 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 044 (deuda baja/sube) (duplicado, 2.º Reel) | Instagram | 2026-11-12 19:01 | 679 h | 173 | 162 | 4,6 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal cancela Wild | Instagram | 2026-11-12 15:00 | 683 h | 207 | 181 | 12,2 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 043 (afiliados/parados) | Instagram | 2026-11-12 13:31 | 684 h | 216 | 195 | 5,6 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 040 (tu casa 50.000 €) | Instagram | 2026-11-11 19:00 | 703 h | 162 | 148 | 5,9 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise sustituir a Abascal | Instagram | 2026-11-11 15:00 | 707 h | 263 | 198 | 14,8 s | n/d | n/d | 2 | 0 | 0 | 2 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 041 (8 años vivienda, flash) | Instagram | 2026-11-11 13:30 | 708 h | 236 | 213 | 7,8 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Buxadé RTVE entrevista Abascal | Instagram | 2026-11-11 13:00 | 709 h | 179 | 149 | 10,6 s | n/d | n/d | 4 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-PP negligencia Adamuz | Instagram | 2026-11-11 07:00 | 715 h | 170 | 151 | 7,5 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Moncloa decretos sociales | Instagram | 2026-11-10 17:00 | 729 h | 1.723 | 1.468 | 14,8 s | n/d | n/d | 7 | 18 | 2 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal huelga general | Instagram | 2026-11-10 15:00 | 731 h | 357 | 295 | 10,9 s | n/d | n/d | 4 | 3 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal machismo importado | Instagram | 2026-11-10 09:00 | 737 h | 214 | 173 | 10,0 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 019 | Instagram | 2026-11-09 19:05 | 751 h | 220 | 196 | 8,7 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 039 | Instagram | 2026-11-09 14:59 | 755 h | 327 | 306 | 6,6 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez hachazos | Instagram | 2026-11-09 11:00 | 759 h | 160 | 144 | 5,5 s | n/d | n/d | 0 | 0 | 1 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 036 | Instagram | 2026-11-08 19:03 | 775 h | 117 | 107 | 4,3 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez mayoría amplia | Instagram | 2026-11-08 15:00 | 779 h | 150 | 136 | 8,4 s | n/d | n/d | 0 | 2 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 035 (1.º Reel) | Instagram | 2026-11-08 12:01 | 782 h | 425 | 378 | 12,3 s | n/d | n/d | 5 | 0 | 2 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez partido no ganado | Instagram | 2026-11-08 11:00 | 783 h | 148 | 127 | 10,9 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez faro | Instagram | 2026-11-07 17:00 | 801 h | 114 | 107 | 4,8 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 038 (duplicado, 2.º Reel) | Instagram | 2026-11-07 12:02 | 806 h | 123 | 108 | 4,3 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal derogar legislación | Instagram | 2026-11-07 07:00 | 811 h | 168 | 141 | 19,4 s | n/d | n/d | 3 | 3 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 037 | Instagram | 2026-11-06 13:32 | 828 h | 122 | 108 | 3,9 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 034 | Instagram | 2026-11-05 19:01 | 847 h | 127 | 116 | 9,4 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 031 | Instagram | 2026-11-05 13:31 | 852 h | 116 | 111 | 5,5 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Sánchez Cumbre Iberoamericana | Instagram | 2026-11-05 13:00 | 853 h | 1.390 | 1.163 | 19,7 s | n/d | n/d | 15 | 9 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-NNGG protestas educación | Instagram | 2026-11-04 19:00 | 871 h | 172 | 154 | 5,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-NNGG protestas educación | Instagram | 2026-11-04 19:00 | 871 h | 477 | 417 | 12,3 s | n/d | n/d | 11 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise Hermanos Musulmanes | Instagram | 2026-11-04 18:00 | 872 h | 143 | 126 | 11,5 s | n/d | n/d | 4 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal Michigan | Instagram | 2026-11-04 15:00 | 875 h | 162 | 138 | 14,6 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-PP Puente renuncia | Instagram | 2026-11-04 14:00 | 876 h | 170 | 143 | 12,6 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 033 | Instagram | 2026-11-04 13:31 | 876 h | 170 | 153 | 8,1 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Cuerpo Transportes | Instagram | 2026-11-04 13:00 | 877 h | 163 | 141 | 8,6 s | n/d | n/d | 4 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Garriga Puente perdón | Instagram | 2026-11-03 17:00 | 897 h | 160 | 149 | 6,3 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal vivienda | Instagram | 2026-11-03 15:00 | 899 h | 200 | 172 | 12,4 s | n/d | n/d | 3 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal UGT-CCOO | Instagram | 2026-11-03 14:00 | 900 h | 176 | 155 | 13,9 s | n/d | n/d | 4 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Buxadé-Redondo | Instagram | 2026-11-02 14:00 | 924 h | 195 | 161 | 7,3 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Garriga apagones | Instagram | 2026-11-02 13:00 | 925 h | 166 | 153 | 5,1 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 030 | Instagram | 2026-11-01 19:01 | 943 h | 1.645 | 1.483 | 19,1 s | n/d | n/d | 18 | 0 | 3 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-PP encuestas | Instagram | 2026-11-01 15:00 | 947 h | 206 | 171 | 10,6 s | n/d | n/d | 6 | 2 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 028 | Instagram | 2026-11-01 12:01 | 950 h | 243 | 212 | 8,2 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Remigración | Instagram | 2026-11-01 12:00 | 950 h | 2.983 | 2.335 | 18,1 s | n/d | n/d | 130 | 73 | 1 | 17 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Vox Urda | Instagram | 2026-11-01 10:00 | 952 h | 385 | 328 | 12,4 s | n/d | n/d | 9 | 3 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal Vox crece | Instagram | 2026-11-01 09:00 | 953 h | 1.493 | 1.260 | 12,4 s | n/d | n/d | 32 | 31 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 017 | Instagram | 2026-10-31 19:01 | 967 h | 1.574 | 1.349 | 46,3 s | n/d | n/d | 56 | 1 | 5 | 5 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Buxadé querellas | Instagram | 2026-10-31 15:00 | 971 h | 187 | 164 | 12,7 s | n/d | n/d | 5 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-PP trenes | Instagram | 2026-10-31 14:01 | 972 h | 192 | 174 | 6,6 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 007 | Instagram | 2026-10-31 12:02 | 974 h | 1.668 | 1.398 | 16,6 s | n/d | n/d | 32 | 1 | 3 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-AVE | Instagram | 2026-10-30 14:00 | 996 h | 211 | 178 | 12,4 s | n/d | n/d | 0 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 020 | Instagram | 2026-10-30 13:30 | 996 h | 1.023 | 910 | 21,1 s | n/d | n/d | 22 | 0 | 2 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Abascal | Instagram | 2026-10-29 22:00 | 1012 h | 196 | 178 | 7,1 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 012 | Instagram | 2026-10-29 19:01 | 1015 h | 2.000 | 1.742 | 30,4 s | n/d | n/d | 20 | 1 | 6 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | am-Alvise | Instagram | 2026-10-29 17:00 | 1017 h | 235 | 189 | 13,6 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 018 | Instagram | 2026-10-29 13:31 | 1020 h | 1.608 | 1.386 | 16,0 s | n/d | n/d | 15 | 0 | 7 | 10 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 015 | Instagram | 2026-10-29 10:01 | 1024 h | 272 | 251 | 5,1 s | n/d | n/d | 3 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 027 | Instagram | 2026-10-28 21:01 | 1037 h | 365 | 310 | 72,4 s | n/d | n/d | 3 | 1 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 014 | Instagram | 2026-10-28 19:01 | 1039 h | 3.635 | 3.001 | 16,6 s | n/d | n/d | 39 | 2 | 9 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 026 | Instagram | 2026-10-28 13:31 | 1044 h | 2.313 | 2.052 | 22,8 s | n/d | n/d | 35 | 1 | 3 | 11 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 013 | Instagram | 2026-10-27 19:01 | 1063 h | 1.798 | 1.580 | 28,9 s | n/d | n/d | 21 | 1 | 6 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 021 | Instagram | 2026-10-27 13:31 | 1068 h | 675 | 555 | 11,6 s | n/d | n/d | 9 | 0 | 2 | 3 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 025 | Instagram | 2026-10-27 09:32 | 1072 h | 703 | 609 | 23,3 s | n/d | n/d | 4 | 0 | 1 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 016 | Instagram | 2026-10-26 19:01 | 1087 h | 5.920 | 5.096 | 25,0 s | n/d | n/d | 68 | 2 | 22 | 18 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 001 | Instagram | 2026-10-25 19:05 | 1111 h | 1.927 | 1.646 | 21,2 s | n/d | n/d | 47 | 0 | 7 | 1 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 024 | Instagram | 2026-10-25 15:47 | 1114 h | 273 | 245 | 12,5 s | n/d | n/d | 2 | 0 | 0 | 2 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 008 | Instagram | 2026-10-25 12:05 | 1118 h | 838 | 727 | 18,1 s | n/d | n/d | 8 | 0 | 2 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 023 | Instagram | 2026-10-24 18:07 | 1136 h | 1.742 | 1.524 | 13,1 s | n/d | n/d | 37 | 0 | 3 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 022 | Instagram | 2026-10-24 15:31 | 1138 h | 1.784 | 1.576 | 11,6 s | n/d | n/d | 43 | 0 | 7 | 2 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 003 | Instagram | 2026-10-24 11:05 | 1143 h | 3.456 | 2.808 | 19,4 s | n/d | n/d | 27 | 2 | 4 | 4 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 002 | Instagram | 2026-10-23 18:06 | 1160 h | 8.865 | 7.121 | 38,8 s | n/d | n/d | 105 | 2 | 61 | 39 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 005 | Instagram | 2026-10-23 15:32 | 1162 h | 180 | 164 | 13,1 s | n/d | n/d | 1 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 010 | Instagram | 2026-10-23 12:33 | 1165 h | 1.031 | 878 | 13,3 s | n/d | n/d | 11 | 0 | 0 | 5 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 009 | Instagram | 2026-10-23 09:07 | 1169 h | 2.362 | 1.850 | 45,4 s | n/d | n/d | 72 | 13 | 11 | 36 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 006 | Instagram | 2026-10-22 18:08 | 1184 h | 432 | 381 | 22,0 s | n/d | n/d | 9 | 0 | 0 | 0 | n/d | 71 |
+| 2026-12-11 (API, 12-11 00:42 UTC) | 004 | Instagram | 2026-10-20 18:08 | 1232 h | 40 | 33 | 10,0 s | n/d | n/d | 2 | 0 | 0 | 0 | n/d | 71 |
