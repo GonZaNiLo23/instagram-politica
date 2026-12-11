@@ -163,4 +163,10 @@
 
 - [jurado, LO 5/1995, 107 2026-12-10] boe.es/diario_boe/txt.php?id=BOE-A-1995-12095 con WebFetch offset 0: arts. 8, 12 (7 excusas, numeradas), 13.1, 19.4 y 20 (un solo párrafo, 5 días desde la notificación, ante el Magistrado) y 39.2 (25.000 pts; 100.000–250.000). El offset 100000 no trae el 39. act.php (offset 100000) confirma la nota "LO 8/1995" en el art. 39 (vigor 18-11-1995). Conversión 166,386 pts/€ = cálculo propio.
 
+- [tarjeta regalo, caducidad, 109 2026-12-11] consumoresponde.es (Junta de Andalucía) abre con WebFetch, pero sus notas no llevan fecha ni norma y se contradicen: "tiques-regalo-cambios-devoluciones-no-tienen-fecha-limite-uso" (tarjeta con plazo ≥ 3 años) frente a "consumo-recuerda-tarjeta-regalo-…" (tarjeta tampoco caduca, "práctica ilegal"); sanción 20.000 € en "consumo_sanciona_con_20000_euros_una_cadena_de_tiendas…". Sin criterio primario de otra comunidad, INC ni OCU (solo reclamaciones); memoria2011 del portal-ccu llega binaria. FACUA/Forbes 19-2-2026 es nivel 3.
+
+- [Ley 7/1996, art. 20 y sanciones, 110 2026-12-11] boe.es/buscar/act.php?id=BOE-A-1996-1072 con WebFetch: art. 20 en offset 0; Título V en offset 60000 (63.1 competencia = CCAA; 64.d leve "precios habituales" con texto previo a 2021; multas art. 68: leves hasta 6.000, graves 6.000–30.000, muy graves 30.000–900.000). No hay tipo que cite el art. 20.1: no cites multa. CEC rebajas (3-1-2025) abre y no menciona hojas de reclamaciones.
+
+- [alcohol al volante, 111 2026-12-11] RGC art. 20 (BOE-A-2003-23514, offset 0: 0,5 g/l y 0,25 mg/l "superior a"; 0,3/0,15 noveles y vehículos profesionales). RDL 6/2015 (BOE-A-2015-11722): art. 77.c muy grave y 80.1 (500 €) en offset 100000; 80.2.a (1.000 € si doble de la tasa o sancionado el año anterior) en 100000; Anexo II (4 y 6 puntos) en offset 200000. El Anexo IV sale desordenado: la propuesta ("500 € = graves") era imprecisa. Proposición de ley 0,10 mg/l (122/000300) solo vía WebSearch allowed_domains congreso.es.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
