@@ -235,5 +235,6 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 108 | cesta-navidad-nomina | 💶 Bolsillo · Cómo funciona | Flash | programado | 1 | 2 | 2026-12-11 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-12-10 (produccion.yml):** 11-12 cubierto (107 13:30, 108 19:00). Próximo número libre: 109. Informe en estado/informe-produccion-2026-12-10.md.
 | 109 | vale-tarjeta-regalo-caduca | Bolsillo | Flash | a medias | 1 | - | - | Sin segundo criterio primario; notas de la Junta de Andalucía se contradicen (vale vs tarjeta) |
-| 110 | rebajas-precio-anterior | Bolsillo | Flash | vídeo v2 en curso | 1 | 1 | 2026-12-12 19:00 | v1 vídeo CAMBIOS 8/10 |
+| 110 | rebajas-precio-anterior | Bolsillo | Flash | programado | 1 | 2 | 2026-12-12 19:00 (cola) | v2 APROBADO 9/10 |
 | 111 | alcohol-cena-empresa | Servicio público | Flash | programado | 1 | 1 | 2026-12-12 12:00 (cola) | guion CAMBIOS→literales · vídeo APROBADO 9/10 |
+**2026-12-11 (produccion.yml):** 12-12 cubierto (111 12:00, 110 19:00); 109 a medias. Próximo número libre: 112.

@@ -1,5 +1,5 @@
-# Informe de producción 2026-12-11 (rutina nocturna claude.ai, 03:15 Madrid)
-- Hoy (11-12, viernes) ya cubierto en cola: 107-jurado-carta-juzgado v1 13:30 y 108-cesta-navidad-nomina v2 19:00 (pendientes; ambos con guion y vídeo APROBADO 9/10).
-- Huecos: 12-12 (sábado 12:00 y 19:00). No se encargan aquí: la red de esta sesión bloquea las fuentes (boe.es → 403), así que no se pueden verificar datos (§7). Quedan para produccion.yml (GitHub Actions, red completa) de hoy.
-- Nada a medias. Sin subagentes.
-- TikTok manual (pendiente de la persona usuaria): 107 y 108 cuando se publiquen en Instagram.
+# Informe de producción 2026-12-11
+- 11-12: ya cubierto (107 13:30, 108 19:00).
+- En cola 12-12: 111-alcohol-cena-empresa v1 a las 12:00 (guion CAMBIOS→literales, vídeo APROBADO 9/10); 110-rebajas-precio-anterior v2 a las 19:00 (vídeo v1 CAMBIOS 8/10 → v2 APROBADO 9/10).
+- A medias: 109-vale-tarjeta-regalo-caduca (sin segundo criterio primario; notas de Consumo Andalucía contradictorias).
+- Reserva: propuestas en temas/propuestas/2026-12-11.md usadas; la 13-12 queda sin cubrir.

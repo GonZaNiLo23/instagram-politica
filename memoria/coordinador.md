@@ -115,3 +115,4 @@
 - [nube, 2026-12-10] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 11 y 12-12 para produccion.yml.
 - 2026-12-10 produccion.yml: 2 piezas (107, 108) ~1 h; el buscador repitió un tema ya hecho (081): comprobar slugs antes de encargar. Literales por SendMessage sin 2.ª vuelta; sello sobre pastilla de subtítulo otra vez (108 v1).
 - [nube, 2026-12-11] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 12-12 para produccion.yml.
+- 2026-12-11 produccion.yml: 2 piezas (110, 111) en ~1 h; una propuesta repetía la 081 (comprobar slugs); tema de tarjeta regalo sin primaria quedó a medias: pedir al buscador temas con norma citada. Falta copiar publicado/NNN.md a mano.
