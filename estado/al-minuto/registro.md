@@ -550,3 +550,4 @@
 - 2026-12-11 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
 - 2026-12-11 10:00 (radar 09:28 UTC): sin candidatos (0 detectados); no se publica.
 - 2026-12-11 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:28Z con 0 candidatos); sin publicación.
+- 2026-12-11 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:29Z con 0 candidatos); sin publicación.
