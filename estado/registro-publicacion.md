@@ -295,3 +295,5 @@
 - 2026-12-10T18:00:48.261Z · 106-garantia-3-anos-regalos: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-11T12:30:48.338Z · 107-jurado-carta-juzgado v1: PUBLICADA en Instagram https://www.instagram.com/reel/Dgzu42XJYGf/
 - 2026-12-11T12:30:51.113Z · 107-jurado-carta-juzgado: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-11T18:00:51.074Z · 108-cesta-navidad-nomina v2: PUBLICADA en Instagram https://www.instagram.com/reel/Dg0Up0lM9Id/
+- 2026-12-11T18:00:58.012Z · 108-cesta-navidad-nomina: TikTok en la bandeja de borradores (falta publicarlo desde la app)
