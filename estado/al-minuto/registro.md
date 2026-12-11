@@ -547,3 +547,4 @@
 - 2026-12-10 15:26 UTC · 3 · @vox_es (ig-17947665258390948, Vox negocia programa para formar Gobierno, 42,9 s; viral 23,5) · descartado: un envío por hora; mismo tema publicado el 9-12
 - 2026-12-10 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:28Z con 0 candidatos); sin publicación.
 - 2026-12-10 20:00 (radar 19:31Z): 2/5 @vox_es ig-18139251529677454 — descartado: spot de campaña con frase genérica ("España necesita un cambio profundo"), sin hecho ni contexto; único candidato. Sin publicación.
+- 2026-12-11 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
