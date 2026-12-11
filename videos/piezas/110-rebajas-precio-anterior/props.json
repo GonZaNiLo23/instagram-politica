@@ -1,0 +1,790 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.45,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "PRECIO ANTERIOR: 30 DÍAS",
+            "y": 330,
+            "tamano": 120,
+            "en": -1
+          },
+          {
+            "tipo": "reglaPre",
+            "y": 900,
+            "golpe": true
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "PRECIO TACHADO: 30 DÍAS",
+          "y": 305,
+          "tamano": 140,
+          "en": -1
+        },
+        {
+          "tipo": "reglaPre",
+          "y": 990,
+          "golpe": true,
+          "etiqueta": 1.3
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "ART. 20",
+            "LEY 7/1996"
+          ],
+          "x": 700,
+          "y": 745,
+          "tamano": 64,
+          "en": 1.6,
+          "hasta": 4.42,
+          "suave": true,
+          "angulo": -3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Precio anterior en ofertas con precio rebajado",
+            "Fuente: BOE, art. 20"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.62,
+      "fin": 9.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ejemploH",
+          "y": 335,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "El menor de los 30 días previos",
+          "y": 425,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Productos idénticos",
+          "y": 615,
+          "en": 2.3,
+          "tamano": 64
+        },
+        {
+          "tipo": "seriePre",
+          "y": 1010,
+          "en": 0.05
+        }
+      ]
+    },
+    {
+      "inicio": 9.42,
+      "fin": 14.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ejemploH",
+          "y": 335,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Precio anterior + precio reducido",
+          "y": 440,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cajasPre",
+          "y": 930,
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 20.1"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 14.74,
+      "fin": 19.78,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Excepción: a la venta por primera vez",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Si el comercio lo vende por primera vez",
+          "y": 540,
+          "en": 2.4,
+          "tamano": 64
+        },
+        {
+          "tipo": "relojPre",
+          "x": 250,
+          "y": 830,
+          "en": 0.3
+        },
+        {
+          "tipo": "reglaPre",
+          "y": 1010,
+          "en": 0.05,
+          "tacha": 3.2
+        }
+      ]
+    },
+    {
+      "inicio": 19.78,
+      "fin": 23.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sanciona cada comunidad autónoma",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Consumo de tu comunidad",
+          "y": 520,
+          "en": 2.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaCcaa",
+          "x": 90,
+          "y": 600,
+          "esc": 0.36,
+          "modo": "uno",
+          "tono": "#8D99AE",
+          "canarias": true,
+          "canX": 40,
+          "canY": 1060,
+          "canEsc": 0.5,
+          "en": 0.1,
+          "ilumina": [
+            {
+              "ccaa": "Galicia",
+              "en": 0.5
+            },
+            {
+              "ccaa": "Asturias",
+              "en": 0.66
+            },
+            {
+              "ccaa": "Cantabria",
+              "en": 0.82
+            },
+            {
+              "ccaa": "País Vasco",
+              "en": 0.98
+            },
+            {
+              "ccaa": "Navarra",
+              "en": 1.14
+            },
+            {
+              "ccaa": "La Rioja",
+              "en": 1.3
+            },
+            {
+              "ccaa": "Aragón",
+              "en": 1.46
+            },
+            {
+              "ccaa": "Cataluña",
+              "en": 1.62
+            },
+            {
+              "ccaa": "Castilla y León",
+              "en": 1.78
+            },
+            {
+              "ccaa": "Madrid",
+              "en": 1.94
+            },
+            {
+              "ccaa": "Castilla-La Mancha",
+              "en": 2.1
+            },
+            {
+              "ccaa": "Extremadura",
+              "en": 2.26
+            },
+            {
+              "ccaa": "C. Valenciana",
+              "en": 2.42
+            },
+            {
+              "ccaa": "Murcia",
+              "en": 2.58
+            },
+            {
+              "ccaa": "Andalucía",
+              "en": 2.74
+            },
+            {
+              "ccaa": "Baleares",
+              "en": 2.9
+            },
+            {
+              "ccaa": "Canarias",
+              "en": 3.06
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Art. 63.1"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.98,
+      "fin": 28.73,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Guarda el tique",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tiquePre",
+          "x": 540,
+          "y": 850,
+          "esc": 1.8,
+          "en": 0.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: CEC-España (3-1-2025)"
+          ],
+          "en": 0.3,
+          "tamano": 44
+        }
+      ]
+    },
+    {
+      "inicio": 28.73,
+      "fin": 35.45,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿COMPARAS O TE FÍAS DEL CARTEL?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Comparas",
+          "b": "Te fías",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        },
+        {
+          "tipo": "reglaPre",
+          "y": 1000,
+          "en": -1,
+          "barrido": true
+        }
+      ]
+    }
+  ],
+  "id": "110-rebajas-precio-anterior",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Ese",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "precio",
+      "inicio": 0.24,
+      "fin": 0.53
+    },
+    {
+      "t": "tachado",
+      "inicio": 0.56,
+      "fin": 0.96
+    },
+    {
+      "t": "no",
+      "inicio": 1.04,
+      "fin": 1.28
+    },
+    {
+      "t": "es",
+      "inicio": 1.36,
+      "fin": 1.48
+    },
+    {
+      "t": "libre.",
+      "inicio": 1.52,
+      "fin": 1.92
+    },
+    {
+      "t": "Lo",
+      "inicio": 2.24,
+      "fin": 2.32
+    },
+    {
+      "t": "fija",
+      "inicio": 2.4,
+      "fin": 2.64
+    },
+    {
+      "t": "la",
+      "inicio": 2.68,
+      "fin": 2.72
+    },
+    {
+      "t": "ley:",
+      "inicio": 2.8,
+      "fin": 3.36
+    },
+    {
+      "t": "treinta",
+      "inicio": 3.44,
+      "fin": 3.76
+    },
+    {
+      "t": "días.",
+      "inicio": 3.92,
+      "fin": 4.52
+    },
+    {
+      "t": "Es",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "t": "el",
+      "inicio": 4.88,
+      "fin": 4.96
+    },
+    {
+      "t": "menor",
+      "inicio": 5.04,
+      "fin": 5.2
+    },
+    {
+      "t": "precio",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "t": "aplicado",
+      "inicio": 5.68,
+      "fin": 6.08
+    },
+    {
+      "t": "a",
+      "inicio": 6.12,
+      "fin": 6.16
+    },
+    {
+      "t": "productos",
+      "inicio": 6.4,
+      "fin": 6.64
+    },
+    {
+      "t": "idénticos",
+      "inicio": 6.72,
+      "fin": 7.28
+    },
+    {
+      "t": "en",
+      "inicio": 7.32,
+      "fin": 7.36
+    },
+    {
+      "t": "los",
+      "inicio": 7.44,
+      "fin": 7.6
+    },
+    {
+      "t": "treinta",
+      "inicio": 7.68,
+      "fin": 8
+    },
+    {
+      "t": "días",
+      "inicio": 8.08,
+      "fin": 8.32
+    },
+    {
+      "t": "anteriores.",
+      "inicio": 8.4,
+      "fin": 9.12
+    },
+    {
+      "t": "Si",
+      "inicio": 9.52,
+      "fin": 9.6
+    },
+    {
+      "t": "una",
+      "inicio": 9.68,
+      "fin": 9.76
+    },
+    {
+      "t": "tienda",
+      "inicio": 9.84,
+      "fin": 10.08
+    },
+    {
+      "t": "anuncia",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "t": "artículos",
+      "inicio": 10.56,
+      "fin": 10.96
+    },
+    {
+      "t": "con",
+      "inicio": 11.04,
+      "fin": 11.12
+    },
+    {
+      "t": "precio",
+      "inicio": 11.2,
+      "fin": 11.44
+    },
+    {
+      "t": "reducido,",
+      "inicio": 11.52,
+      "fin": 12.32
+    },
+    {
+      "t": "debe",
+      "inicio": 12.4,
+      "fin": 12.56
+    },
+    {
+      "t": "poner",
+      "inicio": 12.64,
+      "fin": 12.88
+    },
+    {
+      "t": "el",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "t": "anterior",
+      "inicio": 13.04,
+      "fin": 13.44
+    },
+    {
+      "t": "junto",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "t": "al",
+      "inicio": 13.92,
+      "fin": 14
+    },
+    {
+      "t": "nuevo.",
+      "inicio": 14.04,
+      "fin": 14.72
+    },
+    {
+      "t": "Salvo",
+      "inicio": 14.84,
+      "fin": 15.04
+    },
+    {
+      "t": "en",
+      "inicio": 15.08,
+      "fin": 15.12
+    },
+    {
+      "t": "artículos",
+      "inicio": 15.2,
+      "fin": 15.68
+    },
+    {
+      "t": "puestos",
+      "inicio": 15.76,
+      "fin": 16.08
+    },
+    {
+      "t": "a",
+      "inicio": 16.12,
+      "fin": 16.16
+    },
+    {
+      "t": "la",
+      "inicio": 16.2,
+      "fin": 16.24
+    },
+    {
+      "t": "venta",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "t": "por",
+      "inicio": 16.64,
+      "fin": 16.8
+    },
+    {
+      "t": "primera",
+      "inicio": 16.92,
+      "fin": 17.12
+    },
+    {
+      "t": "vez.",
+      "inicio": 17.2,
+      "fin": 17.84
+    },
+    {
+      "t": "Las",
+      "inicio": 19.88,
+      "fin": 19.92
+    },
+    {
+      "t": "infracciones",
+      "inicio": 20,
+      "fin": 20.56
+    },
+    {
+      "t": "de",
+      "inicio": 20.6,
+      "fin": 20.64
+    },
+    {
+      "t": "la",
+      "inicio": 20.68,
+      "fin": 20.72
+    },
+    {
+      "t": "ley",
+      "inicio": 20.8,
+      "fin": 20.88
+    },
+    {
+      "t": "de",
+      "inicio": 20.96,
+      "fin": 21
+    },
+    {
+      "t": "comercio",
+      "inicio": 21.04,
+      "fin": 21.44
+    },
+    {
+      "t": "las",
+      "inicio": 21.52,
+      "fin": 21.68
+    },
+    {
+      "t": "sanciona",
+      "inicio": 21.76,
+      "fin": 22.16
+    },
+    {
+      "t": "cada",
+      "inicio": 22.32,
+      "fin": 22.56
+    },
+    {
+      "t": "comunidad",
+      "inicio": 22.64,
+      "fin": 23.12
+    },
+    {
+      "t": "autónoma.",
+      "inicio": 23.24,
+      "fin": 24
+    },
+    {
+      "t": "Para",
+      "inicio": 24.08,
+      "fin": 24.16
+    },
+    {
+      "t": "reclamar,",
+      "inicio": 24.24,
+      "fin": 24.88
+    },
+    {
+      "t": "el",
+      "inicio": 24.96,
+      "fin": 25.04
+    },
+    {
+      "t": "Centro",
+      "inicio": 25.12,
+      "fin": 25.36
+    },
+    {
+      "t": "Europeo",
+      "inicio": 25.44,
+      "fin": 25.84
+    },
+    {
+      "t": "del",
+      "inicio": 25.88,
+      "fin": 25.92
+    },
+    {
+      "t": "Consumidor",
+      "inicio": 26,
+      "fin": 26.64
+    },
+    {
+      "t": "aconseja",
+      "inicio": 26.72,
+      "fin": 27.28
+    },
+    {
+      "t": "guardar",
+      "inicio": 27.44,
+      "fin": 27.76
+    },
+    {
+      "t": "el",
+      "inicio": 27.84,
+      "fin": 27.92
+    },
+    {
+      "t": "tique.",
+      "inicio": 28,
+      "fin": 28.72
+    },
+    {
+      "t": "¿Comparas",
+      "inicio": 28.83,
+      "fin": 29.2
+    },
+    {
+      "t": "precios",
+      "inicio": 29.32,
+      "fin": 29.6
+    },
+    {
+      "t": "antes",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "t": "de",
+      "inicio": 29.92,
+      "fin": 30
+    },
+    {
+      "t": "comprar",
+      "inicio": 30.08,
+      "fin": 30.4
+    },
+    {
+      "t": "o",
+      "inicio": 30.64,
+      "fin": 30.72
+    },
+    {
+      "t": "te",
+      "inicio": 30.8,
+      "fin": 30.88
+    },
+    {
+      "t": "fías",
+      "inicio": 30.96,
+      "fin": 31.2
+    },
+    {
+      "t": "del",
+      "inicio": 31.28,
+      "fin": 31.36
+    },
+    {
+      "t": "cartel?",
+      "inicio": 31.48,
+      "fin": 32.24
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 32.27,
+      "fin": 32.72
+    },
+    {
+      "t": "para",
+      "inicio": 32.8,
+      "fin": 32.96
+    },
+    {
+      "t": "estar",
+      "inicio": 33.08,
+      "fin": 33.2
+    },
+    {
+      "t": "informado.",
+      "inicio": 33.28,
+      "fin": 34
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.05,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "ALCOHOL AL VOLANTE",
+            "y": 330,
+            "tamano": 110,
+            "en": -1
+          },
+          {
+            "tipo": "cifraAl",
+            "texto": "500 €",
+            "sub": "4 PUNTOS",
+            "y": 790,
+            "en": -1
+          },
+          {
+            "tipo": "cocheAl",
+            "x": 640,
+            "y": 1095,
+            "esc": 0.9,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 3.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "ALCOHOL AL VOLANTE",
+          "y": 330,
+          "tamano": 110,
+          "en": -1
+        },
+        {
+          "tipo": "cifraAl",
+          "texto": "500 €",
+          "sub": "4 PUNTOS",
+          "y": 790,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿CUÁNDO SUBE A 1.000 €?",
+          "y": 905,
+          "en": 1.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "cocheAl",
+          "x": 640,
+          "y": 1095,
+          "esc": 0.9,
+          "en": -1
+        }
+      ]
+    },
+    {
+      "inicio": 3.42,
+      "fin": 7.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SI PASAS EL LÍMITE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "medidorAl",
+          "y": 600,
+          "en": 0.1,
+          "multa": 1.1,
+          "aguja": {
+            "de": 0.05,
+            "a": 0.33,
+            "en": 0.3,
+            "dur": 0.8
+          },
+          "marcas": [
+            {
+              "v": 0.25,
+              "txt": "0,25",
+              "en": 0.9
+            }
+          ],
+          "pildora": {
+            "texto": "500 € · 4 PUNTOS",
+            "en": 1.2
+          }
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 690,
+          "y": 980,
+          "angulo": -4,
+          "suave": true,
+          "en": 1.5
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Multa por alcohol: art. 77.c y 80 · Ley de Tráfico"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 7.34,
+      "fin": 13.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SE MIDE EL AIRE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LÍMITE GENERAL: 0,25 mg/l",
+          "y": 430,
+          "en": 2.64,
+          "tamano": 64
+        },
+        {
+          "tipo": "columnasAl",
+          "y": 660,
+          "en": 0.1,
+          "aire": 3.04
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento General de Circulación, art. 20"
+          ],
+          "en": 2.9400000000000004,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 13.9,
+      "fin": 16.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SANGRE: 0,5 g/l",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "columnasAl",
+          "y": 560,
+          "en": -1,
+          "aire": -1,
+          "sangre": 0.2,
+          "distinto": 1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "No son la misma cifra",
+          "y": 960,
+          "en": 1.3,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 16.94,
+      "fin": 20.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "NOVELES Y ALGUNOS PROFESIONALES",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "medidorAl",
+          "y": 620,
+          "en": -1,
+          "multa": -1,
+          "lim": {
+            "de": 0.25,
+            "a": 0.15,
+            "en": 0.4,
+            "dur": 0.8
+          },
+          "marcas": [
+            {
+              "v": 0.25,
+              "txt": "0,25",
+              "arriba": true
+            },
+            {
+              "v": 0.15,
+              "lim": true,
+              "txt": "0,15",
+              "en": 1.3
+            }
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "0,15 mg/l",
+          "y": 810,
+          "en": 1,
+          "tamano": 64
+        },
+        {
+          "tipo": "lAl",
+          "x": 540,
+          "y": 1030,
+          "en": 1.4
+        }
+      ]
+    },
+    {
+      "inicio": 20.38,
+      "fin": 24.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SI DOBLAS EL LÍMITE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "medidorAl",
+          "y": 520,
+          "en": -1,
+          "multa": -1,
+          "mil": 0.7,
+          "aguja": {
+            "de": 0.3,
+            "a": 0.56,
+            "en": 0.1,
+            "dur": 0.6
+          },
+          "marcas": [
+            {
+              "v": 0.5,
+              "txt": "0,50"
+            }
+          ]
+        },
+        {
+          "tipo": "cifraAl",
+          "texto": "1.000 €",
+          "sub": "6 PUNTOS",
+          "y": 960,
+          "en": 0.7
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Más de 0,50 mg/l (noveles y profesionales: más de 0,30) · art. 80.2.a"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 24.62,
+      "fin": 27.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "O SI YA TE SANCIONARON POR ALCOHOL",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "medidorAl",
+          "y": 580,
+          "en": -1,
+          "multa": -1,
+          "mil": -1,
+          "aguja": {
+            "de": 0.56,
+            "a": 0.56,
+            "en": 0,
+            "dur": 0.1
+          },
+          "marcas": [
+            {
+              "v": 0.5,
+              "txt": "0,50"
+            }
+          ]
+        },
+        {
+          "tipo": "anioAl",
+          "x": 270,
+          "y": 830,
+          "en": 0.4
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "VERIFICADO"
+          ],
+          "x": 700,
+          "y": 930,
+          "angulo": -4,
+          "suave": true,
+          "en": 1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "«en el año inmediatamente anterior» (art. 80.2.a)"
+          ],
+          "en": 0.5,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 27.5,
+      "fin": 30.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "MÁS DE 0,60 mg/l: DELITO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "medidorAl",
+          "y": 580,
+          "en": -1,
+          "multa": -1,
+          "mil": -1,
+          "delito": 0.8,
+          "aguja": {
+            "de": 0.56,
+            "a": 0.72,
+            "en": 0.2,
+            "dur": 0.6
+          },
+          "marcas": [
+            {
+              "v": 0.6,
+              "txt": "0,60",
+              "arriba": true
+            }
+          ]
+        },
+        {
+          "tipo": "avisoAl",
+          "x": 540,
+          "y": 940,
+          "en": 0.8
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Código Penal, art. 379.2"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 30.46,
+      "fin": 35.05,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿COCHE O TAXI?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Coche",
+          "b": "Taxi",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        },
+        {
+          "tipo": "cocheAl",
+          "x": 640,
+          "y": 1090,
+          "esc": 0.8,
+          "en": 0.2,
+          "copa": false
+        }
+      ]
+    }
+  ]
+}

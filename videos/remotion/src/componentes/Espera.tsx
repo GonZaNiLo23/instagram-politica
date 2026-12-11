@@ -132,13 +132,14 @@ export const MapaCcaa: React.FC<{
   globos?: {ccaa: string; texto: string | string[]; dx: number; dy: number; en: number; tam?: number}[];
   flechas?: {desde: string[]; caja: {x: number; y: number; w: number; h: number; lineas: string[]; tam?: number}; en: number};
   leyenda?: {y: number; en: number; media: number; x?: number; w?: number};
-  canarias?: boolean; hasta?: number;
-}> = ({x = 190, y = 560, esc = 0.33, en = 0, modo = 'uno', tono = C.piedra, valores = {}, pintaEn = 0, globos = [], flechas, leyenda, canarias = true, hasta}) => {
+  canarias?: boolean; hasta?: number; ilumina?: {ccaa: string; en: number}[]; canX?: number; canY?: number; canEsc?: number;
+}> = ({x = 190, y = 560, esc = 0.33, en = 0, modo = 'uno', tono = C.piedra, valores = {}, pintaEn = 0, globos = [], flechas, leyenda, canarias = true, hasta, ilumina, canX, canY, canEsc}) => {
   const {t} = usa();
   const s = useSalida(hasta);
   const k = ease(t, en, en + 0.5);
   const pinta = modo === 'dias' && t >= pintaEn;
   const colorDe = (cc: string) => {
+    if (ilumina) { const l = ilumina.find((q) => q.ccaa === cc); return l && t >= l.en ? C.mostaza : tono; }
     if (modo === 'uno') return tono;
     if (!pinta) return tono;
     return valores[cc] !== undefined ? colorDias(valores[cc]) : CLARO;
@@ -150,21 +151,22 @@ export const MapaCcaa: React.FC<{
   const base = modo === 'uno' || !pinta ? tono : CLARO;
   const fondoI = pinta ? CLARO : tono;
   const can = M.canarias;
-  const csc = 0.55, cx0 = 30, cy0 = 1290;
+  const csc = canEsc ?? 0.55, cx0 = canX ?? 30, cy0 = canY ?? 1290;
+  const litDe = (n: string) => { const l = ilumina ? ilumina.find((q) => q.ccaa === n) : undefined; return l && t >= l.en ? C.mostaza : fondoI; };
   return lienzo(
     <g opacity={k} transform={`translate(0 ${(1 - k) * 30 + Math.sin(t * 2.4) * 3})`}>
       <g transform={`translate(${x} ${y}) scale(${esc})`}>
         {Object.keys(M.prov).map((p) => (
           <path key={p} d={M.prov[p].d} fill={ccDe[p] ? colorDe(ccDe[p]) : base} stroke={C.crema} strokeWidth={3 / esc * 0.5} fillRule="evenodd" strokeLinejoin="round" />
         ))}
-        {['mallorca', 'menorca', 'ibiza', 'formentera'].map((n) => <path key={n} d={M.islas[n].d} fill={fondoI} stroke={C.crema} strokeWidth={3} />)}
+        {['mallorca', 'menorca', 'ibiza', 'formentera'].map((n) => <path key={n} d={M.islas[n].d} fill={litDe('Baleares')} stroke={C.crema} strokeWidth={3} />)}
         <path d={M.ceuta.d} fill={fondoI} stroke={fondoI} strokeWidth={14} />
         <path d={M.melilla.d} fill={fondoI} stroke={fondoI} strokeWidth={14} />
         {canarias ? (
           <g>
             <rect x={cx0 - 16} y={cy0 - 20} width={M.canBB[2] * csc + 32} height={M.canBB[3] * csc + 40} rx={14} fill="none" stroke={C.tinta} strokeWidth={5} strokeDasharray="14 14" opacity={0.45} />
             <g transform={`translate(${cx0} ${cy0}) scale(${csc})`}>
-              {Object.keys(can).map((n) => <path key={n} d={can[n].d} fill={fondoI} stroke={C.crema} strokeWidth={3} />)}
+              {Object.keys(can).map((n) => <path key={n} d={can[n].d} fill={litDe('Canarias')} stroke={C.crema} strokeWidth={3} />)}
             </g>
           </g>
         ) : null}

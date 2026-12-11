@@ -1,0 +1,443 @@
+{
+  "palabras": [
+    {
+      "t": "Ese",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "precio",
+      "inicio": 0.24,
+      "fin": 0.533
+    },
+    {
+      "t": "tachado",
+      "inicio": 0.56,
+      "fin": 0.96
+    },
+    {
+      "t": "no",
+      "inicio": 1.04,
+      "fin": 1.28
+    },
+    {
+      "t": "es",
+      "inicio": 1.36,
+      "fin": 1.48
+    },
+    {
+      "t": "libre.",
+      "inicio": 1.52,
+      "fin": 1.92
+    },
+    {
+      "t": "Lo",
+      "inicio": 2.24,
+      "fin": 2.32
+    },
+    {
+      "t": "fija",
+      "inicio": 2.4,
+      "fin": 2.64
+    },
+    {
+      "t": "la",
+      "inicio": 2.68,
+      "fin": 2.72
+    },
+    {
+      "t": "ley:",
+      "inicio": 2.8,
+      "fin": 3.36
+    },
+    {
+      "t": "treinta",
+      "inicio": 3.44,
+      "fin": 3.76
+    },
+    {
+      "t": "días.",
+      "inicio": 3.92,
+      "fin": 4.52
+    },
+    {
+      "t": "Es",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "t": "el",
+      "inicio": 4.88,
+      "fin": 4.96
+    },
+    {
+      "t": "menor",
+      "inicio": 5.04,
+      "fin": 5.2
+    },
+    {
+      "t": "precio",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "t": "aplicado",
+      "inicio": 5.68,
+      "fin": 6.08
+    },
+    {
+      "t": "a",
+      "inicio": 6.12,
+      "fin": 6.16
+    },
+    {
+      "t": "productos",
+      "inicio": 6.4,
+      "fin": 6.64
+    },
+    {
+      "t": "idénticos",
+      "inicio": 6.72,
+      "fin": 7.28
+    },
+    {
+      "t": "en",
+      "inicio": 7.32,
+      "fin": 7.36
+    },
+    {
+      "t": "los",
+      "inicio": 7.44,
+      "fin": 7.6
+    },
+    {
+      "t": "treinta",
+      "inicio": 7.68,
+      "fin": 8
+    },
+    {
+      "t": "días",
+      "inicio": 8.08,
+      "fin": 8.32
+    },
+    {
+      "t": "anteriores.",
+      "inicio": 8.4,
+      "fin": 9.12
+    },
+    {
+      "t": "Si",
+      "inicio": 9.52,
+      "fin": 9.6
+    },
+    {
+      "t": "una",
+      "inicio": 9.68,
+      "fin": 9.76
+    },
+    {
+      "t": "tienda",
+      "inicio": 9.84,
+      "fin": 10.08
+    },
+    {
+      "t": "anuncia",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "t": "artículos",
+      "inicio": 10.56,
+      "fin": 10.96
+    },
+    {
+      "t": "con",
+      "inicio": 11.04,
+      "fin": 11.12
+    },
+    {
+      "t": "precio",
+      "inicio": 11.2,
+      "fin": 11.44
+    },
+    {
+      "t": "reducido,",
+      "inicio": 11.52,
+      "fin": 12.32
+    },
+    {
+      "t": "debe",
+      "inicio": 12.4,
+      "fin": 12.56
+    },
+    {
+      "t": "poner",
+      "inicio": 12.64,
+      "fin": 12.88
+    },
+    {
+      "t": "el",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "t": "anterior",
+      "inicio": 13.04,
+      "fin": 13.44
+    },
+    {
+      "t": "junto",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "t": "al",
+      "inicio": 13.92,
+      "fin": 14
+    },
+    {
+      "t": "nuevo.",
+      "inicio": 14.04,
+      "fin": 14.72
+    },
+    {
+      "t": "Salvo",
+      "inicio": 14.84,
+      "fin": 15.04
+    },
+    {
+      "t": "en",
+      "inicio": 15.08,
+      "fin": 15.12
+    },
+    {
+      "t": "artículos",
+      "inicio": 15.2,
+      "fin": 15.68
+    },
+    {
+      "t": "puestos",
+      "inicio": 15.76,
+      "fin": 16.08
+    },
+    {
+      "t": "a",
+      "inicio": 16.12,
+      "fin": 16.16
+    },
+    {
+      "t": "la",
+      "inicio": 16.2,
+      "fin": 16.24
+    },
+    {
+      "t": "venta",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "t": "por",
+      "inicio": 16.64,
+      "fin": 16.8
+    },
+    {
+      "t": "primera",
+      "inicio": 16.92,
+      "fin": 17.12
+    },
+    {
+      "t": "vez.",
+      "inicio": 17.2,
+      "fin": 17.84
+    },
+    {
+      "t": "Las",
+      "inicio": 17.88,
+      "fin": 17.92
+    },
+    {
+      "t": "infracciones",
+      "inicio": 18,
+      "fin": 18.56
+    },
+    {
+      "t": "de",
+      "inicio": 18.6,
+      "fin": 18.64
+    },
+    {
+      "t": "la",
+      "inicio": 18.68,
+      "fin": 18.72
+    },
+    {
+      "t": "ley",
+      "inicio": 18.8,
+      "fin": 18.88
+    },
+    {
+      "t": "de",
+      "inicio": 18.96,
+      "fin": 19
+    },
+    {
+      "t": "comercio",
+      "inicio": 19.04,
+      "fin": 19.44
+    },
+    {
+      "t": "las",
+      "inicio": 19.52,
+      "fin": 19.68
+    },
+    {
+      "t": "sanciona",
+      "inicio": 19.76,
+      "fin": 20.16
+    },
+    {
+      "t": "cada",
+      "inicio": 20.32,
+      "fin": 20.56
+    },
+    {
+      "t": "comunidad",
+      "inicio": 20.64,
+      "fin": 21.12
+    },
+    {
+      "t": "autónoma.",
+      "inicio": 21.24,
+      "fin": 22
+    },
+    {
+      "t": "Para",
+      "inicio": 22.08,
+      "fin": 22.16
+    },
+    {
+      "t": "reclamar,",
+      "inicio": 22.24,
+      "fin": 22.88
+    },
+    {
+      "t": "el",
+      "inicio": 22.96,
+      "fin": 23.04
+    },
+    {
+      "t": "Centro",
+      "inicio": 23.12,
+      "fin": 23.36
+    },
+    {
+      "t": "Europeo",
+      "inicio": 23.44,
+      "fin": 23.84
+    },
+    {
+      "t": "del",
+      "inicio": 23.88,
+      "fin": 23.92
+    },
+    {
+      "t": "Consumidor",
+      "inicio": 24,
+      "fin": 24.64
+    },
+    {
+      "t": "aconseja",
+      "inicio": 24.72,
+      "fin": 25.28
+    },
+    {
+      "t": "guardar",
+      "inicio": 25.44,
+      "fin": 25.76
+    },
+    {
+      "t": "el",
+      "inicio": 25.84,
+      "fin": 25.92
+    },
+    {
+      "t": "tique.",
+      "inicio": 26,
+      "fin": 26.72
+    },
+    {
+      "t": "¿Comparas",
+      "inicio": 26.827,
+      "fin": 27.2
+    },
+    {
+      "t": "precios",
+      "inicio": 27.32,
+      "fin": 27.6
+    },
+    {
+      "t": "antes",
+      "inicio": 27.72,
+      "fin": 27.84
+    },
+    {
+      "t": "de",
+      "inicio": 27.92,
+      "fin": 28
+    },
+    {
+      "t": "comprar",
+      "inicio": 28.08,
+      "fin": 28.4
+    },
+    {
+      "t": "o",
+      "inicio": 28.64,
+      "fin": 28.72
+    },
+    {
+      "t": "te",
+      "inicio": 28.8,
+      "fin": 28.88
+    },
+    {
+      "t": "fías",
+      "inicio": 28.96,
+      "fin": 29.2
+    },
+    {
+      "t": "del",
+      "inicio": 29.28,
+      "fin": 29.36
+    },
+    {
+      "t": "cartel?",
+      "inicio": 29.48,
+      "fin": 30.24
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.267,
+      "fin": 30.72
+    },
+    {
+      "t": "para",
+      "inicio": 30.8,
+      "fin": 30.96
+    },
+    {
+      "t": "estar",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "t": "informado.",
+      "inicio": 31.28,
+      "fin": 32
+    }
+  ],
+  "duracion": 31.947755,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}

@@ -91,3 +91,4 @@ Para vetar una pieza, di "no" o "para" en el chat: se desprograma.
 **2026-12-09 (produccion.yml):** 10-12 cubierto (105 13:30, 106 19:00). Próximo número libre: 107. Informe en estado/informe-produccion-2026-12-09.md.
 | 107-jurado-carta-juzgado (v1) | Reel 35 s | Instagram + TikTok () vía cola | 2026-12-11 13:30 | revisiones/guiones/107-…-v1.md (literales aplicados) · revisiones/videos/107-…-v1.md (9/10). Recomprobar BOE art. 39.2 LO 5/1995 y 25.000 pts ≈ 150 € (cálculo propio) |
 | 108-cesta-navidad-nomina (v2) | Reel 24 s | Instagram + TikTok () vía cola | 2026-12-11 19:00 | revisiones/guiones/108-…-v1.md (literales aplicados) · revisiones/videos/108-…-v2.md (9/10). Recomprobar BOE arts. 17.1, 42.1, 42.3 LIRPF |
+| 111-alcohol-cena-empresa (v1) | Reel 35 s | Instagram + TikTok (borrador) vía cola | 2026-12-12 12:00 | revisiones/guiones/111-…-v1.md (literales aplicados) · revisiones/videos/111-…-v1.md (9/10). Recomprobar BOE art. 20 RGC, 77.c, 80 LTSV |
