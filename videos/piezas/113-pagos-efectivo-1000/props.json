@@ -1,0 +1,657 @@
+{
+  "plantilla": "flash",
+  "duracion": 33.29,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 0,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "EFECTIVO: DESDE 1.000 €, MULTA",
+            "y": 330,
+            "tamano": 88,
+            "en": -1
+          },
+          {
+            "tipo": "golpeEf",
+            "y": 880,
+            "en": -1,
+            "rojo": 0
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "1.000 € EN EFECTIVO = INFRACCIÓN",
+          "y": 340,
+          "tamano": 88,
+          "en": -1
+        },
+        {
+          "tipo": "golpeEf",
+          "y": 860,
+          "en": -1,
+          "rojo": 0.5
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "INFRACCIÓN"
+          ],
+          "x": 500,
+          "y": 1010,
+          "tamano": 72,
+          "en": 1.4,
+          "hasta": 4.5,
+          "angulo": -4,
+          "suave": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE, Ley 7/2012, art. 7"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.7,
+      "fin": 12.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ejemploH",
+          "y": 335,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1.200 € × 25 % = 300 €",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraEf",
+          "y": 760,
+          "en": 0.1,
+          "cae": 4.7
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Multa del 25 % de lo pagado en efectivo",
+            "Cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 12.94,
+      "fin": 19.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Desde 1.000 €: no en efectivo",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Una parte, empresario o profesional",
+          "y": 540,
+          "en": 2.66,
+          "tamano": 64
+        },
+        {
+          "tipo": "tiendaEf",
+          "y": 900,
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "10.000 € si quien paga es persona física sin domicilio fiscal en España y no actúa como empresario o profesional."
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 19.7,
+      "fin": 26.49,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Responden los dos, a la vez",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Se libra quien denuncie en 3 meses",
+          "y": 540,
+          "en": 3.16,
+          "tamano": 64
+        },
+        {
+          "tipo": "manosEf",
+          "y": 880,
+          "en": 0.1,
+          "libra": 4.54
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "No vale en bancos. Se suman los pagos de una operación que se hayan podido fraccionar."
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.49,
+      "fin": 33.29,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿1.000 €: RAZONABLE O BAJO?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Razonable",
+          "b": "Bajo",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        },
+        {
+          "tipo": "golpeEf",
+          "y": 1060,
+          "en": -1,
+          "rojo": 99,
+          "tam": 120,
+          "billetes": false
+        }
+      ]
+    }
+  ],
+  "id": "113-pagos-efectivo-1000",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Mil",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "t": "euros",
+      "inicio": 0.28,
+      "fin": 0.56
+    },
+    {
+      "t": "en",
+      "inicio": 0.64,
+      "fin": 0.68
+    },
+    {
+      "t": "efectivo",
+      "inicio": 0.72,
+      "fin": 1.2
+    },
+    {
+      "t": "en",
+      "inicio": 1.24,
+      "fin": 1.28
+    },
+    {
+      "t": "una",
+      "inicio": 1.36,
+      "fin": 1.44
+    },
+    {
+      "t": "tienda:",
+      "inicio": 1.52,
+      "fin": 2.24
+    },
+    {
+      "t": "infracción.",
+      "inicio": 2.32,
+      "fin": 3.16
+    },
+    {
+      "t": "¿Quién",
+      "inicio": 3.36,
+      "fin": 3.52
+    },
+    {
+      "t": "paga",
+      "inicio": 3.6,
+      "fin": 3.76
+    },
+    {
+      "t": "la",
+      "inicio": 3.8,
+      "fin": 3.84
+    },
+    {
+      "t": "multa?",
+      "inicio": 3.92,
+      "fin": 4.32
+    },
+    {
+      "t": "Imagina",
+      "inicio": 4.8,
+      "fin": 5.2
+    },
+    {
+      "t": "un",
+      "inicio": 5.24,
+      "fin": 5.28
+    },
+    {
+      "t": "regalo",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "t": "de",
+      "inicio": 5.68,
+      "fin": 5.76
+    },
+    {
+      "t": "mil",
+      "inicio": 5.84,
+      "fin": 6
+    },
+    {
+      "t": "doscientos",
+      "inicio": 6.08,
+      "fin": 6.56
+    },
+    {
+      "t": "euros,",
+      "inicio": 6.72,
+      "fin": 7.12
+    },
+    {
+      "t": "pagado",
+      "inicio": 7.2,
+      "fin": 7.44
+    },
+    {
+      "t": "en",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "t": "billetes.",
+      "inicio": 7.68,
+      "fin": 8.36
+    },
+    {
+      "t": "Te",
+      "inicio": 8.56,
+      "fin": 8.64
+    },
+    {
+      "t": "puede",
+      "inicio": 8.68,
+      "fin": 8.88
+    },
+    {
+      "t": "costar",
+      "inicio": 9,
+      "fin": 9.2
+    },
+    {
+      "t": "el",
+      "inicio": 9.28,
+      "fin": 9.36
+    },
+    {
+      "t": "veinticinco",
+      "inicio": 9.4,
+      "fin": 10
+    },
+    {
+      "t": "por",
+      "inicio": 10.16,
+      "fin": 10.24
+    },
+    {
+      "t": "ciento",
+      "inicio": 10.32,
+      "fin": 10.56
+    },
+    {
+      "t": "de",
+      "inicio": 10.64,
+      "fin": 10.68
+    },
+    {
+      "t": "lo",
+      "inicio": 10.72,
+      "fin": 10.8
+    },
+    {
+      "t": "pagado:",
+      "inicio": 10.88,
+      "fin": 11.44
+    },
+    {
+      "t": "trescientos",
+      "inicio": 11.52,
+      "fin": 12.08
+    },
+    {
+      "t": "euros.",
+      "inicio": 12.16,
+      "fin": 12.8
+    },
+    {
+      "t": "Desde",
+      "inicio": 13.04,
+      "fin": 13.28
+    },
+    {
+      "t": "mil",
+      "inicio": 13.36,
+      "fin": 13.44
+    },
+    {
+      "t": "euros",
+      "inicio": 13.52,
+      "fin": 13.84
+    },
+    {
+      "t": "no",
+      "inicio": 14,
+      "fin": 14.08
+    },
+    {
+      "t": "se",
+      "inicio": 14.16,
+      "fin": 14.32
+    },
+    {
+      "t": "puede",
+      "inicio": 14.4,
+      "fin": 14.64
+    },
+    {
+      "t": "pagar",
+      "inicio": 14.72,
+      "fin": 14.88
+    },
+    {
+      "t": "en",
+      "inicio": 14.92,
+      "fin": 14.96
+    },
+    {
+      "t": "efectivo.",
+      "inicio": 15.04,
+      "fin": 15.92
+    },
+    {
+      "t": "Rige",
+      "inicio": 16,
+      "fin": 16.32
+    },
+    {
+      "t": "si",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "t": "una",
+      "inicio": 16.64,
+      "fin": 16.72
+    },
+    {
+      "t": "de",
+      "inicio": 16.76,
+      "fin": 16.8
+    },
+    {
+      "t": "las",
+      "inicio": 16.88,
+      "fin": 17.04
+    },
+    {
+      "t": "partes",
+      "inicio": 17.12,
+      "fin": 17.44
+    },
+    {
+      "t": "es",
+      "inicio": 17.52,
+      "fin": 17.6
+    },
+    {
+      "t": "empresario",
+      "inicio": 17.72,
+      "fin": 18.32
+    },
+    {
+      "t": "o",
+      "inicio": 18.4,
+      "fin": 18.48
+    },
+    {
+      "t": "profesional.",
+      "inicio": 18.56,
+      "fin": 19.6
+    },
+    {
+      "t": "Responden",
+      "inicio": 19.8,
+      "fin": 20.16
+    },
+    {
+      "t": "los",
+      "inicio": 20.28,
+      "fin": 20.4
+    },
+    {
+      "t": "dos",
+      "inicio": 20.48,
+      "fin": 20.56
+    },
+    {
+      "t": "a",
+      "inicio": 20.64,
+      "fin": 20.68
+    },
+    {
+      "t": "la",
+      "inicio": 20.72,
+      "fin": 20.76
+    },
+    {
+      "t": "vez:",
+      "inicio": 20.8,
+      "fin": 21.28
+    },
+    {
+      "t": "el",
+      "inicio": 21.36,
+      "fin": 21.44
+    },
+    {
+      "t": "cliente",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "t": "y",
+      "inicio": 22.12,
+      "fin": 22.16
+    },
+    {
+      "t": "la",
+      "inicio": 22.2,
+      "fin": 22.24
+    },
+    {
+      "t": "tienda.",
+      "inicio": 22.32,
+      "fin": 23.12
+    },
+    {
+      "t": "Se",
+      "inicio": 23.16,
+      "fin": 23.2
+    },
+    {
+      "t": "libra",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "t": "el",
+      "inicio": 23.6,
+      "fin": 23.68
+    },
+    {
+      "t": "primero",
+      "inicio": 23.8,
+      "fin": 24
+    },
+    {
+      "t": "que",
+      "inicio": 24.08,
+      "fin": 24.16
+    },
+    {
+      "t": "denuncie",
+      "inicio": 24.24,
+      "fin": 24.56
+    },
+    {
+      "t": "a",
+      "inicio": 24.6,
+      "fin": 24.64
+    },
+    {
+      "t": "Hacienda",
+      "inicio": 24.72,
+      "fin": 25.2
+    },
+    {
+      "t": "en",
+      "inicio": 25.32,
+      "fin": 25.44
+    },
+    {
+      "t": "tres",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "t": "meses.",
+      "inicio": 25.76,
+      "fin": 26.56
+    },
+    {
+      "t": "¿Límite",
+      "inicio": 26.587,
+      "fin": 26.96
+    },
+    {
+      "t": "de",
+      "inicio": 27,
+      "fin": 27.04
+    },
+    {
+      "t": "mil",
+      "inicio": 27.12,
+      "fin": 27.2
+    },
+    {
+      "t": "euros:",
+      "inicio": 27.28,
+      "fin": 27.92
+    },
+    {
+      "t": "razonable",
+      "inicio": 28.04,
+      "fin": 28.56
+    },
+    {
+      "t": "o",
+      "inicio": 28.72,
+      "fin": 28.76
+    },
+    {
+      "t": "demasiado",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "t": "bajo?",
+      "inicio": 29.387,
+      "fin": 30
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.04,
+      "fin": 30.56
+    },
+    {
+      "t": "para",
+      "inicio": 30.64,
+      "fin": 30.8
+    },
+    {
+      "t": "estar",
+      "inicio": 30.92,
+      "fin": 31.04
+    },
+    {
+      "t": "informado.",
+      "inicio": 31.12,
+      "fin": 31.84
+    }
+  ]
+}

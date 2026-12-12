@@ -1,0 +1,709 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.41,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "EN ENERO COTIZAS MÁS",
+            "y": 330,
+            "tamano": 112,
+            "en": -1
+          },
+          {
+            "tipo": "nominaMei",
+            "y": 760,
+            "soloMEI": true,
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 3.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "EN ENERO COTIZAS MÁS",
+          "y": 305,
+          "tamano": 104,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿HASTA CUÁNDO?",
+          "y": 640,
+          "en": 2.4000000000000004,
+          "tamano": 64
+        },
+        {
+          "tipo": "nominaMei",
+          "y": 740,
+          "zoom": true,
+          "soloMEI": true,
+          "en": -1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Asalariados · BOE"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 3.82,
+      "fin": 8.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ejemploH",
+          "y": 335,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "BASE 2.000 €",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "3,00 € → 3,40 €",
+          "y": 515,
+          "en": 0.5,
+          "tamano": 64
+        },
+        {
+          "tipo": "nominaMei",
+          "y": 720,
+          "en": 0.05,
+          "salta": 2.9
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio con datos del BOE"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 8.94,
+      "fin": 13.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "MEI = Mecanismo de Equidad Intergeneracional",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Fondo de Reserva de la Seguridad Social",
+          "y": 575,
+          "en": 2,
+          "tamano": 64
+        },
+        {
+          "tipo": "huchaMei",
+          "y": 790,
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Ley General de la Seguridad Social"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 13.74,
+      "fin": 20.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2027: TRABAJADOR 0,17 %",
+          "y": 330,
+          "en": 1.03,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EMPRESA 0,83 %",
+          "y": 430,
+          "en": 3.94,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TOTAL 1 PUNTO",
+          "y": 530,
+          "en": 5.36,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMei",
+          "y": 690,
+          "en": 0.1,
+          "enA": 1.03,
+          "enB": 3.94
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "% sobre la base de cotización"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 20.46,
+      "fin": 27.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2029: 4,00 € (BASE 2.000 €, EJEMPLO)",
+          "y": 330,
+          "en": 2.02,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2030–2050: 0,2 %",
+          "y": 580,
+          "en": 4.76,
+          "tamano": 64
+        },
+        {
+          "tipo": "escaleraMei",
+          "y": 1110,
+          "ens": [
+            0.2,
+            0.7,
+            1.2,
+            0.72,
+            4.56
+          ],
+          "hi": [
+            {
+              "i": 1,
+              "en": 0.9
+            },
+            {
+              "i": 3,
+              "en": 1.08
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Trabajador, %",
+            "Cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 27.54,
+      "fin": 34.41,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿CADA MES O SOLO SI CAMBIA?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Cada mes",
+          "b": "Solo si cambia",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        }
+      ]
+    }
+  ],
+  "id": "112-mei-enero-2027",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Si",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "tienes",
+      "inicio": 0.2,
+      "fin": 0.48
+    },
+    {
+      "t": "nómina,",
+      "inicio": 0.56,
+      "fin": 1.12
+    },
+    {
+      "t": "en",
+      "inicio": 1.2,
+      "fin": 1.28
+    },
+    {
+      "t": "enero",
+      "inicio": 1.4,
+      "fin": 1.6
+    },
+    {
+      "t": "cotizas",
+      "inicio": 1.68,
+      "fin": 2.16
+    },
+    {
+      "t": "más.",
+      "inicio": 2.2,
+      "fin": 2.64
+    },
+    {
+      "t": "¿Hasta",
+      "inicio": 2.8,
+      "fin": 3.04
+    },
+    {
+      "t": "cuándo?",
+      "inicio": 3.12,
+      "fin": 3.52
+    },
+    {
+      "t": "Imagina",
+      "inicio": 3.92,
+      "fin": 4.32
+    },
+    {
+      "t": "dos",
+      "inicio": 4.4,
+      "fin": 4.56
+    },
+    {
+      "t": "mil",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "t": "euros",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "t": "de",
+      "inicio": 5.16,
+      "fin": 5.2
+    },
+    {
+      "t": "base:",
+      "inicio": 5.28,
+      "fin": 5.92
+    },
+    {
+      "t": "pagas",
+      "inicio": 6,
+      "fin": 6.32
+    },
+    {
+      "t": "tres",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "t": "con",
+      "inicio": 6.64,
+      "fin": 6.88
+    },
+    {
+      "t": "cuarenta",
+      "inicio": 6.92,
+      "fin": 7.24
+    },
+    {
+      "t": "al",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "t": "mes,",
+      "inicio": 7.44,
+      "fin": 8
+    },
+    {
+      "t": "no",
+      "inicio": 8.08,
+      "fin": 8.16
+    },
+    {
+      "t": "tres.",
+      "inicio": 8.24,
+      "fin": 8.64
+    },
+    {
+      "t": "Es",
+      "inicio": 9.04,
+      "fin": 9.28
+    },
+    {
+      "t": "el",
+      "inicio": 9.44,
+      "fin": 9.68
+    },
+    {
+      "t": "MEI,",
+      "inicio": 9.84,
+      "fin": 11.04
+    },
+    {
+      "t": "una",
+      "inicio": 11.12,
+      "fin": 11.2
+    },
+    {
+      "t": "cotización",
+      "inicio": 11.28,
+      "fin": 11.76
+    },
+    {
+      "t": "extra",
+      "inicio": 11.84,
+      "fin": 12.16
+    },
+    {
+      "t": "para",
+      "inicio": 12.24,
+      "fin": 12.32
+    },
+    {
+      "t": "el",
+      "inicio": 12.4,
+      "fin": 12.48
+    },
+    {
+      "t": "Fondo",
+      "inicio": 12.56,
+      "fin": 12.8
+    },
+    {
+      "t": "de",
+      "inicio": 12.88,
+      "fin": 12.92
+    },
+    {
+      "t": "Reserva.",
+      "inicio": 12.96,
+      "fin": 13.64
+    },
+    {
+      "t": "En",
+      "inicio": 13.84,
+      "fin": 13.92
+    },
+    {
+      "t": "dos",
+      "inicio": 14,
+      "fin": 14.08
+    },
+    {
+      "t": "mil",
+      "inicio": 14.16,
+      "fin": 14.24
+    },
+    {
+      "t": "veintisiete,",
+      "inicio": 14.28,
+      "fin": 15.04
+    },
+    {
+      "t": "tú",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "t": "aportas",
+      "inicio": 15.2,
+      "fin": 15.68
+    },
+    {
+      "t": "el",
+      "inicio": 15.72,
+      "fin": 15.76
+    },
+    {
+      "t": "cero",
+      "inicio": 15.92,
+      "fin": 16.08
+    },
+    {
+      "t": "con",
+      "inicio": 16.24,
+      "fin": 16.4
+    },
+    {
+      "t": "diecisiete",
+      "inicio": 16.48,
+      "fin": 16.88
+    },
+    {
+      "t": "por",
+      "inicio": 16.96,
+      "fin": 17.12
+    },
+    {
+      "t": "ciento.",
+      "inicio": 17.16,
+      "fin": 17.84
+    },
+    {
+      "t": "La",
+      "inicio": 17.88,
+      "fin": 17.92
+    },
+    {
+      "t": "empresa,",
+      "inicio": 18,
+      "fin": 18.64
+    },
+    {
+      "t": "el",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "t": "cero",
+      "inicio": 18.96,
+      "fin": 19.04
+    },
+    {
+      "t": "con",
+      "inicio": 19.2,
+      "fin": 19.28
+    },
+    {
+      "t": "ochenta",
+      "inicio": 19.36,
+      "fin": 19.6
+    },
+    {
+      "t": "y",
+      "inicio": 19.64,
+      "fin": 19.68
+    },
+    {
+      "t": "tres.",
+      "inicio": 19.76,
+      "fin": 20.48
+    },
+    {
+      "t": "Sube",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "t": "hasta",
+      "inicio": 20.96,
+      "fin": 21.2
+    },
+    {
+      "t": "dos",
+      "inicio": 21.28,
+      "fin": 21.36
+    },
+    {
+      "t": "mil",
+      "inicio": 21.52,
+      "fin": 21.6
+    },
+    {
+      "t": "veintinueve:",
+      "inicio": 21.64,
+      "fin": 22.56
+    },
+    {
+      "t": "el",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "t": "cero",
+      "inicio": 22.84,
+      "fin": 22.96
+    },
+    {
+      "t": "con",
+      "inicio": 23.12,
+      "fin": 23.28
+    },
+    {
+      "t": "dos",
+      "inicio": 23.32,
+      "fin": 23.36
+    },
+    {
+      "t": "por",
+      "inicio": 23.52,
+      "fin": 23.6
+    },
+    {
+      "t": "ciento,",
+      "inicio": 23.68,
+      "fin": 24.24
+    },
+    {
+      "t": "cuatro",
+      "inicio": 24.28,
+      "fin": 24.56
+    },
+    {
+      "t": "euros.",
+      "inicio": 24.64,
+      "fin": 25.36
+    },
+    {
+      "t": "Y",
+      "inicio": 25.4,
+      "fin": 25.44
+    },
+    {
+      "t": "sigue",
+      "inicio": 25.52,
+      "fin": 25.84
+    },
+    {
+      "t": "hasta",
+      "inicio": 26,
+      "fin": 26.24
+    },
+    {
+      "t": "dos",
+      "inicio": 26.32,
+      "fin": 26.4
+    },
+    {
+      "t": "mil",
+      "inicio": 26.48,
+      "fin": 26.56
+    },
+    {
+      "t": "cincuenta.",
+      "inicio": 26.72,
+      "fin": 27.6
+    },
+    {
+      "t": "¿Revisas",
+      "inicio": 27.64,
+      "fin": 28.08
+    },
+    {
+      "t": "tu",
+      "inicio": 28.12,
+      "fin": 28.16
+    },
+    {
+      "t": "nómina",
+      "inicio": 28.24,
+      "fin": 28.56
+    },
+    {
+      "t": "cada",
+      "inicio": 28.6,
+      "fin": 28.8
+    },
+    {
+      "t": "mes,",
+      "inicio": 28.96,
+      "fin": 29.28
+    },
+    {
+      "t": "o",
+      "inicio": 29.32,
+      "fin": 29.36
+    },
+    {
+      "t": "solo",
+      "inicio": 29.52,
+      "fin": 29.68
+    },
+    {
+      "t": "cuando",
+      "inicio": 29.76,
+      "fin": 30
+    },
+    {
+      "t": "algo",
+      "inicio": 30.08,
+      "fin": 30.32
+    },
+    {
+      "t": "cambia?",
+      "inicio": 30.4,
+      "fin": 31.2
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 31.24,
+      "fin": 31.68
+    },
+    {
+      "t": "para",
+      "inicio": 31.76,
+      "fin": 31.92
+    },
+    {
+      "t": "estar",
+      "inicio": 32.04,
+      "fin": 32.16
+    },
+    {
+      "t": "informado.",
+      "inicio": 32.32,
+      "fin": 32.96
+    }
+  ]
+}

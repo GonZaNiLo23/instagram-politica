@@ -169,4 +169,8 @@
 
 - [alcohol al volante, 111 2026-12-11] RGC art. 20 (BOE-A-2003-23514, offset 0: 0,5 g/l y 0,25 mg/l "superior a"; 0,3/0,15 noveles y vehículos profesionales). RDL 6/2015 (BOE-A-2015-11722): art. 77.c muy grave y 80.1 (500 €) en offset 100000; 80.2.a (1.000 € si doble de la tasa o sancionado el año anterior) en 100000; Anexo II (4 y 6 puntos) en offset 200000. El Anexo IV sale desordenado: la propuesta ("500 € = graves") era imprecisa. Proposición de ley 0,10 mg/l (122/000300) solo vía WebSearch allowed_domains congreso.es.
 
+- [efectivo, Ley 7/2012 art. 7, 113 2026-12-12] BOE-A-2012-13416 (consolidado, 127.500 car.; BOE-A-2012-9058 es la Circular 5/2012 del BdE): art. 7 en offset 100000 con WebFetch; pide cada apartado por separado (Uno.1 1.000/10.000, Uno.2 fraccionamiento, Dos.2 solidaria, Dos.5 25 %, Dos.6 denuncia 3 meses). Responde de la infracción el pagador y el receptor, solidariamente. El resumen no es el literal: revisar.
+
+- [MEI, RDL 2/2023, 112 2026-12-12] boe.es/buscar/act.php?id=BOE-A-2023-6967 con WebFetch offset 100000: disp. transitoria 43.ª con literales 2023–2029 (2027 = 1 punto, 0,83 empresa / 0,17 trabajador; 2029 = 1,2, 1,00/0,2). Art. 127 bis y preámbulo ("hasta el año 2050", Fondo de Reserva de la Seguridad Social) en offset 0; la base (contingencias comunes) no se leyó literal.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
