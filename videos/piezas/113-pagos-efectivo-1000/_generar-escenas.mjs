@@ -20,7 +20,7 @@ const b2 = S(12), b2b = S(34), b3 = S(53), b4 = S(75);
 esc(0, b2, {fondo: 'crema'}, [
   {tipo: 'gancho', texto: `1.000${NB}€${NB}EN EFECTIVO${NB}= INFRACCIÓN`, y: 340, tamano: 88, en: -1},
   {tipo: 'golpeEf', y: 860, en: -1, rojo: 0.5},
-  {tipo: 'selloTexto', lineas: ['INFRACCIÓN'], x: 500, y: 1010, tamano: 72, en: 1.4, hasta: b2 - 0.2, angulo: -4, suave: true},
+  {tipo: 'selloTexto', lineas: ['INFRACCIÓN'], x: 500, y: 940, tamano: 72, en: 1.4, hasta: b2 - 0.2, angulo: -4, suave: true},
   nota(['Fuente: BOE, Ley 7/2012, art. 7'], 0.3),
 ]);
 esc(b2, b2b, {fondo: 'crema'}, [
@@ -38,7 +38,7 @@ esc(b2b, b3, {fondo: 'crema'}, [
 esc(b3, b4, {fondo: 'crema'}, [
   rot(`Responden los dos, a${NB}la${NB}vez`, 330, 0.05),
   rot(`Se libra quien denuncie en${NB}3${NB}meses`, 540, Math.max(0.5, rel(b3, 64) - 0.3)),
-  {tipo: 'manosEf', y: 880, en: 0.1, libra: rel(b3, 69) },
+  {tipo: 'manosEf', y: 820, en: 0.1, libra: rel(b3, 69) },
   nota(['No vale en bancos. Se suman los pagos de una operación que se hayan podido fraccionar.'], 0.3),
 ]);
 esc(b4, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [

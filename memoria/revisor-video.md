@@ -134,3 +134,4 @@
 - [111] Pieza 'flash' medidorAl/columnasAl/cocheAl: control-N.png (6, hstack 360 + drawbox x=320) + comprobar + loudnorm + 1 crop del sello bastan (3 llamadas); sello VERIFICADO roza x≈958 (OK); guion en aprobados; sin renders/subida en nube. (111, 2026-12-11)
 - [110 v2] Vuelta de recolocación: comprobar + loudnorm + tira hstack de 5 control v2-*.png (crop 250–1500, 360 px, drawbox x=320) bastan (3 llamadas); cola 1,47 s. Aprobado con 9. (110, 2026-12-11)
 - [112] Pieza 'flash' nominaMei/barraMei/escaleraMei: control-N.png (6, hstack 360 + drawbox x=320) + comprobar + loudnorm + 1 crop de control-5 bastan; rótulo '(BASE 2.000 €, EJEMPLO)' roza x≈954. Guion en aprobados. (112, 2026-12-12)
+- [113 v2] Vuelta de 2 bloqueantes de aire con pastilla: comprobar + ffprobe/loudnorm + 2 frames (2 y 22 s) bastan (3 llamadas); aprobado con 9. (113, 2026-12-12)

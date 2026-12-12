@@ -239,3 +239,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 111 | alcohol-cena-empresa | Servicio público | Flash | programado | 1 | 1 | 2026-12-12 12:00 (cola) | guion CAMBIOS→literales · vídeo APROBADO 9/10 |
 **2026-12-11 (produccion.yml):** 12-12 cubierto (111 12:00, 110 19:00); 109 a medias. Próximo número libre: 112.
 | 112 | mei-enero-2027 | ⚙️ Cómo funciona | Reel 34 s | en cola 2026-12-13 12:00 | 1 | 1 | |
+| 113 | pagos-efectivo-1000 | ⚙️ Cómo funciona | Reel 33 s | en cola 2026-12-13 19:00 | 1 | 2 | |

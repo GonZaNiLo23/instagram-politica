@@ -1,6 +1,6 @@
 # 113 · Pagos en efectivo: límite de 1.000 €
 
-- Render: videos/renders/113-pagos-efectivo-1000-v1.mp4 (33,3 s)
+- Render: videos/renders/113-pagos-efectivo-1000-v2.mp4 (33,3 s)
 - Música: wallpaper.mp3 (Kevin MacLeod, CC BY 4.0)
 - Publicación prevista: domingo 2026-12-13, 19:00
 
