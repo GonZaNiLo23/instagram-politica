@@ -562,3 +562,4 @@
 - 2026-12-12 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:28Z con 0 candidatos); sin publicación.
 - 2026-12-13 07:3x UTC (publicación 08:00): sin candidatos (radar devolvió 0 detectados)
 - 2026-12-13 11:30 UTC (publicación 13:00 Madrid): sin candidatos con frases (único: @santi_abascal ig-17947432203389989, 11 s sin habla, descartado). Sin publicación.
+- 2026-12-13 13:26 UTC (publicación 14:00 Madrid, radar generado 13:28Z) · 4 · @santi_abascal (ig-18222477931359862, Abascal en Atreju sobre pluralismo y cordones sanitarios, tramo 303,33–327,05 s; viral 63,6; subtítulos cotejados con la transcripción; atribuido a Abascal, sin acusaciones) · publicado am20261213-1326-abascal-pluralismo

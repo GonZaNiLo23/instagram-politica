@@ -246,3 +246,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 115 | bizum-hacienda | Datos y mitos | Flash | en cola 2026-12-14 19:00 | 2 | 3 | v3 APROBADO 9/10 |
 
 **2026-12-13 (produccion.yml):** 13-12 ya cubierto (112, 113); 14-12 cubierto (114 13:30, 115 19:00). Próximo número libre: 116. Informe en estado/informe-produccion-2026-12-13.md.
+| 108 | am-abascal-pluralismo | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-13 | am20261213-1326-abascal-pluralismo |
