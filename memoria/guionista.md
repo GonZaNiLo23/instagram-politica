@@ -173,4 +173,8 @@
 
 - [MEI, RDL 2/2023, 112 2026-12-12] boe.es/buscar/act.php?id=BOE-A-2023-6967 con WebFetch offset 100000: disp. transitoria 43.ª con literales 2023–2029 (2027 = 1 punto, 0,83 empresa / 0,17 trabajador; 2029 = 1,2, 1,00/0,2). Art. 127 bis y preámbulo ("hasta el año 2050", Fondo de Reserva de la Seguridad Social) en offset 0; la base (contingencias comunes) no se leyó literal.
 
+- [garantía de depósitos, 114 2026-12-13] BOE-A-2011-16173 (RDL 16/2011 art. 10.1: 100.000 €, tres meses sin tope en 3 supuestos; mod. Ley 11/2015) y BOE-A-1996-28535 (RD 2606/1996: 4.1, 7.1, 7.3, 7.4 "por depositante", 7 bis valores, 8.1, 9.1.a, DT 6.ª) abren con WebFetch offset 0. El 7 bis NO trata de depósitos temporales: es de valores; los 7 días de 9.1.a cuentan desde "fechas de referencia del 7 bis.1", no desde la reclamación. El "3 meses" de 9.1.a es de los depósitos del 7.6 (representantes), no el de las excepciones del RDL.
+
+- [Bizum, RD 253/2025, 115 2026-12-13] Nota de Hacienda (hacienda.gob.es/es-ES/Prensa/Noticias/paginas/2025/20251215-np-aeat-aclaratoria-bizum.aspx) abre con WebFetch si pides fragmentos ≤125 car. (contexto de "informaciones incorrectas": contenidos en Internet sobre nuevas obligaciones). BOE-A-2025-6599 act.php: art. 38 bis ap. 1 (mensual; "números de teléfono móvil"), 2.d y disp. final única (aplica a declaraciones de 2026); no nombra Bizum ni "febrero". sede.agenciatributaria dio timeout.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
