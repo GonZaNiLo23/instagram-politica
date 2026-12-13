@@ -85,3 +85,4 @@
 - 2026-12-08T09:36:11Z · am20261208-0926-vox-impugnar-actas-cera v1 · OK · ffprobe: h264 1080x1920 @30/1 · 44.29 s (objetivo 44.24 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-09T15:45:50Z · am20261209-1526-vox-programa-antes-cargos v1 · OK · ffprobe: h264 1080x1920 @30/1 · 32.00 s (objetivo 31.9 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-10T15:38:11Z · am20261210-1526-vox-responde-garamendi v1 · OK · ffprobe: h264 1080x1920 @30/1 · 36.63 s (objetivo 36.56 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-12-13T13:35:55Z · am20261213-1326-abascal-pluralismo v1 · OK · ffprobe: h264 1080x1920 @30/1 · 27.30 s (objetivo 27.22 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 

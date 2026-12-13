@@ -1,0 +1,90 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 27.22,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 23.72,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 23.72,
+          "fundidoFin": 23.72
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "ABASCAL: «MIEDO AL PLURALISMO» EN EUROPA",
+          "fecha": "13 DIC",
+          "credito": "Vídeo: @santi_abascal"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 2.1,
+              "texto": "Vivimos tiempos de miedo al pluralismo,"
+            },
+            {
+              "inicio": 2.1,
+              "fin": 5.7,
+              "texto": "tiempos de cordones sanitarios en los que"
+            },
+            {
+              "inicio": 5.7,
+              "fin": 8.2,
+              "texto": "ya no se discuten las ideas."
+            },
+            {
+              "inicio": 8.2,
+              "fin": 12.3,
+              "texto": "Simplemente se demoniza a quienes las tienen,"
+            },
+            {
+              "inicio": 12.3,
+              "fin": 15.3,
+              "texto": "a quienes piensan distinto\npara que nadie los escuche."
+            },
+            {
+              "inicio": 15.4,
+              "fin": 20.2,
+              "texto": "Quien tiene miedo a hablar con el que piensa distinto\nes porque no está seguro de lo que piensa"
+            },
+            {
+              "inicio": 20.2,
+              "fin": 23.72,
+              "texto": "y todos nosotros sabemos muy bien\nlo que pensamos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 23.72,
+      "fin": 27.22,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Abascal, en Atreju: «Hablar no es rendirse»",
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261213-1326-abascal-pluralismo",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
