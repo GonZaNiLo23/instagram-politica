@@ -242,3 +242,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 113 | pagos-efectivo-1000 | ⚙️ Cómo funciona | Reel 33 s | en cola 2026-12-13 19:00 | 1 | 2 | |
 
 **2026-12-12 (produccion.yml, 16:19):** 12-12 (110 19:00) y 13-12 (112 12:00, 113 19:00) ya cubiertos en cola; sin producción nueva (ahorro de tokens). Próximo número libre: 114.
+| 114 | depositos-fgd-100000 | Bolsillo | Flash | video-render | 1 | - | 2026-12-14 13:30 |
+| 115 | bizum-hacienda | Datos y mitos | Flash | video-render | 2 | - | 2026-12-14 19:00 |

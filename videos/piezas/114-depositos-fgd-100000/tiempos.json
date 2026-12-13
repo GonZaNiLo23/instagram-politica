@@ -1,0 +1,448 @@
+{
+  "palabras": [
+    {
+      "t": "Si",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "quiebra",
+      "inicio": 0.24,
+      "fin": 0.56
+    },
+    {
+      "t": "tu",
+      "inicio": 0.6,
+      "fin": 0.64
+    },
+    {
+      "t": "banco:",
+      "inicio": 0.72,
+      "fin": 1.44
+    },
+    {
+      "t": "hasta",
+      "inicio": 1.48,
+      "fin": 1.76
+    },
+    {
+      "t": "cien",
+      "inicio": 1.84,
+      "fin": 2
+    },
+    {
+      "t": "mil",
+      "inicio": 2.16,
+      "fin": 2.32
+    },
+    {
+      "t": "euros.",
+      "inicio": 2.4,
+      "fin": 2.96
+    },
+    {
+      "t": "¿Y",
+      "inicio": 3.12,
+      "fin": 3.2
+    },
+    {
+      "t": "si",
+      "inicio": 3.28,
+      "fin": 3.36
+    },
+    {
+      "t": "tienes",
+      "inicio": 3.44,
+      "fin": 3.6
+    },
+    {
+      "t": "más?",
+      "inicio": 3.68,
+      "fin": 4.16
+    },
+    {
+      "t": "Imagina",
+      "inicio": 4.4,
+      "fin": 4.8
+    },
+    {
+      "t": "ciento",
+      "inicio": 4.88,
+      "fin": 5.2
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 5.28,
+      "fin": 5.68
+    },
+    {
+      "t": "mil",
+      "inicio": 5.76,
+      "fin": 5.84
+    },
+    {
+      "t": "euros",
+      "inicio": 5.92,
+      "fin": 6.24
+    },
+    {
+      "t": "en",
+      "inicio": 6.28,
+      "fin": 6.32
+    },
+    {
+      "t": "depósitos",
+      "inicio": 6.44,
+      "fin": 6.88
+    },
+    {
+      "t": "de",
+      "inicio": 6.92,
+      "fin": 6.96
+    },
+    {
+      "t": "un",
+      "inicio": 7.04,
+      "fin": 7.08
+    },
+    {
+      "t": "banco.",
+      "inicio": 7.12,
+      "fin": 7.68
+    },
+    {
+      "t": "Te",
+      "inicio": 7.84,
+      "fin": 7.92
+    },
+    {
+      "t": "cubren",
+      "inicio": 8,
+      "fin": 8.32
+    },
+    {
+      "t": "cien",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "t": "mil;",
+      "inicio": 8.56,
+      "fin": 9.12
+    },
+    {
+      "t": "el",
+      "inicio": 9.16,
+      "fin": 9.2
+    },
+    {
+      "t": "resto",
+      "inicio": 9.28,
+      "fin": 9.68
+    },
+    {
+      "t": "queda",
+      "inicio": 9.84,
+      "fin": 10.08
+    },
+    {
+      "t": "fuera.",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "t": "Lo",
+      "inicio": 10.8,
+      "fin": 10.96
+    },
+    {
+      "t": "paga",
+      "inicio": 11,
+      "fin": 11.2
+    },
+    {
+      "t": "el",
+      "inicio": 11.24,
+      "fin": 11.28
+    },
+    {
+      "t": "Fondo",
+      "inicio": 11.44,
+      "fin": 11.68
+    },
+    {
+      "t": "de",
+      "inicio": 11.72,
+      "fin": 11.76
+    },
+    {
+      "t": "Garantía",
+      "inicio": 11.84,
+      "fin": 12.24
+    },
+    {
+      "t": "de",
+      "inicio": 12.32,
+      "fin": 12.36
+    },
+    {
+      "t": "Depósitos.",
+      "inicio": 12.4,
+      "fin": 13.28
+    },
+    {
+      "t": "El",
+      "inicio": 13.44,
+      "fin": 13.52
+    },
+    {
+      "t": "límite",
+      "inicio": 13.6,
+      "fin": 13.92
+    },
+    {
+      "t": "es",
+      "inicio": 14,
+      "fin": 14.08
+    },
+    {
+      "t": "por",
+      "inicio": 14.16,
+      "fin": 14.24
+    },
+    {
+      "t": "persona",
+      "inicio": 14.4,
+      "fin": 14.8
+    },
+    {
+      "t": "y",
+      "inicio": 14.84,
+      "fin": 14.88
+    },
+    {
+      "t": "banco,",
+      "inicio": 15,
+      "fin": 15.44
+    },
+    {
+      "t": "no",
+      "inicio": 15.52,
+      "fin": 15.6
+    },
+    {
+      "t": "por",
+      "inicio": 15.68,
+      "fin": 15.84
+    },
+    {
+      "t": "cuenta.",
+      "inicio": 15.92,
+      "fin": 16.32
+    },
+    {
+      "t": "Repartidos",
+      "inicio": 16.64,
+      "fin": 17.28
+    },
+    {
+      "t": "en",
+      "inicio": 17.32,
+      "fin": 17.36
+    },
+    {
+      "t": "dos",
+      "inicio": 17.44,
+      "fin": 17.52
+    },
+    {
+      "t": "bancos,",
+      "inicio": 17.6,
+      "fin": 18.08
+    },
+    {
+      "t": "con",
+      "inicio": 18.16,
+      "fin": 18.24
+    },
+    {
+      "t": "hasta",
+      "inicio": 18.28,
+      "fin": 18.48
+    },
+    {
+      "t": "cien",
+      "inicio": 18.56,
+      "fin": 18.72
+    },
+    {
+      "t": "mil",
+      "inicio": 18.8,
+      "fin": 18.88
+    },
+    {
+      "t": "en",
+      "inicio": 18.96,
+      "fin": 19.04
+    },
+    {
+      "t": "cada",
+      "inicio": 19.08,
+      "fin": 19.28
+    },
+    {
+      "t": "uno,",
+      "inicio": 19.36,
+      "fin": 19.76
+    },
+    {
+      "t": "quedan",
+      "inicio": 19.8,
+      "fin": 20
+    },
+    {
+      "t": "cubiertos.",
+      "inicio": 20.08,
+      "fin": 21.04
+    },
+    {
+      "t": "El",
+      "inicio": 21.08,
+      "fin": 21.12
+    },
+    {
+      "t": "Fondo",
+      "inicio": 21.2,
+      "fin": 21.6
+    },
+    {
+      "t": "debe",
+      "inicio": 21.64,
+      "fin": 21.84
+    },
+    {
+      "t": "pagar",
+      "inicio": 21.92,
+      "fin": 22.08
+    },
+    {
+      "t": "en",
+      "inicio": 22.16,
+      "fin": 22.32
+    },
+    {
+      "t": "siete",
+      "inicio": 22.36,
+      "fin": 22.56
+    },
+    {
+      "t": "días",
+      "inicio": 22.64,
+      "fin": 22.88
+    },
+    {
+      "t": "hábiles",
+      "inicio": 22.96,
+      "fin": 23.36
+    },
+    {
+      "t": "las",
+      "inicio": 23.44,
+      "fin": 23.52
+    },
+    {
+      "t": "reclamaciones",
+      "inicio": 23.6,
+      "fin": 24.16
+    },
+    {
+      "t": "comprobadas.",
+      "inicio": 24.24,
+      "fin": 25.28
+    },
+    {
+      "t": "Hasta",
+      "inicio": 25.32,
+      "fin": 25.52
+    },
+    {
+      "t": "dos",
+      "inicio": 25.6,
+      "fin": 25.68
+    },
+    {
+      "t": "mil",
+      "inicio": 25.84,
+      "fin": 25.92
+    },
+    {
+      "t": "dieciocho,",
+      "inicio": 26,
+      "fin": 26.88
+    },
+    {
+      "t": "veinte",
+      "inicio": 26.92,
+      "fin": 27.12
+    },
+    {
+      "t": "días.",
+      "inicio": 27.2,
+      "fin": 28
+    },
+    {
+      "t": "¿Tus",
+      "inicio": 28.04,
+      "fin": 28.16
+    },
+    {
+      "t": "ahorros:",
+      "inicio": 28.24,
+      "fin": 28.96
+    },
+    {
+      "t": "un",
+      "inicio": 29.04,
+      "fin": 29.12
+    },
+    {
+      "t": "banco",
+      "inicio": 29.2,
+      "fin": 29.68
+    },
+    {
+      "t": "o",
+      "inicio": 29.72,
+      "fin": 29.76
+    },
+    {
+      "t": "repartidos?",
+      "inicio": 29.84,
+      "fin": 30.88
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 30.92,
+      "fin": 31.36
+    },
+    {
+      "t": "para",
+      "inicio": 31.44,
+      "fin": 31.52
+    },
+    {
+      "t": "estar",
+      "inicio": 31.64,
+      "fin": 31.76
+    },
+    {
+      "t": "informado.",
+      "inicio": 31.84,
+      "fin": 32.56
+    }
+  ],
+  "duracion": 32.522449,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}
