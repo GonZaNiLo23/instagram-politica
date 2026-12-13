@@ -302,3 +302,5 @@
 - 2026-12-12T18:01:14.429Z · 110-rebajas-precio-anterior: ERROR al publicar: Error: Subida de 110-rebajas-precio-anterior-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"{\"success\":false,\"error\":{\"message\":\"The ig container is not in the status to upload a video\"}}"}}
 - 2026-12-13T11:29:58.691Z · 112-mei-enero-2027 v1: PUBLICADA en Instagram https://www.instagram.com/reel/Dg4xhNSP5rO/
 - 2026-12-13T11:30:01.649Z · 112-mei-enero-2027: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-13T14:00:43.526Z · am20261213-1326-abascal-pluralismo v1: PUBLICADA en Instagram https://www.instagram.com/reel/Dg5CxQ-BhM8/
+- 2026-12-13T14:00:47.669Z · am20261213-1326-abascal-pluralismo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
