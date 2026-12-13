@@ -18,15 +18,15 @@ const b2 = S(14), b2b = r(t(27)), b3 = S(35), b4 = S(47), b5 = S(69);
 const rel = (base, i) => r(t(i) - 0.1 - base);
 
 esc(0, b2, {fondo: 'crema'}, [
-  {tipo: 'gancho', texto: `ENTRE${NB}AMIGOS: FUERA${NB}DEL AVISO${NB}MENSUAL`, y: 305, tamano: 84, en: -1},
-  {tipo: 'circulosBz', y: 1010, modo: 'gancho', en: -1, auto: 1.0},
+  {tipo: 'gancho', texto: `ENTRE${NB}AMIGOS: FUERA${NB}DEL AVISO${NB}MENSUAL`, y: 350, tamano: 84, en: -1},
+  {tipo: 'circulosBz', y: 1070, modo: 'gancho', en: -1, auto: 1.0},
   nota(['Según Hacienda · nota 15-12-2025'], 0.3),
 ]);
 esc(b2, b2b, {fondo: 'crema'}, [
   rot(`Solo se informa: cobros de empresarios y${NB}profesionales`, 330, 0.05),
   rot(`Establecidos en${NB}España`, 520, 2.2),
-  {tipo: 'circulosBz', modo: 'filtro', y: 830, en: 0},
-  {tipo: 'selloTexto', lineas: ['DATO'], x: 830, y: 790, tamano: 48, en: 2.0, suave: true},
+  {tipo: 'circulosBz', modo: 'filtro', y: 850, en: 0},
+  {tipo: 'selloTexto', lineas: ['DATO'], x: 830, y: 810, tamano: 48, en: 2.0, suave: true},
   nota(['Quedan así excluidos los cobros entre particulares'], 2.6),
 ]);
 esc(b2b, b3, {fondo: 'crema'}, [
@@ -37,13 +37,13 @@ esc(b2b, b3, {fondo: 'crema'}, [
 esc(b3, b4, {fondo: 'crema'}, [
   rot(`Total acumulado del${NB}mes`, 330, 0.05),
   rot(`No operación a${NB}operación`, 430, rel(b3, 41) - 0.2),
-  {tipo: 'totalBz', y: 740, en: 0.1, apaga: Math.max(1.4, rel(b3, 41) - 0.2)},
-  {tipo: 'selloTexto', lineas: ['DATO'], x: 790, y: 1050, tamano: 56, en: 1.6, suave: true},
+  {tipo: 'totalBz', y: 770, en: 0.1, apaga: Math.max(1.4, rel(b3, 41) - 0.2)},
+  {tipo: 'selloTexto', lineas: ['DATO'], x: 790, y: 1080, tamano: 56, en: 1.6, suave: true},
 ]);
 esc(b4, b5, {fondo: 'crema'}, [
   rot(`Real Decreto 253/2025 · BOE${NB}2-4-2025`, 330, 0.05),
   rot(`Hacienda: «informaciones${NB}incorrectas»`, 520, rel(b4, 62) - 0.3),
-  {tipo: 'tlBz', y: 1000, en: 0.1, t2: rel(b4, 54) },
+  {tipo: 'tlBz', y: 1050, en: 0.1, t2: rel(b4, 54) },
   nota(['Fuente: Hacienda, 15-12-2025'], rel(b4, 62)),
 ]);
 esc(b5, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
@@ -53,8 +53,8 @@ esc(b5, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
 ]);
 
 const portada = {escenas: [{inicio: 0, fin: 3, fondo: 'crema', sinMarca: true, componentes: [
-  {tipo: 'gancho', texto: `ENTRE${NB}AMIGOS: FUERA${NB}DEL AVISO${NB}MENSUAL`, y: 330, tamano: 84, en: -1},
-  {tipo: 'circulosBz', y: 1040, modo: 'gancho', en: -1, auto: 0},
+  {tipo: 'gancho', texto: `ENTRE${NB}AMIGOS: FUERA${NB}DEL AVISO${NB}MENSUAL`, y: 350, tamano: 84, en: -1},
+  {tipo: 'circulosBz', y: 1070, modo: 'gancho', en: -1, auto: 0},
   {tipo: 'notas', lineas: ['Según Hacienda'], en: -1, tamano: 48},
 ]}]};
 const out = {plantilla: 'flash', duracion: DUR, portadaSegundo: 2.2, marca: '@loquepasaenunminuto', subSinHuerfanas: true, subDy: 40, musica: {pista: 'investigations.mp3', volumen: -16}, portada, escenas: ESC};

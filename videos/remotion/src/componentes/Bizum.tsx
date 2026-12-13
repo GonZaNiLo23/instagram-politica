@@ -72,7 +72,7 @@ export const CirculosBz: React.FC<{y?: number; modo?: 'gancho' | 'filtro' | 'cie
         </g>
         <Aspa x={392} y={y} k={kAs} />
         <Nodo x={170} y={yB} r={85} txt="CLIENTE" k={k2} fs={30} />
-        <Nodo x={620} y={yB} r={100} txt="AUTÓNOMO" fill={C.mostaza} k={k2} fs={30} />
+        <Nodo x={620} y={yB} r={110} txt="AUTÓNOMO" fill={C.mostaza} k={k2} fs={27} />
         <Flecha x1={270} x2={505} y={yB} p={ease(t, 0.9, 1.4)} col={C.tinta} />
         <Euro x={392} y={yB} k={ease(t, 1.0, 1.4)} />
         <Tic x={810} y={yB} k={ease(t, 1.5, 1.9)} />
@@ -101,7 +101,7 @@ export const CirculosBz: React.FC<{y?: number; modo?: 'gancho' | 'filtro' | 'cie
       <Euro x={250 + 115 * loop} y={y - 66} fs={38} />
       <Tic x={470 + 74} y={y - 78} k={tic} />
       <g opacity={kA}>
-        <Nodo x={800} y={y} r={110} txt="AUTÓNOMO" fill={C.mostaza} k={kA} fs={31} />
+        <Nodo x={800} y={y} r={125} txt="AUTÓNOMO" fill={C.mostaza} k={kA} fs={30} />
         <g opacity={kQ} transform={`translate(800 ${y - 150}) scale(${0.6 + 0.4 * kQ})`}>
           <text textAnchor="middle" fontFamily={F.titular} fontSize={96} fill={C.tinta}>?</text>
         </g>
@@ -191,12 +191,12 @@ export const TlBz: React.FC<{y?: number; en?: number; hasta?: number; t2?: numbe
       <g transform={`translate(150 ${y}) scale(${k1})`}>
         <circle r={26} fill={C.mostaza} stroke={C.tinta} strokeWidth={7} />
         <text x={0} y={-52} textAnchor="middle" fontFamily={F.titular} fontSize={52} fill={C.tinta}>ABR 2025</text>
-        <text x={0} y={92} textAnchor="middle" fontFamily={F.cifra} fontWeight={800} fontSize={46} fill={C.tinta}>BOE</text>
+        <text x={0} y={92} textAnchor="middle" fontFamily={F.cifra} fontWeight={800} fontSize={50} fill={C.tinta}>BOE</text>
       </g>
       <g transform={`translate(790 ${y}) scale(${k2})`} opacity={k2}>
         <circle r={26} fill={VERDE} stroke={C.tinta} strokeWidth={7} />
         <text x={-20} y={-52} textAnchor="middle" fontFamily={F.titular} fontSize={52} fill={C.tinta}>FEB 2026</text>
-        <text x={-20} y={92} textAnchor="middle" fontFamily={F.cifra} fontWeight={800} fontSize={44} fill={C.tinta}>primer envío</text>
+        <text x={-20} y={92} textAnchor="middle" fontFamily={F.cifra} fontWeight={800} fontSize={50} fill={C.tinta}>primer envío</text>
       </g>
     </g>,
     s,

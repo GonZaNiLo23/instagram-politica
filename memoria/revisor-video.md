@@ -136,3 +136,5 @@
 - [112] Pieza 'flash' nominaMei/barraMei/escaleraMei: control-N.png (6, hstack 360 + drawbox x=320) + comprobar + loudnorm + 1 crop de control-5 bastan; rótulo '(BASE 2.000 €, EJEMPLO)' roza x≈954. Guion en aprobados. (112, 2026-12-12)
 - [113 v2] Vuelta de 2 bloqueantes de aire con pastilla: comprobar + ffprobe/loudnorm + 2 frames (2 y 22 s) bastan (3 llamadas); aprobado con 9. (113, 2026-12-12)
 - [114] Pieza flash golpeFgd/barraFgd/edificioFgd/duoFgd/calFgd: control-N.png (6) + comprobar + loudnorm bastan; la marca pisa el gancho de 140 px (y=290), subtítulos tapan rótulo y=1060 y el sello CUBIERTO tapa las etiquetas 75.000. (114, 2026-12-13)
+- [114 v2] Vuelta de 4 bloqueantes de recolocación: comprobar + loudnorm + hstack de control-N.png (crop 200–1700, 360 px, drawbox x=320) + portada y frame del sello (18,9 s) bastan (4 llamadas); aprobado con 9. (114, 2026-12-13)
+- [115 v2] Vuelta de gancho a x>960 y 2b: comprobar + loudnorm + hstack control-N.png (360, drawbox x=320) + 1 crop 200–530 del gancho bastan; al subir el gancho (y 330→305) la marca @ lo roza y comprobar no lo avisa. (115, 2026-12-13)
