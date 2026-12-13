@@ -243,4 +243,6 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-12 (produccion.yml, 16:19):** 12-12 (110 19:00) y 13-12 (112 12:00, 113 19:00) ya cubiertos en cola; sin producción nueva (ahorro de tokens). Próximo número libre: 114.
 | 114 | depositos-fgd-100000 | Bolsillo | Flash | en cola 2026-12-14 13:30 | 1 | 2 | v2 APROBADO 9/10 |
-| 115 | bizum-hacienda | Datos y mitos | Flash | video-render | 2 | - | 2026-12-14 19:00 |
+| 115 | bizum-hacienda | Datos y mitos | Flash | en cola 2026-12-14 19:00 | 2 | 3 | v3 APROBADO 9/10 |
+
+**2026-12-13 (produccion.yml):** 13-12 ya cubierto (112, 113); 14-12 cubierto (114 13:30, 115 19:00). Próximo número libre: 116. Informe en estado/informe-produccion-2026-12-13.md.

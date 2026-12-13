@@ -119,3 +119,4 @@
 - [nube, 2026-12-12] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 13-12 para produccion.yml.
 - 2026-12-12 produccion.yml: 2 piezas (112, 113) ~50 min; buscador con norma citada ahorró verificación; revisor de guion cerró [VERIFICAR] él mismo; publicado/NNN.md se genera del post del guion (script rápido).
 - [nube, 2026-12-13] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 14-12 para produccion.yml; 110 en error IG (container), avisado.
+- 2026-12-13 produccion.yml: 2 piezas (114, 115) ~1 h 15; v1 de vídeo falló en ambas por marca/gancho y tercio inferior; pedir en el encargo gancho y≥350 (marca) y post ≤2.200 (114 salió con 2.349).

@@ -19,7 +19,7 @@ const rel = (base, i) => r(t(i) - 0.1 - base);
 
 esc(0, b2, {fondo: 'crema'}, [
   {tipo: 'gancho', texto: `ENTRE${NB}AMIGOS: FUERA${NB}DEL AVISO${NB}MENSUAL`, y: 350, tamano: 84, en: -1},
-  {tipo: 'circulosBz', y: 1070, modo: 'gancho', en: -1, auto: 1.0},
+  {tipo: 'circulosBz', y: 990, modo: 'gancho', en: -1, auto: 1.0},
   nota(['Según Hacienda · nota 15-12-2025'], 0.3),
 ]);
 esc(b2, b2b, {fondo: 'crema'}, [
@@ -54,7 +54,7 @@ esc(b5, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
 
 const portada = {escenas: [{inicio: 0, fin: 3, fondo: 'crema', sinMarca: true, componentes: [
   {tipo: 'gancho', texto: `ENTRE${NB}AMIGOS: FUERA${NB}DEL AVISO${NB}MENSUAL`, y: 350, tamano: 84, en: -1},
-  {tipo: 'circulosBz', y: 1070, modo: 'gancho', en: -1, auto: 0},
+  {tipo: 'circulosBz', y: 1040, modo: 'gancho', en: -1, auto: 0},
   {tipo: 'notas', lineas: ['Según Hacienda'], en: -1, tamano: 48},
 ]}]};
 const out = {plantilla: 'flash', duracion: DUR, portadaSegundo: 2.2, marca: '@loquepasaenunminuto', subSinHuerfanas: true, subDy: 40, musica: {pista: 'investigations.mp3', volumen: -16}, portada, escenas: ESC};
