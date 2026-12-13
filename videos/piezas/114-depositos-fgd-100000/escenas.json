@@ -1,0 +1,248 @@
+{
+  "plantilla": "flash",
+  "duracion": 34.02,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "100.000 € ¿Y SI TIENES MÁS?",
+            "y": 330,
+            "tamano": 104,
+            "en": -1
+          },
+          {
+            "tipo": "golpeFgd",
+            "y": 800,
+            "en": -5,
+            "grieta": -5
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "100.000 €",
+          "y": 330,
+          "tamano": 140,
+          "en": -1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SI QUIEBRA TU BANCO: HASTA 100.000 € EN DEPÓSITOS",
+          "y": 500,
+          "en": 0.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "golpeFgd",
+          "y": 760,
+          "en": 0,
+          "grieta": 1.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.3,
+      "fin": 10.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ejemploH",
+          "y": 335,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "150.000 € → 100.000 € cubiertos",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraFgd",
+          "y": 700,
+          "en": 0.2,
+          "fueraEn": 3.64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "50.000 € fuera de la garantía",
+          "y": 930,
+          "en": 4.76,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 10.7,
+      "fin": 15.739999999999998,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Lo paga el Fondo de Garantía de Depósitos",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "edificioFgd",
+          "y": 560,
+          "en": 0.1,
+          "fusionEn": 4.2
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Por persona y por entidad, no por cuenta",
+          "y": 960,
+          "en": 2.29,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Depósitos (cuentas, imposiciones). Los valores tienen su propio tope de 100.000 €. Excepciones temporales: ver post."
+          ],
+          "en": 0,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 15.739999999999998,
+      "fin": 20.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 entidades distintas × 100.000 €",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Dos marcas de la misma entidad = un tope",
+          "y": 500,
+          "en": 2,
+          "tamano": 64
+        },
+        {
+          "tipo": "duoFgd",
+          "y": 740,
+          "en": 0.2
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "CUBIERTO"
+          ],
+          "x": 540,
+          "y": 840,
+          "tamano": 64,
+          "en": 2,
+          "suave": true,
+          "angulo": -3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Depósitos (cuentas, imposiciones). Los valores tienen su propio tope de 100.000 €. Excepciones temporales: ver post."
+          ],
+          "en": 0,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 20.98,
+      "fin": 27.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "7 días hábiles",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Hasta 2018: 20 días hábiles",
+          "y": 430,
+          "en": 3.74,
+          "tamano": 64
+        },
+        {
+          "tipo": "calFgd",
+          "y": 650,
+          "en": 0.1,
+          "sieteEn": 0.98,
+          "veinteEn": 4.24
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "2019–20: 15 · 2021–23: 10 · desde 2024: 7 (RD 2606/1996, DT 6.ª)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 27.94,
+      "fin": 34.02,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿TUS AHORROS: UN BANCO O REPARTIDOS?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Un banco",
+          "b": "Repartidos",
+          "neutro": true,
+          "y": 700,
+          "en": 0.5
+        }
+      ]
+    }
+  ]
+}

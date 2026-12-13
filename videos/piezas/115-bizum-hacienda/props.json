@@ -1,0 +1,674 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.9,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "ENTRE AMIGOS: FUERA DEL AVISO MENSUAL",
+            "y": 330,
+            "tamano": 84,
+            "en": -1
+          },
+          {
+            "tipo": "circulosBz",
+            "y": 1040,
+            "modo": "gancho",
+            "en": -1,
+            "auto": 0
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Según Hacienda"
+            ],
+            "en": -1,
+            "tamano": 48
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "ENTRE AMIGOS: FUERA DEL AVISO MENSUAL",
+          "y": 305,
+          "tamano": 84,
+          "en": -1
+        },
+        {
+          "tipo": "circulosBz",
+          "y": 1010,
+          "modo": "gancho",
+          "en": -1,
+          "auto": 1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Según Hacienda · nota 15-12-2025"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.02,
+      "fin": 10.28,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Solo se informa: cobros de empresarios y profesionales",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Establecidos en España",
+          "y": 520,
+          "en": 2.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "circulosBz",
+          "modo": "filtro",
+          "y": 830,
+          "en": 0
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 830,
+          "y": 790,
+          "tamano": 48,
+          "en": 2,
+          "suave": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Quedan así excluidos los cobros entre particulares"
+          ],
+          "en": 2.6,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.28,
+      "fin": 13.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Desde febrero de 2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Entidades financieras → Agencia Tributaria",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calBz",
+          "y": 800,
+          "en": 0.1
+        }
+      ]
+    },
+    {
+      "inicio": 13.5,
+      "fin": 18.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Total acumulado del mes",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "No operación a operación",
+          "y": 430,
+          "en": 1.6400000000000001,
+          "tamano": 64
+        },
+        {
+          "tipo": "totalBz",
+          "y": 740,
+          "en": 0.1,
+          "apaga": 1.6400000000000001
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 790,
+          "y": 1050,
+          "tamano": 56,
+          "en": 1.6,
+          "suave": true
+        }
+      ]
+    },
+    {
+      "inicio": 18.54,
+      "fin": 26.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Real Decreto 253/2025 · BOE 2-4-2025",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Hacienda: «informaciones incorrectas»",
+          "y": 520,
+          "en": 3.9800000000000004,
+          "tamano": 64
+        },
+        {
+          "tipo": "tlBz",
+          "y": 1000,
+          "en": 0.1,
+          "t2": 1.52
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Hacienda, 15-12-2025"
+          ],
+          "en": 4.28,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.14,
+      "fin": 32.9,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿BIZUM O EFECTIVO?",
+          "tamano": 84,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "circulosBz",
+          "y": 760,
+          "modo": "cierre",
+          "en": 0.1
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Bizum",
+          "b": "Efectivo",
+          "neutro": true,
+          "y": 920,
+          "en": 0.5
+        }
+      ]
+    }
+  ],
+  "id": "115-bizum-hacienda",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Tus",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "Bizum",
+      "inicio": 0.24,
+      "fin": 0.56
+    },
+    {
+      "t": "a",
+      "inicio": 0.6,
+      "fin": 0.64
+    },
+    {
+      "t": "amigos",
+      "inicio": 0.72,
+      "fin": 1.12
+    },
+    {
+      "t": "quedan",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "t": "fuera",
+      "inicio": 1.6,
+      "fin": 1.92
+    },
+    {
+      "t": "del",
+      "inicio": 2,
+      "fin": 2.08
+    },
+    {
+      "t": "aviso",
+      "inicio": 2.12,
+      "fin": 2.4
+    },
+    {
+      "t": "mensual.",
+      "inicio": 2.52,
+      "fin": 2.96
+    },
+    {
+      "t": "¿Y",
+      "inicio": 3.36,
+      "fin": 3.44
+    },
+    {
+      "t": "si",
+      "inicio": 3.52,
+      "fin": 3.6
+    },
+    {
+      "t": "cobras",
+      "inicio": 3.68,
+      "fin": 4
+    },
+    {
+      "t": "como",
+      "inicio": 4.08,
+      "fin": 4.16
+    },
+    {
+      "t": "autónomo?",
+      "inicio": 4.28,
+      "fin": 4.72
+    },
+    {
+      "t": "Hacienda",
+      "inicio": 5.12,
+      "fin": 5.6
+    },
+    {
+      "t": "lo",
+      "inicio": 5.64,
+      "fin": 5.68
+    },
+    {
+      "t": "aclaró:",
+      "inicio": 5.72,
+      "fin": 6.48
+    },
+    {
+      "t": "las",
+      "inicio": 6.56,
+      "fin": 6.64
+    },
+    {
+      "t": "entidades",
+      "inicio": 6.72,
+      "fin": 7.2
+    },
+    {
+      "t": "financieras",
+      "inicio": 7.28,
+      "fin": 7.92
+    },
+    {
+      "t": "solo",
+      "inicio": 8.08,
+      "fin": 8.32
+    },
+    {
+      "t": "le",
+      "inicio": 8.36,
+      "fin": 8.4
+    },
+    {
+      "t": "informan",
+      "inicio": 8.48,
+      "fin": 8.88
+    },
+    {
+      "t": "de",
+      "inicio": 8.92,
+      "fin": 8.96
+    },
+    {
+      "t": "cobros",
+      "inicio": 9.04,
+      "fin": 9.36
+    },
+    {
+      "t": "de",
+      "inicio": 9.4,
+      "fin": 9.44
+    },
+    {
+      "t": "empresarios",
+      "inicio": 9.52,
+      "fin": 10.24
+    },
+    {
+      "t": "y",
+      "inicio": 10.28,
+      "fin": 10.32
+    },
+    {
+      "t": "profesionales.",
+      "inicio": 10.4,
+      "fin": 11.36
+    },
+    {
+      "t": "Lo",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "t": "hacen",
+      "inicio": 11.68,
+      "fin": 11.92
+    },
+    {
+      "t": "cada",
+      "inicio": 12,
+      "fin": 12.24
+    },
+    {
+      "t": "mes",
+      "inicio": 12.32,
+      "fin": 12.48
+    },
+    {
+      "t": "desde",
+      "inicio": 12.56,
+      "fin": 12.72
+    },
+    {
+      "t": "febrero.",
+      "inicio": 12.8,
+      "fin": 13.28
+    },
+    {
+      "t": "Envían",
+      "inicio": 13.6,
+      "fin": 14
+    },
+    {
+      "t": "el",
+      "inicio": 14.04,
+      "fin": 14.08
+    },
+    {
+      "t": "total",
+      "inicio": 14.16,
+      "fin": 14.4
+    },
+    {
+      "t": "acumulado",
+      "inicio": 14.48,
+      "fin": 14.96
+    },
+    {
+      "t": "de",
+      "inicio": 15,
+      "fin": 15.04
+    },
+    {
+      "t": "cada",
+      "inicio": 15.2,
+      "fin": 15.36
+    },
+    {
+      "t": "empresario",
+      "inicio": 15.44,
+      "fin": 16
+    },
+    {
+      "t": "o",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "t": "profesional,",
+      "inicio": 16.16,
+      "fin": 17.04
+    },
+    {
+      "t": "no",
+      "inicio": 17.12,
+      "fin": 17.28
+    },
+    {
+      "t": "cada",
+      "inicio": 17.36,
+      "fin": 17.6
+    },
+    {
+      "t": "operación.",
+      "inicio": 17.72,
+      "fin": 18.44
+    },
+    {
+      "t": "Y",
+      "inicio": 18.64,
+      "fin": 18.68
+    },
+    {
+      "t": "no",
+      "inicio": 18.72,
+      "fin": 18.8
+    },
+    {
+      "t": "es",
+      "inicio": 18.84,
+      "fin": 18.88
+    },
+    {
+      "t": "nuevo:",
+      "inicio": 18.96,
+      "fin": 19.52
+    },
+    {
+      "t": "lo",
+      "inicio": 19.56,
+      "fin": 19.6
+    },
+    {
+      "t": "recoge",
+      "inicio": 19.68,
+      "fin": 20
+    },
+    {
+      "t": "un",
+      "inicio": 20.04,
+      "fin": 20.08
+    },
+    {
+      "t": "real",
+      "inicio": 20.16,
+      "fin": 20.32
+    },
+    {
+      "t": "decreto",
+      "inicio": 20.4,
+      "fin": 20.8
+    },
+    {
+      "t": "de",
+      "inicio": 20.84,
+      "fin": 20.88
+    },
+    {
+      "t": "abril",
+      "inicio": 20.96,
+      "fin": 21.2
+    },
+    {
+      "t": "de",
+      "inicio": 21.24,
+      "fin": 21.28
+    },
+    {
+      "t": "dos",
+      "inicio": 21.36,
+      "fin": 21.44
+    },
+    {
+      "t": "mil",
+      "inicio": 21.6,
+      "fin": 21.64
+    },
+    {
+      "t": "veinticinco.",
+      "inicio": 21.68,
+      "fin": 22.8
+    },
+    {
+      "t": "Entonces",
+      "inicio": 22.92,
+      "fin": 23.36
+    },
+    {
+      "t": "habló",
+      "inicio": 23.44,
+      "fin": 23.68
+    },
+    {
+      "t": "de",
+      "inicio": 23.72,
+      "fin": 23.76
+    },
+    {
+      "t": "informaciones",
+      "inicio": 23.92,
+      "fin": 24.48
+    },
+    {
+      "t": "incorrectas",
+      "inicio": 24.76,
+      "fin": 25.2
+    },
+    {
+      "t": "en",
+      "inicio": 25.24,
+      "fin": 25.28
+    },
+    {
+      "t": "internet.",
+      "inicio": 25.36,
+      "fin": 26.04
+    },
+    {
+      "t": "¿Repartes",
+      "inicio": 26.24,
+      "fin": 26.8
+    },
+    {
+      "t": "la",
+      "inicio": 26.84,
+      "fin": 26.88
+    },
+    {
+      "t": "cena",
+      "inicio": 26.96,
+      "fin": 27.12
+    },
+    {
+      "t": "de",
+      "inicio": 27.2,
+      "fin": 27.24
+    },
+    {
+      "t": "Navidad",
+      "inicio": 27.28,
+      "fin": 27.68
+    },
+    {
+      "t": "con",
+      "inicio": 27.76,
+      "fin": 27.92
+    },
+    {
+      "t": "Bizum",
+      "inicio": 28.04,
+      "fin": 28.4
+    },
+    {
+      "t": "o",
+      "inicio": 28.48,
+      "fin": 28.56
+    },
+    {
+      "t": "en",
+      "inicio": 28.6,
+      "fin": 28.64
+    },
+    {
+      "t": "efectivo?",
+      "inicio": 28.72,
+      "fin": 29.6
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 29.68,
+      "fin": 30.16
+    },
+    {
+      "t": "para",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "t": "estar",
+      "inicio": 30.52,
+      "fin": 30.64
+    },
+    {
+      "t": "informado.",
+      "inicio": 30.8,
+      "fin": 31.44
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "plantilla": "flash",
+  "duracion": 32.9,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "ENTRE AMIGOS: FUERA DEL AVISO MENSUAL",
+            "y": 330,
+            "tamano": 84,
+            "en": -1
+          },
+          {
+            "tipo": "circulosBz",
+            "y": 1040,
+            "modo": "gancho",
+            "en": -1,
+            "auto": 0
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Según Hacienda"
+            ],
+            "en": -1,
+            "tamano": 48
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "ENTRE AMIGOS: FUERA DEL AVISO MENSUAL",
+          "y": 305,
+          "tamano": 84,
+          "en": -1
+        },
+        {
+          "tipo": "circulosBz",
+          "y": 1010,
+          "modo": "gancho",
+          "en": -1,
+          "auto": 1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Según Hacienda · nota 15-12-2025"
+          ],
+          "en": 0.3,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.02,
+      "fin": 10.28,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Solo se informa: cobros de empresarios y profesionales",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Establecidos en España",
+          "y": 520,
+          "en": 2.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "circulosBz",
+          "modo": "filtro",
+          "y": 830,
+          "en": 0
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 830,
+          "y": 790,
+          "tamano": 48,
+          "en": 2,
+          "suave": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Quedan así excluidos los cobros entre particulares"
+          ],
+          "en": 2.6,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.28,
+      "fin": 13.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Desde febrero de 2026",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Entidades financieras → Agencia Tributaria",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calBz",
+          "y": 800,
+          "en": 0.1
+        }
+      ]
+    },
+    {
+      "inicio": 13.5,
+      "fin": 18.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Total acumulado del mes",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "No operación a operación",
+          "y": 430,
+          "en": 1.6400000000000001,
+          "tamano": 64
+        },
+        {
+          "tipo": "totalBz",
+          "y": 740,
+          "en": 0.1,
+          "apaga": 1.6400000000000001
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 790,
+          "y": 1050,
+          "tamano": 56,
+          "en": 1.6,
+          "suave": true
+        }
+      ]
+    },
+    {
+      "inicio": 18.54,
+      "fin": 26.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Real Decreto 253/2025 · BOE 2-4-2025",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Hacienda: «informaciones incorrectas»",
+          "y": 520,
+          "en": 3.9800000000000004,
+          "tamano": 64
+        },
+        {
+          "tipo": "tlBz",
+          "y": 1000,
+          "en": 0.1,
+          "t2": 1.52
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: Hacienda, 15-12-2025"
+          ],
+          "en": 4.28,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.14,
+      "fin": 32.9,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿BIZUM O EFECTIVO?",
+          "tamano": 84,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 400,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "circulosBz",
+          "y": 760,
+          "modo": "cierre",
+          "en": 0.1
+        },
+        {
+          "tipo": "abSerie",
+          "a": "Bizum",
+          "b": "Efectivo",
+          "neutro": true,
+          "y": 920,
+          "en": 0.5
+        }
+      ]
+    }
+  ]
+}
