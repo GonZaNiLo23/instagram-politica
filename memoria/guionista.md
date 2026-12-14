@@ -177,4 +177,6 @@
 
 - [Bizum, RD 253/2025, 115 2026-12-13] Nota de Hacienda (hacienda.gob.es/es-ES/Prensa/Noticias/paginas/2025/20251215-np-aeat-aclaratoria-bizum.aspx) abre con WebFetch si pides fragmentos ≤125 car. (contexto de "informaciones incorrectas": contenidos en Internet sobre nuevas obligaciones). BOE-A-2025-6599 act.php: art. 38 bis ap. 1 (mensual; "números de teléfono móvil"), 2.d y disp. final única (aplica a declaraciones de 2026); no nombra Bizum ni "febrero". sede.agenciatributaria dio timeout.
 
+- [coste empresa, Orden PJC/297/2026, 116 2026-12-14] En la sesión del 14-12 WebFetch no resolvía boe.es ni seg-social.es (ENOTFOUND); WebSearch con allowed_domains ["boe.es","seg-social.es"] da extractos literales: CC 23,60/4,70 (art. 4), desempleo indefinido 5,50/1,55, FOGASA 0,20, FP 0,60/0,10, MEI 0,75/0,15; AT/EP sin tipo fijo (tarifa de primas). Con base 2.000: empresa 613 € (30,65 %), trabajador 130 €. Un extracto mezcló un 0,10 % de FOGASA (agrario): comprobar.
+
 - [fotos] Fotos libres: Wikimedia Commons (lee la ficha y las categorías, y mira la imagen). Nunca fotos de cuentas de partidos. (004, 008, 2026-10-19)
