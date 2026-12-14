@@ -235,7 +235,7 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 108 | cesta-navidad-nomina | 💶 Bolsillo · Cómo funciona | Flash | programado | 1 | 2 | 2026-12-11 19:00 (cola) | v2 APROBADO 9/10 |
 **2026-12-10 (produccion.yml):** 11-12 cubierto (107 13:30, 108 19:00). Próximo número libre: 109. Informe en estado/informe-produccion-2026-12-10.md.
 | 109 | vale-tarjeta-regalo-caduca | Bolsillo | Flash | a medias | 1 | - | - | Sin segundo criterio primario; notas de la Junta de Andalucía se contradicen (vale vs tarjeta) |
-| 110 | rebajas-precio-anterior | Bolsillo | Flash | error IG (container, 12-12 19:00) | 1 | 2 | 2026-12-12 19:00 (cola) | v2 APROBADO 9/10; reencolar a mano |
+| 110 | rebajas-precio-anterior | Bolsillo | Flash | en cola 2026-12-15 13:30 (reencolada) | 1 | 2 | 2026-12-15 13:30 (cola) | v2 APROBADO 9/10; error IG del 12-12, reencolada el 14-12 |
 | 111 | alcohol-cena-empresa | Servicio público | Flash | programado | 1 | 1 | 2026-12-12 12:00 (cola) | guion CAMBIOS→literales · vídeo APROBADO 9/10 |
 **2026-12-11 (produccion.yml):** 12-12 cubierto (111 12:00, 110 19:00); 109 a medias. Próximo número libre: 112.
 | 112 | mei-enero-2027 | ⚙️ Cómo funciona | Reel 34 s | en cola 2026-12-13 12:00 | 1 | 1 | |
@@ -247,3 +247,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-13 (produccion.yml):** 13-12 ya cubierto (112, 113); 14-12 cubierto (114 13:30, 115 19:00). Próximo número libre: 116. Informe en estado/informe-produccion-2026-12-13.md.
 | 108 | am-abascal-pluralismo | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-13 | am20261213-1326-abascal-pluralismo |
+| 116 | coste-empresa-sueldo | ⚙️ Cómo funciona · Bolsillo | Flash | guion-borrador | 1 | - | 2026-12-15 19:00 | "¿Por qué tu sueldo le cuesta más a la empresa?" con ejemplo numérico |

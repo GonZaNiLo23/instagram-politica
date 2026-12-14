@@ -15,4 +15,4 @@ Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0
 
 #consumo #rebajas #precios #Navidad #derechos #España
 
-Síguenos para estar informado
+👉 Síguenos para estar informado
