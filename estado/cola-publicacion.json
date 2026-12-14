@@ -1738,5 +1738,12 @@
     "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/116-coste-empresa-sueldo-v1.md CAMBIOS→literales aplicados y BOE leído · revisiones/videos/116-coste-empresa-sueldo-v1.md APROBADO test 9/10",
     "estado": "retirado",
     "nota": "Retirada por la persona usuaria el 2026-12-14 (cambio de rumbo: formato antiguo)"
+  },
+  {
+    "pieza": "am20261214-1726-alvise-canarias",
+    "version": "v1",
+    "hora": "2026-12-14T18:00:00.000Z",
+    "estado": "pendiente",
+    "aprobacion": "Al minuto horario: publicación directa sin revisores, autorizada por la persona usuaria el 2026-10-29 (respeta estado/vetos.md)"
   }
 ]
