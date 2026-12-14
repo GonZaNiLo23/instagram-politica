@@ -306,3 +306,5 @@
 - 2026-12-13T14:00:47.669Z · am20261213-1326-abascal-pluralismo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-13T18:00:50.074Z · 113-pagos-efectivo-1000 v2: PUBLICADA en Instagram https://www.instagram.com/reel/Dg5ePcGv_b7/
 - 2026-12-13T18:00:53.596Z · 113-pagos-efectivo-1000: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-14T12:30:52.140Z · 114-depositos-fgd-100000 v2: PUBLICADA en Instagram https://www.instagram.com/reel/Dg7dR1XNoyb/
+- 2026-12-14T12:30:55.247Z · 114-depositos-fgd-100000: TikTok en la bandeja de borradores (falta publicarlo desde la app)
