@@ -121,3 +121,4 @@
 - [nube, 2026-12-13] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 14-12 para produccion.yml; 110 en error IG (container), avisado.
 - 2026-12-13 produccion.yml: 2 piezas (114, 115) ~1 h 15; v1 de vídeo falló en ambas por marca/gancho y tercio inferior; pedir en el encargo gancho y≥350 (marca) y post ≤2.200 (114 salió con 2.349).
 - 2026-12-13: con 4 huecos ya cubiertos en la cola, comprobar cola y programado-hoy basta; no se lanzó ningún agente.
+- 2026-12-14: boe.es sí abre con curl desde produccion.yml (XML en /diario_boe/xml.php?id=...); leerlo directo desbloquea piezas 'a medias' de la rutina sin red.

@@ -1,0 +1,780 @@
+{
+  "plantilla": "flash",
+  "duracion": 35.38,
+  "portadaSegundo": 2.2,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "gancho",
+            "texto": "TU EMPRESA PAGA MÁS",
+            "y": 330,
+            "tamano": 104,
+            "en": -1
+          },
+          {
+            "tipo": "rotulo",
+            "texto": "2.000 € → 2.613 €+",
+            "y": 640,
+            "en": -1,
+            "tamano": 64
+          },
+          {
+            "tipo": "ejemploH",
+            "y": 740,
+            "en": -1
+          },
+          {
+            "tipo": "costeBarras",
+            "y": 880,
+            "tuEn": -1,
+            "baseEn": -1,
+            "gruesoEn": -1,
+            "restoEn": [
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "acciEn": -1,
+            "huecoEn": -1,
+            "sinTajada": true
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "2.000 € BRUTOS · 12 PAGAS",
+          "y": 330,
+          "tamano": 100,
+          "en": -1
+        },
+        {
+          "tipo": "ejemploH",
+          "y": 555,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿CUÁNTO PAGA TU EMPRESA?",
+          "y": 655,
+          "en": 2.34,
+          "tamano": 64
+        },
+        {
+          "tipo": "nominaCoste",
+          "y": 835,
+          "en": -0.3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Indefinido · 12 pagas (extras prorrateadas)",
+            "· Cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 4.46,
+      "fin": 9.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "TÚ: 130 € (6,5 %)",
+          "y": 330,
+          "en": 0.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EMPRESA: ¿?",
+          "y": 420,
+          "en": 3.1799999999999997,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploH",
+          "y": 785,
+          "en": -0.4
+        },
+        {
+          "tipo": "costeBarras",
+          "y": 880,
+          "tuEn": 0.3,
+          "baseEn": 2.98,
+          "qEn": 3.38
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Orden PJC/297/2026 · cálculo propio"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 9.66,
+      "fin": 14.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONTINGENCIAS COMUNES: 23,60 % = 472 €",
+          "y": 330,
+          "en": 0.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploH",
+          "y": 785,
+          "en": -0.4
+        },
+        {
+          "tipo": "costeBarras",
+          "y": 880,
+          "tuEn": -1,
+          "baseEn": -1,
+          "qEn": -1,
+          "gruesoEn": 2.1799999999999997
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fuente: BOE (Orden PJC/297/2026)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 14.34,
+      "fin": 18.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PARO 5,50 % · 110 €",
+          "y": 330,
+          "en": 0.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "FOGASA 0,20 % · 4 €",
+          "y": 410,
+          "en": 0.7,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "FORMACIÓN 0,60 % · 12 €",
+          "y": 490,
+          "en": 1.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "MEI 0,75 % · 15 €",
+          "y": 570,
+          "en": 1.7,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "= 141 €",
+          "y": 650,
+          "en": 2.5,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploH",
+          "y": 785,
+          "en": -0.4
+        },
+        {
+          "tipo": "costeBarras",
+          "y": 880,
+          "tuEn": -1,
+          "baseEn": -1,
+          "gruesoEn": -1,
+          "restoEn": [
+            0.15,
+            0.75,
+            1.25,
+            1.75
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 18.22,
+      "fin": 29.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2.000 + 613 = 2.613 € (AL MENOS)",
+          "y": 330,
+          "en": 0.1,
+          "tamano": 64,
+          "hasta": 3.5
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ACCIDENTES DE TRABAJO: ¿?",
+          "y": 330,
+          "en": 3.6,
+          "tamano": 64,
+          "hasta": 7.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "A TI: 1.870 € ANTES DE IRPF",
+          "y": 330,
+          "en": 7.5,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DIFERENCIA: 743 €",
+          "y": 520,
+          "en": 9.5,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploH",
+          "y": 785,
+          "en": -0.4
+        },
+        {
+          "tipo": "costeBarras",
+          "y": 880,
+          "baseEn": -1,
+          "gruesoEn": -1,
+          "restoEn": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "acciEn": 3.7,
+          "tuEn": 8,
+          "sinTajada": true,
+          "huecoEn": 9.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "IRPF = impuesto sobre la renta (retención)"
+          ],
+          "en": 7.6,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 29.38,
+      "fin": 35.38,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿LO HAS VISTO EN TU NÓMINA?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true,
+          "yFrase": 430,
+          "sinFuentes": true
+        },
+        {
+          "tipo": "nominaCoste",
+          "modo": "aporta",
+          "y": 660,
+          "en": 0.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Aportación de la empresa · Orden ESS/2098/2014"
+          ],
+          "en": 0.6,
+          "tamano": 36
+        }
+      ]
+    }
+  ],
+  "id": "116-coste-empresa-sueldo",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Imagina",
+      "inicio": 0,
+      "fin": 0.416
+    },
+    {
+      "t": "dos",
+      "inicio": 0.48,
+      "fin": 0.747
+    },
+    {
+      "t": "mil",
+      "inicio": 0.8,
+      "fin": 0.987
+    },
+    {
+      "t": "euros",
+      "inicio": 1.04,
+      "fin": 1.33
+    },
+    {
+      "t": "brutos",
+      "inicio": 1.36,
+      "fin": 1.7
+    },
+    {
+      "t": "al",
+      "inicio": 1.76,
+      "fin": 1.88
+    },
+    {
+      "t": "mes.",
+      "inicio": 1.92,
+      "fin": 2.44
+    },
+    {
+      "t": "¿Cuánto",
+      "inicio": 2.64,
+      "fin": 2.92
+    },
+    {
+      "t": "paga",
+      "inicio": 2.96,
+      "fin": 3.2
+    },
+    {
+      "t": "tu",
+      "inicio": 3.24,
+      "fin": 3.28
+    },
+    {
+      "t": "empresa",
+      "inicio": 3.36,
+      "fin": 3.68
+    },
+    {
+      "t": "por",
+      "inicio": 3.76,
+      "fin": 3.84
+    },
+    {
+      "t": "ti?",
+      "inicio": 3.92,
+      "fin": 4.32
+    },
+    {
+      "t": "Tú",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "t": "cotizas",
+      "inicio": 4.76,
+      "fin": 5.2
+    },
+    {
+      "t": "ciento",
+      "inicio": 5.24,
+      "fin": 5.52
+    },
+    {
+      "t": "treinta",
+      "inicio": 5.6,
+      "fin": 5.92
+    },
+    {
+      "t": "euros",
+      "inicio": 6,
+      "fin": 6.32
+    },
+    {
+      "t": "a",
+      "inicio": 6.36,
+      "fin": 6.4
+    },
+    {
+      "t": "la",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "t": "Seguridad",
+      "inicio": 6.56,
+      "fin": 6.96
+    },
+    {
+      "t": "Social.",
+      "inicio": 7.04,
+      "fin": 7.68
+    },
+    {
+      "t": "Ella,",
+      "inicio": 7.84,
+      "fin": 8.32
+    },
+    {
+      "t": "bastante",
+      "inicio": 8.48,
+      "fin": 8.96
+    },
+    {
+      "t": "más.",
+      "inicio": 9.04,
+      "fin": 9.36
+    },
+    {
+      "t": "El",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "t": "grueso",
+      "inicio": 9.92,
+      "fin": 10.24
+    },
+    {
+      "t": "es",
+      "inicio": 10.32,
+      "fin": 10.4
+    },
+    {
+      "t": "la",
+      "inicio": 10.44,
+      "fin": 10.48
+    },
+    {
+      "t": "cotización",
+      "inicio": 10.56,
+      "fin": 11.04
+    },
+    {
+      "t": "principal:",
+      "inicio": 11.12,
+      "fin": 12
+    },
+    {
+      "t": "cuatrocientos",
+      "inicio": 12.04,
+      "fin": 12.8
+    },
+    {
+      "t": "setenta",
+      "inicio": 12.88,
+      "fin": 13.2
+    },
+    {
+      "t": "y",
+      "inicio": 13.24,
+      "fin": 13.28
+    },
+    {
+      "t": "dos",
+      "inicio": 13.32,
+      "fin": 13.36
+    },
+    {
+      "t": "euros.",
+      "inicio": 13.52,
+      "fin": 14.32
+    },
+    {
+      "t": "Paro,",
+      "inicio": 14.44,
+      "fin": 14.72
+    },
+    {
+      "t": "formación",
+      "inicio": 14.8,
+      "fin": 15.36
+    },
+    {
+      "t": "y",
+      "inicio": 15.4,
+      "fin": 15.44
+    },
+    {
+      "t": "otros",
+      "inicio": 15.6,
+      "fin": 15.76
+    },
+    {
+      "t": "fondos",
+      "inicio": 15.8,
+      "fin": 16.08
+    },
+    {
+      "t": "suman",
+      "inicio": 16.4,
+      "fin": 16.64
+    },
+    {
+      "t": "ciento",
+      "inicio": 16.8,
+      "fin": 17.12
+    },
+    {
+      "t": "cuarenta",
+      "inicio": 17.2,
+      "fin": 17.56
+    },
+    {
+      "t": "y",
+      "inicio": 17.6,
+      "fin": 17.68
+    },
+    {
+      "t": "uno.",
+      "inicio": 17.76,
+      "fin": 18.24
+    },
+    {
+      "t": "Tu",
+      "inicio": 18.32,
+      "fin": 18.4
+    },
+    {
+      "t": "empresa",
+      "inicio": 18.6,
+      "fin": 18.8
+    },
+    {
+      "t": "paga",
+      "inicio": 18.88,
+      "fin": 19.04
+    },
+    {
+      "t": "al",
+      "inicio": 19.12,
+      "fin": 19.2
+    },
+    {
+      "t": "menos",
+      "inicio": 19.28,
+      "fin": 19.52
+    },
+    {
+      "t": "dos",
+      "inicio": 19.76,
+      "fin": 19.92
+    },
+    {
+      "t": "mil",
+      "inicio": 20,
+      "fin": 20.16
+    },
+    {
+      "t": "seiscientos",
+      "inicio": 20.24,
+      "fin": 20.88
+    },
+    {
+      "t": "trece.",
+      "inicio": 20.96,
+      "fin": 21.76
+    },
+    {
+      "t": "Falta",
+      "inicio": 21.84,
+      "fin": 22.08
+    },
+    {
+      "t": "la",
+      "inicio": 22.12,
+      "fin": 22.16
+    },
+    {
+      "t": "cotización",
+      "inicio": 22.24,
+      "fin": 22.8
+    },
+    {
+      "t": "por",
+      "inicio": 22.84,
+      "fin": 22.88
+    },
+    {
+      "t": "accidentes",
+      "inicio": 23,
+      "fin": 23.44
+    },
+    {
+      "t": "de",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "t": "trabajo:",
+      "inicio": 23.6,
+      "fin": 24.24
+    },
+    {
+      "t": "depende",
+      "inicio": 24.4,
+      "fin": 24.64
+    },
+    {
+      "t": "de",
+      "inicio": 24.68,
+      "fin": 24.72
+    },
+    {
+      "t": "la",
+      "inicio": 24.76,
+      "fin": 24.8
+    },
+    {
+      "t": "actividad.",
+      "inicio": 24.92,
+      "fin": 25.76
+    },
+    {
+      "t": "A",
+      "inicio": 25.8,
+      "fin": 25.84
+    },
+    {
+      "t": "ti",
+      "inicio": 25.92,
+      "fin": 26
+    },
+    {
+      "t": "te",
+      "inicio": 26.04,
+      "fin": 26.08
+    },
+    {
+      "t": "llegan",
+      "inicio": 26.16,
+      "fin": 26.56
+    },
+    {
+      "t": "mil",
+      "inicio": 26.64,
+      "fin": 26.72
+    },
+    {
+      "t": "ochocientos",
+      "inicio": 26.8,
+      "fin": 27.36
+    },
+    {
+      "t": "setenta,",
+      "inicio": 27.44,
+      "fin": 28.08
+    },
+    {
+      "t": "antes",
+      "inicio": 28.24,
+      "fin": 28.4
+    },
+    {
+      "t": "de",
+      "inicio": 28.44,
+      "fin": 28.48
+    },
+    {
+      "t": "impuestos.",
+      "inicio": 28.56,
+      "fin": 29.44
+    },
+    {
+      "t": "¿Lo",
+      "inicio": 29.48,
+      "fin": 29.6
+    },
+    {
+      "t": "has",
+      "inicio": 29.64,
+      "fin": 29.68
+    },
+    {
+      "t": "buscado",
+      "inicio": 29.76,
+      "fin": 30.08
+    },
+    {
+      "t": "en",
+      "inicio": 30.12,
+      "fin": 30.16
+    },
+    {
+      "t": "tu",
+      "inicio": 30.2,
+      "fin": 30.24
+    },
+    {
+      "t": "nómina?",
+      "inicio": 30.32,
+      "fin": 30.96
+    },
+    {
+      "t": "Debe",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "t": "aparecer.",
+      "inicio": 31.24,
+      "fin": 32.16
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 32.187,
+      "fin": 32.64
+    },
+    {
+      "t": "para",
+      "inicio": 32.72,
+      "fin": 32.88
+    },
+    {
+      "t": "estar",
+      "inicio": 33,
+      "fin": 33.12
+    },
+    {
+      "t": "informado.",
+      "inicio": 33.28,
+      "fin": 33.92
+    }
+  ]
+}

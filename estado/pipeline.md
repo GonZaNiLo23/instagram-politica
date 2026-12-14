@@ -247,6 +247,8 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-13 (produccion.yml):** 13-12 ya cubierto (112, 113); 14-12 cubierto (114 13:30, 115 19:00). Próximo número libre: 116. Informe en estado/informe-produccion-2026-12-13.md.
 | 108 | am-abascal-pluralismo | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-13 | am20261213-1326-abascal-pluralismo |
-| 116 | coste-empresa-sueldo | ⚙️ Cómo funciona · Bolsillo | Flash | guion con literales aplicados, BOE leído; vídeo en curso | 1 | - | 2026-12-15 19:00 (hueco) | v1 CAMBIOS (revisiones/guiones/116-…-v1.md): 7 literales pendientes + lectura directa de la Orden PJC/297/2026 (BOE-A-2026-7296, art. 4.a y art. 33.2): desempleo 5,50 % 2026 sin verificar, FOGASA 0,20/0,10 contradictorio. boe.es bloqueado por la red de la rutina en la nube; terminar en produccion.yml (red completa) |
+| 116 | coste-empresa-sueldo | ⚙️ Cómo funciona · Bolsillo | Flash | en cola 2026-12-15 19:00 | 1 | 1 | v1 APROBADO 9/10 |
 
 **2026-12-14 (rutina nocturna claude.ai, 03:14):** 14-12 cubierto (114, 115). 15-12: 110 reencolada a las 13:30; 19:00 vacío (116 a medias, boe.es bloqueado). Próximo número libre: 117. Informe en estado/informe-produccion-2026-12-14.md.
+
+**2026-12-14 (produccion.yml 08:31):** 14-12 cubierto (114, 115); 15-12 cubierto (110 13:30, 116 19:00). Próximo número libre: 117.

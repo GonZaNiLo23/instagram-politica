@@ -1724,5 +1724,12 @@
     "hora": "2026-12-15T13:30:00+01:00",
     "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/110-rebajas-precio-anterior-v1.md CAMBIOS→literales aplicados · revisiones/videos/110-rebajas-precio-anterior-v2.md APROBADO test 9/10 (reencolada tras error de contenedor IG del 12-12)",
     "estado": "pendiente"
+  },
+  {
+    "pieza": "116-coste-empresa-sueldo",
+    "version": "v1",
+    "hora": "2026-12-15T19:00:00+01:00",
+    "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/116-coste-empresa-sueldo-v1.md CAMBIOS→literales aplicados y BOE leído · revisiones/videos/116-coste-empresa-sueldo-v1.md APROBADO test 9/10",
+    "estado": "pendiente"
   }
 ]
