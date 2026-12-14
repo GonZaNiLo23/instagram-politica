@@ -252,4 +252,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-14 (rutina nocturna claude.ai, 03:14):** 14-12 cubierto (114, 115). 15-12: 110 reencolada a las 13:30; 19:00 vacío (116 a medias, boe.es bloqueado). Próximo número libre: 117. Informe en estado/informe-produccion-2026-12-14.md.
 
 **2026-12-14 (produccion.yml 08:31):** 14-12 cubierto (114, 115); 15-12 cubierto (110 13:30, 116 19:00). Próximo número libre: 117.
-| 117 | votos-sin-escano | Datos y mitos | Reel 50–80 s | guion-borrador | 0 | - | 2026-12-15 19:00 |
+| 117 | votos-sin-escano | Datos y mitos | Reel 75 s | guion-aprobado | 1 | - | 2026-12-15 19:00 |
