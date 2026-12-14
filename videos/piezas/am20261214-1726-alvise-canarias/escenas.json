@@ -1,0 +1,95 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 32.36,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 28.86,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 28.86,
+     "fundidoFin": 28.86
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "ALVISE PIDE DEBATE URGENTE SOBRE CANARIAS",
+     "fecha": "14 DIC",
+     "credito": "Vídeo: @alviseperez"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 3.0,
+       "texto": "Gracias, presidente. ¿Cómo es posible que"
+      },
+      {
+       "inicio": 3.0,
+       "fin": 5.3,
+       "texto": "Canarias no esté en este orden del día"
+      },
+      {
+       "inicio": 5.3,
+       "fin": 8.1,
+       "texto": "del último pleno del año, cuando en noviembre"
+      },
+      {
+       "inicio": 8.1,
+       "fin": 12.4,
+       "texto": "han llegado a las islas por mar 15.754 personas?"
+      },
+      {
+       "inicio": 12.4,
+       "fin": 15.4,
+       "texto": "A El Hierro ha llegado más gente de la que vive en la isla,"
+      },
+      {
+       "inicio": 15.4,
+       "fin": 18.5,
+       "texto": "se calcula más de 100 muertos y un nuevo récord histórico."
+      },
+      {
+       "inicio": 18.5,
+       "fin": 22.4,
+       "texto": "Presidente, uno de los muertos es un bebé de dos años tan solo"
+      },
+      {
+       "inicio": 22.4,
+       "fin": 24.9,
+       "texto": "¿Y qué hacen sus excelentísimas señorías"
+      },
+      {
+       "inicio": 24.9,
+       "fin": 28.86,
+       "texto": "aparte de 12.000 euros y abandonar este pleno para irse al mercadillo?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 28.86,
+   "fin": 32.36,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Alvise pide en Estrasburgo debatir la crisis migratoria canaria",
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}

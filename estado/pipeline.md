@@ -253,3 +253,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-14 (produccion.yml 08:31):** 14-12 cubierto (114, 115); 15-12 cubierto (110 13:30, 116 19:00). Próximo número libre: 117.
 | 117 | votos-sin-escano | Datos y mitos | Reel 75 s | guion-aprobado | 1 | - | 2026-12-15 19:00 |
+| 109 | am-alvise-canarias | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-14 | am20261214-1726-alvise-canarias |
