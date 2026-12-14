@@ -1,4 +1,19 @@
-# Ganchos y temas (reformulación del 2026-11-01)
+# Ganchos y temas (reformulación del 2026-11-01; cambio de rumbo del 2026-12-14)
+
+## ⚠️ Cambio de rumbo del 2026-12-14 (manda sobre todo lo de abajo cuando choque)
+La persona usuaria: "no está funcionando, cambia cómo haces los vídeos". Datos de Instagram (API, 216 Reels, mediana de visualizaciones por semana):
+- Semanas del 19-10 y 26-10: **mediana 1.742 y 703**. Las mejores: D'Hondt (8.865; 38,8 s de tiempo medio), mesa electoral (5.920), el partido que se quedó en 11 escaños (3.636), ¿por qué 350 diputados? (3.456), Abascal y la remigración (2.983), cambio de hora (2.362). Política e instituciones con una contradicción, 60–80 s, una explicación que se construye.
+- Desde el 2-11 (producción en serie, 3–5 Reels al día, giro a «bolsillo/cómo funciona» de 30 s: MEI, garantía, cesta de Navidad, depósitos): **mediana 187 → 140 → 136 → 134 → 115**, 5–6 s de tiempo medio, 0 seguidores en la última semana.
+- Parte de octubre fue la campaña del 29-N y el empujón de cuenta nueva, pero la caída coincide con el cambio de temas, de duración y de volumen. La comparación «113 frente a 112» de la última semana (221 frente a 115) es ruido al lado de esto.
+
+**Reglas nuevas:**
+1. **Temas: política, no consumo.** La cuenta es de política. Cada pieza trabajada necesita un **actor político con nombre** (Gobierno, partido, ministro, Congreso, tribunal, UE) o un **mecanismo electoral/institucional con una contradicción** (tipo D'Hondt, 350 diputados, mesa electoral, cambio de hora). Fuera: lo de consumo o trámite sin decisión política (garantías, rebajas, cestas, Bizum, depósitos, multas de tráfico, reclamaciones de viajes, cotizaciones explicadas como lección). Un tema de bolsillo solo entra si hay una decisión política detrás y se nombra a quien la tomó («El Gobierno sube el MEI: esto te quita de la nómina»).
+2. **Una pieza trabajada al día, no dos o tres.** Mejor una que se vea entera que tres de 115 visualizaciones. Se publica a las 19:00 (hora de Madrid).
+3. **Duración 50–80 s** con una historia que avanza (planteamiento → mecanismo → giro → cierre), no 30 s de rótulos. Se acaba el formato «flash» de 30 s en las piezas trabajadas.
+4. **Imagen real en los 2 primeros segundos** (cara del protagonista, el hemiciclo, el lugar de los hechos; licencias de `estilo/guia-estilo.md`), con el gancho escrito grande encima. El fondo crema con iconos planos no puede abrir el vídeo.
+5. **Menos diapositivas de texto, más una sola pieza visual que se mueve** (un hemiciclo que se llena, una barra que crece, un mapa): cada plano tiene que cambiar algo en pantalla al menos cada 2 s; nada de rótulo quieto con voz encima.
+6. **Para decidir qué funciona, se compara con todo el historial de la cuenta** (mediana de las 30 mejores y de octubre), no solo con la semana anterior: lo que saque menos de 500 visualizaciones a 48 h no es «lo que funciona», aunque gane a sus vecinas.
+Evaluación: 2026-12-28 (mediana a 48 h de las piezas nuevas frente a las 20 anteriores; objetivo ≥ 400 y tiempo medio ≥ 12 s).
 
 Lo leen `buscador-temas`, `guionista`, `revisor-guion`, `generador-video` y `revisor-video`. Sustituye a las fórmulas de gancho anteriores. **No toca el rigor:** el gancho y el tema tienen que ser verdad tal cual suenan (§7 del planificador); lo que cambia es el orden y el ángulo.
 

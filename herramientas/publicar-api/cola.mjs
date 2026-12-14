@@ -1,5 +1,7 @@
 // Publica en Instagram las piezas de estado/cola-publicacion.json cuya hora ha llegado (lo ejecuta GitHub Actions cada 15 min).
-// Uso: node herramientas/publicar-api/cola.mjs [--prueba]
+// Uso: node herramientas/publicar-api/cola.mjs [--prueba] [--solo-am | --sin-am]
+//   --solo-am: solo piezas Al minuto (am…), lo usa render.yml; --sin-am: todo menos Al minuto, lo usa publicar.yml.
+//   Así cada pieza tiene un único flujo que la publica (antes los dos podían publicar la misma: duplicados).
 // Cada entrada: {"pieza": "NNN-slug", "version": "v1", "hora": "2026-10-30T19:00:00+01:00", "aprobacion": "<cita o regla>",
 //               "estado": "pendiente"}. Al publicarse pasa a "publicado" (con id y enlace); si falla, a "error".
 // Reglas de seguridad (CLAUDE.md, Convenciones):
@@ -20,6 +22,8 @@ const colaF = path.join(RAIZ, 'estado', 'cola-publicacion.json');
 const vetosF = path.join(RAIZ, 'estado', 'vetos.md');
 const registroF = path.join(RAIZ, 'estado', 'registro-publicacion.md');
 const prueba = process.argv.includes('--prueba');
+const soloAm = process.argv.includes('--solo-am');
+const sinAm = process.argv.includes('--sin-am');
 if (!fs.existsSync(colaF)) { console.log('Sin cola de publicación'); process.exit(0); }
 
 const cola = JSON.parse(fs.readFileSync(colaF, 'utf8'));
@@ -29,6 +33,20 @@ const vetada = (p) => vetos.some((l) => l.includes(p));
 const registro = (t) => fs.appendFileSync(registroF, `- ${new Date().toISOString()} · ${t}\n`);
 const ahora = Date.now();
 let cambios = 0;
+
+// Red de seguridad contra duplicados (2026-12-14): si en las últimas 12 h ya hay en Instagram un Reel con el mismo
+// comienzo de texto, la pieza ya salió (otra ejecución la publicó) y no se vuelve a subir.
+async function yaPublicado(texto) {
+  const {IG_USER_ID: u, IG_ACCESS_TOKEN: t, GRAPH_VERSION: g} = process.env;
+  if (!u || !t) return null;
+  try {
+    const r = await fetch(`https://graph.facebook.com/${g || 'v23.0'}/${u}/media?fields=id,caption,timestamp,permalink&limit=15&access_token=${t}`);
+    const j = await r.json();
+    const clave = (x) => (x || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    const k = clave(texto);
+    return (j.data || []).find((m) => Date.now() - Date.parse(m.timestamp) < 12 * 36e5 && clave(m.caption) === k) || null;
+  } catch { return null; }
+}
 
 function textoPost(pieza) {
   const f = path.join(RAIZ, 'publicado', `${pieza}.md`);
@@ -52,12 +70,20 @@ function video(pieza, version) {
 
 for (const e of cola) {
   if (e.estado !== 'pendiente') continue;
+  const esAm = e.pieza.startsWith('am');
+  if ((soloAm && !esAm) || (sinAm && esAm)) continue;
   const hora = Date.parse(e.hora);
   if (!e.aprobacion) { e.estado = 'error'; e.error = 'sin aprobación'; registro(`${e.pieza}: NO publicada, sin aprobación`); cambios++; continue; }
   if (vetada(e.pieza)) { e.estado = 'vetado'; registro(`${e.pieza}: vetada en estado/vetos.md, no se publica`); cambios++; continue; }
   if (!(hora <= ahora)) continue;
   if (ahora - hora > 3 * 36e5) { e.estado = 'caducado'; registro(`${e.pieza}: más de 3 h de retraso, no se publica (revisar y reprogramar)`); cambios++; continue; }
   try {
+    const previo = prueba ? null : await yaPublicado(fs.readFileSync(textoPost(e.pieza), 'utf8'));
+    if (previo) {
+      Object.assign(e, {estado: 'publicado', id: previo.id, enlace: previo.permalink, publicado_en: previo.timestamp, nota: 'ya estaba en Instagram: no se repite'});
+      registro(`${e.pieza} ${e.version}: ya estaba publicada en Instagram (${previo.permalink}); no se vuelve a subir`);
+      cambios++; continue;
+    }
     const args = [path.join(RAIZ, 'herramientas', 'publicar-api', 'instagram.mjs'), 'reel', video(e.pieza, e.version), `--texto=${textoPost(e.pieza)}`];
     if (e.portada_ms) args.push(`--portada-ms=${e.portada_ms}`);
     if (prueba) args.push('--prueba');

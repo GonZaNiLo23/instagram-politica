@@ -26,6 +26,7 @@ Agrupa en un solo Bash los comandos sin imágenes de los pasos 1–3 (cada turno
 
 ## Criterios
 **Bloqueantes:**
+- **Cambio de rumbo (2026-12-14):** CAMBIOS si los 2 primeros segundos no son imagen real con el gancho grande, si hay más de 2 s seguidos sin cambio en pantalla o si una pieza trabajada dura menos de 50 s (`estilo/ganchos-y-temas.md`).
 - Cualquier dato, cifra, nombre o rótulo distinto del guion aprobado (o una errata).
 - Gráficos que manipulen (ejes truncados sin aviso, escalas engañosas), aunque favorezcan a nuestra línea.
 - Opinión en el vídeo (desde el 2026-10-20 son solo informativos); burlas o iconos humillantes sobre personas; fotos sin licencia libre o sin crédito; deepfakes.

@@ -27,6 +27,7 @@ Al terminar, añade a `memoria/buscador-temas.md` hasta 3 líneas útiles (p. ej
 Usa siempre la fecha actual en las búsquedas. Busca varias veces con formulaciones distintas para no quedarte con un solo enfoque o un solo medio.
 
 ## Criterios de valoración (puntúa cada tema de 1 a 5)
+- **Cambio de rumbo (2026-12-14):** solo temas de política (actor con nombre o mecanismo institucional con contradicción). Fuera consumo y trámites sin decisión política (garantías, rebajas, Bizum, depósitos, reclamaciones). Ver `estilo/ganchos-y-temas.md`.
 - **Interés:** ¿la gente se lo pregunta? ¿hay conversación?
 - **Explicabilidad:** ¿se entiende en 90 s con 1–2 gráficos?
 - **Visual:** ¿se presta a animación (mapas, escaños, líneas de tiempo, cifras)?

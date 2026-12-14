@@ -31,10 +31,13 @@ jobs:
       - name: ¿Hay algo que publicar?
         id: hay
         run: |
+          # Siempre la cola más reciente: una ejecución que esperó en fila trae la copia de cuando se lanzó,
+          # con piezas ya publicadas aún "pendientes" (causa de los Reels duplicados hasta el 2026-12-14)
+          git fetch -q origin main && git reset -q --hard origin/main
           # Lanzado por el radar horario (al-minuto.yml): si no toca nada aún pero sí en menos de 130 min, espera a la hora en punto
-          espera=$(node -e 'const c=require("./estado/cola-publicacion.json");const p=c.filter(e=>e.estado==="pendiente");const ya=p.some(e=>Date.parse(e.hora)<=Date.now());const f=p.filter(e=>!e.pieza.startsWith("am")).map(e=>Date.parse(e.hora)-Date.now()).filter(d=>d>0&&d<=7800e3);console.log(ya||!f.length?0:Math.ceil(Math.min(...f)/1000)+5)' 2>/dev/null || echo 0)
-          if [ "$espera" != "0" ]; then echo "Espero $espera s a la hora de publicación"; sleep "$espera"; git pull -q --rebase; fi
-          n=$(node -e 'const c=require("./estado/cola-publicacion.json");console.log(c.filter(e=>e.estado==="pendiente"&&Date.parse(e.hora)<=Date.now()).length)' 2>/dev/null || echo 0)
+          espera=$(node -e 'const c=require("./estado/cola-publicacion.json");const p=c.filter(e=>e.estado==="pendiente");const ya=p.filter(e=>!e.pieza.startsWith("am")).some(e=>Date.parse(e.hora)<=Date.now());const f=p.filter(e=>!e.pieza.startsWith("am")).map(e=>Date.parse(e.hora)-Date.now()).filter(d=>d>0&&d<=7800e3);console.log(ya||!f.length?0:Math.ceil(Math.min(...f)/1000)+5)' 2>/dev/null || echo 0)
+          if [ "$espera" != "0" ]; then echo "Espero $espera s a la hora de publicación"; sleep "$espera"; git fetch -q origin main && git reset -q --hard origin/main; fi
+          n=$(node -e 'const c=require("./estado/cola-publicacion.json");console.log(c.filter(e=>e.estado==="pendiente"&&!e.pieza.startsWith("am")&&Date.parse(e.hora)<=Date.now()).length)' 2>/dev/null || echo 0)
           echo "n=$n" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v4
@@ -54,7 +57,9 @@ jobs:
           TIKTOK_DIRECTO: ${{ vars.TIKTOK_DIRECTO }}
           PRUEBA: ${{ inputs.prueba && '--prueba' || '' }}
         run: |
-          node herramientas/publicar-api/cola.mjs $PRUEBA
+          git fetch -q origin main && git reset -q --hard origin/main
+          # Las de Al minuto (am…) las publica solo render.yml
+          node herramientas/publicar-api/cola.mjs --sin-am $PRUEBA
           git config user.name "publicador-nube"
           git config user.email "publicador-nube@users.noreply.github.com"
           git add estado/cola-publicacion.json estado/registro-publicacion.md 2>/dev/null || true
