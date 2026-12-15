@@ -146,7 +146,7 @@ esc(b7, b7b, {fondo: 'crema'}, [
 const bTiene = S(iJuntsTiene);
 const b8 = S(iCasi);
 esc(b7b, b8, {fondo: 'crema'}, [
-  rot('SALF 462.618 > JUNTS 428.895', 330, 0.05, {hasta: rel(b7b, iJuntsTiene) - 0.1}),
+  rot('SALF > JUNTS', 330, 0.05, {hasta: rel(b7b, iJuntsTiene) - 0.1}),
   rot('JUNTS: 5 diputados', 330, rel(b7b, iJuntsTiene) - 0.05),
   {tipo: 'barras117', max: 500000, y0: 620, filas: [
     {etiqueta: 'SALF', valor: 462618, texto: '462.618', color: GRIS, en: 0.3},

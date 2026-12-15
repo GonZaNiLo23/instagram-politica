@@ -1,6 +1,6 @@
 {
   "plantilla": "estandar",
-  "duracion": 80.55,
+  "duracion": 74.29,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -55,7 +55,7 @@
   "escenas": [
     {
       "inicio": 0,
-      "fin": 4.16,
+      "fin": 5.5,
       "fondo": "crema",
       "componentes": [
         {
@@ -66,7 +66,7 @@
             1.05,
             1.32
           ],
-          "dur": 4.66,
+          "dur": 6,
           "velo": 0.45,
           "foco": "50% 40%",
           "en": -1,
@@ -95,7 +95,7 @@
           "y": 600,
           "tamano": 120,
           "color": "#F4EFE6",
-          "en": 2.17
+          "en": 2.77
         },
         {
           "tipo": "hemi117",
@@ -103,15 +103,15 @@
           "y": 1130,
           "radio": 380,
           "color": "#F4EFE6",
-          "en": 3,
+          "en": 4.140000000000001,
           "dur": 1.2,
           "vivo": false
         }
       ]
     },
     {
-      "inicio": 4.16,
-      "fin": 7.26,
+      "inicio": 5.5,
+      "fin": 7.9,
       "fondo": "crema",
       "componentes": [
         {
@@ -144,8 +144,8 @@
       ]
     },
     {
-      "inicio": 7.26,
-      "fin": 11.9,
+      "inicio": 7.9,
+      "fin": 13.26,
       "fondo": "crema",
       "componentes": [
         {
@@ -154,13 +154,13 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 1.5399999999999998
+          "hasta": 1.5999999999999999
         },
         {
           "tipo": "rotulo",
           "texto": "±129.000 votos · 2 diputados",
           "y": 330,
-          "en": 1.5899999999999999,
+          "en": 1.65,
           "tamano": 64
         },
         {
@@ -181,7 +181,7 @@
               "valor": 129000,
               "texto": "±129.000",
               "color": "#14213D",
-              "en": 1.64,
+              "en": 1.7,
               "asientos": 2
             }
           ]
@@ -194,15 +194,15 @@
             "x": 300,
             "y": 1000,
             "esc": 0.4,
-            "en": 2.2399999999999998,
+            "en": 2.3,
             "luz": [
               {
                 "grupo": "palmas",
-                "en": 3.44
+                "en": 3.5
               },
               {
                 "grupo": "tenerife",
-                "en": 3.84
+                "en": 3.9000000000000004
               }
             ]
           }
@@ -210,8 +210,8 @@
       ]
     },
     {
-      "inicio": 11.9,
-      "fin": 22.74,
+      "inicio": 13.26,
+      "fin": 23.02,
       "fondo": "crema",
       "componentes": [
         {
@@ -220,7 +220,7 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 4.260000000000001
+          "hasta": 4.32
         },
         {
           "tipo": "foto",
@@ -235,31 +235,31 @@
             1.04,
             1.16
           ],
-          "dur": 4.46,
+          "dur": 4.52,
           "en": 0.1,
-          "hasta": 4.260000000000001,
+          "hasta": 4.32,
           "credito": "Foto: Yann Droneaud, CC BY-SA 2.0"
         },
         {
           "tipo": "rotulo",
           "texto": "LOREG art. 163.1: barrera del 3 %",
           "y": 330,
-          "en": 4.3100000000000005,
+          "en": 4.37,
           "tamano": 64,
-          "hasta": 6.58
+          "hasta": 6.5600000000000005
         },
         {
           "tipo": "rotulo",
           "texto": "3 % de los votos válidos",
           "y": 330,
-          "en": 6.63,
+          "en": 6.61,
           "tamano": 64
         },
         {
           "tipo": "rotulo",
           "texto": "de la provincia",
           "y": 410,
-          "en": 6.63,
+          "en": 6.61,
           "tamano": 64
         },
         {
@@ -267,13 +267,13 @@
           "x": 520,
           "y": 540,
           "sc": 0.36,
-          "en": 4.260000000000001,
+          "en": 4.32,
           "partir": {
-            "en": 4.760000000000001,
+            "en": 4.82,
             "dur": 1.2
           },
           "puntos": {
-            "en": 6.68,
+            "en": 6.66,
             "dur": 1.8,
             "color": "#F2B134"
           }
@@ -281,8 +281,8 @@
       ]
     },
     {
-      "inicio": 22.74,
-      "fin": 27.38,
+      "inicio": 23.02,
+      "fin": 26.82,
       "fondo": "crema",
       "componentes": [
         {
@@ -313,8 +313,8 @@
       ]
     },
     {
-      "inicio": 27.38,
-      "fin": 31.25,
+      "inicio": 26.82,
+      "fin": 29.86,
       "fondo": "crema",
       "componentes": [
         {
@@ -364,8 +364,8 @@
       ]
     },
     {
-      "inicio": 31.25,
-      "fin": 34.74,
+      "inicio": 29.86,
+      "fin": 32.5,
       "fondo": "crema",
       "componentes": [
         {
@@ -385,14 +385,14 @@
               "valor": 1.49,
               "texto": "1,49 %",
               "en": -1,
-              "grisEn": 3.19
+              "grisEn": 2.3400000000000003
             },
             {
               "etiqueta": "LAS PALMAS",
               "valor": 2.85,
               "texto": "2,85 %",
               "en": 0.4,
-              "grisEn": 3.19
+              "grisEn": 2.3400000000000003
             }
           ],
           "linea": {
@@ -423,8 +423,8 @@
       ]
     },
     {
-      "inicio": 34.74,
-      "fin": 44.42,
+      "inicio": 32.5,
+      "fin": 41.74,
       "fondo": "crema",
       "componentes": [
         {
@@ -433,21 +433,21 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 3.1
+          "hasta": 2.6799999999999997
         },
         {
           "tipo": "rotulo",
           "texto": "LAS PALMAS · para entrar: > 60.545 votos",
           "y": 330,
-          "en": 3.1500000000000004,
+          "en": 2.73,
           "tamano": 64,
-          "hasta": 8.51
+          "hasta": 7.48
         },
         {
           "tipo": "rotulo",
           "texto": "SALF: 18.102",
           "y": 330,
-          "en": 8.559999999999999,
+          "en": 7.53,
           "tamano": 64
         },
         {
@@ -460,13 +460,13 @@
               "valor": 18102,
               "texto": "18.102",
               "color": "#B4BBC8",
-              "en": 8.61
+              "en": 7.58
             }
           ],
           "linea": {
             "valor": 60545,
             "etiqueta": "60.545",
-            "en": 3.2
+            "en": 2.78
           }
         },
         {
@@ -480,7 +480,7 @@
             "luz": [
               {
                 "grupo": "palmas",
-                "en": 3.2
+                "en": 2.78
               }
             ]
           }
@@ -495,8 +495,8 @@
       ]
     },
     {
-      "inicio": 44.42,
-      "fin": 54.09,
+      "inicio": 41.74,
+      "fin": 49.5,
       "fondo": "crema",
       "componentes": [
         {
@@ -505,21 +505,21 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 4.640000000000001
+          "hasta": 3.6799999999999997
         },
         {
           "tipo": "rotulo",
           "texto": "TENERIFE: 59.442 votos → 1 diputado",
           "y": 330,
-          "en": 4.69,
+          "en": 3.73,
           "tamano": 64,
-          "hasta": 7.74
+          "hasta": 6
         },
         {
           "tipo": "rotulo",
           "texto": "Misma provincia, mismo reparto",
           "y": 330,
-          "en": 7.79,
+          "en": 6.05,
           "tamano": 64
         },
         {
@@ -549,7 +549,7 @@
               "valor": 59442,
               "texto": "59.442",
               "color": "#14213D",
-              "en": 4.74,
+              "en": 3.78,
               "asientos": 1
             }
           ],
@@ -566,8 +566,8 @@
       ]
     },
     {
-      "inicio": 54.09,
-      "fin": 56.8,
+      "inicio": 49.5,
+      "fin": 51.46,
       "fondo": "crema",
       "componentes": [
         {
@@ -600,23 +600,23 @@
       ]
     },
     {
-      "inicio": 56.8,
-      "fin": 59.13,
+      "inicio": 51.46,
+      "fin": 54.62,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "rotulo",
-          "texto": "SALF 462.618 > JUNTS 428.895",
+          "texto": "SALF > JUNTS",
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 0.78
+          "hasta": 1.0799999999999998
         },
         {
           "tipo": "rotulo",
           "texto": "JUNTS: 5 diputados",
           "y": 330,
-          "en": 0.83,
+          "en": 1.13,
           "tamano": 64
         },
         {
@@ -651,8 +651,8 @@
       ]
     },
     {
-      "inicio": 59.13,
-      "fin": 63.38,
+      "inicio": 54.62,
+      "fin": 58.06,
       "fondo": "crema",
       "componentes": [
         {
@@ -672,7 +672,7 @@
             {
               "n": "Barcelona",
               "color": "#F2B134",
-              "en": 3.38
+              "en": 2.26
             }
           ],
           "puntos": {
@@ -691,8 +691,8 @@
       ]
     },
     {
-      "inicio": 63.38,
-      "fin": 72.67,
+      "inicio": 58.06,
+      "fin": 66.27,
       "fondo": "crema",
       "componentes": [
         {
@@ -733,8 +733,8 @@
       ]
     },
     {
-      "inicio": 72.67,
-      "fin": 77.71,
+      "inicio": 66.27,
+      "fin": 71.3,
       "fondo": "crema",
       "componentes": [
         {
@@ -763,8 +763,8 @@
       ]
     },
     {
-      "inicio": 77.71,
-      "fin": 80.55,
+      "inicio": 71.3,
+      "fin": 74.29,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
