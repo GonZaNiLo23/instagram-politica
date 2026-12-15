@@ -89,3 +89,4 @@
 - 2026-12-14T17:40:46Z · am20261214-1726-alvise-canarias v1 · OK · ffprobe: h264 1080x1920 @30/1 · 32.50 s (objetivo 32.36 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-15T02:27:18Z · 117-votos-sin-escano v1 · OK · ffprobe: h264 1080x1920 @30/1 · 80.57 s (objetivo 80.55 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-15T02:31:59Z · 117-votos-sin-escano v2 · OK · ffprobe: h264 1080x1920 @30/1 · 74.30 s (objetivo 74.29 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-12-15T02:38:57Z · 117-votos-sin-escano v3 · OK · ffprobe: h264 1080x1920 @30/1 · 74.60 s (objetivo 74.59 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
