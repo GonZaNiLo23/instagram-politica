@@ -87,3 +87,4 @@
 - 2026-12-10T15:38:11Z · am20261210-1526-vox-responde-garamendi v1 · OK · ffprobe: h264 1080x1920 @30/1 · 36.63 s (objetivo 36.56 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-13T13:35:55Z · am20261213-1326-abascal-pluralismo v1 · OK · ffprobe: h264 1080x1920 @30/1 · 27.30 s (objetivo 27.22 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-14T17:40:46Z · am20261214-1726-alvise-canarias v1 · OK · ffprobe: h264 1080x1920 @30/1 · 32.50 s (objetivo 32.36 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-12-15T02:27:18Z · 117-votos-sin-escano v1 · OK · ffprobe: h264 1080x1920 @30/1 · 80.57 s (objetivo 80.55 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
