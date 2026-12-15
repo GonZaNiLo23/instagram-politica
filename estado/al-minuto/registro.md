@@ -574,3 +574,4 @@
 - 2026-12-14 17:26 UTC (publicación 18:00 Madrid, radar generado 17:28Z) · 4 · @alviseperez (ig-18158066578540499, Alvise pide en el pleno del PE incluir Canarias, tramo 5,07–33,93 s; viral 618,1; subtítulos cotejados con la transcripción (nombres corregidos: Canarias, El Hierro; «irse al mercadillo» según el texto del reel); cifras y hechos atribuidos a Alvise, sin acusaciones) · publicado am20261214-1726-alvise-canarias
 - 2026-12-14 17:26 UTC · 3 · @vox_es (ig-18006418197012952, Abascal en Atreju, 114 s; viral 64,6) · descartado: un envío por hora; mismo tema publicado el 13-12 (Atreju)
 - 2026-12-14 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:30Z con 0 candidatos); sin publicación.
+- 2026-12-15 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
