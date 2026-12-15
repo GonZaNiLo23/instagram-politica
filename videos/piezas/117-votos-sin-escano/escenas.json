@@ -1,0 +1,780 @@
+{
+  "plantilla": "estandar",
+  "duracion": 80.55,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 45,
+  "musica": {
+    "pista": "investigations.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "crema",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "zoom": [
+              1.08,
+              1.08
+            ],
+            "dur": 0.01,
+            "velo": 0.5,
+            "foco": "50% 40%",
+            "en": -1,
+            "credito": "Foto: JJ Merelo, CC BY-SA 2.0",
+            "sobre": "oscuro"
+          },
+          {
+            "tipo": "gancho",
+            "texto": "+460.000 VOTOS",
+            "y": 350,
+            "tamano": 96,
+            "color": "#F4EFE6",
+            "en": -1
+          },
+          {
+            "tipo": "gancho",
+            "texto": "0 DIPUTADOS",
+            "y": 520,
+            "tamano": 120,
+            "color": "#F4EFE6",
+            "en": -1
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.16,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "zoom": [
+            1.05,
+            1.32
+          ],
+          "dur": 4.66,
+          "velo": 0.45,
+          "foco": "50% 40%",
+          "en": -1,
+          "credito": "Foto: JJ Merelo, CC BY-SA 2.0",
+          "notas": [
+            "Interior, escrutinio provisional 29-N"
+          ],
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "contador",
+          "prefijo": "+",
+          "hasta": 460000,
+          "en": -1,
+          "espera": 0.1,
+          "dur": 1.1,
+          "etiqueta": "VOTOS",
+          "y": 350,
+          "tamano": 150,
+          "izq": 60,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "0 DIPUTADOS",
+          "y": 600,
+          "tamano": 120,
+          "color": "#F4EFE6",
+          "en": 2.17
+        },
+        {
+          "tipo": "hemi117",
+          "x": 540,
+          "y": 1130,
+          "radio": 380,
+          "color": "#F4EFE6",
+          "en": 3,
+          "dur": 1.2,
+          "vivo": false
+        }
+      ]
+    },
+    {
+      "inicio": 4.16,
+      "fin": 7.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SE ACABÓ LA FIESTA (SALF)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "0 diputados",
+          "y": 500,
+          "en": 0.9,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi117",
+          "x": 540,
+          "y": 1080,
+          "radio": 400,
+          "en": 0.1,
+          "dur": 1,
+          "vacio": {
+            "desde": 150,
+            "cuenta": 12,
+            "en": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "inicio": 7.26,
+      "fin": 11.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "COALICIÓN CANARIA–PRIMERO CANARIAS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.5399999999999998
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "±129.000 votos · 2 diputados",
+          "y": 330,
+          "en": 1.5899999999999999,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras117",
+          "max": 500000,
+          "y0": 620,
+          "en": 0,
+          "filas": [
+            {
+              "etiqueta": "SALF",
+              "valor": 460000,
+              "texto": "+460.000",
+              "color": "#14213D",
+              "en": 0.3
+            },
+            {
+              "etiqueta": "CC",
+              "valor": 129000,
+              "texto": "±129.000",
+              "color": "#14213D",
+              "en": 1.64,
+              "asientos": 2
+            }
+          ]
+        },
+        {
+          "tipo": "mapa117",
+          "peninsula": false,
+          "vivo": true,
+          "canarias": {
+            "x": 300,
+            "y": 1000,
+            "esc": 0.4,
+            "en": 2.2399999999999998,
+            "luz": [
+              {
+                "grupo": "palmas",
+                "en": 3.44
+              },
+              {
+                "grupo": "tenerife",
+                "en": 3.84
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "inicio": 11.9,
+      "fin": 22.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CE art. 68.2: provincia",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.260000000000001
+        },
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "rect",
+          "x": 495,
+          "y": 820,
+          "ancho": 880,
+          "alto": 440,
+          "foco": "50% 40%",
+          "zoom": [
+            1.04,
+            1.16
+          ],
+          "dur": 4.46,
+          "en": 0.1,
+          "hasta": 4.260000000000001,
+          "credito": "Foto: Yann Droneaud, CC BY-SA 2.0"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LOREG art. 163.1: barrera del 3 %",
+          "y": 330,
+          "en": 4.3100000000000005,
+          "tamano": 64,
+          "hasta": 6.58
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "3 % de los votos válidos",
+          "y": 330,
+          "en": 6.63,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "de la provincia",
+          "y": 410,
+          "en": 6.63,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapa117",
+          "x": 520,
+          "y": 540,
+          "sc": 0.36,
+          "en": 4.260000000000001,
+          "partir": {
+            "en": 4.760000000000001,
+            "dur": 1.2
+          },
+          "puntos": {
+            "en": 6.68,
+            "dur": 1.8,
+            "color": "#F2B134"
+          }
+        }
+      ]
+    },
+    {
+      "inicio": 22.74,
+      "fin": 27.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quien no llega al 3 %, fuera",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapa117",
+          "x": 520,
+          "y": 540,
+          "sc": 0.36,
+          "en": -1,
+          "partir": {
+            "en": -1,
+            "dur": 0.01
+          },
+          "resalta": [
+            {
+              "n": "Madrid",
+              "color": "#F2B134",
+              "en": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 27.38,
+      "fin": 31.25,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "MADRID · SALF 1,49 % (62.033 votos)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras117",
+          "max": 4,
+          "y0": 620,
+          "filas": [
+            {
+              "etiqueta": "MADRID",
+              "valor": 1.49,
+              "texto": "1,49 %",
+              "en": 0.3
+            }
+          ],
+          "linea": {
+            "valor": 3,
+            "etiqueta": "3 %",
+            "en": 0.8
+          }
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 540,
+          "y": 1000,
+          "tamano": 80,
+          "angulo": -6,
+          "en": 1,
+          "suave": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Interior, provisional (sin voto CERA)"
+          ],
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 31.25,
+      "fin": 34.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LAS PALMAS · SALF 2,85 % (18.102)",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras117",
+          "max": 4,
+          "y0": 620,
+          "filas": [
+            {
+              "etiqueta": "MADRID",
+              "valor": 1.49,
+              "texto": "1,49 %",
+              "en": -1,
+              "grisEn": 3.19
+            },
+            {
+              "etiqueta": "LAS PALMAS",
+              "valor": 2.85,
+              "texto": "2,85 %",
+              "en": 0.4,
+              "grisEn": 3.19
+            }
+          ],
+          "linea": {
+            "valor": 3,
+            "etiqueta": "3 %",
+            "en": -1
+          }
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 540,
+          "y": 1000,
+          "tamano": 80,
+          "angulo": -6,
+          "en": -1,
+          "suave": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Interior, provisional (sin voto CERA)"
+          ],
+          "en": -1
+        }
+      ]
+    },
+    {
+      "inicio": 34.74,
+      "fin": 44.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Con el 3 %, tampoco",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.1
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LAS PALMAS · para entrar: > 60.545 votos",
+          "y": 330,
+          "en": 3.1500000000000004,
+          "tamano": 64,
+          "hasta": 8.51
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SALF: 18.102",
+          "y": 330,
+          "en": 8.559999999999999,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras117",
+          "max": 70000,
+          "y0": 640,
+          "filas": [
+            {
+              "etiqueta": "SALF",
+              "valor": 18102,
+              "texto": "18.102",
+              "color": "#B4BBC8",
+              "en": 8.61
+            }
+          ],
+          "linea": {
+            "valor": 60545,
+            "etiqueta": "60.545",
+            "en": 3.2
+          }
+        },
+        {
+          "tipo": "mapa117",
+          "peninsula": false,
+          "canarias": {
+            "x": 330,
+            "y": 930,
+            "esc": 0.5,
+            "en": -1,
+            "luz": [
+              {
+                "grupo": "palmas",
+                "en": 3.2
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio (reparto del art. 163.1 LOREG) con datos provisionales de Interior"
+          ],
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 44.42,
+      "fin": 54.09,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LAS PALMAS: 69.624 votos → 1 diputado",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.640000000000001
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TENERIFE: 59.442 votos → 1 diputado",
+          "y": 330,
+          "en": 4.69,
+          "tamano": 64,
+          "hasta": 7.74
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Misma provincia, mismo reparto",
+          "y": 330,
+          "en": 7.79,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras117",
+          "max": 75000,
+          "y0": 610,
+          "barra": 56,
+          "paso": 180,
+          "filas": [
+            {
+              "etiqueta": "CC LAS PALMAS",
+              "valor": 69624,
+              "texto": "69.624",
+              "color": "#14213D",
+              "en": 0.3,
+              "asientos": 1
+            },
+            {
+              "etiqueta": "SALF LAS PALMAS",
+              "valor": 18102,
+              "texto": "18.102",
+              "color": "#B4BBC8",
+              "en": 0.3
+            },
+            {
+              "etiqueta": "CC TENERIFE",
+              "valor": 59442,
+              "texto": "59.442",
+              "color": "#14213D",
+              "en": 4.74,
+              "asientos": 1
+            }
+          ],
+          "linea": {
+            "valor": 60545,
+            "etiqueta": "60.545",
+            "en": -1,
+            "filas": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "inicio": 54.09,
+      "fin": 56.8,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Más votos = más diputados",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "MITO"
+          ],
+          "x": 540,
+          "y": 540,
+          "tamano": 96,
+          "angulo": -6,
+          "en": 0.5,
+          "suave": true
+        },
+        {
+          "tipo": "hemi117",
+          "x": 540,
+          "y": 1100,
+          "radio": 380,
+          "en": 0.1,
+          "dur": 1
+        }
+      ]
+    },
+    {
+      "inicio": 56.8,
+      "fin": 59.13,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SALF 462.618 > JUNTS 428.895",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 0.78
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "JUNTS: 5 diputados",
+          "y": 330,
+          "en": 0.83,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras117",
+          "max": 500000,
+          "y0": 620,
+          "filas": [
+            {
+              "etiqueta": "SALF",
+              "valor": 462618,
+              "texto": "462.618",
+              "color": "#B4BBC8",
+              "en": 0.3
+            },
+            {
+              "etiqueta": "JUNTS",
+              "valor": 428895,
+              "texto": "428.895",
+              "color": "#14213D",
+              "en": 0.6,
+              "asientos": 5
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio con datos de Interior"
+          ],
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 59.13,
+      "fin": 63.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Barcelona: 65,8 % de sus votos",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapa117",
+          "x": 520,
+          "y": 620,
+          "sc": 0.3,
+          "en": 0,
+          "resalta": [
+            {
+              "n": "Barcelona",
+              "color": "#F2B134",
+              "en": 3.38
+            }
+          ],
+          "puntos": {
+            "en": 0.6,
+            "dur": 2.2,
+            "color": "#B4BBC8"
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio con datos de Interior"
+          ],
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 63.38,
+      "fin": 72.67,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Concentrado vs. repartido",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapa117",
+          "x": 520,
+          "y": 540,
+          "sc": 0.3,
+          "en": -1,
+          "puntos": {
+            "en": -1,
+            "dur": 0.01,
+            "color": "#B4BBC8"
+          },
+          "canarias": {
+            "x": 60,
+            "y": 990,
+            "esc": 0.33,
+            "en": -1,
+            "luz": [
+              {
+                "grupo": "palmas",
+                "en": 0.6
+              },
+              {
+                "grupo": "tenerife",
+                "en": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "inicio": 72.67,
+      "fin": 77.71,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿Provincias o recuento nacional?",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "abSerie",
+          "neutro": true,
+          "a": "Provincias",
+          "b": "Recuento nacional",
+          "y": 620,
+          "en": 0.6
+        },
+        {
+          "tipo": "hemi117",
+          "x": 540,
+          "y": 1140,
+          "radio": 290,
+          "en": 0.1,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "inicio": 77.71,
+      "fin": 80.55,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿PROVINCIAS O RECUENTO NACIONAL?",
+          "tamano": 76,
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
