@@ -78,6 +78,7 @@ import {REGISTRO_PRECIO} from './Precio';
 import {REGISTRO_EFECTIVO} from './Efectivo';
 import {REGISTRO_MEI} from './Mei';
 import {REGISTRO_117} from './Escano';
+import {REGISTRO_MESA119} from './Mesa119';
 import {REGISTRO_COSTE} from './Coste';
 import {REGISTRO_BZ} from './Bizum';
 import {REGISTRO_FGD} from './Fgd';
@@ -222,6 +223,7 @@ export const REGISTRO: Record<string, React.FC<any>> = {
   ...REGISTRO_EFECTIVO,
   ...REGISTRO_MEI,
   ...REGISTRO_117,
+  ...REGISTRO_MESA119,
   ...REGISTRO_COSTE,
   ...REGISTRO_BZ,
   ...REGISTRO_FGD,

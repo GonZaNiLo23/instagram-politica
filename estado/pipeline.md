@@ -259,3 +259,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 119 | mesa-congreso-186 | ⚙️ Cómo funciona · Actualidad | Reel 50–80 s | guion-borrador (a medias: 5 [VERIFICAR], sin red primaria en la rutina nocturna; cerrar en produccion.yml) | 1 | - | 2026-12-16 19:00 |
 
 **2026-12-15 (rutina nocturna claude.ai, cierre 03:45):** 15-12 cubierto (117 v3, 19:00). 16-12 19:00 sin cubrir: 119 en guion a medias (falta fuente primaria). Próximo número libre: 120.
+| 119 | mesa-congreso-186 | ⚙️ Cómo funciona · Actualidad | Reel 75 s | en cola 2026-12-16 19:00 | 1 | 2 | v2 APROBADO 9/10 |
+**2026-12-15 (produccion.yml):** 15-12 cubierto (117 19:00); 16-12 cubierto (119 19:00). Próximo número libre: 120.

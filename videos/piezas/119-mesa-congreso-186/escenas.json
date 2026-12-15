@@ -1,0 +1,991 @@
+{
+  "plantilla": "estandar",
+  "duracion": 74.87,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "50% 48%",
+            "zoom": [
+              1.1,
+              1.1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.5,
+            "notas": [
+              "Imagen de archivo"
+            ],
+            "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+            "sobre": "oscuro"
+          },
+          {
+            "tipo": "gancho",
+            "texto": "186 DIPUTADOS. NO TODA LA MESA.",
+            "y": 560,
+            "tamano": 112,
+            "en": -1,
+            "color": "#F4EFE6"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.54,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1,
+            1.22
+          ],
+          "dur": 6.04,
+          "en": -1,
+          "velo": 0.5,
+          "notas": [
+            "Fuente: escrutinio 29-N con voto exterior · pendiente del BOE"
+          ],
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 186,
+          "en": 0,
+          "dur": 1,
+          "etiqueta": "DIPUTADOS",
+          "y": 330,
+          "tamano": 200,
+          "tamEtiqueta": 72,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "NO ASEGURAN TODA LA MESA",
+          "y": 640,
+          "tamano": 96,
+          "en": -1,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "una",
+          "y": 960,
+          "tam": 72,
+          "en": 2.4,
+          "fichas": [
+            {
+              "en": 0
+            },
+            {
+              "en": 0.1
+            },
+            {
+              "en": 0.2
+            },
+            {
+              "en": 0.30000000000000004
+            },
+            {
+              "en": 0.4
+            },
+            {
+              "en": 0.5
+            },
+            {
+              "en": 0.6000000000000001
+            },
+            {
+              "en": 0.7000000000000001
+            },
+            {
+              "en": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 5.54,
+      "fin": 10.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PP 132 · VOX 52 · UPN-PP 2",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.79
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "176 = MAYORÍA ABSOLUTA · +10",
+          "y": 350,
+          "en": 2.84,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemiciclo",
+          "y": 640,
+          "ancho": 880,
+          "dur": 2.2,
+          "en": 0.1,
+          "leyenda": false,
+          "grupos": [
+            {
+              "nombre": "PP",
+              "escanos": 132,
+              "color": "#F2B134"
+            },
+            {
+              "nombre": "VOX",
+              "escanos": 52,
+              "color": "#F2B134"
+            },
+            {
+              "nombre": "UPN-PP",
+              "escanos": 2,
+              "color": "#F2B134"
+            }
+          ],
+          "resalta": {
+            "desde": 176,
+            "cuenta": 10,
+            "color": "#14213D",
+            "en": 2.84,
+            "dur": 0.6,
+            "pulso": 3.7399999999999998
+          }
+        },
+        {
+          "tipo": "lineaHemiMesa",
+          "y": 640,
+          "ancho": 880,
+          "idx": 176,
+          "en": 2.6399999999999997
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Escrutinio general 29-N (con CERA) · sin publicar en el BOE"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.46,
+      "fin": 16.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LA MESA: 1 + 4 + 4 = 9 PUESTOS",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "rect",
+          "x": 500,
+          "y": 850,
+          "ancho": 880,
+          "alto": 540,
+          "foco": "50% 45%",
+          "zoom": [
+            1.02,
+            1.14
+          ],
+          "dur": 2.2,
+          "en": 0.05,
+          "hasta": 2.2,
+          "notas": [
+            "Reglamento del Congreso, arts. 30.2 y 31.1 (BOE)"
+          ],
+          "credito": "Foto: Yann Droneaud · CC BY-SA 2.0 · Wikimedia Commons"
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "filas",
+          "y": 560,
+          "tam": 100,
+          "en": 0,
+          "fichas": [
+            {
+              "en": 1.87
+            },
+            {
+              "en": 2.79
+            },
+            {
+              "en": 2.91
+            },
+            {
+              "en": 3.0300000000000002
+            },
+            {
+              "en": 3.15
+            },
+            {
+              "en": 4.35
+            },
+            {
+              "en": 4.47
+            },
+            {
+              "en": 4.59
+            },
+            {
+              "en": 4.71
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento del Congreso, arts. 30.2 y 31.1 (BOE)"
+          ],
+          "en": 2.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 16.38,
+      "fin": 20.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ADMITE A TRÁMITE Y FIJA EL CALENDARIO",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tramiteMesa",
+          "y": 640,
+          "docEn": 0.5,
+          "calEn": 2.12
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento del Congreso, arts. 30.2 y 31.1 (BOE)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 20.22,
+      "fin": 25.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PRESIDENCIA: 176 VOTOS",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.75
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "186 ≥ 176",
+          "y": 350,
+          "en": 3.75,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMesa",
+          "y": 780,
+          "max": 200,
+          "dur": 3.3,
+          "segmentos": [
+            {
+              "v": 186,
+              "color": "#F2B134",
+              "en": 0.3,
+              "txt": "186"
+            }
+          ],
+          "lineas": [
+            {
+              "v": 176,
+              "txt": "176",
+              "en": 0.2
+            }
+          ]
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "una",
+          "y": 980,
+          "tam": 72,
+          "en": 0.1,
+          "fichas": [
+            {
+              "c": "mostaza",
+              "cEn": 4.62
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento del Congreso, art. 37"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 25.66,
+      "fin": 28.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "VOTO SEPARADO",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "filas",
+          "y": 500,
+          "tam": 100,
+          "en": 0,
+          "fichas": [
+            {
+              "c": "mostaza",
+              "cEn": 0
+            },
+            {
+              "c": "turquesa",
+              "cEn": 0.3
+            },
+            {
+              "c": "turquesa",
+              "cEn": 0.3
+            },
+            {
+              "c": "turquesa",
+              "cEn": 0.3
+            },
+            {
+              "c": "turquesa",
+              "cEn": 0.3
+            },
+            {
+              "c": "tinta",
+              "cEn": 1.06
+            },
+            {
+              "c": "tinta",
+              "cEn": 1.06
+            },
+            {
+              "c": "tinta",
+              "cEn": 1.06
+            },
+            {
+              "c": "tinta",
+              "cEn": 1.06
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento del Congreso, art. 37"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 28.86,
+      "fin": 33.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "ejemploH",
+          "y": 335,
+          "en": -0.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1 NOMBRE POR DIPUTADO",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.63
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ENTRAN LOS 4 MÁS VOTADOS",
+          "y": 430,
+          "en": 1.68,
+          "tamano": 64
+        },
+        {
+          "tipo": "votoMesa",
+          "papeletaHasta": 1.68,
+          "barrasEn": 1.68
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento del Congreso, art. 37"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 33.58,
+      "fin": 42.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "350 VOTOS · 4 PUESTOS",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.85
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "71 VOTOS = PUESTO SEGURO",
+          "y": 350,
+          "en": 3.85,
+          "tamano": 64,
+          "hasta": 6.25
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "5 × 71 = 355 > 350",
+          "y": 350,
+          "en": 6.25,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMesa",
+          "y": 720,
+          "max": 360,
+          "ancho": 790,
+          "limite": 350,
+          "dur": 0.5,
+          "lineas": [
+            {
+              "v": 350,
+              "txt": "350",
+              "en": 0.3
+            }
+          ],
+          "fin": {
+            "txt": "355",
+            "en": 7.779999999999999
+          },
+          "segmentos": [
+            {
+              "v": 71,
+              "color": "#F2B134",
+              "en": 3.9,
+              "txt": "71"
+            },
+            {
+              "v": 71,
+              "color": "#2A9D8F",
+              "en": 6.38,
+              "txt": "71",
+              "tc": "#F4EFE6"
+            },
+            {
+              "v": 71,
+              "color": "#F2B134",
+              "en": 6.68,
+              "txt": "71"
+            },
+            {
+              "v": 71,
+              "color": "#2A9D8F",
+              "en": 6.9799999999999995,
+              "txt": "71",
+              "tc": "#F4EFE6"
+            },
+            {
+              "v": 71,
+              "color": "#14213D",
+              "en": 7.38,
+              "txt": "71",
+              "tc": "#F4EFE6"
+            }
+          ]
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "dos",
+          "filasN": 1,
+          "y": 1000,
+          "tam": 108,
+          "x0": 100,
+          "en": 0.2,
+          "fichas": [
+            {
+              "c": "mostaza",
+              "cEn": 4.5
+            },
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 700,
+          "y": 1000,
+          "en": 0.5,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio · si votan los 350"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 42.38,
+      "fin": 52.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "186 = 93 + 93 → 2 PUESTOS",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 5.26
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "164 = 82 + 82 → 2 PUESTOS",
+          "y": 350,
+          "en": 5.26,
+          "tamano": 64,
+          "hasta": 8.62
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "MÍNIMO SEGURO, NO TOPE",
+          "y": 350,
+          "en": 8.62,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMesa",
+          "y": 640,
+          "max": 350,
+          "dur": 0.5,
+          "segmentos": [
+            {
+              "v": 186,
+              "color": "#F2B134",
+              "en": 0.3,
+              "txt": "186"
+            },
+            {
+              "v": 164,
+              "color": "#2A9D8F",
+              "en": 0.5,
+              "txt": "164",
+              "tc": "#F4EFE6"
+            }
+          ]
+        },
+        {
+          "tipo": "barraMesa",
+          "y": 790,
+          "max": 350,
+          "dur": 0.5,
+          "segmentos": [
+            {
+              "v": 93,
+              "color": "#F2B134",
+              "en": 1.8599999999999999,
+              "txt": "93"
+            },
+            {
+              "v": 93,
+              "color": "#F2B134",
+              "en": 2.16,
+              "txt": "93"
+            },
+            {
+              "v": 82,
+              "color": "#2A9D8F",
+              "en": 5.51,
+              "txt": "82",
+              "tc": "#F4EFE6"
+            },
+            {
+              "v": 82,
+              "color": "#2A9D8F",
+              "en": 5.81,
+              "txt": "82",
+              "tc": "#F4EFE6"
+            }
+          ]
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "dos",
+          "y": 940,
+          "tam": 80,
+          "x0": 100,
+          "en": 0.2,
+          "fichas": [
+            {
+              "c": "mostaza",
+              "cEn": 2.16
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.36
+            },
+            {
+              "c": "turquesa",
+              "cEn": 5.81
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.01
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.56
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.76
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.21
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.41
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio · 350 votantes · 4 puestos por votación"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 52.3,
+      "fin": 62.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2023: PSOE + SUMAR 5 · PP 4 · VOX 0",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.7800000000000002
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PP: 137 DIPUTADOS",
+          "y": 350,
+          "en": 3.7800000000000002,
+          "tamano": 64,
+          "hasta": 7.3100000000000005
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "VOX: 33 DIPUTADOS · ÚLTIMO PUESTO: 65 VOTOS",
+          "y": 350,
+          "en": 7.3100000000000005,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "una",
+          "y": 650,
+          "tam": 68,
+          "x0": 70,
+          "en": 0.1,
+          "fichas": [
+            {
+              "c": "mostaza",
+              "cEn": 2.54
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.64
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.74
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.84
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.94
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.42
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.52
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.62
+            },
+            {
+              "c": "turquesa",
+              "cEn": 6.72
+            }
+          ]
+        },
+        {
+          "tipo": "barraMesa",
+          "y": 880,
+          "max": 70,
+          "dur": 0.9,
+          "en": 7.36,
+          "segmentos": [
+            {
+              "v": 33,
+              "color": "#F2B134",
+              "en": 0.2,
+              "txt": "33"
+            }
+          ],
+          "lineas": [
+            {
+              "v": 65,
+              "txt": "65",
+              "en": 0.5
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 480,
+          "y": 1010,
+          "en": 8.56,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Congreso, nota de prensa y Diario de Sesiones, 17‑8‑2023"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 62.74,
+      "fin": 70.9,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1.22,
+            1.32
+          ],
+          "dur": 11,
+          "en": -1,
+          "velo": 0.62,
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CON 186: 5 PUESTOS SEGUROS DE 9",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.47,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿MESA REPARTIDA O PARA LA MAYORÍA?",
+          "y": 350,
+          "en": 4.47,
+          "tamano": 64,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "una",
+          "y": 650,
+          "tam": 72,
+          "x0": 90,
+          "en": -1,
+          "fichas": [
+            {
+              "c": "mostaza",
+              "cEn": 1.3
+            },
+            {
+              "c": "mostaza",
+              "cEn": 1.5
+            },
+            {
+              "c": "mostaza",
+              "cEn": 1.7000000000000002
+            },
+            {
+              "c": "mostaza",
+              "cEn": 1.9
+            },
+            {
+              "c": "mostaza",
+              "cEn": 2.1
+            },
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "tipo": "abMesa",
+          "a": [
+            "Repartida",
+            "entre grupos"
+          ],
+          "b": [
+            "Para quien",
+            "tiene mayoría"
+          ],
+          "y": 735,
+          "en": 4.92
+        }
+      ]
+    },
+    {
+      "inicio": 70.9,
+      "fin": 74.87,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "CON 186: 5 PUESTOS SEGUROS DE 9",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "una",
+          "y": 860,
+          "tam": 72,
+          "x0": 90,
+          "en": -1,
+          "fichas": [
+            {
+              "c": "mostaza"
+            },
+            {
+              "c": "mostaza"
+            },
+            {
+              "c": "mostaza"
+            },
+            {
+              "c": "mostaza"
+            },
+            {
+              "c": "mostaza"
+            },
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ]
+    }
+  ]
+}
