@@ -576,3 +576,4 @@
 - 2026-12-14 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:30Z con 0 candidatos); sin publicación.
 - 2026-12-15 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
 - 2026-12-15 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:30Z con 1 detectado y 0 candidatos con frases); sin publicación.
+- 2026-12-15 11:26 UTC (publicación 12:00 Madrid): sin candidatos con frases (radar generado 11:29Z; único: La Moncloa moncloa-151226-consejo-politica-exterior, 10,8 s sin habla, descartado); sin publicación.
