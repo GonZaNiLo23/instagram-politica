@@ -79,6 +79,12 @@ export const Barras117: React.FC<{
   return lienzo(
     <g transform={`translate(0 ${vivo ? Math.sin(t * 2.4) * 5 : 0})`}>
       <line x1={x0} y1={y0 - 10} x2={x0} y2={y0 + (filas.length - 1) * paso + 70 + barra + 20} stroke={C.tinta} strokeWidth={5} />
+      {linea ? (
+        <g opacity={lk * lop}>
+          <line x1={xl} y1={ly0 + (1 - lk) * (ly1 - ly0)} x2={xl} y2={ly1} stroke={C.tinta} strokeWidth={8} strokeDasharray="18 12" />
+          <text x={xl} y={ly0 - 16} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={C.tinta}>{linea.etiqueta}</text>
+        </g>
+      ) : null}
       {filas.map((f, i) => {
         const top = y0 + i * paso;
         const k = ease(t, f.en, f.en + dur);
@@ -96,16 +102,10 @@ export const Barras117: React.FC<{
             ))}
             <rect x={x0} y={top + 80} width={w} height={barra} fill={col} />
             {f.parte ? <rect x={x0} y={top + 80} width={w * f.parte.frac * ease(t, f.parte.en, f.parte.en + 0.6)} height={barra} fill={f.parte.color} /> : null}
-            <text x={xv} y={top + 80 + barra - 8} fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.tinta} opacity={kv}>{f.texto}</text>
+            <text x={xv} y={top + 80 + barra - 8} fontFamily={F.cifra} fontWeight={700} fontSize={64} fill={C.tinta} stroke={C.crema} strokeWidth={18} paintOrder="stroke" strokeLinejoin="round" opacity={kv}>{f.texto}</text>
           </g>
         );
       })}
-      {linea ? (
-        <g opacity={lk * lop}>
-          <line x1={xl} y1={ly0 + (1 - lk) * (ly1 - ly0)} x2={xl} y2={ly1} stroke={C.tinta} strokeWidth={8} strokeDasharray="18 12" />
-          <text x={xl} y={ly0 - 16} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={C.tinta}>{linea.etiqueta}</text>
-        </g>
-      ) : null}
     </g>,
     s,
   );

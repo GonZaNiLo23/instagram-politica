@@ -27,7 +27,7 @@ const r = (x) => +x.toFixed(2);
 const t = (i) => pal[i].inicio;
 const S = (i) => r(t(i) - 0.1);
 const rel = (base, i) => r(t(i) - base);
-const DUR = r(DURVOZ + 1.2);
+const DUR = r(DURVOZ + 1.5);
 const NB = ' ';
 const ESC = [];
 const esc = (a, b, extra, componentes) => ESC.push({inicio: a, fin: b, ...extra, componentes});
@@ -49,7 +49,7 @@ const b1 = S(iEso);
 esc(0, b1, {fondo: 'crema'}, [
   {tipo: 'foto', src: 'F1.jpg', forma: 'completa', zoom: [1.05, 1.32], dur: r(b1 + 0.5), velo: 0.45, foco: '50% 40%', en: -1, credito: 'Foto: JJ Merelo, CC BY-SA 2.0', notas: ['Interior, escrutinio provisional 29-N'], sobre: 'oscuro'},
   {tipo: 'contador', prefijo: '+', hasta: 460000, en: -1, espera: 0.1, dur: 1.1, etiqueta: 'VOTOS', y: 350, tamano: 150, izq: 60, color: '#F4EFE6'},
-  {tipo: 'gancho', texto: '0 DIPUTADOS', y: 600, tamano: 120, color: '#F4EFE6', en: rel(0, iCero) - 0.15},
+  {tipo: 'gancho', texto: '0 DIPUTADOS', y: 600, tamano: 120, color: '#F4EFE6', en: 1.1},
   {tipo: 'hemi117', x: 540, y: 1130, radio: 380, color: '#F4EFE6', en: rel(0, iComo) - 0.1, dur: 1.2, vivo: false},
 ]);
 
@@ -96,7 +96,7 @@ const LINEA3 = {valor: 3, etiqueta: '3 %', en: 0.8};
 esc(bMad, bPal, {fondo: 'crema'}, [
   rot('MADRID · SALF 1,49 % (62.033 votos)', 330, 0.05),
   {tipo: 'barras117', max: 4, y0: 620, filas: [{etiqueta: 'MADRID', valor: 1.49, texto: '1,49 %', en: 0.3}], linea: LINEA3},
-  {tipo: 'selloTexto', lineas: ['DATO'], x: 540, y: 1000, tamano: 80, angulo: -6, en: 1.0, suave: true},
+  {tipo: 'selloTexto', lineas: ['DATO'], x: 780, y: 1030, tamano: 72, angulo: -6, en: 1.0, suave: true},
   nota(['Interior, provisional (sin voto CERA)']),
 ]);
 const bPero = S(iPero);
@@ -106,7 +106,7 @@ esc(bPal, bPero, {fondo: 'crema'}, [
     {etiqueta: 'MADRID', valor: 1.49, texto: '1,49 %', en: -1, grisEn: rel(bPal, iPero) - 0.4},
     {etiqueta: 'LAS PALMAS', valor: 2.85, texto: '2,85 %', en: 0.4, grisEn: rel(bPal, iPero) - 0.4},
   ], linea: {...LINEA3, en: -1}},
-  {tipo: 'selloTexto', lineas: ['DATO'], x: 540, y: 1000, tamano: 80, angulo: -6, en: -1, suave: true},
+  {tipo: 'selloTexto', lineas: ['DATO'], x: 780, y: 1030, tamano: 72, angulo: -6, en: -1, suave: true},
   nota(['Interior, provisional (sin voto CERA)'], -1),
 ]);
 
@@ -130,8 +130,8 @@ esc(b6, b7, {fondo: 'crema'}, [
   rot('TENERIFE: 59.442 votos → 1 diputado', 330, rel(b6, iTenerife) - 0.05, {hasta: rel(b6, iUnDip) - 0.1}),
   rot('Misma provincia, mismo reparto', 330, rel(b6, iUnDip) - 0.05),
   {tipo: 'barras117', max: 75000, y0: 610, barra: 56, paso: 180, filas: [
-    {etiqueta: 'CC LAS PALMAS', valor: 69624, texto: '69.624', color: '#14213D', en: 0.3, asientos: 1},
-    {etiqueta: 'SALF LAS PALMAS', valor: 18102, texto: '18.102', color: GRIS, en: 0.3},
+    {etiqueta: 'CC', valor: 69624, texto: '69.624', color: '#14213D', en: 0.3, asientos: 1},
+    {etiqueta: 'SALF', valor: 18102, texto: '18.102', color: GRIS, en: 0.3},
     {etiqueta: 'CC TENERIFE', valor: 59442, texto: '59.442', color: '#14213D', en: rel(b6, iTenerife), asientos: 1},
   ], linea: L60},
 ]);
@@ -157,7 +157,7 @@ esc(b7b, b8, {fondo: 'crema'}, [
 const b9 = S(iConEste);
 esc(b8, b9, {fondo: 'crema'}, [
   rot('Barcelona: 65,8 % de sus votos', 330, 0.05),
-  {tipo: 'mapa117', x: 520, y: 620, sc: 0.3, en: 0, resalta: [{n: 'Barcelona', color: '#F2B134', en: rel(b8, iBarcelona) - 0.2}], puntos: {en: 0.6, dur: 2.2, color: GRIS}},
+  {tipo: 'mapa117', x: 520, y: 650, sc: 0.32, en: 0, resalta: [{n: 'Barcelona', color: '#F2B134', en: rel(b8, iBarcelona) - 0.2}], puntos: {en: 0.6, dur: 2.2, color: GRIS}},
   nota(['Cálculo propio con datos de Interior']),
 ]);
 
@@ -165,7 +165,7 @@ esc(b8, b9, {fondo: 'crema'}, [
 const b10 = S(iDejarias);
 esc(b9, b10, {fondo: 'crema'}, [
   rot('Concentrado vs. repartido', 330, 0.05),
-  {tipo: 'mapa117', x: 520, y: 540, sc: 0.3, en: -1, puntos: {en: -1, dur: 0.01, color: GRIS}, canarias: {x: 60, y: 990, esc: 0.33, en: -1, luz: [{grupo: 'palmas', en: 0.6}, {grupo: 'tenerife', en: 1.0}]}},
+  {tipo: 'mapa117', x: 520, y: 600, sc: 0.32, en: -1, partir: {en: 0.3, dur: 1.5}, puntos: {en: -1, dur: 0.01, color: GRIS}, canarias: {x: 60, y: 1030, esc: 0.33, en: -1, luz: [{grupo: 'palmas', en: 0.6}, {grupo: 'tenerife', en: 1.0}]}},
 ]);
 const b11 = S(iSiguenos);
 esc(b10, b11, {fondo: 'crema'}, [

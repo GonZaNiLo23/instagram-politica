@@ -1,6 +1,6 @@
 {
   "plantilla": "estandar",
-  "duracion": 74.29,
+  "duracion": 74.59,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -95,7 +95,7 @@
           "y": 600,
           "tamano": 120,
           "color": "#F4EFE6",
-          "en": 2.77
+          "en": 1.1
         },
         {
           "tipo": "hemi117",
@@ -347,9 +347,9 @@
           "lineas": [
             "DATO"
           ],
-          "x": 540,
-          "y": 1000,
-          "tamano": 80,
+          "x": 780,
+          "y": 1030,
+          "tamano": 72,
           "angulo": -6,
           "en": 1,
           "suave": true
@@ -406,9 +406,9 @@
           "lineas": [
             "DATO"
           ],
-          "x": 540,
-          "y": 1000,
-          "tamano": 80,
+          "x": 780,
+          "y": 1030,
+          "tamano": 72,
           "angulo": -6,
           "en": -1,
           "suave": true
@@ -530,7 +530,7 @@
           "paso": 180,
           "filas": [
             {
-              "etiqueta": "CC LAS PALMAS",
+              "etiqueta": "CC",
               "valor": 69624,
               "texto": "69.624",
               "color": "#14213D",
@@ -538,7 +538,7 @@
               "asientos": 1
             },
             {
-              "etiqueta": "SALF LAS PALMAS",
+              "etiqueta": "SALF",
               "valor": 18102,
               "texto": "18.102",
               "color": "#B4BBC8",
@@ -665,8 +665,8 @@
         {
           "tipo": "mapa117",
           "x": 520,
-          "y": 620,
-          "sc": 0.3,
+          "y": 650,
+          "sc": 0.32,
           "en": 0,
           "resalta": [
             {
@@ -705,9 +705,13 @@
         {
           "tipo": "mapa117",
           "x": 520,
-          "y": 540,
-          "sc": 0.3,
+          "y": 600,
+          "sc": 0.32,
           "en": -1,
+          "partir": {
+            "en": 0.3,
+            "dur": 1.5
+          },
           "puntos": {
             "en": -1,
             "dur": 0.01,
@@ -715,7 +719,7 @@
           },
           "canarias": {
             "x": 60,
-            "y": 990,
+            "y": 1030,
             "esc": 0.33,
             "en": -1,
             "luz": [
@@ -764,7 +768,7 @@
     },
     {
       "inicio": 71.3,
-      "fin": 74.29,
+      "fin": 74.59,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
