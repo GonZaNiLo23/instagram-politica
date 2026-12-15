@@ -256,4 +256,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 118 | am-alvise-canarias | 🔴 Actualidad | Al minuto | publicando (Al minuto horario) | - | - | 2026-12-14 | am20261214-1726-alvise-canarias |
 
 **2026-12-15 (rutina nocturna claude.ai, 03:15):** cambio de rumbo (1 pieza al día, 19:00). 15-12 19:00: 117 en vídeo (render en Actions). 16-12 19:00: 119 en guion. Próximo número libre: 120.
-| 119 | mesa-congreso-186 | ⚙️ Cómo funciona · Actualidad | Reel 50–80 s | guion-borrador | - | - | 2026-12-16 19:00 |
+| 119 | mesa-congreso-186 | ⚙️ Cómo funciona · Actualidad | Reel 50–80 s | guion-borrador (a medias: 5 [VERIFICAR], sin red primaria en la rutina nocturna; cerrar en produccion.yml) | 1 | - | 2026-12-16 19:00 |
