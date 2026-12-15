@@ -579,3 +579,4 @@
 - 2026-12-15 11:26 UTC (publicación 12:00 Madrid): sin candidatos con frases (radar generado 11:29Z; único: La Moncloa moncloa-151226-consejo-politica-exterior, 10,8 s sin habla, descartado); sin publicación.
 - 2026-12-15 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:30Z con 0 candidatos); sin publicación.
 - 2026-12-15 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 2 detectados y 0 candidatos con frases); sin publicación.
+- 2026-12-15 19:26 UTC (publicación 20:00 Madrid, radar generado 19:29Z) · 3 · La Moncloa (moncloa-151226-rueda-prensa-consejo-ministros, Saiz anuncia revalorización de pensiones 3,5 % 2027, tramo 34,08–59,28 s; viral 50; subtítulos cotejados con la transcripción (corregido "3,5 medio por ciento" → "3,5 por ciento"); atribuido a la ministra, sin acusaciones; sin tema repetido en 6 h) · publicado am20261215-1926-moncloa-pensiones-2027

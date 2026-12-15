@@ -1,0 +1,86 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 28.7,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "sinVoz": true,
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 25.2,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 25.2,
+     "fundidoFin": 25.2
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "PENSIONES: SUBIDA DEL 3,5 % EN 2027",
+     "fecha": "15 DIC",
+     "credito": "Vídeo: La Moncloa · 15-12-2026"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 3.4,
+       "texto": "En la reunión de este martes\nhemos aprobado la revalorización"
+      },
+      {
+       "inicio": 3.4,
+       "fin": 6.8,
+       "texto": "de las pensiones para 2027,\ntal y como establece la ley,"
+      },
+      {
+       "inicio": 6.8,
+       "fin": 11.4,
+       "texto": "tras conocerse el dato definitivo\ndel IPC de noviembre."
+      },
+      {
+       "inicio": 11.5,
+       "fin": 14.3,
+       "texto": "Se trata de una subida general\ndel 3,5 por ciento"
+      },
+      {
+       "inicio": 14.3,
+       "fin": 18.0,
+       "texto": "para las pensiones contributivas\ny las de clases pasivas,"
+      },
+      {
+       "inicio": 18.0,
+       "fin": 21.2,
+       "texto": "que será efectiva desde\nel próximo 1 de enero"
+      },
+      {
+       "inicio": 21.2,
+       "fin": 25.2,
+       "texto": "y que será mayor en el caso de las\nmínimas y las no contributivas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 25.2,
+   "fin": 28.7,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Pensiones: subida del 3,5 % desde el 1 de enero",
+     "tamano": 84,
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ]
+}
