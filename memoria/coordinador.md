@@ -123,3 +123,4 @@
 - 2026-12-13: con 4 huecos ya cubiertos en la cola, comprobar cola y programado-hoy basta; no se lanzó ningún agente.
 - 2026-12-14: boe.es sí abre con curl desde produccion.yml (XML en /diario_boe/xml.php?id=...); leerlo directo desbloquea piezas 'a medias' de la rutina sin red.
 - [nube, 2026-12-15] Rutina claude.ai: render en Actions funciona (push a cola/render, ~4-5 min). render.mjs no ejecuta _generar-escenas.mjs: v1 con --voz para sacar tiempos.json, regenerar escenas en local y v2 sin voz. Fuentes primarias siguen bloqueadas (403): guiones de actualidad quedan a medias para produccion.yml.
+- 2026-12-15 produccion.yml: 119 en ~35 min con 2 pasadas de vídeo; boe.es abre con curl; literales del revisor (diputados vs votos) los apliqué con python. Pedir en el encargo del generador gancho <x960 y botones A/B del cierre ahorra la v2.
