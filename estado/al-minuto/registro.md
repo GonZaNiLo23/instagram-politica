@@ -575,3 +575,4 @@
 - 2026-12-14 17:26 UTC · 3 · @vox_es (ig-18006418197012952, Abascal en Atreju, 114 s; viral 64,6) · descartado: un envío por hora; mismo tema publicado el 13-12 (Atreju)
 - 2026-12-14 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:30Z con 0 candidatos); sin publicación.
 - 2026-12-15 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
+- 2026-12-15 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:30Z con 1 detectado y 0 candidatos con frases); sin publicación.
