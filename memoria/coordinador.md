@@ -127,3 +127,4 @@
 - 2026-12-15 (2.ª pasada 21:00): hoy y mañana cubiertos (117 publicada, 119 en cola); solo cola + programado-hoy, sin agentes.
 - [nube, 2026-12-16] Rutina claude.ai: red igual (403). Rige 1 pieza/día a las 19:00 (cambio de rumbo 14-12), no las 2 del encargo de la rutina. Informe y salida, sin subagentes. 17-12 para produccion.yml.
 - 2026-12-16 produccion.yml: 120 en ~50 min en serie; literales del revisor aplicados con python sin 2.ª revisión; v1 de vídeo cayó por ganchos x>960 y sello sobre etiquetas (pedir ganchos ≤ 84 px en 2-3 líneas ya en el encargo).
+- 2026-12-16 (2.ª pasada 13:05): hoy (119) y mañana (120) ya en cola; solo comprobación, sin agentes.
