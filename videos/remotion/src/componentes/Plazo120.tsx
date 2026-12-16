@@ -41,7 +41,7 @@ export const HojaP: React.FC<{x?: number; y?: number; w?: number; h?: number; pa
       <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={28} fill={C.crema} stroke={C.tinta} strokeWidth={8} />
       <path d={`M${-w / 2} ${-h / 2 + 120} V${-h / 2 + 28} Q${-w / 2} ${-h / 2} ${-w / 2 + 28} ${-h / 2} H${w / 2 - 28} Q${w / 2} ${-h / 2} ${w / 2} ${-h / 2 + 28} V${-h / 2 + 120} Z`} fill={C.mostaza} stroke={C.tinta} strokeWidth={8} />
       <text x={0} y={-h / 2 + 90} textAnchor="middle" fontFamily={F.titular} fontSize={84} fill={C.tinta}>{p0.mes}</text>
-      {dia ? <text x={0} y={h / 2 - h * 0.17} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={Math.min(210, h * 0.5)} fill={C.tinta}>{dia}</text> : null}
+      {dia ? <text x={0} y={h / 2 - h * 0.12} textAnchor="middle" fontFamily={F.cifra} fontWeight={700} fontSize={Math.min(210, h * 0.36)} fill={C.tinta}>{dia}</text> : null}
       {interr && !dia ? <text x={0} y={h / 2 - 50} textAnchor="middle" fontFamily={F.titular} fontSize={230 * pulso} fill={C.tinta}>?</text> : null}
       {tick ? <g transform={`translate(${w / 2 - 20} ${h / 2 - 20})`}><circle r={52} fill={C.turquesa} stroke={C.tinta} strokeWidth={6} /><path d="M-24 2 L-8 20 L26 -18" fill="none" stroke={C.crema} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" /></g> : null}
       <title>{id}</title>
@@ -54,8 +54,8 @@ export const HojaP: React.FC<{x?: number; y?: number; w?: number; h?: number; pa
           <clipPath id="hojaIzq"><rect x={-w} y={-h} width={w} height={2 * h} /></clipPath>
           <clipPath id="hojaDer"><rect x={0} y={-h} width={w} height={2 * h} /></clipPath>
         </defs>
-        <g clipPath="url(#hojaIzq)" transform={`translate(${-40 * r} ${60 * r}) rotate(${-14 * r})`}>{carta('i')}</g>
-        <g clipPath="url(#hojaDer)" transform={`translate(${40 * r} ${60 * r}) rotate(${14 * r})`}>{carta('d')}</g>
+        <g clipPath="url(#hojaIzq)" transform={`translate(${-40 * r} ${25 * r}) rotate(${-14 * r})`}>{carta('i')}</g>
+        <g clipPath="url(#hojaDer)" transform={`translate(${40 * r} ${25 * r}) rotate(${14 * r})`}>{carta('d')}</g>
       </g>,
       s,
     );
@@ -176,14 +176,14 @@ export const BandasP: React.FC<{y?: number; paso?: number; bandas: Banda[]; hast
 };
 
 /** Recuadro punteado "PLENO ?" a todo el ancho: no hay fecha. */
-export const SinFechaP: React.FC<{y?: number; txt?: string; en?: number; hasta?: number}> = ({y = 1020, txt = 'PLENO ?', en = 0, hasta}) => {
+export const SinFechaP: React.FC<{y?: number; txt?: string; en?: number; hasta?: number}> = ({y = 1020, txt = 'PLENO ?', en = 0, hasta, cx = 510, w = 800}) => {
   const {t} = usa();
   const s = useSalida(hasta);
   const e = eb(t, en, en + 0.5);
   const pulso = 1 + 0.06 * Math.sin(t * 6);
   return lienzo(
-    <g transform={`translate(510 ${y}) scale(${e * (1 + (pulso - 1) / 2)})`} opacity={cl(e)}>
-      <rect x={-400} y={-52} width={800} height={104} rx={20} fill={C.crema} stroke={C.tinta} strokeWidth={6} strokeDasharray="18 12" />
+    <g transform={`translate(${cx} ${y}) scale(${e * (1 + (pulso - 1) / 2)})`} opacity={cl(e)}>
+      <rect x={-w / 2} y={-52} width={w} height={104} rx={20} fill={C.crema} stroke={C.tinta} strokeWidth={6} strokeDasharray="18 12" />
       <text x={0} y={22} textAnchor="middle" fontFamily={F.titular} fontSize={64} fill={C.tinta}>{txt}</text>
     </g>,
     s,

@@ -74,16 +74,16 @@
           "tipo": "gancho",
           "texto": "¿CUÁNDO HABRÁ PRESIDENTE?",
           "y": 380,
-          "tamano": 100,
+          "tamano": 84,
           "en": -1,
           "hasta": 1.9,
           "color": "#F4EFE6"
         },
         {
           "tipo": "gancho",
-          "texto": "LA CONSTITUCIÓN NO PONE PLAZO PARA VOTARLO",
+          "texto": "LA CONSTITUCIÓN NO PONE PLAZO PARA VOTARLO",
           "y": 380,
-          "tamano": 96,
+          "tamano": 80,
           "en": 1.9,
           "color": "#F4EFE6"
         },
@@ -141,7 +141,7 @@
         },
         {
           "tipo": "filasP",
-          "y0": 900,
+          "y0": 880,
           "paso": 170,
           "filas": [
             {
@@ -172,7 +172,7 @@
             "DATO"
           ],
           "x": 800,
-          "y": 900,
+          "y": 880,
           "en": 3.52,
           "suave": true,
           "angulo": -4
@@ -209,7 +209,7 @@
         },
         {
           "tipo": "hemiciclo",
-          "y": 660,
+          "y": 690,
           "ancho": 880,
           "dur": 2.2,
           "en": 0.1,
@@ -224,7 +224,7 @@
         },
         {
           "tipo": "lineaHemiMesa",
-          "y": 660,
+          "y": 690,
           "ancho": 880,
           "idx": 176,
           "en": 5.16
@@ -256,9 +256,9 @@
           "src": "F2.jpg",
           "forma": "rect",
           "x": 300,
-          "y": 880,
+          "y": 900,
           "ancho": 400,
-          "alto": 480,
+          "alto": 500,
           "foco": "50% 30%",
           "zoom": [
             1.02,
@@ -269,12 +269,12 @@
           "notas": [
             "EFE, 6-12"
           ],
-          "credito": "Foto de archivo · European People's Party · CC BY 2.0 · Wikimedia Commons"
+          "credito": "Foto de archivo · EPP · CC BY 2.0 · Wikimedia Commons"
         },
         {
           "tipo": "hojaP",
           "x": 720,
-          "y": 880,
+          "y": 900,
           "w": 340,
           "h": 320,
           "dia": "23",
@@ -303,9 +303,9 @@
         {
           "tipo": "hojaP",
           "x": 540,
-          "y": 900,
+          "y": 910,
           "w": 600,
-          "h": 440,
+          "h": 460,
           "dia": "23",
           "tick": true,
           "en": 0.1,
@@ -348,8 +348,8 @@
         },
         {
           "tipo": "filasP",
-          "y0": 720,
-          "paso": 130,
+          "y0": 700,
+          "paso": 140,
           "filas": [
             {
               "txt": [
@@ -447,8 +447,8 @@
         },
         {
           "tipo": "filasP",
-          "y0": 760,
-          "paso": 130,
+          "y0": 780,
+          "paso": 160,
           "filas": [
             {
               "txt": [
@@ -488,7 +488,7 @@
         {
           "tipo": "arenaP",
           "cx": 830,
-          "cy": 955,
+          "cy": 1020,
           "tam": 110,
           "en": 0.3,
           "corre": 2.64,
@@ -497,7 +497,7 @@
         {
           "tipo": "arenaP",
           "cx": 830,
-          "cy": 825,
+          "cy": 865,
           "tam": 110,
           "en": 7.44,
           "tacha": 7.94,
@@ -543,8 +543,8 @@
         },
         {
           "tipo": "bandasP",
-          "y": 750,
-          "paso": 130,
+          "y": 690,
+          "paso": 120,
           "bandas": [
             {
               "d0": 0,
@@ -565,8 +565,10 @@
         },
         {
           "tipo": "sinFechaP",
-          "y": 1075,
+          "y": 1000,
           "txt": "PLENO ?",
+          "cx": 270,
+          "w": 400,
           "en": 8.84
         },
         {
@@ -575,8 +577,8 @@
             "PREVISIÓN,",
             "NO FECHA"
           ],
-          "x": 620,
-          "y": 615,
+          "x": 700,
+          "y": 915,
           "en": 9.440000000000001,
           "suave": true,
           "angulo": -4
@@ -622,7 +624,7 @@
         {
           "tipo": "filasP",
           "y0": 700,
-          "paso": 170,
+          "paso": 185,
           "filas": [
             {
               "txt": [
@@ -668,7 +670,7 @@
         {
           "tipo": "hojaP",
           "x": 740,
-          "y": 890,
+          "y": 880,
           "w": 280,
           "h": 240,
           "dia": "3",
@@ -685,7 +687,7 @@
           "tipo": "icono",
           "nombre": "urnaSin",
           "x": 760,
-          "y": 1070,
+          "y": 1075,
           "tamano": 120,
           "en": 4.84
         },
@@ -694,8 +696,8 @@
           "lineas": [
             "DATO"
           ],
-          "x": 470,
-          "y": 950,
+          "x": 440,
+          "y": 800,
           "en": 5.36,
           "suave": true,
           "angulo": -4
@@ -748,17 +750,16 @@
             "Dejarlo",
             "abierto"
           ],
-          "y": 560,
+          "y": 540,
           "en": 0.5
         },
         {
           "tipo": "hojaP",
           "x": 540,
-          "y": 1020,
+          "y": 1050,
           "w": 300,
-          "h": 160,
+          "h": 130,
           "interr": false,
-          "dia": "?",
           "en": -1,
           "pasos": [
             {
