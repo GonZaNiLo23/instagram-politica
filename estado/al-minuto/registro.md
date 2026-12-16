@@ -584,3 +584,4 @@
 - 2026-12-16 07:26 UTC · 2 · @psoe (ig-18131230441895540, 62 s; viral 65,2) · descartado: propaganda con cifras mal transcritas ("2017… 13,5 %") imposibles de contrastar; nota baja. Sin publicación.
 - 2026-12-16 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:28Z con 0 candidatos); sin publicación.
 - 2026-12-16 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:29Z con 0 candidatos); sin publicación.
+- 2026-12-16 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:30Z con 0 candidatos); sin publicación.
