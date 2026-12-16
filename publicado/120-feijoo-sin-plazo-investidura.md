@@ -1,6 +1,6 @@
 # 120 · ¿Cuándo habrá presidente? La Constitución no pone plazo
 
-- Render: videos/renders/120-feijoo-sin-plazo-investidura-v1.mp4
+- Render: videos/renders/120-feijoo-sin-plazo-investidura-v2.mp4
 - Datos vivos a recomprobar el 17-12: pacto PP-Vox, consultas, Pleno de investidura
 
 ## Texto del post
