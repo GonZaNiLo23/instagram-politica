@@ -125,3 +125,4 @@
 - [nube, 2026-12-15] Rutina claude.ai: render en Actions funciona (push a cola/render, ~4-5 min). render.mjs no ejecuta _generar-escenas.mjs: v1 con --voz para sacar tiempos.json, regenerar escenas en local y v2 sin voz. Fuentes primarias siguen bloqueadas (403): guiones de actualidad quedan a medias para produccion.yml.
 - 2026-12-15 produccion.yml: 119 en ~35 min con 2 pasadas de vídeo; boe.es abre con curl; literales del revisor (diputados vs votos) los apliqué con python. Pedir en el encargo del generador gancho <x960 y botones A/B del cierre ahorra la v2.
 - 2026-12-15 (2.ª pasada 21:00): hoy y mañana cubiertos (117 publicada, 119 en cola); solo cola + programado-hoy, sin agentes.
+- [nube, 2026-12-16] Rutina claude.ai: red igual (403). Rige 1 pieza/día a las 19:00 (cambio de rumbo 14-12), no las 2 del encargo de la rutina. Informe y salida, sin subagentes. 17-12 para produccion.yml.
