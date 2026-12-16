@@ -23,5 +23,3 @@ Fuentes: Constitución, arts. 68.6 y 99 (BOE-A-1978-31229) · Reglamento del Con
 #Investidura #Constitución #Congreso #Feijóo #política #España
 
 👉 Síguenos para estar informado
-
-Pregunta A/B: sí (sobre el sistema, no sobre partidos; ambas opciones exigirían reformar la Constitución o el Reglamento).

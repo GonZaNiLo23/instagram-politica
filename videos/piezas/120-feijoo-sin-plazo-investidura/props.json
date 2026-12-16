@@ -1,0 +1,1736 @@
+{
+  "plantilla": "estandar",
+  "duracion": 71.61,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "50% 48%",
+            "zoom": [
+              1.1,
+              1.1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.5,
+            "notas": [
+              "Imagen de archivo"
+            ],
+            "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+            "sobre": "oscuro"
+          },
+          {
+            "tipo": "gancho",
+            "texto": "NUEVO PRESIDENTE: SIN PLAZO PARA VOTAR",
+            "y": 520,
+            "tamano": 96,
+            "en": -1,
+            "color": "#F4EFE6"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.78,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1,
+            1.22
+          ],
+          "dur": 5.28,
+          "en": -1,
+          "velo": 0.5,
+          "notas": [
+            "Art. 99 CE · BOE"
+          ],
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿CUÁNDO HABRÁ PRESIDENTE?",
+          "y": 380,
+          "tamano": 100,
+          "en": -1,
+          "hasta": 1.9,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "LA CONSTITUCIÓN NO PONE PLAZO PARA VOTARLO",
+          "y": 380,
+          "tamano": 96,
+          "en": 1.9,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "hojaP",
+          "x": 540,
+          "y": 960,
+          "w": 560,
+          "h": 380,
+          "interr": true,
+          "en": -1,
+          "pasos": [
+            {
+              "mes": "DIC 2026",
+              "en": 0
+            },
+            {
+              "mes": "ENE 2027",
+              "en": 1.3
+            },
+            {
+              "mes": "FEB 2027",
+              "en": 2.6
+            },
+            {
+              "mes": "MAR 2027",
+              "en": 3.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 4.78,
+      "fin": 11.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 73,
+          "en": 0,
+          "dur": 1.5,
+          "etiqueta": "DÍAS",
+          "y": 330,
+          "tamano": 190,
+          "tamEtiqueta": 72
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2016: DEL 20-DIC AL 2-MAR",
+          "y": 640,
+          "en": 1.6,
+          "tamano": 64
+        },
+        {
+          "tipo": "filasP",
+          "y0": 900,
+          "paso": 170,
+          "filas": [
+            {
+              "txt": [
+                "ELECCIONES",
+                "20-12-2015"
+              ],
+              "en": 0.2
+            },
+            {
+              "txt": [
+                "1.ª VOTACIÓN",
+                "2-3-2016"
+              ],
+              "en": 1.7,
+              "con": {
+                "color": "#2A9D8F",
+                "grosor": 24,
+                "pre": 1.5,
+                "dur": 1.5
+              }
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 800,
+          "y": 900,
+          "en": 3.52,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio · Congreso (XI Legislatura)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.18,
+      "fin": 19.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PP + VOX + UPN = 186",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.91
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "MAYORÍA ABSOLUTA = 176",
+          "y": 350,
+          "en": 4.96,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemiciclo",
+          "y": 660,
+          "ancho": 880,
+          "dur": 2.2,
+          "en": 0.1,
+          "leyenda": false,
+          "grupos": [
+            {
+              "nombre": "PP+VOX+UPN",
+              "escanos": 186,
+              "color": "#F2B134"
+            }
+          ]
+        },
+        {
+          "tipo": "lineaHemiMesa",
+          "y": 660,
+          "ancho": 880,
+          "idx": 176,
+          "en": 5.16
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Escrutinio general 29-N (con voto exterior), pendiente de BOE · RD 806/2026, art. 5"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 19.42,
+      "fin": 23.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "FEIJÓO: ACUERDO CON VOX PARA EL 23-12",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "rect",
+          "x": 300,
+          "y": 880,
+          "ancho": 400,
+          "alto": 480,
+          "foco": "50% 30%",
+          "zoom": [
+            1.02,
+            1.12
+          ],
+          "dur": 4.1,
+          "en": 0.05,
+          "notas": [
+            "EFE, 6-12"
+          ],
+          "credito": "Foto de archivo · European People's Party · CC BY 2.0 · Wikimedia Commons"
+        },
+        {
+          "tipo": "hojaP",
+          "x": 720,
+          "y": 880,
+          "w": 340,
+          "h": 320,
+          "dia": "23",
+          "en": 0.6,
+          "pasos": [
+            {
+              "mes": "DIC",
+              "en": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 23.42,
+      "fin": 25.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "23-12 · 10:00: SE CONSTITUYEN LAS CORTES",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hojaP",
+          "x": 540,
+          "y": 900,
+          "w": 600,
+          "h": 440,
+          "dia": "23",
+          "tick": true,
+          "en": 0.1,
+          "pasos": [
+            {
+              "mes": "DIC",
+              "en": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 25.98,
+      "fin": 37.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ART. 99: EL REY CONSULTA Y PROPONE",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 6.03
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO DICE CUÁNDO",
+          "y": 350,
+          "en": 6.08,
+          "tamano": 64,
+          "hasta": 7.3100000000000005
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LA PRESIDENCIA DEL CONGRESO CONVOCA EL PLENO",
+          "y": 350,
+          "en": 7.36,
+          "tamano": 64
+        },
+        {
+          "tipo": "filasP",
+          "y0": 720,
+          "paso": 130,
+          "filas": [
+            {
+              "txt": [
+                "23-DIC"
+              ],
+              "en": 0,
+              "ya": true
+            },
+            {
+              "txt": [
+                "CONSULTAS DEL REY"
+              ],
+              "en": 3.28,
+              "duda": true,
+              "con": {
+                "color": "#8D99AE",
+                "punteada": true,
+                "grosor": 10
+              }
+            },
+            {
+              "txt": [
+                "PROPUESTA"
+              ],
+              "en": 4.64,
+              "duda": true,
+              "con": {
+                "color": "#8D99AE",
+                "punteada": true,
+                "grosor": 10
+              }
+            },
+            {
+              "txt": [
+                "PLENO"
+              ],
+              "en": 9.84,
+              "duda": true,
+              "con": {
+                "color": "#8D99AE",
+                "punteada": true,
+                "grosor": 10
+              }
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 760,
+          "y": 1010,
+          "en": 10.14,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 99.1 · Reglamento del Congreso, art. 170"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 37.18,
+      "fin": 46.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "99.5: 2 MESES DESDE LA 1.ª VOTACIÓN",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.99
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SIN INVESTIDURA = ELECCIONES",
+          "y": 350,
+          "en": 5.04,
+          "tamano": 64,
+          "hasta": 7.390000000000001
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO CUENTA DESDE EL 29-N",
+          "y": 350,
+          "en": 7.44,
+          "tamano": 64
+        },
+        {
+          "tipo": "filasP",
+          "y0": 760,
+          "paso": 130,
+          "filas": [
+            {
+              "txt": [
+                "29-N"
+              ],
+              "en": 0,
+              "ya": true,
+              "gris": true
+            },
+            {
+              "txt": [
+                "1.ª VOTACIÓN"
+              ],
+              "en": 0,
+              "ya": true,
+              "duda": true,
+              "con": {
+                "color": "#8D99AE",
+                "punteada": true,
+                "grosor": 10
+              }
+            },
+            {
+              "txt": [
+                "ELECCIONES"
+              ],
+              "en": 5.640000000000001,
+              "con": {
+                "color": "#F2B134",
+                "grosor": 26,
+                "pre": 3,
+                "dur": 3
+              }
+            }
+          ]
+        },
+        {
+          "tipo": "arenaP",
+          "cx": 830,
+          "cy": 955,
+          "tam": 110,
+          "en": 0.3,
+          "corre": 2.64,
+          "dur": 3
+        },
+        {
+          "tipo": "arenaP",
+          "cx": 830,
+          "cy": 825,
+          "tam": 110,
+          "en": 7.44,
+          "tacha": 7.94,
+          "gris": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 99.5"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 46.62,
+      "fin": 57.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "FEIJÓO (6-12): «MUY DIFÍCIL» ANTES DEL 6-ENE",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.79
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ROLLÁN (3-12): ENTRE EL 15 Y EL 20 DE ENERO",
+          "y": 350,
+          "en": 3.84,
+          "tamano": 64,
+          "hasta": 8.59
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NINGUNA FECHA CONVOCADA",
+          "y": 350,
+          "en": 8.64,
+          "tamano": 64
+        },
+        {
+          "tipo": "bandasP",
+          "y": 750,
+          "paso": 130,
+          "bandas": [
+            {
+              "d0": 0,
+              "d1": 14,
+              "etq": "hasta 6-ENE",
+              "en": 1.36,
+              "lado": "der"
+            },
+            {
+              "d0": 23,
+              "d1": 28,
+              "etq": "15–20 ENE",
+              "en": 6.8,
+              "lado": "izq",
+              "color": "#2A9D8F"
+            }
+          ]
+        },
+        {
+          "tipo": "sinFechaP",
+          "y": 1075,
+          "txt": "PLENO ?",
+          "en": 8.84
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "PREVISIÓN,",
+            "NO FECHA"
+          ],
+          "x": 620,
+          "y": 615,
+          "en": 9.440000000000001,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EFE vía Infobae, 6-12 y 3-12"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 57.26,
+      "fin": 63.5,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2016: 1.ª VOTACIÓN 2-MAR",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.5100000000000002
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "3-MAYO: CORTES DISUELTAS",
+          "y": 350,
+          "en": 3.56,
+          "tamano": 64,
+          "hasta": 4.59
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ELECCIONES 26-JUN",
+          "y": 350,
+          "en": 4.64,
+          "tamano": 64
+        },
+        {
+          "tipo": "filasP",
+          "y0": 700,
+          "paso": 170,
+          "filas": [
+            {
+              "txt": [
+                "2-MAR"
+              ],
+              "en": 0,
+              "ya": true
+            },
+            {
+              "txt": [
+                "3-MAY"
+              ],
+              "en": 3.76,
+              "con": {
+                "color": "#F2B134",
+                "grosor": 26,
+                "pre": 2.9,
+                "dur": 2.9
+              }
+            },
+            {
+              "txt": [
+                "26-JUN"
+              ],
+              "en": 4.84,
+              "con": {
+                "color": "#2A9D8F",
+                "grosor": 12,
+                "dur": 0.6
+              }
+            }
+          ]
+        },
+        {
+          "tipo": "arenaP",
+          "cx": 800,
+          "cy": 655,
+          "tam": 110,
+          "en": 0.3,
+          "corre": 2.1599999999999997,
+          "dur": 1.5999999999999999
+        },
+        {
+          "tipo": "hojaP",
+          "x": 740,
+          "y": 890,
+          "w": 280,
+          "h": 240,
+          "dia": "3",
+          "en": 3.46,
+          "rota": 4.16,
+          "pasos": [
+            {
+              "mes": "MAY",
+              "en": 0
+            }
+          ]
+        },
+        {
+          "tipo": "icono",
+          "nombre": "urnaSin",
+          "x": 760,
+          "y": 1070,
+          "tamano": 120,
+          "en": 4.84
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 470,
+          "y": 950,
+          "en": 5.36,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Congreso · RD 184/2016 (BOE-A-2016-4280)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 63.5,
+      "fin": 67.46,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1.22,
+            1.32
+          ],
+          "dur": 11,
+          "en": -1,
+          "velo": 0.62,
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿PLAZO MÁXIMO O ABIERTO?",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "abMesa",
+          "a": [
+            "Plazo",
+            "máximo"
+          ],
+          "b": [
+            "Dejarlo",
+            "abierto"
+          ],
+          "y": 560,
+          "en": 0.5
+        },
+        {
+          "tipo": "hojaP",
+          "x": 540,
+          "y": 1020,
+          "w": 300,
+          "h": 160,
+          "interr": false,
+          "dia": "?",
+          "en": -1,
+          "pasos": [
+            {
+              "mes": "ENE",
+              "en": 0
+            },
+            {
+              "mes": "FEB",
+              "en": 1.1
+            },
+            {
+              "mes": "MAR",
+              "en": 2.2
+            },
+            {
+              "mes": "ABR",
+              "en": 3.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 67.46,
+      "fin": 71.61,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿PLAZO MÁXIMO O ABIERTO?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "120-feijoo-sin-plazo-investidura",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "¿Cuándo",
+      "inicio": 0,
+      "fin": 0.293
+    },
+    {
+      "t": "habrá",
+      "inicio": 0.347,
+      "fin": 0.56
+    },
+    {
+      "t": "nuevo",
+      "inicio": 0.6,
+      "fin": 0.8
+    },
+    {
+      "t": "presidente?",
+      "inicio": 0.88,
+      "fin": 1.6
+    },
+    {
+      "t": "La",
+      "inicio": 2,
+      "fin": 2.08
+    },
+    {
+      "t": "Constitución",
+      "inicio": 2.16,
+      "fin": 2.8
+    },
+    {
+      "t": "no",
+      "inicio": 2.88,
+      "fin": 2.96
+    },
+    {
+      "t": "pone",
+      "inicio": 3.04,
+      "fin": 3.28
+    },
+    {
+      "t": "plazo",
+      "inicio": 3.36,
+      "fin": 3.6
+    },
+    {
+      "t": "para",
+      "inicio": 3.68,
+      "fin": 3.84
+    },
+    {
+      "t": "votarlo.",
+      "inicio": 3.88,
+      "fin": 4.4
+    },
+    {
+      "t": "Setenta",
+      "inicio": 4.88,
+      "fin": 5.28
+    },
+    {
+      "t": "y",
+      "inicio": 5.36,
+      "fin": 5.44
+    },
+    {
+      "t": "tres",
+      "inicio": 5.52,
+      "fin": 5.6
+    },
+    {
+      "t": "días.",
+      "inicio": 5.68,
+      "fin": 6.28
+    },
+    {
+      "t": "Esos",
+      "inicio": 6.48,
+      "fin": 6.8
+    },
+    {
+      "t": "pasaron",
+      "inicio": 6.88,
+      "fin": 7.2
+    },
+    {
+      "t": "en",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "t": "dos",
+      "inicio": 7.44,
+      "fin": 7.52
+    },
+    {
+      "t": "mil",
+      "inicio": 7.6,
+      "fin": 7.68
+    },
+    {
+      "t": "dieciséis",
+      "inicio": 7.76,
+      "fin": 8.28
+    },
+    {
+      "t": "entre",
+      "inicio": 8.4,
+      "fin": 8.64
+    },
+    {
+      "t": "las",
+      "inicio": 8.72,
+      "fin": 8.88
+    },
+    {
+      "t": "elecciones",
+      "inicio": 8.96,
+      "fin": 9.52
+    },
+    {
+      "t": "y",
+      "inicio": 9.68,
+      "fin": 9.72
+    },
+    {
+      "t": "la",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "t": "primera",
+      "inicio": 9.92,
+      "fin": 10.16
+    },
+    {
+      "t": "votación.",
+      "inicio": 10.24,
+      "fin": 11.04
+    },
+    {
+      "t": "Ahora,",
+      "inicio": 11.28,
+      "fin": 11.84
+    },
+    {
+      "t": "PP,",
+      "inicio": 11.92,
+      "fin": 12.4
+    },
+    {
+      "t": "Vox",
+      "inicio": 12.48,
+      "fin": 12.88
+    },
+    {
+      "t": "y",
+      "inicio": 12.96,
+      "fin": 13.04
+    },
+    {
+      "t": "UPN",
+      "inicio": 13.08,
+      "fin": 13.52
+    },
+    {
+      "t": "suman",
+      "inicio": 13.84,
+      "fin": 14.16
+    },
+    {
+      "t": "ciento",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "t": "ochenta",
+      "inicio": 14.64,
+      "fin": 14.96
+    },
+    {
+      "t": "y",
+      "inicio": 15,
+      "fin": 15.04
+    },
+    {
+      "t": "seis",
+      "inicio": 15.12,
+      "fin": 15.2
+    },
+    {
+      "t": "diputados.",
+      "inicio": 15.28,
+      "fin": 16.08
+    },
+    {
+      "t": "La",
+      "inicio": 16.24,
+      "fin": 16.32
+    },
+    {
+      "t": "mayoría",
+      "inicio": 16.4,
+      "fin": 16.72
+    },
+    {
+      "t": "absoluta",
+      "inicio": 16.8,
+      "fin": 17.2
+    },
+    {
+      "t": "está",
+      "inicio": 17.32,
+      "fin": 17.48
+    },
+    {
+      "t": "en",
+      "inicio": 17.52,
+      "fin": 17.6
+    },
+    {
+      "t": "ciento",
+      "inicio": 17.76,
+      "fin": 18
+    },
+    {
+      "t": "setenta",
+      "inicio": 18.16,
+      "fin": 18.48
+    },
+    {
+      "t": "y",
+      "inicio": 18.56,
+      "fin": 18.64
+    },
+    {
+      "t": "seis.",
+      "inicio": 18.68,
+      "fin": 19.44
+    },
+    {
+      "t": "Feijóo",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "t": "espera",
+      "inicio": 19.96,
+      "fin": 20.16
+    },
+    {
+      "t": "tener",
+      "inicio": 20.24,
+      "fin": 20.48
+    },
+    {
+      "t": "para",
+      "inicio": 20.56,
+      "fin": 20.64
+    },
+    {
+      "t": "el",
+      "inicio": 20.72,
+      "fin": 20.76
+    },
+    {
+      "t": "veintitrés",
+      "inicio": 20.8,
+      "fin": 21.36
+    },
+    {
+      "t": "un",
+      "inicio": 21.52,
+      "fin": 21.6
+    },
+    {
+      "t": "acuerdo",
+      "inicio": 21.68,
+      "fin": 22
+    },
+    {
+      "t": "de",
+      "inicio": 22.04,
+      "fin": 22.08
+    },
+    {
+      "t": "programa",
+      "inicio": 22.16,
+      "fin": 22.56
+    },
+    {
+      "t": "con",
+      "inicio": 22.64,
+      "fin": 22.8
+    },
+    {
+      "t": "Vox.",
+      "inicio": 22.84,
+      "fin": 23.2
+    },
+    {
+      "t": "Ese",
+      "inicio": 23.52,
+      "fin": 23.76
+    },
+    {
+      "t": "día",
+      "inicio": 23.88,
+      "fin": 24
+    },
+    {
+      "t": "se",
+      "inicio": 24.16,
+      "fin": 24.32
+    },
+    {
+      "t": "constituyen",
+      "inicio": 24.44,
+      "fin": 24.88
+    },
+    {
+      "t": "las",
+      "inicio": 24.96,
+      "fin": 25.12
+    },
+    {
+      "t": "Cortes.",
+      "inicio": 25.16,
+      "fin": 25.68
+    },
+    {
+      "t": "Y",
+      "inicio": 26.08,
+      "fin": 26.16
+    },
+    {
+      "t": "entonces",
+      "inicio": 26.28,
+      "fin": 26.72
+    },
+    {
+      "t": "entra",
+      "inicio": 26.84,
+      "fin": 27.04
+    },
+    {
+      "t": "el",
+      "inicio": 27.12,
+      "fin": 27.2
+    },
+    {
+      "t": "artículo",
+      "inicio": 27.32,
+      "fin": 27.68
+    },
+    {
+      "t": "noventa",
+      "inicio": 27.76,
+      "fin": 28.08
+    },
+    {
+      "t": "y",
+      "inicio": 28.12,
+      "fin": 28.16
+    },
+    {
+      "t": "nueve.",
+      "inicio": 28.2,
+      "fin": 28.88
+    },
+    {
+      "t": "El",
+      "inicio": 28.96,
+      "fin": 29.04
+    },
+    {
+      "t": "Rey",
+      "inicio": 29.12,
+      "fin": 29.28
+    },
+    {
+      "t": "consulta",
+      "inicio": 29.36,
+      "fin": 29.76
+    },
+    {
+      "t": "a",
+      "inicio": 29.84,
+      "fin": 29.88
+    },
+    {
+      "t": "los",
+      "inicio": 29.92,
+      "fin": 30
+    },
+    {
+      "t": "grupos",
+      "inicio": 30.08,
+      "fin": 30.48
+    },
+    {
+      "t": "y",
+      "inicio": 30.56,
+      "fin": 30.64
+    },
+    {
+      "t": "propone",
+      "inicio": 30.72,
+      "fin": 31.04
+    },
+    {
+      "t": "un",
+      "inicio": 31.12,
+      "fin": 31.2
+    },
+    {
+      "t": "candidato.",
+      "inicio": 31.24,
+      "fin": 31.84
+    },
+    {
+      "t": "No",
+      "inicio": 32.16,
+      "fin": 32.32
+    },
+    {
+      "t": "dice",
+      "inicio": 32.44,
+      "fin": 32.56
+    },
+    {
+      "t": "cuándo.",
+      "inicio": 32.64,
+      "fin": 33.04
+    },
+    {
+      "t": "Con",
+      "inicio": 33.44,
+      "fin": 33.6
+    },
+    {
+      "t": "esa",
+      "inicio": 33.68,
+      "fin": 33.76
+    },
+    {
+      "t": "propuesta,",
+      "inicio": 33.84,
+      "fin": 34.4
+    },
+    {
+      "t": "la",
+      "inicio": 34.48,
+      "fin": 34.52
+    },
+    {
+      "t": "Presidencia",
+      "inicio": 34.56,
+      "fin": 35.12
+    },
+    {
+      "t": "del",
+      "inicio": 35.2,
+      "fin": 35.28
+    },
+    {
+      "t": "Congreso",
+      "inicio": 35.36,
+      "fin": 35.76
+    },
+    {
+      "t": "convoca",
+      "inicio": 35.92,
+      "fin": 36.32
+    },
+    {
+      "t": "el",
+      "inicio": 36.36,
+      "fin": 36.4
+    },
+    {
+      "t": "Pleno.",
+      "inicio": 36.48,
+      "fin": 37.04
+    },
+    {
+      "t": "El",
+      "inicio": 37.28,
+      "fin": 37.36
+    },
+    {
+      "t": "único",
+      "inicio": 37.44,
+      "fin": 37.68
+    },
+    {
+      "t": "reloj",
+      "inicio": 37.76,
+      "fin": 38.08
+    },
+    {
+      "t": "está",
+      "inicio": 38.16,
+      "fin": 38.4
+    },
+    {
+      "t": "en",
+      "inicio": 38.48,
+      "fin": 38.52
+    },
+    {
+      "t": "el",
+      "inicio": 38.56,
+      "fin": 38.64
+    },
+    {
+      "t": "apartado",
+      "inicio": 38.68,
+      "fin": 39.12
+    },
+    {
+      "t": "cinco.",
+      "inicio": 39.2,
+      "fin": 39.6
+    },
+    {
+      "t": "Si",
+      "inicio": 39.92,
+      "fin": 40
+    },
+    {
+      "t": "pasan",
+      "inicio": 40.08,
+      "fin": 40.4
+    },
+    {
+      "t": "dos",
+      "inicio": 40.48,
+      "fin": 40.64
+    },
+    {
+      "t": "meses",
+      "inicio": 40.72,
+      "fin": 41.04
+    },
+    {
+      "t": "desde",
+      "inicio": 41.12,
+      "fin": 41.32
+    },
+    {
+      "t": "la",
+      "inicio": 41.36,
+      "fin": 41.44
+    },
+    {
+      "t": "primera",
+      "inicio": 41.52,
+      "fin": 41.76
+    },
+    {
+      "t": "votación",
+      "inicio": 41.84,
+      "fin": 42.24
+    },
+    {
+      "t": "sin",
+      "inicio": 42.32,
+      "fin": 42.4
+    },
+    {
+      "t": "investidura,",
+      "inicio": 42.48,
+      "fin": 43.36
+    },
+    {
+      "t": "hay",
+      "inicio": 43.44,
+      "fin": 43.52
+    },
+    {
+      "t": "elecciones.",
+      "inicio": 43.6,
+      "fin": 44.32
+    },
+    {
+      "t": "No",
+      "inicio": 44.72,
+      "fin": 44.8
+    },
+    {
+      "t": "cuenta",
+      "inicio": 44.88,
+      "fin": 45.2
+    },
+    {
+      "t": "desde",
+      "inicio": 45.28,
+      "fin": 45.44
+    },
+    {
+      "t": "las",
+      "inicio": 45.52,
+      "fin": 45.6
+    },
+    {
+      "t": "elecciones.",
+      "inicio": 45.68,
+      "fin": 46.32
+    },
+    {
+      "t": "Feijóo",
+      "inicio": 46.72,
+      "fin": 47.12
+    },
+    {
+      "t": "ve",
+      "inicio": 47.2,
+      "fin": 47.28
+    },
+    {
+      "t": "muy",
+      "inicio": 47.44,
+      "fin": 47.52
+    },
+    {
+      "t": "difícil",
+      "inicio": 47.6,
+      "fin": 48
+    },
+    {
+      "t": "una",
+      "inicio": 48.08,
+      "fin": 48.16
+    },
+    {
+      "t": "investidura",
+      "inicio": 48.24,
+      "fin": 48.8
+    },
+    {
+      "t": "antes",
+      "inicio": 48.96,
+      "fin": 49.28
+    },
+    {
+      "t": "del",
+      "inicio": 49.36,
+      "fin": 49.44
+    },
+    {
+      "t": "seis",
+      "inicio": 49.52,
+      "fin": 49.68
+    },
+    {
+      "t": "de",
+      "inicio": 49.76,
+      "fin": 49.8
+    },
+    {
+      "t": "enero.",
+      "inicio": 49.84,
+      "fin": 50.24
+    },
+    {
+      "t": "El",
+      "inicio": 50.56,
+      "fin": 50.64
+    },
+    {
+      "t": "presidente",
+      "inicio": 50.72,
+      "fin": 51.2
+    },
+    {
+      "t": "del",
+      "inicio": 51.28,
+      "fin": 51.36
+    },
+    {
+      "t": "Senado,",
+      "inicio": 51.44,
+      "fin": 51.92
+    },
+    {
+      "t": "Rollán,",
+      "inicio": 52.04,
+      "fin": 52.64
+    },
+    {
+      "t": "la",
+      "inicio": 52.68,
+      "fin": 52.72
+    },
+    {
+      "t": "espera",
+      "inicio": 52.8,
+      "fin": 53.08
+    },
+    {
+      "t": "entre",
+      "inicio": 53.12,
+      "fin": 53.36
+    },
+    {
+      "t": "el",
+      "inicio": 53.4,
+      "fin": 53.44
+    },
+    {
+      "t": "quince",
+      "inicio": 53.52,
+      "fin": 53.84
+    },
+    {
+      "t": "y",
+      "inicio": 54,
+      "fin": 54.04
+    },
+    {
+      "t": "el",
+      "inicio": 54.08,
+      "fin": 54.16
+    },
+    {
+      "t": "veinte",
+      "inicio": 54.2,
+      "fin": 54.4
+    },
+    {
+      "t": "de",
+      "inicio": 54.56,
+      "fin": 54.6
+    },
+    {
+      "t": "enero.",
+      "inicio": 54.64,
+      "fin": 55.04
+    },
+    {
+      "t": "Ninguna",
+      "inicio": 55.36,
+      "fin": 55.76
+    },
+    {
+      "t": "fecha",
+      "inicio": 55.84,
+      "fin": 56.08
+    },
+    {
+      "t": "está",
+      "inicio": 56.16,
+      "fin": 56.32
+    },
+    {
+      "t": "convocada.",
+      "inicio": 56.4,
+      "fin": 56.96
+    },
+    {
+      "t": "En",
+      "inicio": 57.36,
+      "fin": 57.44
+    },
+    {
+      "t": "dos",
+      "inicio": 57.52,
+      "fin": 57.6
+    },
+    {
+      "t": "mil",
+      "inicio": 57.68,
+      "fin": 57.76
+    },
+    {
+      "t": "dieciséis,",
+      "inicio": 57.84,
+      "fin": 58.48
+    },
+    {
+      "t": "la",
+      "inicio": 58.52,
+      "fin": 58.56
+    },
+    {
+      "t": "primera",
+      "inicio": 58.64,
+      "fin": 58.96
+    },
+    {
+      "t": "votación",
+      "inicio": 59.013,
+      "fin": 59.44
+    },
+    {
+      "t": "fue",
+      "inicio": 59.52,
+      "fin": 59.68
+    },
+    {
+      "t": "el",
+      "inicio": 59.72,
+      "fin": 59.76
+    },
+    {
+      "t": "dos",
+      "inicio": 59.92,
+      "fin": 60
+    },
+    {
+      "t": "de",
+      "inicio": 60.08,
+      "fin": 60.16
+    },
+    {
+      "t": "marzo.",
+      "inicio": 60.24,
+      "fin": 60.88
+    },
+    {
+      "t": "El",
+      "inicio": 60.92,
+      "fin": 60.96
+    },
+    {
+      "t": "tres",
+      "inicio": 61.12,
+      "fin": 61.2
+    },
+    {
+      "t": "de",
+      "inicio": 61.28,
+      "fin": 61.36
+    },
+    {
+      "t": "mayo",
+      "inicio": 61.44,
+      "fin": 61.68
+    },
+    {
+      "t": "se",
+      "inicio": 61.84,
+      "fin": 61.92
+    },
+    {
+      "t": "disolvieron",
+      "inicio": 62,
+      "fin": 62.48
+    },
+    {
+      "t": "las",
+      "inicio": 62.56,
+      "fin": 62.64
+    },
+    {
+      "t": "Cortes.",
+      "inicio": 62.72,
+      "fin": 63.2
+    },
+    {
+      "t": "¿Pondrías",
+      "inicio": 63.6,
+      "fin": 64.08
+    },
+    {
+      "t": "un",
+      "inicio": 64.12,
+      "fin": 64.16
+    },
+    {
+      "t": "plazo",
+      "inicio": 64.24,
+      "fin": 64.48
+    },
+    {
+      "t": "máximo",
+      "inicio": 64.56,
+      "fin": 64.96
+    },
+    {
+      "t": "para",
+      "inicio": 65.04,
+      "fin": 65.12
+    },
+    {
+      "t": "votar,",
+      "inicio": 65.2,
+      "fin": 65.76
+    },
+    {
+      "t": "o",
+      "inicio": 65.84,
+      "fin": 65.92
+    },
+    {
+      "t": "lo",
+      "inicio": 66,
+      "fin": 66.08
+    },
+    {
+      "t": "dejarías",
+      "inicio": 66.16,
+      "fin": 66.56
+    },
+    {
+      "t": "abierto?",
+      "inicio": 66.64,
+      "fin": 67.52
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 67.56,
+      "fin": 68.08
+    },
+    {
+      "t": "para",
+      "inicio": 68.16,
+      "fin": 68.32
+    },
+    {
+      "t": "estar",
+      "inicio": 68.44,
+      "fin": 68.56
+    },
+    {
+      "t": "informado.",
+      "inicio": 68.64,
+      "fin": 69.44
+    }
+  ]
+}
