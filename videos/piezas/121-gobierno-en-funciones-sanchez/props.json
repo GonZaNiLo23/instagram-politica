@@ -1,0 +1,1709 @@
+{
+  "plantilla": "estandar",
+  "duracion": 77.12,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "50% 50%",
+            "zoom": [
+              1,
+              1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.5,
+            "notas": [
+              "Imagen de archivo"
+            ],
+            "credito": "Foto: Stenbocki maja · CC BY 4.0 · Wikimedia Commons",
+            "sobre": "oscuro"
+          },
+          {
+            "tipo": "gancho",
+            "texto": "NO RECOGERÁ ACTA: SIGUE EN FUNCIONES",
+            "y": 700,
+            "tamano": 84,
+            "en": -1,
+            "color": "#F4EFE6"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.1,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 50%",
+          "zoom": [
+            1,
+            1.08
+          ],
+          "dur": 5.5,
+          "en": -1,
+          "velo": 0.5,
+          "notas": [
+            "Lo anunció el 30-11 · EFE",
+            "Imagen de archivo"
+          ],
+          "credito": "Foto: Stenbocki maja · CC BY 4.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "SIN ACTA DE DIPUTADO",
+          "y": 720,
+          "tamano": 84,
+          "en": -1,
+          "hasta": 2.94,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿CON QUÉ PODERES GOBIERNA?",
+          "y": 720,
+          "tamano": 84,
+          "en": 2.94,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "actaFn",
+          "x": 470,
+          "y": 520,
+          "en": 0.45,
+          "tachaEn": 0.9
+        },
+        {
+          "tipo": "interrogaFn",
+          "x": 800,
+          "y": 560,
+          "en": 3.19,
+          "tam": 220
+        }
+      ]
+    },
+    {
+      "inicio": 5.1,
+      "fin": 10.62,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "30-N: DEJA LA SECRETARÍA GENERAL DEL PSOE",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.4200000000000004
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SIGUE: PRESIDENTE EN FUNCIONES",
+          "y": 350,
+          "en": 2.47,
+          "tamano": 64
+        },
+        {
+          "tipo": "casillasFn",
+          "y": 545,
+          "items": [
+            {
+              "lineas": [
+                "SECRETARÍA",
+                "GENERAL PSOE"
+              ],
+              "marca": "x",
+              "en": 0.15,
+              "marcaEn": 0.82
+            },
+            {
+              "lineas": [
+                "ACTA DE",
+                "DIPUTADO"
+              ],
+              "marca": "x",
+              "en": 1.02,
+              "marcaEn": 2.08
+            },
+            {
+              "lineas": [
+                "PRESIDENTE",
+                "EN FUNCIONES"
+              ],
+              "marca": "ok",
+              "en": 2.08,
+              "marcaEn": 3.44
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EFE 30-11 · Moncloa 14-12"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.62,
+      "fin": 13.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ART. 101.2 CE",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "paginaFn",
+          "x": 340,
+          "y": 580,
+          "en": 0.1,
+          "bandaEn": 1
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "x": 760,
+          "y": 760,
+          "en": 1.4,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 101.2 · BOE consolidado"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 13.66,
+      "fin": 18.3,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EL GOBIERNO CESANTE SIGUE EN FUNCIONES",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.0900000000000003
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "HASTA LA TOMA DE POSESIÓN DEL NUEVO",
+          "y": 350,
+          "en": 2.14,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaFn",
+          "y": 740,
+          "en": 0.1,
+          "barraEn": 0.6,
+          "barraDur": 3.2199999999999998
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 101.2 · BOE consolidado"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 18.3,
+      "fin": 22.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ESCAÑO ≠ GOBIERNO",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tilesFn",
+          "tiles": [
+            {
+              "ico": "silla",
+              "x": 200,
+              "y": 700,
+              "ancho": 280,
+              "en": 0.15,
+              "leyenda": "PSOE",
+              "aspaEn": 0.94
+            },
+            {
+              "ico": "butaca",
+              "x": 500,
+              "y": 700,
+              "ancho": 280,
+              "en": 0.45,
+              "leyenda": "ESCAÑO",
+              "aspaEn": 1.66
+            },
+            {
+              "ico": "moncloa",
+              "x": 800,
+              "y": 700,
+              "ancho": 280,
+              "en": 0.75,
+              "leyenda": "MONCLOA",
+              "queda": true,
+              "queEn": 3.24
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 101.2 · BOE consolidado"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.54,
+      "fin": 29.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LEY 50/1997, ART. 21",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.5
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PRESIDENTE: NO PUEDE PROPONER DISOLVER",
+          "y": 350,
+          "en": 1.55,
+          "tamano": 64,
+          "hasta": 3.25
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NI PLANTEAR CUESTIÓN DE CONFIANZA",
+          "y": 350,
+          "en": 3.3,
+          "tamano": 64,
+          "hasta": 4.95
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NI PROPONER UN REFERÉNDUM",
+          "y": 350,
+          "en": 5,
+          "tamano": 64
+        },
+        {
+          "tipo": "tilesFn",
+          "tiles": [
+            {
+              "ico": "hemi",
+              "x": 195,
+              "y": 740,
+              "ancho": 270,
+              "en": 1.5,
+              "resaltaEn": 1.6,
+              "selloEn": 2.4
+            },
+            {
+              "ico": "papeleta",
+              "x": 495,
+              "y": 740,
+              "ancho": 270,
+              "en": 3.3,
+              "resaltaEn": 3.4,
+              "selloEn": 4
+            },
+            {
+              "ico": "urna",
+              "x": 795,
+              "y": 740,
+              "ancho": 270,
+              "en": 5,
+              "resaltaEn": 5.05,
+              "selloEn": 5.6
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Ley 50/1997, art. 21.4 y 21.5 (lista cerrada)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 29.1,
+      "fin": 34.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "GOBIERNO: NO PUEDE APROBAR",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.5500000000000003
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EL PROYECTO DE PRESUPUESTOS",
+          "y": 520,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.5500000000000003
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NI PRESENTAR PROYECTOS DE LEY",
+          "y": 350,
+          "en": 3.6,
+          "tamano": 64
+        },
+        {
+          "tipo": "tilesFn",
+          "tiles": [
+            {
+              "ico": "euro",
+              "x": 290,
+              "y": 760,
+              "ancho": 340,
+              "en": 0.3,
+              "selloEn": 1.58
+            },
+            {
+              "ico": "ley",
+              "x": 700,
+              "y": 760,
+              "ancho": 340,
+              "en": 3.6,
+              "selloEn": 4.4
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Ley 50/1997, art. 21.4 y 21.5 (lista cerrada)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 34.7,
+      "fin": 43.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "1-ENE: SIN PRESUPUESTOS NUEVOS",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.1500000000000004
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SE PRORROGAN LOS DE 2023",
+          "y": 350,
+          "en": 2.2,
+          "tamano": 64,
+          "hasta": 4.3500000000000005
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PRÓRROGA ≠ SUBIDA DE PENSIONES",
+          "y": 350,
+          "en": 4.4,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "«COMO REGLA GENERAL»",
+          "y": 520,
+          "en": 5.68,
+          "tamano": 64
+        },
+        {
+          "tipo": "presupFn",
+          "y": 740,
+          "flipEn": 0.88,
+          "carpetaEn": 2.3000000000000003,
+          "marcoEn": 4.800000000000001
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 134.4 · Ley 31/2022 · RDL 46/2026, preámbulo"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 43.34,
+      "fin": 48.78,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "15-12: DECRETO-LEY DE PENSIONES",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "boeFn",
+          "y": 580,
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15-12"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 48.78,
+      "fin": 53.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONTRIBUTIVAS: +3,5 % EN 2027",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "penFn",
+          "y": 1080,
+          "en": 0.1,
+          "incEn": 2.3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15-12"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 53.82,
+      "fin": 62.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EN FUNCIONES: SOLO LO ORDINARIO, SALVO URGENCIA",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 5.67
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EL DECRETO DEFIENDE QUE HAY URGENCIA",
+          "y": 350,
+          "en": 5.72,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetasFn",
+          "y": 600,
+          "en": 0.1,
+          "subEn": 4.7
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15-12"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 62.1,
+      "fin": 69.13,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "completa",
+          "foco": "50% 50%",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "dur": 7.53,
+          "en": -1,
+          "velo": 0.15,
+          "notas": [
+            "Moncloa 15-12 · RD 806/2026, art. 5"
+          ],
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PENDIENTE DE CONVALIDAR",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.27,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CONVALIDAR = CONFIRMARLO EL CONGRESO",
+          "y": 350,
+          "en": 1.32,
+          "tamano": 64,
+          "hasta": 4.38,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ANTES DEL 23-12: SE CONSTITUYEN LAS CORTES",
+          "y": 350,
+          "en": 4.43,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "PENDIENTE"
+          ],
+          "x": 540,
+          "y": 640,
+          "en": 0.3,
+          "hasta": 1.5,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "PENDIENTE"
+          ],
+          "x": 540,
+          "y": 640,
+          "en": 1.9,
+          "hasta": 3.1,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "PENDIENTE"
+          ],
+          "x": 540,
+          "y": 640,
+          "en": 3.5,
+          "suave": true,
+          "angulo": -4
+        },
+        {
+          "tipo": "calFn",
+          "x": 60,
+          "y": 810,
+          "en": 4.2299999999999995
+        }
+      ]
+    },
+    {
+      "inicio": 69.13,
+      "fin": 73.1,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 50%",
+          "zoom": [
+            1.08,
+            1.14
+          ],
+          "dur": 4.470000000000001,
+          "en": -1,
+          "velo": 0.6,
+          "credito": "Foto: Stenbocki maja · CC BY 4.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿MÁS LÍMITES O COMO ESTÁ?",
+          "y": 520,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "abMesa",
+          "a": [
+            "Más",
+            "límites"
+          ],
+          "b": [
+            "Como",
+            "está"
+          ],
+          "y": 740,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "inicio": 73.1,
+      "fin": 77.12,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿MÁS LÍMITES O COMO ESTÁ?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "121-gobierno-en-funciones-sanchez",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Sánchez",
+      "inicio": 0,
+      "fin": 0.56
+    },
+    {
+      "t": "no",
+      "inicio": 0.72,
+      "fin": 0.8
+    },
+    {
+      "t": "recogerá",
+      "inicio": 0.88,
+      "fin": 1.36
+    },
+    {
+      "t": "su",
+      "inicio": 1.44,
+      "fin": 1.52
+    },
+    {
+      "t": "acta",
+      "inicio": 1.6,
+      "fin": 1.84
+    },
+    {
+      "t": "de",
+      "inicio": 1.92,
+      "fin": 1.96
+    },
+    {
+      "t": "diputado.",
+      "inicio": 2,
+      "fin": 2.64
+    },
+    {
+      "t": "¿Con",
+      "inicio": 3.04,
+      "fin": 3.12
+    },
+    {
+      "t": "qué",
+      "inicio": 3.2,
+      "fin": 3.28
+    },
+    {
+      "t": "poderes",
+      "inicio": 3.36,
+      "fin": 3.76
+    },
+    {
+      "t": "sigue",
+      "inicio": 3.84,
+      "fin": 4
+    },
+    {
+      "t": "gobernando?",
+      "inicio": 4.08,
+      "fin": 4.72
+    },
+    {
+      "t": "Dimitió",
+      "inicio": 5.2,
+      "fin": 5.6
+    },
+    {
+      "t": "como",
+      "inicio": 5.68,
+      "fin": 5.84
+    },
+    {
+      "t": "líder",
+      "inicio": 5.92,
+      "fin": 6.24
+    },
+    {
+      "t": "del",
+      "inicio": 6.32,
+      "fin": 6.4
+    },
+    {
+      "t": "PSOE.",
+      "inicio": 6.48,
+      "fin": 6.96
+    },
+    {
+      "t": "Pero",
+      "inicio": 7.28,
+      "fin": 7.44
+    },
+    {
+      "t": "sigue",
+      "inicio": 7.52,
+      "fin": 7.68
+    },
+    {
+      "t": "siendo",
+      "inicio": 7.76,
+      "fin": 8
+    },
+    {
+      "t": "presidente",
+      "inicio": 8.08,
+      "fin": 8.64
+    },
+    {
+      "t": "del",
+      "inicio": 8.72,
+      "fin": 8.8
+    },
+    {
+      "t": "Gobierno,",
+      "inicio": 8.84,
+      "fin": 9.52
+    },
+    {
+      "t": "en",
+      "inicio": 9.6,
+      "fin": 9.68
+    },
+    {
+      "t": "funciones.",
+      "inicio": 9.76,
+      "fin": 10.4
+    },
+    {
+      "t": "Lo",
+      "inicio": 10.72,
+      "fin": 10.8
+    },
+    {
+      "t": "dice",
+      "inicio": 10.88,
+      "fin": 11.04
+    },
+    {
+      "t": "el",
+      "inicio": 11.12,
+      "fin": 11.2
+    },
+    {
+      "t": "artículo",
+      "inicio": 11.28,
+      "fin": 11.6
+    },
+    {
+      "t": "ciento",
+      "inicio": 11.76,
+      "fin": 12.08
+    },
+    {
+      "t": "uno",
+      "inicio": 12.16,
+      "fin": 12.32
+    },
+    {
+      "t": "de",
+      "inicio": 12.4,
+      "fin": 12.48
+    },
+    {
+      "t": "la",
+      "inicio": 12.52,
+      "fin": 12.56
+    },
+    {
+      "t": "Constitución.",
+      "inicio": 12.64,
+      "fin": 13.36
+    },
+    {
+      "t": "El",
+      "inicio": 13.76,
+      "fin": 13.84
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 13.92,
+      "fin": 14.32
+    },
+    {
+      "t": "que",
+      "inicio": 14.36,
+      "fin": 14.4
+    },
+    {
+      "t": "ha",
+      "inicio": 14.48,
+      "fin": 14.52
+    },
+    {
+      "t": "cesado",
+      "inicio": 14.56,
+      "fin": 14.96
+    },
+    {
+      "t": "sigue",
+      "inicio": 15.28,
+      "fin": 15.52
+    },
+    {
+      "t": "en",
+      "inicio": 15.6,
+      "fin": 15.68
+    },
+    {
+      "t": "funciones",
+      "inicio": 15.8,
+      "fin": 16.24
+    },
+    {
+      "t": "hasta",
+      "inicio": 16.28,
+      "fin": 16.48
+    },
+    {
+      "t": "que",
+      "inicio": 16.56,
+      "fin": 16.64
+    },
+    {
+      "t": "toma",
+      "inicio": 16.72,
+      "fin": 16.96
+    },
+    {
+      "t": "posesión",
+      "inicio": 17.04,
+      "fin": 17.52
+    },
+    {
+      "t": "el",
+      "inicio": 17.56,
+      "fin": 17.6
+    },
+    {
+      "t": "nuevo.",
+      "inicio": 17.68,
+      "fin": 18.2
+    },
+    {
+      "t": "Dejar",
+      "inicio": 18.4,
+      "fin": 18.64
+    },
+    {
+      "t": "la",
+      "inicio": 18.72,
+      "fin": 18.8
+    },
+    {
+      "t": "dirección",
+      "inicio": 18.88,
+      "fin": 19.2
+    },
+    {
+      "t": "del",
+      "inicio": 19.28,
+      "fin": 19.36
+    },
+    {
+      "t": "PSOE",
+      "inicio": 19.44,
+      "fin": 19.84
+    },
+    {
+      "t": "o",
+      "inicio": 19.92,
+      "fin": 20
+    },
+    {
+      "t": "el",
+      "inicio": 20.04,
+      "fin": 20.08
+    },
+    {
+      "t": "escaño",
+      "inicio": 20.16,
+      "fin": 20.56
+    },
+    {
+      "t": "no",
+      "inicio": 20.88,
+      "fin": 21.04
+    },
+    {
+      "t": "es",
+      "inicio": 21.12,
+      "fin": 21.28
+    },
+    {
+      "t": "dejar",
+      "inicio": 21.36,
+      "fin": 21.6
+    },
+    {
+      "t": "el",
+      "inicio": 21.64,
+      "fin": 21.68
+    },
+    {
+      "t": "Gobierno.",
+      "inicio": 21.76,
+      "fin": 22.44
+    },
+    {
+      "t": "Eso",
+      "inicio": 22.64,
+      "fin": 22.8
+    },
+    {
+      "t": "sí,",
+      "inicio": 22.88,
+      "fin": 23.28
+    },
+    {
+      "t": "con",
+      "inicio": 23.36,
+      "fin": 23.44
+    },
+    {
+      "t": "límites.",
+      "inicio": 23.52,
+      "fin": 24.16
+    },
+    {
+      "t": "El",
+      "inicio": 24.48,
+      "fin": 24.56
+    },
+    {
+      "t": "presidente",
+      "inicio": 24.64,
+      "fin": 25.12
+    },
+    {
+      "t": "en",
+      "inicio": 25.16,
+      "fin": 25.2
+    },
+    {
+      "t": "funciones",
+      "inicio": 25.28,
+      "fin": 25.76
+    },
+    {
+      "t": "no",
+      "inicio": 26,
+      "fin": 26.08
+    },
+    {
+      "t": "puede",
+      "inicio": 26.24,
+      "fin": 26.48
+    },
+    {
+      "t": "proponer",
+      "inicio": 26.56,
+      "fin": 26.88
+    },
+    {
+      "t": "disolver",
+      "inicio": 26.96,
+      "fin": 27.36
+    },
+    {
+      "t": "las",
+      "inicio": 27.44,
+      "fin": 27.6
+    },
+    {
+      "t": "Cortes.",
+      "inicio": 27.64,
+      "fin": 28.16
+    },
+    {
+      "t": "Y",
+      "inicio": 29.2,
+      "fin": 29.24
+    },
+    {
+      "t": "su",
+      "inicio": 29.28,
+      "fin": 29.36
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 29.44,
+      "fin": 29.92
+    },
+    {
+      "t": "no",
+      "inicio": 30.08,
+      "fin": 30.16
+    },
+    {
+      "t": "puede",
+      "inicio": 30.32,
+      "fin": 30.56
+    },
+    {
+      "t": "aprobar",
+      "inicio": 30.68,
+      "fin": 30.96
+    },
+    {
+      "t": "el",
+      "inicio": 31,
+      "fin": 31.04
+    },
+    {
+      "t": "proyecto",
+      "inicio": 31.12,
+      "fin": 31.52
+    },
+    {
+      "t": "de",
+      "inicio": 31.56,
+      "fin": 31.6
+    },
+    {
+      "t": "presupuestos",
+      "inicio": 31.68,
+      "fin": 32.32
+    },
+    {
+      "t": "ni",
+      "inicio": 32.64,
+      "fin": 32.72
+    },
+    {
+      "t": "presentar",
+      "inicio": 32.8,
+      "fin": 33.36
+    },
+    {
+      "t": "proyectos",
+      "inicio": 33.52,
+      "fin": 34
+    },
+    {
+      "t": "de",
+      "inicio": 34.04,
+      "fin": 34.08
+    },
+    {
+      "t": "ley.",
+      "inicio": 34.16,
+      "fin": 34.4
+    },
+    {
+      "t": "Sin",
+      "inicio": 34.8,
+      "fin": 34.96
+    },
+    {
+      "t": "presupuestos",
+      "inicio": 35.08,
+      "fin": 35.6
+    },
+    {
+      "t": "nuevos",
+      "inicio": 35.68,
+      "fin": 36
+    },
+    {
+      "t": "el",
+      "inicio": 36.04,
+      "fin": 36.08
+    },
+    {
+      "t": "uno",
+      "inicio": 36.16,
+      "fin": 36.24
+    },
+    {
+      "t": "de",
+      "inicio": 36.32,
+      "fin": 36.4
+    },
+    {
+      "t": "enero,",
+      "inicio": 36.48,
+      "fin": 36.96
+    },
+    {
+      "t": "se",
+      "inicio": 37,
+      "fin": 37.04
+    },
+    {
+      "t": "prorrogan",
+      "inicio": 37.2,
+      "fin": 37.68
+    },
+    {
+      "t": "los",
+      "inicio": 37.76,
+      "fin": 37.84
+    },
+    {
+      "t": "de",
+      "inicio": 37.88,
+      "fin": 37.92
+    },
+    {
+      "t": "dos",
+      "inicio": 38,
+      "fin": 38.08
+    },
+    {
+      "t": "mil",
+      "inicio": 38.16,
+      "fin": 38.24
+    },
+    {
+      "t": "veintitrés.",
+      "inicio": 38.32,
+      "fin": 39.36
+    },
+    {
+      "t": "Eso",
+      "inicio": 39.4,
+      "fin": 39.6
+    },
+    {
+      "t": "no",
+      "inicio": 39.68,
+      "fin": 39.76
+    },
+    {
+      "t": "incluye,",
+      "inicio": 39.84,
+      "fin": 40.4
+    },
+    {
+      "t": "como",
+      "inicio": 40.48,
+      "fin": 40.56
+    },
+    {
+      "t": "regla",
+      "inicio": 40.64,
+      "fin": 40.88
+    },
+    {
+      "t": "general,",
+      "inicio": 40.96,
+      "fin": 41.6
+    },
+    {
+      "t": "la",
+      "inicio": 41.64,
+      "fin": 41.68
+    },
+    {
+      "t": "subida",
+      "inicio": 41.84,
+      "fin": 42.16
+    },
+    {
+      "t": "de",
+      "inicio": 42.2,
+      "fin": 42.24
+    },
+    {
+      "t": "las",
+      "inicio": 42.32,
+      "fin": 42.4
+    },
+    {
+      "t": "pensiones.",
+      "inicio": 42.48,
+      "fin": 43.12
+    },
+    {
+      "t": "Así",
+      "inicio": 43.44,
+      "fin": 43.68
+    },
+    {
+      "t": "que",
+      "inicio": 43.72,
+      "fin": 43.76
+    },
+    {
+      "t": "el",
+      "inicio": 43.84,
+      "fin": 43.92
+    },
+    {
+      "t": "quince",
+      "inicio": 44,
+      "fin": 44.24
+    },
+    {
+      "t": "de",
+      "inicio": 44.32,
+      "fin": 44.4
+    },
+    {
+      "t": "diciembre",
+      "inicio": 44.48,
+      "fin": 44.88
+    },
+    {
+      "t": "ese",
+      "inicio": 45.12,
+      "fin": 45.36
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 45.44,
+      "fin": 45.84
+    },
+    {
+      "t": "aprobó",
+      "inicio": 45.92,
+      "fin": 46.24
+    },
+    {
+      "t": "un",
+      "inicio": 46.28,
+      "fin": 46.32
+    },
+    {
+      "t": "decreto",
+      "inicio": 46.4,
+      "fin": 46.8
+    },
+    {
+      "t": "ley:",
+      "inicio": 46.92,
+      "fin": 47.36
+    },
+    {
+      "t": "una",
+      "inicio": 47.44,
+      "fin": 47.6
+    },
+    {
+      "t": "norma",
+      "inicio": 47.68,
+      "fin": 47.92
+    },
+    {
+      "t": "urgente.",
+      "inicio": 48,
+      "fin": 48.56
+    },
+    {
+      "t": "Pensiones",
+      "inicio": 48.88,
+      "fin": 49.36
+    },
+    {
+      "t": "contributivas:",
+      "inicio": 49.44,
+      "fin": 50.48
+    },
+    {
+      "t": "un",
+      "inicio": 50.56,
+      "fin": 50.64
+    },
+    {
+      "t": "tres",
+      "inicio": 50.8,
+      "fin": 50.96
+    },
+    {
+      "t": "coma",
+      "inicio": 51.04,
+      "fin": 51.2
+    },
+    {
+      "t": "cinco",
+      "inicio": 51.28,
+      "fin": 51.44
+    },
+    {
+      "t": "por",
+      "inicio": 51.6,
+      "fin": 51.68
+    },
+    {
+      "t": "ciento",
+      "inicio": 51.76,
+      "fin": 52
+    },
+    {
+      "t": "más",
+      "inicio": 52.08,
+      "fin": 52.32
+    },
+    {
+      "t": "en",
+      "inicio": 52.4,
+      "fin": 52.48
+    },
+    {
+      "t": "dos",
+      "inicio": 52.52,
+      "fin": 52.56
+    },
+    {
+      "t": "mil",
+      "inicio": 52.72,
+      "fin": 52.8
+    },
+    {
+      "t": "veintisiete.",
+      "inicio": 52.84,
+      "fin": 53.84
+    },
+    {
+      "t": "El",
+      "inicio": 53.92,
+      "fin": 54
+    },
+    {
+      "t": "propio",
+      "inicio": 54.08,
+      "fin": 54.24
+    },
+    {
+      "t": "decreto",
+      "inicio": 54.32,
+      "fin": 54.72
+    },
+    {
+      "t": "recuerda",
+      "inicio": 54.8,
+      "fin": 55.28
+    },
+    {
+      "t": "que",
+      "inicio": 55.36,
+      "fin": 55.44
+    },
+    {
+      "t": "un",
+      "inicio": 55.52,
+      "fin": 55.6
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 55.68,
+      "fin": 56
+    },
+    {
+      "t": "en",
+      "inicio": 56.04,
+      "fin": 56.08
+    },
+    {
+      "t": "funciones",
+      "inicio": 56.16,
+      "fin": 56.72
+    },
+    {
+      "t": "solo",
+      "inicio": 56.8,
+      "fin": 57.04
+    },
+    {
+      "t": "despacha",
+      "inicio": 57.16,
+      "fin": 57.52
+    },
+    {
+      "t": "lo",
+      "inicio": 57.56,
+      "fin": 57.6
+    },
+    {
+      "t": "ordinario,",
+      "inicio": 57.68,
+      "fin": 58.4
+    },
+    {
+      "t": "salvo",
+      "inicio": 58.48,
+      "fin": 58.64
+    },
+    {
+      "t": "urgencia.",
+      "inicio": 58.72,
+      "fin": 59.6
+    },
+    {
+      "t": "Y",
+      "inicio": 59.64,
+      "fin": 59.68
+    },
+    {
+      "t": "defiende",
+      "inicio": 59.8,
+      "fin": 60.16
+    },
+    {
+      "t": "que",
+      "inicio": 60.32,
+      "fin": 60.4
+    },
+    {
+      "t": "aquí",
+      "inicio": 60.52,
+      "fin": 60.72
+    },
+    {
+      "t": "la",
+      "inicio": 60.8,
+      "fin": 60.88
+    },
+    {
+      "t": "hay.",
+      "inicio": 61,
+      "fin": 61.52
+    },
+    {
+      "t": "Falta",
+      "inicio": 62.2,
+      "fin": 62.44
+    },
+    {
+      "t": "que",
+      "inicio": 62.52,
+      "fin": 62.6
+    },
+    {
+      "t": "lo",
+      "inicio": 62.64,
+      "fin": 62.68
+    },
+    {
+      "t": "convalide,",
+      "inicio": 62.76,
+      "fin": 63.48
+    },
+    {
+      "t": "es",
+      "inicio": 63.52,
+      "fin": 63.56
+    },
+    {
+      "t": "decir,",
+      "inicio": 63.64,
+      "fin": 64.04
+    },
+    {
+      "t": "lo",
+      "inicio": 64.08,
+      "fin": 64.12
+    },
+    {
+      "t": "confirme,",
+      "inicio": 64.2,
+      "fin": 64.92
+    },
+    {
+      "t": "la",
+      "inicio": 65,
+      "fin": 65.08
+    },
+    {
+      "t": "Diputación",
+      "inicio": 65.12,
+      "fin": 65.64
+    },
+    {
+      "t": "Permanente,",
+      "inicio": 65.72,
+      "fin": 66.52
+    },
+    {
+      "t": "antes",
+      "inicio": 66.68,
+      "fin": 66.84
+    },
+    {
+      "t": "del",
+      "inicio": 66.92,
+      "fin": 67
+    },
+    {
+      "t": "veintitrés.",
+      "inicio": 67.08,
+      "fin": 68.12
+    },
+    {
+      "t": "¿Limitarías",
+      "inicio": 69.23,
+      "fin": 69.76
+    },
+    {
+      "t": "más",
+      "inicio": 69.8,
+      "fin": 70
+    },
+    {
+      "t": "a",
+      "inicio": 70.04,
+      "fin": 70.08
+    },
+    {
+      "t": "un",
+      "inicio": 70.12,
+      "fin": 70.16
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 70.24,
+      "fin": 70.56
+    },
+    {
+      "t": "en",
+      "inicio": 70.6,
+      "fin": 70.64
+    },
+    {
+      "t": "funciones,",
+      "inicio": 70.72,
+      "fin": 71.44
+    },
+    {
+      "t": "o",
+      "inicio": 71.48,
+      "fin": 71.52
+    },
+    {
+      "t": "lo",
+      "inicio": 71.6,
+      "fin": 71.68
+    },
+    {
+      "t": "dejarías",
+      "inicio": 71.72,
+      "fin": 72.16
+    },
+    {
+      "t": "como",
+      "inicio": 72.24,
+      "fin": 72.32
+    },
+    {
+      "t": "está?",
+      "inicio": 72.44,
+      "fin": 73.12
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 73.2,
+      "fin": 73.68
+    },
+    {
+      "t": "para",
+      "inicio": 73.76,
+      "fin": 73.92
+    },
+    {
+      "t": "estar",
+      "inicio": 74.04,
+      "fin": 74.16
+    },
+    {
+      "t": "informado.",
+      "inicio": 74.24,
+      "fin": 74.96
+    }
+  ]
+}
