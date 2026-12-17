@@ -269,3 +269,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-16 (produccion.yml):** 16-12 cubierto (119 19:00); 17-12 cubierto (120 19:00). Próximo número libre: 121. Informe en estado/informe-produccion-2026-12-16.md.
 
 **2026-12-17 (rutina nocturna claude.ai, 03:10):** 17-12 cubierto (120 19:00). 18-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. Próximo número libre: 121. Informe en estado/informe-produccion-2026-12-17.md.
+| 121 | gobierno-en-funciones-sanchez | ⚙️ Cómo funciona · Actualidad | Reel 77 s | en cola 2026-12-18 19:00 | 1 | 2 | v2 APROBADO 9/10 |
+**2026-12-17 (produccion.yml):** 17-12 cubierto (120 19:00); 18-12 cubierto (121 19:00). Próximo número libre: 122. Informe en estado/informe-produccion-2026-12-17.md.
