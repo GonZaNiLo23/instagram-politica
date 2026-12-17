@@ -591,3 +591,4 @@
 - 2026-12-17 05:26 UTC (publicación 06:00 Madrid): sin candidatos (radar generado 05:28Z con 0 candidatos); sin publicación.
 - 2026-12-17 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
 - 2026-12-17 09:26 UTC (publicación 10:00 Madrid, radar generado 09:31Z): sin candidatos con frases (único: La Moncloa moncloa-161226-sanchez-consejo-europeo, 1,9 s sin habla, descartado); sin publicación.
+- 2026-12-17 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:29Z con 0 candidatos); sin publicación.
