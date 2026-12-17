@@ -594,3 +594,4 @@
 - 2026-12-17 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:29Z con 0 candidatos); sin publicación.
 - 2026-12-17 13:26 UTC (publicación 14:00 Madrid, radar generado 13:30Z) · 2 · @alviseperez (ig-17946005610395004, 162 s; viral 381,6) · descartado: vlog de burla personal contra Irene Montero (insultos, cita con término ofensivo, transcripción defectuosa), sin tramo de 15–40 s que se entienda solo y pase la autocomprobación; no es actualidad política con frase clara. Sin publicación.
 - 2026-12-17 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:29Z con 0 candidatos); sin publicación.
+- 2026-12-17 17:46 UTC (publicación 18:00 Madrid): radar sin respuesta (pedido 17:26 UTC, candidatos.json sigue en 15:29Z). Sin publicación.
