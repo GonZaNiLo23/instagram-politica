@@ -588,3 +588,4 @@
 - 2026-12-16 15:26 UTC (publicación 16:00 Madrid, radar generado 15:29Z): sin candidatos con frases (único: La Moncloa moncloa-161226-sanchez-capilla-maragall, 14,4 s sin habla, descartado); sin publicación.
 - 2026-12-16 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:30Z con 0 candidatos); sin publicación.
 - 2026-12-16 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:29Z con 0 candidatos); sin publicación.
+- 2026-12-17 05:26 UTC (publicación 06:00 Madrid): sin candidatos (radar generado 05:28Z con 0 candidatos); sin publicación.
