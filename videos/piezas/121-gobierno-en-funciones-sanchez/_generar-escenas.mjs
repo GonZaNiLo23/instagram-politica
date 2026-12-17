@@ -109,25 +109,25 @@ esc(b3b, b4, {fondo: 'crema'}, [
 esc(b4, b4b, {fondo: 'crema'}, [
   rot(`15-12: DECRETO-LEY${NB}DE PENSIONES`, 350, 0.05),
   {tipo: 'boeFn', y: 580, en: 0.1},
-  nota(['RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15-12'], 0.4),
+  nota(['RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15\u201112'], 0.4),
 ]);
 esc(b4b, b4c, {fondo: 'crema'}, [
   rot(`CONTRIBUTIVAS: +3,5 %${NB}EN 2027`, 350, 0.05),
   {tipo: 'penFn', y: 1080, en: 0.1, incEn: rel(b4b, 135, 0.2)},
-  nota(['RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15-12'], 0.4),
+  nota(['RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15\u201112'], 0.4),
 ]);
 const u158 = rel(b4c, 158, 0.1);
 esc(b4c, b4d, {fondo: 'crema'}, [
   rot(`EN FUNCIONES: SOLO LO${NB}ORDINARIO, SALVO URGENCIA`, 350, 0.05, {hasta: u158 - 0.05}),
   rot(`EL DECRETO DEFIENDE QUE${NB}HAY URGENCIA`, 350, u158),
   {tipo: 'tarjetasFn', y: 600, en: 0.1, subEn: rel(b4c, 157, 0.2)},
-  nota(['RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15-12'], 0.4),
+  nota(['RDL 46/2026 (BOE-A-2026-26373) · Moncloa 15\u201112'], 0.4),
 ]);
 
 // 4b · Convalidación
 const c168 = rel(b4d, 168, 0.1), c175 = rel(b4d, 175, 0.15);
 esc(b4d, b5, {fondo: 'tinta'}, [
-  {tipo: 'foto', src: 'F2.jpg', forma: 'completa', foco: '50% 50%', zoom: [1.0, 1.1], dur: r(b5 - b4d) + 0.5, en: -1, velo: 0.15, notas: ['Moncloa 15-12 · RD 806/2026, art. 5'], credito: CF2, sobre: 'oscuro'},
+  {tipo: 'foto', src: 'F2.jpg', forma: 'completa', foco: '50% 50%', zoom: [1.0, 1.1], dur: r(b5 - b4d) + 0.5, en: -1, velo: 0.5, notas: ['Moncloa 15\u201112 · RD 806/2026, art. 5'], credito: CF2, sobre: 'oscuro'},
   rot(`PENDIENTE DE${NB}CONVALIDAR`, 350, 0.05, {hasta: c168 - 0.05, pastilla: 'tinta'}),
   rot(`CONVALIDAR = CONFIRMARLO${NB}EL CONGRESO`, 350, c168, {hasta: c175 - 0.05, pastilla: 'tinta'}),
   rot(`ANTES DEL 23-12: SE CONSTITUYEN${NB}LAS CORTES`, 350, c175, {pastilla: 'tinta'}),
