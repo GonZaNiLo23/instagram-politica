@@ -592,3 +592,4 @@
 - 2026-12-17 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
 - 2026-12-17 09:26 UTC (publicación 10:00 Madrid, radar generado 09:31Z): sin candidatos con frases (único: La Moncloa moncloa-161226-sanchez-consejo-europeo, 1,9 s sin habla, descartado); sin publicación.
 - 2026-12-17 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:29Z con 0 candidatos); sin publicación.
+- 2026-12-17 13:26 UTC (publicación 14:00 Madrid, radar generado 13:30Z) · 2 · @alviseperez (ig-17946005610395004, 162 s; viral 381,6) · descartado: vlog de burla personal contra Irene Montero (insultos, cita con término ofensivo, transcripción defectuosa), sin tramo de 15–40 s que se entienda solo y pase la autocomprobación; no es actualidad política con frase clara. Sin publicación.
