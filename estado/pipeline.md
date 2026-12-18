@@ -273,3 +273,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-17 (produccion.yml):** 17-12 cubierto (120 19:00); 18-12 cubierto (121 19:00). Próximo número libre: 122. Informe en estado/informe-produccion-2026-12-17.md.
 
 **2026-12-18 (rutina nocturna claude.ai, 03:05):** 18-12 cubierto (121 19:00). 19-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. Próximo número libre: 122. Informe en estado/informe-produccion-2026-12-18.md.
+| 122 | pp-senado-constitucional | ⚙️ Cómo funciona · Actualidad | Reel 66 s | guion aprobado (literales); vídeo en curso | 1 | - | 2026-12-19 19:00 |
