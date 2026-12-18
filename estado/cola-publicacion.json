@@ -1799,7 +1799,8 @@
     "version": "v2",
     "hora": "2026-12-18T19:00:00+01:00",
     "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/121-gobierno-en-funciones-sanchez-v1.md CAMBIOS→literales aplicados · revisiones/videos/121-gobierno-en-funciones-sanchez-v2.md APROBADO test 9/10",
-    "estado": "pendiente"
+    "estado": "error",
+    "error": "Error: Subida de 121-gobierno-en-funciones-sanchez-v2.mp4 fallida: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "pieza": "122-pp-senado-constitucional",
