@@ -26,7 +26,7 @@ const b2 = S(13), b21 = S(26), b22 = S(40), b23 = S(45), b3 = S(61), b3b = S(100
 const g2 = rel(0, 8, 0.1);
 esc(0, b2, {fondo: 'tinta'}, [
   F1([1.0, 1.06], b2, {notas: ['Senado tras el 29\u201111 · El Español y Ara, 30\u201111', 'Imagen de archivo (2005)']}),
-  {tipo: 'gancho', texto: `MAYORÍA ABSOLUTA${NB}EN EL SENADO`, y: 380, tamano: 80, en: -1, hasta: g2, color: CRE},
+  {tipo: 'gancho', texto: `MAYORÍA ABSOLUTA EN${NB}EL${NB}SENADO`, y: 330, tamano: 100, en: -1, hasta: g2, color: CRE},
   {tipo: 'gancho', texto: `¿Y${NB}RENOVAR${NB}EL CONSTITUCIONAL?`, y: 380, tamano: 80, en: g2, color: CRE},
   {tipo: 'selloTexto', lineas: ['MAYORÍA', 'ABSOLUTA'], x: 430, y: 930, en: 0.45, desde: 40, angulo: -4},
   {tipo: 'interrogaFn', x: 800, y: 760, en: g2 + 0.25, tam: 200},
@@ -109,12 +109,11 @@ esc(b5, b5c, {fondo: 'crema'}, [
   rot(`LOTC${NB}ART. 16.5`, 380, 0.05, {hasta: rel(b5, 133, 0.1) - 0.05}),
   rot(`A LOS NUEVOS:${NB}SE LES RESTA EL RETRASO`, 380, rel(b5, 133, 0.1)),
   {tipo: 'barraMesa', max: 9, ancho: 800, x0: 100, alto: 100, y: 800, tam: 56, segmentos: [{v: 9, color: MOS, en: 0.2, txt: '9 AÑOS'}]},
-  nota(['LOTC art. 16.5 (texto consolidado)'], 0.4),
+  nota(['«se les restará del mandato el tiempo de retraso en la renovación»'], 0.4),
 ]);
 esc(b5c, b6, {fondo: 'crema'}, [
   rot(`9 AÑOS${NB}− RETRASO`, 380, 0.05),
-  {tipo: 'barraMesa', max: 9, ancho: 800, x0: 100, alto: 100, y: 800, tam: 56, segmentos: [{v: 6.5, color: MOS, en: -1}, {v: 2.5, color: PIE, en: 0.4}], lineas: [{v: 7.8, txt: 'RETRASO', en: 0.8}]},
-  {tipo: 'selloTexto', lineas: ['EJEMPLO'], x: 540, y: 960, en: 1.2, suave: true, angulo: -3},
+  {tipo: 'barraMesa', max: 9, ancho: 800, x0: 100, alto: 100, y: 800, tam: 56, segmentos: [{v: 7, color: MOS, en: -1}, {v: 2, color: PIE, en: 0.3}], lineas: [{v: 7, txt: 'RETRASO', en: 0.3}]},
   nota(['LOTC art. 16.5 (texto consolidado)'], 0.4),
 ]);
 

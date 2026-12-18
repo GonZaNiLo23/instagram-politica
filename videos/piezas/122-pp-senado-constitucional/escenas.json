@@ -73,9 +73,9 @@
         },
         {
           "tipo": "gancho",
-          "texto": "MAYORÍA ABSOLUTA EN EL SENADO",
-          "y": 380,
-          "tamano": 80,
+          "texto": "MAYORÍA ABSOLUTA EN EL SENADO",
+          "y": 330,
+          "tamano": 100,
           "en": -1,
           "hasta": 2.86,
           "color": "#F4EFE6"
@@ -754,7 +754,7 @@
         {
           "tipo": "notas",
           "lineas": [
-            "LOTC art. 16.5 (texto consolidado)"
+            "«se les restará del mandato el tiempo de retraso en la renovación»"
           ],
           "en": 0.4,
           "tamano": 36
@@ -783,34 +783,23 @@
           "tam": 56,
           "segmentos": [
             {
-              "v": 6.5,
+              "v": 7,
               "color": "#F2B134",
               "en": -1
             },
             {
-              "v": 2.5,
+              "v": 2,
               "color": "#8D99AE",
-              "en": 0.4
+              "en": 0.3
             }
           ],
           "lineas": [
             {
-              "v": 7.8,
+              "v": 7,
               "txt": "RETRASO",
-              "en": 0.8
+              "en": 0.3
             }
           ]
-        },
-        {
-          "tipo": "selloTexto",
-          "lineas": [
-            "EJEMPLO"
-          ],
-          "x": 540,
-          "y": 960,
-          "en": 1.2,
-          "suave": true,
-          "angulo": -3
         },
         {
           "tipo": "notas",
