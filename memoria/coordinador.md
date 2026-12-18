@@ -130,3 +130,4 @@
 - 2026-12-16 (2.ª pasada 13:05): hoy (119) y mañana (120) ya en cola; solo comprobación, sin agentes.
 - [nube, 2026-12-17] Rutina claude.ai: red igual (403, también wikipedia). Comprobar con un curl a boe.es al empezar y, si 403, solo informe: ahorra leer el resto.
 - 2026-12-17 produccion.yml: 121 en ~1 h (guion→2 literales→vídeo v1 CAMBIOS por pie/velo→v2 9/10); pedir en el encargo velo ≥0,45 en fotos claras y U+2011 en fechas del pie; post contado con node (2.286→2.173 recortando).
+- [nube, 2026-12-18] Rutina claude.ai: red igual (403). curl a boe.es al inicio + cola/programado-hoy bastó; informe y salida sin subagentes. 19-12 para produccion.yml.
