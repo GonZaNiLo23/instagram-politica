@@ -318,3 +318,5 @@
 - 2026-12-16T18:01:09.060Z · 119-mesa-congreso-186: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-17T18:01:05.344Z · 120-feijoo-sin-plazo-investidura v2: PUBLICADA en Instagram https://www.instagram.com/reel/DhDxa0jMl9L/
 - 2026-12-17T18:01:08.930Z · 120-feijoo-sin-plazo-investidura: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-18T16:00:46.765Z · am20261218-1526-alvise-campana-europeas v1: PUBLICADA en Instagram https://www.instagram.com/reel/DhGIeqwt0W8/
+- 2026-12-18T16:00:51.238Z · am20261218-1526-alvise-campana-europeas: TikTok en la bandeja de borradores (falta publicarlo desde la app)
