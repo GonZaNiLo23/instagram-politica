@@ -1,0 +1,896 @@
+{
+  "plantilla": "estandar",
+  "duracion": 65.69,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "36% 50%",
+            "zoom": [
+              1,
+              1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.55,
+            "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+            "sobre": "oscuro",
+            "notas": [
+              "Imagen de archivo (2005)"
+            ]
+          },
+          {
+            "tipo": "gancho",
+            "texto": "SENADO: MAYORÍA ABSOLUTA. ¿Y EL CONSTITUCIONAL?",
+            "y": 380,
+            "tamano": 80,
+            "en": -1,
+            "color": "#F4EFE6"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.26,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1,
+            1.06
+          ],
+          "dur": 5.26,
+          "en": -1,
+          "velo": 0.55,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "Senado tras el 29‑11 · El Español y Ara, 30‑11",
+            "Imagen de archivo (2005)"
+          ]
+        },
+        {
+          "tipo": "gancho",
+          "texto": "MAYORÍA ABSOLUTA EN EL SENADO",
+          "y": 380,
+          "tamano": 80,
+          "en": -1,
+          "hasta": 2.86,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿Y RENOVAR EL CONSTITUCIONAL?",
+          "y": 380,
+          "tamano": 80,
+          "en": 2.86,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "MAYORÍA",
+            "ABSOLUTA"
+          ],
+          "x": 430,
+          "y": 930,
+          "en": 0.45,
+          "desde": 40,
+          "angulo": -4
+        },
+        {
+          "tipo": "interrogaFn",
+          "x": 800,
+          "y": 760,
+          "en": 3.11,
+          "tam": 200
+        }
+      ]
+    },
+    {
+      "inicio": 5.26,
+      "fin": 9.66,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1.06,
+            1.11
+          ],
+          "dur": 4.4,
+          "en": -1,
+          "velo": 0.55,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "CE art. 161"
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EL CONSTITUCIONAL: REVISA LEYES",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.75,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Y RESUELVE AMPAROS",
+          "y": 380,
+          "en": 1.8,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "tilesFn",
+          "tiles": [
+            {
+              "ico": "ley",
+              "x": 300,
+              "y": 720,
+              "ancho": 330,
+              "en": 0.35
+            }
+          ]
+        },
+        {
+          "tipo": "dib",
+          "nombre": "persona",
+          "x": 700,
+          "y": 885,
+          "tamano": 300,
+          "en": 1.9000000000000001
+        }
+      ]
+    },
+    {
+      "inicio": 9.66,
+      "fin": 15.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "4 DE 12 MAGISTRADOS: MANDATO CADUCADO",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.87
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DESDE DICIEMBRE DE 2025",
+          "y": 380,
+          "en": 2.92,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "dos",
+          "filasN": 3,
+          "y": 700,
+          "x0": 90,
+          "tam": 96,
+          "fichas": [
+            {
+              "en": 0.1,
+              "c": "piedra",
+              "cEn": 1
+            },
+            {
+              "en": 0.18,
+              "c": "piedra",
+              "cEn": 1
+            },
+            {
+              "en": 0.26,
+              "c": "piedra",
+              "cEn": 1
+            },
+            {
+              "en": 0.33999999999999997,
+              "c": "piedra",
+              "cEn": 1
+            },
+            {
+              "en": 0.48000000000000004
+            },
+            {
+              "en": 0.55
+            },
+            {
+              "en": 0.6200000000000001
+            },
+            {
+              "en": 0.6900000000000001
+            },
+            {
+              "en": 0.76
+            },
+            {
+              "en": 0.8300000000000001
+            },
+            {
+              "en": 0.9000000000000001
+            },
+            {
+              "en": 0.97
+            }
+          ]
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "DIC 2025",
+          "primer": 0,
+          "dias": 31,
+          "x": 760,
+          "y": 700,
+          "cw": 52,
+          "ch": 52,
+          "en": 0.5,
+          "aro": {
+            "d": 31,
+            "en": 3.12
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOTC art. 17.2 · Europa Press, 4‑8‑2025"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 15.06,
+      "fin": 17.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "rect",
+          "foco": "50% 12%",
+          "x": 400,
+          "y": 880,
+          "ancho": 560,
+          "alto": 500,
+          "zoom": [
+            1.02,
+            1.12
+          ],
+          "dur": 2.92,
+          "en": -1,
+          "credito": "Foto: AlonsoMartinez · CC BY-SA 3.0 · Wikimedia Commons",
+          "notas": [
+            "LOTC art. 17.2 · Europa Press, 4‑8‑2025",
+            "Imagen de archivo (2012)"
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CONDE‑PUMPIDO, PRESIDENTE",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 17.98,
+      "fin": 23.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SIGUEN HASTA QUE LLEGUEN SUCESORES",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "fichasMesa",
+          "modo": "dos",
+          "filasN": 3,
+          "y": 700,
+          "x0": 90,
+          "tam": 96,
+          "fichas": [
+            {
+              "en": -1,
+              "c": "piedra",
+              "cEn": -1
+            },
+            {
+              "en": -1,
+              "c": "piedra",
+              "cEn": -1
+            },
+            {
+              "en": -1,
+              "c": "piedra",
+              "cEn": -1
+            },
+            {
+              "en": -1,
+              "c": "piedra",
+              "cEn": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            },
+            {
+              "en": -1
+            }
+          ]
+        },
+        {
+          "tipo": "interrogaFn",
+          "x": 640,
+          "y": 760,
+          "en": 0.6,
+          "tam": 120
+        },
+        {
+          "tipo": "interrogaFn",
+          "x": 760,
+          "y": 760,
+          "en": 1.2,
+          "tam": 120
+        },
+        {
+          "tipo": "interrogaFn",
+          "x": 870,
+          "y": 760,
+          "en": 1.8,
+          "tam": 120
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOTC art. 17.2 · Europa Press, 4‑8‑2025"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.1,
+      "fin": 37.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SENADO PROPONE 4 PLAZAS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.35
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EXIGE 3/5 DE LA CÁMARA",
+          "y": 380,
+          "en": 2.4,
+          "tamano": 64,
+          "hasta": 5.87
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PP + VOX + UPN: A 5–6 DE LOS 3/5 (PRENSA)",
+          "y": 380,
+          "en": 5.92,
+          "tamano": 64,
+          "hasta": 11.069999999999999
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "HACE FALTA PACTAR",
+          "y": 380,
+          "en": 11.12,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMesa",
+          "max": 265,
+          "ancho": 800,
+          "x0": 100,
+          "alto": 90,
+          "tam": 56,
+          "y": 720,
+          "segmentos": [
+            {
+              "v": 133,
+              "color": "#F2B134",
+              "en": 0.3,
+              "txt": "PP"
+            }
+          ],
+          "lineas": [
+            {
+              "v": 133,
+              "txt": "ABSOLUTA",
+              "en": 1
+            }
+          ]
+        },
+        {
+          "tipo": "barraMesa",
+          "max": 265,
+          "ancho": 800,
+          "x0": 100,
+          "alto": 90,
+          "tam": 56,
+          "y": 920,
+          "limite": 160,
+          "segmentos": [
+            {
+              "v": 133,
+              "color": "#F2B134",
+              "en": 5.92
+            },
+            {
+              "v": 21,
+              "color": "#2A9D8F",
+              "en": 6.4,
+              "txt": ""
+            }
+          ],
+          "lineas": [
+            {
+              "v": 160,
+              "txt": "3/5",
+              "en": 2.5
+            }
+          ],
+          "fin": {
+            "txt": "FALTAN 5–6",
+            "en": 7.4
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 159.1 · El Español y Ara, 30‑11"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 37.18,
+      "fin": 43.2,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SENADORES DESIGNADOS POR PARLAMENTOS AUTONÓMICOS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.81
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "AUTONÓMICAS DE MAYO DE 2027",
+          "y": 380,
+          "en": 1.86,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapaCcaa",
+          "x": 250,
+          "y": 700,
+          "esc": 0.27,
+          "en": 0.1,
+          "hasta": 2.74,
+          "ilumina": [
+            {
+              "ccaa": "Galicia",
+              "en": 0.5
+            },
+            {
+              "ccaa": "Asturias",
+              "en": 0.62
+            },
+            {
+              "ccaa": "Cataluña",
+              "en": 0.74
+            },
+            {
+              "ccaa": "Madrid",
+              "en": 0.86
+            },
+            {
+              "ccaa": "Andalucía",
+              "en": 0.98
+            },
+            {
+              "ccaa": "Aragón",
+              "en": 1.1
+            },
+            {
+              "ccaa": "Murcia",
+              "en": 1.22
+            },
+            {
+              "ccaa": "C. Valenciana",
+              "en": 1.3399999999999999
+            },
+            {
+              "ccaa": "Castilla y León",
+              "en": 1.46
+            },
+            {
+              "ccaa": "Extremadura",
+              "en": 1.58
+            },
+            {
+              "ccaa": "Navarra",
+              "en": 1.7
+            },
+            {
+              "ccaa": "País Vasco",
+              "en": 1.8199999999999998
+            },
+            {
+              "ccaa": "Cantabria",
+              "en": 1.94
+            },
+            {
+              "ccaa": "La Rioja",
+              "en": 2.06
+            },
+            {
+              "ccaa": "Castilla-La Mancha",
+              "en": 2.1799999999999997
+            }
+          ]
+        },
+        {
+          "tipo": "calendarioX",
+          "mes": "MAYO 2027",
+          "primer": 5,
+          "dias": 31,
+          "x": 540,
+          "y": 640,
+          "cw": 104,
+          "ch": 64,
+          "en": 2.74,
+          "aro": {
+            "d": 31,
+            "en": 3.54
+          }
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Según El Español, 30‑11"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 43.2,
+      "fin": 45.52,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿CUÁNDO? HOY, SIN FECHA",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "lineaTiempo",
+          "y": 760,
+          "tramos": true,
+          "hitos": [
+            {
+              "etiqueta": "DIC 2025",
+              "en": 0,
+              "ya": true
+            },
+            {
+              "etiqueta": "HOY",
+              "en": 1
+            },
+            {
+              "etiqueta": "?",
+              "en": 99,
+              "apagado": true
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "SIN FECHA"
+          ],
+          "x": 480,
+          "y": 1000,
+          "en": 1.6,
+          "desde": 40,
+          "angulo": -4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "RD 806/2026, art. 5"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 45.52,
+      "fin": 48.72,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1,
+            1.06
+          ],
+          "dur": 3.2,
+          "en": -1,
+          "velo": 0.55,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "RD 806/2026, art. 5"
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NUEVO SENADO: 23 DE DICIEMBRE",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "calFn",
+          "x": 60,
+          "y": 760,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "inicio": 48.72,
+      "fin": 53.28,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LOTC ART. 16.5",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.23
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "A LOS NUEVOS: SE LES RESTA EL RETRASO",
+          "y": 380,
+          "en": 1.28,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMesa",
+          "max": 9,
+          "ancho": 800,
+          "x0": 100,
+          "alto": 100,
+          "y": 800,
+          "tam": 56,
+          "segmentos": [
+            {
+              "v": 9,
+              "color": "#F2B134",
+              "en": 0.2,
+              "txt": "9 AÑOS"
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOTC art. 16.5 (texto consolidado)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 53.28,
+      "fin": 56.96,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "9 AÑOS − RETRASO",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "barraMesa",
+          "max": 9,
+          "ancho": 800,
+          "x0": 100,
+          "alto": 100,
+          "y": 800,
+          "tam": 56,
+          "segmentos": [
+            {
+              "v": 6.5,
+              "color": "#F2B134",
+              "en": -1
+            },
+            {
+              "v": 2.5,
+              "color": "#8D99AE",
+              "en": 0.4
+            }
+          ],
+          "lineas": [
+            {
+              "v": 7.8,
+              "txt": "RETRASO",
+              "en": 0.8
+            }
+          ]
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "EJEMPLO"
+          ],
+          "x": 540,
+          "y": 960,
+          "en": 1.2,
+          "suave": true,
+          "angulo": -3
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOTC art. 16.5 (texto consolidado)"
+          ],
+          "en": 0.4,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 56.96,
+      "fin": 61.6,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1.06,
+            1.12
+          ],
+          "dur": 4.64,
+          "en": -1,
+          "velo": 0.6,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿3/5 O ABSOLUTA?",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "MAYORÍA",
+            "ABSOLUTA"
+          ],
+          "x": 430,
+          "y": 470,
+          "en": 0.3,
+          "desde": 40,
+          "angulo": -4
+        },
+        {
+          "tipo": "abMesa",
+          "a": [
+            "Tres",
+            "quintos (3/5)"
+          ],
+          "b": [
+            "Mayoría",
+            "absoluta"
+          ],
+          "y": 720,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "inicio": 61.6,
+      "fin": 65.69,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿3/5 O ABSOLUTA?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
