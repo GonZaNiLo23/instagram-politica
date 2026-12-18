@@ -599,3 +599,4 @@
 - 2026-12-18 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:30Z con 0 candidatos); sin publicación.
 - 2026-12-18 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:29Z con 0 candidatos); sin publicación.
 - 2026-12-18 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:29Z con 0 candidatos); sin publicación.
+- 2026-12-18 15:26 UTC (publicación 16:00 Madrid, radar generado 15:29Z) · 4 · @alviseperez (ig-18157235797546291, defensa ante investigación de financiación de SALF, tramo 66,52–88,9 s; viral 874,5; subtítulos cotejados con la transcripción (omitido fragmento ininteligible «el móvil Mero Mal» con «…»); cifras atribuidas a Alvise, sin acusaciones; se evita el resto del vídeo por transcripción defectuosa y alusiones a un inspector con nombre) · publicado am20261218-1526-alvise-campana-europeas

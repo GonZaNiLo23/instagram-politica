@@ -1,0 +1,105 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 25.88,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 22.38,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "dur": 22.38,
+     "fundidoFin": 22.38
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "ALVISE DEFIENDE SU CAMPAÑA DE LAS EUROPEAS",
+     "fecha": "18 DIC",
+     "credito": "Vídeo: @alviseperez"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 2.0,
+       "texto": "Tan solo diré, queridos amigos,"
+      },
+      {
+       "inicio": 2.0,
+       "fin": 4.68,
+       "texto": "que cualquiera, absolutamente cualquiera"
+      },
+      {
+       "inicio": 4.68,
+       "fin": 7.18,
+       "texto": "puede ver en qué consistió mi campaña en las europeas,"
+      },
+      {
+       "inicio": 7.18,
+       "fin": 10.5,
+       "texto": "porque está grabado… ir con el coche,"
+      },
+      {
+       "inicio": 10.5,
+       "fin": 12.08,
+       "texto": "ir con dos colegas, con un megáfono,"
+      },
+      {
+       "inicio": 12.08,
+       "fin": 13.3,
+       "texto": "con mi teléfono móvil por las plazas"
+      },
+      {
+       "inicio": 13.3,
+       "fin": 15.1,
+       "texto": "de una docena de ciudades de toda España"
+      },
+      {
+       "inicio": 15.1,
+       "fin": 17.8,
+       "texto": "y quedarme en hotelitos de carretera."
+      },
+      {
+       "inicio": 17.8,
+       "fin": 19.2,
+       "texto": "Eso es lo que no me perdonan,"
+      },
+      {
+       "inicio": 19.2,
+       "fin": 20.7,
+       "texto": "que conseguí más de 800.000 votos"
+      },
+      {
+       "inicio": 20.7,
+       "fin": 22.38,
+       "texto": "con menos de 35.000 euros privados,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 22.38,
+   "fin": 25.88,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Alvise: 800.000 votos con menos de 35.000 € privados",
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}

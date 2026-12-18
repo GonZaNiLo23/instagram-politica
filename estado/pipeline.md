@@ -275,3 +275,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-18 (rutina nocturna claude.ai, 03:05):** 18-12 cubierto (121 19:00). 19-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. Próximo número libre: 122. Informe en estado/informe-produccion-2026-12-18.md.
 | 122 | pp-senado-constitucional | ⚙️ Cómo funciona · Actualidad | Reel 66 s | en cola 2026-12-19 19:00 | 1 | 2 | v2 APROBADO 9/10 |
 **2026-12-18 (produccion.yml):** 18-12 cubierto (121); 19-12 cubierto (122 19:00). Próximo número libre: 123.
+| am20261218-1526-alvise-campana-europeas | Alvise defiende su campaña de las europeas (Al minuto) | publicando (Al minuto horario) |
