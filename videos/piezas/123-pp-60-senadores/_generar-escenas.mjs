@@ -27,8 +27,8 @@ const b3b = r(t(101) + 0.6), b3b2 = r(S(105) - 0.3), b3b3 = S(113), b4 = S(128),
 // 1 · Gancho: foto real desde el fotograma 0
 esc(0, b2, {fondo: 'tinta'}, [
   F1([1.0, 1.08], b2, {notas: [`Votos al Congreso, 29\u201111 · senadores elegidos`, 'Imagen de archivo (2005)']}),
-  {tipo: 'gancho', texto: `PP: 32,5${NB}%${NB}DE LOS VOTOS`, y: 330, tamano: 84, en: -1, hasta: g2, color: CRE},
-  {tipo: 'gancho', texto: `6 DE CADA 10 SENADORES ELEGIDOS`, y: 330, tamano: 84, en: g2, color: CRE},
+  {tipo: 'gancho', texto: `PP:${NB}32,5${NB}% DE${NB}LOS${NB}VOTOS`, y: 330, tamano: 104, en: -1, hasta: g2, color: CRE},
+  {tipo: 'gancho', texto: `6${NB}DE${NB}CADA${NB}10 SENADORES ELEGIDOS`, y: 330, tamano: 104, en: g2, color: CRE},
   {tipo: 'ganchoS123', siluEn: r(g2 + 0.15)},
 ]);
 
@@ -66,19 +66,25 @@ esc(b2e, b3, {fondo: 'crema'}, [
 ]);
 
 // 3 · Mecanismo
-esc(b3, b3m, {fondo: 'crema'}, [
-  rot(`CONGRESO:${NB}PROPORCIONAL`, 380, 0.05),
+const b3s = r(t(87) - 0.4), ND = 'CE arts. 68.3 y 69.2';
+esc(b3, b3s, {fondo: 'crema'}, [
+  rot('CONGRESO: PROPORCIONAL', 380, 0.05, {ancho: 760}),
   {tipo: 'pastelS123', x: 540, y: 890, r: 250, en: 0.2},
   nota([`CE arts. 68.3 y 69.2 · LOREG arts. 165.1 y 166.1`]),
 ]);
+esc(b3s, b3m, {fondo: 'crema'}, [
+  rot(`SENADO: LOS 4${NB}MÁS VOTADOS`, 380, 0.05),
+  {tipo: 'corteS123', y: 680, en: 0.1, corteEn: 0.9},
+  nota(['LOREG art. 166.1']),
+]);
 esc(b3m, b3c, {fondo: 'crema'}, [
   rot(`4 POR${NB}PROVINCIA`, 380, 0.05),
-  {tipo: 'mapa4S123', x: 230, y: 640, sc: 0.32, en: 0.05, bEn: 0.6, bPaso: 0.1},
-  nota(['CE arts. 68.3 y 69.2']),
+  {tipo: 'mapa4S123', x: 225, y: 640, sc: 0.33, en: 0.05, bEn: 0.5, bPaso: 0.08},
+  nota([ND]),
 ]);
 esc(b3c, b3b, {fondo: 'crema'}, [
   rot(`SENADO: LOS 4${NB}MÁS VOTADOS`, 380, 0.05),
-  {tipo: 'corteS123', y: 680, en: 0.1, corteEn: 1.2},
+  {tipo: 'corteS123', y: 680, en: -1, corteEn: 0},
   nota(['LOREG arts. 165.1 y 166.1']),
 ]);
 
@@ -134,7 +140,7 @@ esc(b5c, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
 
 const portada = {escenas: [{inicio: 0, fin: 3, fondo: 'tinta', sinMarca: true, componentes: [
   F1([1.0, 1.0], 1, {notas: ['Imagen de archivo (2005)']}),
-  {tipo: 'gancho', texto: `PP: 32,5${NB}%${NB}DE LOS VOTOS`, y: 330, tamano: 84, en: -1, color: CRE},
+  {tipo: 'gancho', texto: `PP:${NB}32,5${NB}% DE${NB}LOS${NB}VOTOS`, y: 330, tamano: 104, en: -1, color: CRE},
   {tipo: 'ganchoS123', siluEn: -3},
 ]}]};
 const out = {plantilla: 'estandar', duracion: DUR, portadaSegundo: 1.5, marca: '@loquepasaenunminuto', subSinHuerfanas: true, musica: {pista: 'hidden-agenda.mp3', volumen: -16}, portada, escenas: ESC};

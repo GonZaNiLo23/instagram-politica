@@ -36,9 +36,9 @@
           },
           {
             "tipo": "gancho",
-            "texto": "PP: 32,5 % DE LOS VOTOS",
+            "texto": "PP: 32,5 % DE LOS VOTOS",
             "y": 330,
-            "tamano": 84,
+            "tamano": 104,
             "en": -1,
             "color": "#F4EFE6"
           },
@@ -77,18 +77,18 @@
         },
         {
           "tipo": "gancho",
-          "texto": "PP: 32,5 % DE LOS VOTOS",
+          "texto": "PP: 32,5 % DE LOS VOTOS",
           "y": 330,
-          "tamano": 84,
+          "tamano": 104,
           "en": -1,
           "hasta": 3.02,
           "color": "#F4EFE6"
         },
         {
           "tipo": "gancho",
-          "texto": "6 DE CADA 10 SENADORES ELEGIDOS",
+          "texto": "6 DE CADA 10 SENADORES ELEGIDOS",
           "y": 330,
-          "tamano": 84,
+          "tamano": 104,
           "en": 3.02,
           "color": "#F4EFE6"
         },
@@ -292,15 +292,16 @@
     },
     {
       "inicio": 27.58,
-      "fin": 32.86,
+      "fin": 31.12,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "rotulo",
-          "texto": "CONGRESO: PROPORCIONAL",
+          "texto": "CONGRESO: PROPORCIONAL",
           "y": 380,
           "en": 0.05,
-          "tamano": 64
+          "tamano": 64,
+          "ancho": 760
         },
         {
           "tipo": "pastelS123",
@@ -313,6 +314,34 @@
           "tipo": "notas",
           "lineas": [
             "CE arts. 68.3 y 69.2 · LOREG arts. 165.1 y 166.1"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 31.12,
+      "fin": 32.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SENADO: LOS 4 MÁS VOTADOS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "corteS123",
+          "y": 680,
+          "en": 0.1,
+          "corteEn": 0.9
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOREG art. 166.1"
           ],
           "en": 0.05,
           "tamano": 36
@@ -333,12 +362,12 @@
         },
         {
           "tipo": "mapa4S123",
-          "x": 230,
+          "x": 225,
           "y": 640,
-          "sc": 0.32,
+          "sc": 0.33,
           "en": 0.05,
-          "bEn": 0.6,
-          "bPaso": 0.1
+          "bEn": 0.5,
+          "bPaso": 0.08
         },
         {
           "tipo": "notas",
@@ -365,8 +394,8 @@
         {
           "tipo": "corteS123",
           "y": 680,
-          "en": 0.1,
-          "corteEn": 1.2
+          "en": -1,
+          "corteEn": 0
         },
         {
           "tipo": "notas",
