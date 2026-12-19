@@ -1,6 +1,6 @@
 # 123 · PP: 32,5 % de los votos, 60 % de los senadores elegidos
 
-- Render: videos/renders/123-pp-60-senadores-v1.mp4
+- Render: videos/renders/123-pp-60-senadores-v2.mp4
 - Datos vivos a recomprobar el 20-12: proclamación en BOE (128 de 209), Senado se constituye el 23-12
 
 ## Texto del post

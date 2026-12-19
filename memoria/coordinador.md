@@ -133,3 +133,4 @@
 - [nube, 2026-12-18] Rutina claude.ai: red igual (403). curl a boe.es al inicio + cola/programado-hoy bastó; informe y salida sin subagentes. 19-12 para produccion.yml.
 - 2026-12-18 produccion.yml: 122 en ~1 h 40 (buscador→guion→2 literales→vídeo v1 CAMBIOS→v2 9/10); pedir en el encargo del vídeo la cita en cuña de LOTC y evitar gráficos con cifra inventada (sello EJEMPLO) ahorra la v2; el post se extrae hasta la línea 'Síguenos', no hasta el siguiente ##.
 - [nube, 2026-12-19] Rutina claude.ai: red igual (403). Informe y salida sin subagentes. 20-12 para produccion.yml. 121 falló en IG (ProcessingFailedError no reintentable): mirar el campo error de la cola al empezar.
+- 2026-12-19 produccion.yml: 123 en ~1 h; el guionista sin Bash no mide el post (medirlo yo); literales del revisor por SendMessage al guionista y al generador sin 2.ª revisión de guion; v1 de vídeo falló por gancho a 84 px (pedir ≥104) y rótulo >x960.
