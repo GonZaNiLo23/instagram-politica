@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-19",
+  "generado": "2026-12-19 01:22",
+  "fuente": "Yahoo Finance (API de gráficos)",
+  "activos": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "simbolo": "^IBEX",
+      "zona": "España",
+      "dia": "2026-12-17",
+      "cierre": 18838.2,
+      "anterior": 18643.8,
+      "variacion": 1.04,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-17",
+      "horaMercado": "2026-12-18 17:35"
+    },
+    {
+      "id": "stoxx",
+      "nombre": "Euro Stoxx 50",
+      "simbolo": "^STOXX50E",
+      "zona": "Europa",
+      "dia": "2026-12-17",
+      "cierre": 6051.28,
+      "anterior": 5948.72,
+      "variacion": 1.72,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-17",
+      "horaMercado": "2026-12-18 18:00"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "simbolo": "^GSPC",
+      "zona": "EE. UU.",
+      "dia": "2026-12-18",
+      "cierre": 7301.33,
+      "anterior": 7196.6,
+      "variacion": 1.46,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-18",
+      "horaMercado": "2026-12-18 22:40"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "simbolo": "^DJI",
+      "zona": "EE. UU.",
+      "dia": "2026-12-18",
+      "cierre": 49574.63,
+      "anterior": 48973.79,
+      "variacion": 1.23,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-18",
+      "horaMercado": "2026-12-18 22:40"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "simbolo": "^IXIC",
+      "zona": "EE. UU.",
+      "dia": "2026-12-18",
+      "cierre": 24888.18,
+      "anterior": 24420.18,
+      "variacion": 1.92,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-18",
+      "horaMercado": "2026-12-18 23:15"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "Euro/dólar",
+      "simbolo": "EURUSD=X",
+      "zona": "Divisas",
+      "decimales": 4,
+      "dia": "2026-12-18",
+      "cierre": 1.0731,
+      "anterior": 1.0672,
+      "variacion": 0.55,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-18",
+      "horaMercado": "2026-12-18 23:29"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "simbolo": "BZ=F",
+      "zona": "Materias primas",
+      "unidad": "$",
+      "dia": "2026-12-18",
+      "cierre": 88.23,
+      "anterior": 89.66,
+      "variacion": -1.59,
+      "cerrado": "no hay sesión el 2026-12-19: último cierre 2026-12-18",
+      "horaMercado": "2026-12-18 22:59"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "simbolo": "BTC-USD",
+      "zona": "Cripto",
+      "unidad": "$",
+      "dia": "2026-12-19",
+      "cierre": 45735.39,
+      "anterior": 44772.54,
+      "variacion": 2.15,
+      "cerrado": "sí",
+      "horaMercado": "2026-12-19 01:22"
+    }
+  ]
+}
