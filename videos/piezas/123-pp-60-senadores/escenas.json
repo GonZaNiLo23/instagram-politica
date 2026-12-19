@@ -1,0 +1,652 @@
+{
+  "plantilla": "estandar",
+  "duracion": 71.13,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "36% 50%",
+            "zoom": [
+              1,
+              1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.55,
+            "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+            "sobre": "oscuro",
+            "notas": [
+              "Imagen de archivo (2005)"
+            ]
+          },
+          {
+            "tipo": "gancho",
+            "texto": "PP: 32,5 % DE LOS VOTOS",
+            "y": 330,
+            "tamano": 84,
+            "en": -1,
+            "color": "#F4EFE6"
+          },
+          {
+            "tipo": "ganchoS123",
+            "siluEn": -3
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.42,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1,
+            1.08
+          ],
+          "dur": 5.42,
+          "en": -1,
+          "velo": 0.55,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "Votos al Congreso, 29‑11 · senadores elegidos",
+            "Imagen de archivo (2005)"
+          ]
+        },
+        {
+          "tipo": "gancho",
+          "texto": "PP: 32,5 % DE LOS VOTOS",
+          "y": 330,
+          "tamano": 84,
+          "en": -1,
+          "hasta": 3.02,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "gancho",
+          "texto": "6 DE CADA 10 SENADORES ELEGIDOS",
+          "y": 330,
+          "tamano": 84,
+          "en": 3.02,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "ganchoS123",
+          "siluEn": 3.17
+        }
+      ]
+    },
+    {
+      "inicio": 5.42,
+      "fin": 12.62,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "dur": 7.2,
+          "en": -1,
+          "velo": 0.62,
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "29‑11 · EFE e Interior · pendiente de BOE"
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SENADO: 128 DE 209 ELEGIDOS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.15,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CONGRESO: 132 DE 350",
+          "y": 380,
+          "en": 3.2,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "hemisDosS123",
+          "en": 0.2
+        }
+      ]
+    },
+    {
+      "inicio": 12.62,
+      "fin": 17.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "OJO: EL 32,5 % ES AL CONGRESO",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 540,
+          "y": 790,
+          "cifra": "32,5 %",
+          "etiqueta": "CONGRESO",
+          "en": 0.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOREG art. 166.1 · EFE, 30‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 17.34,
+      "fin": 19.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "NO HAY % ÚNICO",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 235,
+          "y": 800,
+          "esc": 0.7,
+          "cifra": "32,5 %",
+          "tam": 130,
+          "etiqueta": "CONGRESO",
+          "en": -2,
+          "sinPapeleta": true
+        },
+        {
+          "tipo": "papeletaS123",
+          "x": 470,
+          "y": 720,
+          "en": 0.1,
+          "cruces": [
+            9,
+            9,
+            9
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOREG art. 166.1 · EFE, 30‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 19.18,
+      "fin": 22.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SENADO: HASTA 3 VOTOS POR PERSONA",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 235,
+          "y": 800,
+          "esc": 0.7,
+          "cifra": "32,5 %",
+          "tam": 130,
+          "etiqueta": "CONGRESO",
+          "en": -2,
+          "sinPapeleta": true
+        },
+        {
+          "tipo": "papeletaS123",
+          "x": 470,
+          "y": 720,
+          "en": -1,
+          "cruces": [
+            0.66,
+            1.52,
+            2.2
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOREG art. 166.1 · EFE, 30‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.06,
+      "fin": 27.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "128 INCLUYE UPN-PP Y LISTAS CON VOX",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemiSenS123",
+          "en": 0.1,
+          "upn": 1.92,
+          "vox": 4.62
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOREG art. 166.1 · EFE, 30‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 27.58,
+      "fin": 32.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONGRESO: PROPORCIONAL",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "pastelS123",
+          "x": 540,
+          "y": 890,
+          "r": 250,
+          "en": 0.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE arts. 68.3 y 69.2 · LOREG arts. 165.1 y 166.1"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 32.86,
+      "fin": 35.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "4 POR PROVINCIA",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "mapa4S123",
+          "x": 230,
+          "y": 640,
+          "sc": 0.32,
+          "en": 0.05,
+          "bEn": 0.6,
+          "bPaso": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE arts. 68.3 y 69.2"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 35.34,
+      "fin": 37.6,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SENADO: LOS 4 MÁS VOTADOS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "corteS123",
+          "y": 680,
+          "en": 0.1,
+          "corteEn": 1.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "LOREG arts. 165.1 y 166.1"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 37.6,
+      "fin": 39.76,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EJEMPLO · IMAGINA UNA PROVINCIA",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploS123",
+          "barrasEn": 3.14,
+          "sillasEn": 5.18,
+          "cuartaEn": 7.74
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EJEMPLO, no es un caso real"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 39.76,
+      "fin": 42.78,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "UN PARTIDO QUEDA 1.º,",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "AUNQUE SEA POR POCO",
+          "y": 460,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploS123",
+          "barrasEn": 3.14,
+          "sillasEn": 5.18,
+          "cuartaEn": 7.74,
+          "en": -2.16
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EJEMPLO, no es un caso real"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 42.78,
+      "fin": 47.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SI TODOS VOTAN A LOS 3",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DE SU PARTIDO: 3 DE 4",
+          "y": 460,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "ejemploS123",
+          "barrasEn": 3.14,
+          "sillasEn": 5.18,
+          "cuartaEn": 7.74,
+          "en": -5.18
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EJEMPLO, no es un caso real"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 47.1,
+      "fin": 49.34,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1.08,
+            1.14
+          ],
+          "dur": 2.24,
+          "en": -1,
+          "velo": 0.55,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "CE art. 69.5"
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "MISMO DÍA, DOS PAPELETAS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 300,
+          "y": 770,
+          "en": 0.2
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 780,
+          "y": 770,
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "inicio": 49.34,
+      "fin": 54.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONGRESO: FALTAN 44 PARA 176",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemiCongS123",
+          "en": 0.1
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "132 + 44 = 176 (cálculo propio)"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 54.22,
+      "fin": 59.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SENADO: MAYORÍA ABSOLUTA CON SUS DESIGNADOS",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemiFinS123",
+          "en": 0.1,
+          "bloqueEn": 2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 69.5 · 128 elegidos + 23 designados = 151 · EFE, 30‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 59.66,
+      "fin": 67.1,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "36% 50%",
+          "zoom": [
+            1.1,
+            1.18
+          ],
+          "dur": 7.44,
+          "en": -1,
+          "velo": 0.6,
+          "credito": "Foto: Albert galiza · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿PROPORCIONAL O EL MÁS VOTADO?",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 300,
+          "y": 770,
+          "en": 0.2,
+          "hasta": 3.12
+        },
+        {
+          "tipo": "urnaS123",
+          "x": 780,
+          "y": 770,
+          "en": 0.8,
+          "hasta": 3.12
+        },
+        {
+          "tipo": "abMesa",
+          "a": [
+            "Senado",
+            "proporcional"
+          ],
+          "b": [
+            "Senado",
+            "el más votado"
+          ],
+          "y": 700,
+          "en": 3.22
+        }
+      ]
+    },
+    {
+      "inicio": 67.1,
+      "fin": 71.13,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿PROPORCIONAL O EL MÁS VOTADO?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
