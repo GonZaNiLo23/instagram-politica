@@ -51,19 +51,24 @@ function aVideo(f) {
 }
 
 // Crea el contenedor reanudable y sube el vídeo directamente a Meta
+// Si un contenedor queda en ProcessingFailedError ("no reintentable"), se crea otro nuevo (121 y 122 fallaron así, 2026-12-18/19)
 async function contenedor(f, params) {
   const datos = fs.readFileSync(aVideo(f));
-  const {id} = await graph(`${E.IG_USER_ID}/media`, {...params, upload_type: 'resumable'});
-  // Sin versión en la ruta. Recién creado, el contenedor a veces responde ProcessingFailedError: se espera y se reintenta (2026-10-28)
   let j = {};
-  for (let i = 0; i < 4; i++) {
-    await espera(5000);
-    const r = await fetch(`https://rupload.facebook.com/ig-api-upload/${id}`, {
-      method: 'POST', body: datos,
-      headers: {Authorization: `OAuth ${E.IG_ACCESS_TOKEN}`, offset: '0', file_size: String(datos.length)},
-    });
-    j = await r.json().catch(() => ({}));
-    if (r.ok && j.success !== false) return id;
+  for (let c = 0; c < 3; c++) {
+    const {id} = await graph(`${E.IG_USER_ID}/media`, {...params, upload_type: 'resumable'});
+    // Sin versión en la ruta. Recién creado, el contenedor a veces responde ProcessingFailedError: se espera y se reintenta (2026-10-28)
+    for (let i = 0; i < 3; i++) {
+      await espera(5000 * (c + 1));
+      const r = await fetch(`https://rupload.facebook.com/ig-api-upload/${id}`, {
+        method: 'POST', body: datos,
+        headers: {Authorization: `OAuth ${E.IG_ACCESS_TOKEN}`, offset: '0', file_size: String(datos.length)},
+      });
+      j = await r.json().catch(() => ({}));
+      if (r.ok && j.success !== false) return id;
+      if (j?.debug_info?.retriable === false) break;
+    }
+    console.log(`Contenedor ${c + 1} de ${path.basename(f)} rechazado; pruebo con uno nuevo`);
   }
   throw new Error(`Subida de ${path.basename(f)} fallida: ${JSON.stringify(j).slice(0, 200)}`);
 }

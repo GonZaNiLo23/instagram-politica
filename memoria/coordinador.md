@@ -134,3 +134,4 @@
 - 2026-12-18 produccion.yml: 122 en ~1 h 40 (buscador→guion→2 literales→vídeo v1 CAMBIOS→v2 9/10); pedir en el encargo del vídeo la cita en cuña de LOTC y evitar gráficos con cifra inventada (sello EJEMPLO) ahorra la v2; el post se extrae hasta la línea 'Síguenos', no hasta el siguiente ##.
 - [nube, 2026-12-19] Rutina claude.ai: red igual (403). Informe y salida sin subagentes. 20-12 para produccion.yml. 121 falló en IG (ProcessingFailedError no reintentable): mirar el campo error de la cola al empezar.
 - 2026-12-19 produccion.yml: 123 en ~1 h; el guionista sin Bash no mide el post (medirlo yo); literales del revisor por SendMessage al guionista y al generador sin 2.ª revisión de guion; v1 de vídeo falló por gancho a 84 px (pedir ≥104) y rótulo >x960.
+- [nube, 2026-12-20] Rutina claude.ai: red igual (403). 122 también falló en IG (como 121): arreglé instagram.mjs para crear contenedor nuevo si Meta dice retriable:false. Mirar si la 123 salió.
