@@ -322,3 +322,4 @@
 - 2026-12-18T16:00:51.238Z · am20261218-1526-alvise-campana-europeas: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-18T18:02:49.762Z · 121-gobierno-en-funciones-sanchez: ERROR al publicar: Error: Subida de 121-gobierno-en-funciones-sanchez-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 - 2026-12-19T18:02:39.897Z · 122-pp-senado-constitucional: ERROR al publicar: Error: Subida de 122-pp-senado-constitucional-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+- 2026-12-20T18:02:32.733Z · 123-pp-60-senadores: ERROR al publicar: Error: Subida de 123-pp-60-senadores-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}

@@ -1826,7 +1826,8 @@
     "version": "v2",
     "hora": "2026-12-20T19:00:00+01:00",
     "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/123-pp-60-senadores-v1.md CAMBIOS→literales aplicados · revisiones/videos/123-pp-60-senadores-v2.md APROBADO test 9/10",
-    "estado": "pendiente"
+    "estado": "error",
+    "error": "Error: Subida de 123-pp-60-senadores-v2.mp4 fallida: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "pieza": "124-mesa-de-edad-23d",
