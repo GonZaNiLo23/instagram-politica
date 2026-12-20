@@ -28,11 +28,9 @@
             "dur": 1,
             "en": -1,
             "velo": 0.55,
-            "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+            "credito": "Imagen de archivo · JJ Merelo · CC BY-SA 2.0",
             "sobre": "oscuro",
-            "notas": [
-              "Imagen de archivo"
-            ]
+            "notas": []
           },
           {
             "tipo": "gancho",
@@ -69,27 +67,26 @@
           "dur": 4.54,
           "en": -1,
           "velo": 0.55,
-          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "credito": "Imagen de archivo · JJ Merelo · CC BY-SA 2.0",
           "sobre": "oscuro",
           "notas": [
-            "Sesión constitutiva · mié 23‑12 · 10:00",
-            "Imagen de archivo"
+            "Sesión constitutiva · mié 23‑12 · 10:00"
           ]
         },
         {
           "tipo": "gancho",
           "texto": "ABRE EL CONGRESO EL DE MÁS EDAD",
           "y": 350,
-          "tamano": 104,
+          "tamano": 110,
           "en": -1,
           "hasta": 2.78,
           "color": "#F4EFE6"
         },
         {
           "tipo": "gancho",
-          "texto": "NO LO CONSTITUYE ÉL",
+          "texto": "NO LO CONSTITUYE ÉL",
           "y": 350,
-          "tamano": 104,
+          "tamano": 96,
           "en": 2.78,
           "color": "#F4EFE6"
         },
@@ -118,16 +115,15 @@
           "dur": 6.88,
           "en": -1,
           "velo": 0.55,
-          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "credito": "Imagen de archivo · JJ Merelo · CC BY-SA 2.0",
           "sobre": "oscuro",
           "notas": [
-            "Edad: ficha del Congreso · Presidencia: Europa Press",
-            "Imagen de archivo"
+            "Edad: ficha del Congreso · Presidencia: Europa Press"
           ]
         },
         {
           "tipo": "rotulo",
-          "texto": "ALBERTO ASARTA · 75 AÑOS",
+          "texto": "ALBERTO ASARTA · 75 AÑOS",
           "y": 380,
           "en": 0.05,
           "tamano": 64,
@@ -451,7 +447,7 @@
           "dur": 4.36,
           "en": -1,
           "velo": 0.6,
-          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "credito": "Imagen de archivo · JJ Merelo · CC BY-SA 2.0",
           "sobre": "oscuro"
         },
         {
