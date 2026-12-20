@@ -283,3 +283,7 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-19 (produccion.yml):** 19-12 cubierto (122 19:00); 20-12 cubierto (123 19:00). Próximo número libre: 124.
 
 **2026-12-20 (rutina nocturna claude.ai, 03:05):** 20-12 cubierto (123 19:00). 21-12 19:00 sin cubrir: red bloqueada (403 en boe.es), queda para produccion.yml. 122 también falló en IG el 19-12 ("Request processing failed", no reintentable), como la 121: no reencoladas (actualidad caducada). Subida de instagram.mjs ahora crea un contenedor nuevo si Meta da un contenedor por no reintentable. Próximo número libre: 124. Informe en estado/informe-produccion-2026-12-20.md.
+
+| 124 | mesa-de-edad-23d | ⚙️ Cómo funciona · Actualidad | Reel 66 s | en cola 2026-12-21 19:00 | 1 | 2 | v2 APROBADO 9/10 |
+
+**2026-12-20 (produccion.yml):** 20-12 cubierto (123 19:00); 21-12 cubierto (124 19:00). Próximo número libre: 125. Informe en estado/informe-produccion-2026-12-20.md.
