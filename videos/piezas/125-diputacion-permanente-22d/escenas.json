@@ -1,0 +1,486 @@
+{
+  "plantilla": "estandar",
+  "duracion": 75.19,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "50% 48%",
+            "zoom": [
+              1,
+              1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.6,
+            "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+            "sobre": "oscuro",
+            "notas": [
+              "Imagen de archivo (2014)"
+            ]
+          },
+          {
+            "tipo": "gancho",
+            "texto": "VOTÓ UN CONGRESO DISUELTO",
+            "y": 350,
+            "tamano": 110,
+            "en": -1,
+            "color": "#F4EFE6"
+          },
+          {
+            "tipo": "selloTexto",
+            "lineas": [
+              "DISUELTO"
+            ],
+            "x": 480,
+            "y": 760,
+            "en": -3,
+            "angulo": -5
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.18,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1,
+            1.08
+          ],
+          "dur": 5.18,
+          "en": -1,
+          "velo": 0.6,
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "Orden del día · Congreso · 22‑12‑2026",
+            "Imagen de archivo (2014)"
+          ]
+        },
+        {
+          "tipo": "gancho",
+          "texto": "VOTÓ UN CONGRESO DISUELTO",
+          "y": 350,
+          "tamano": 110,
+          "en": -1,
+          "hasta": 2.54,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DISUELTO"
+          ],
+          "x": 480,
+          "y": 760,
+          "en": 0.4,
+          "hasta": 2.54,
+          "angulo": -5
+        },
+        {
+          "tipo": "gancho",
+          "texto": "5 DECRETOS · PENSIONES INCLUIDAS",
+          "y": 350,
+          "tamano": 110,
+          "en": 2.54,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "cincoDP",
+          "en": 2.69,
+          "y": 930
+        }
+      ]
+    },
+    {
+      "inicio": 5.18,
+      "fin": 12.78,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "carpetasDP",
+          "en": 0.05,
+          "pensEn": 2.4,
+          "cifraEn": 5.7
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CONTRIBUTIVAS, EN GENERAL: +3,5 % EN 2027",
+          "y": 540,
+          "en": 3.1,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Orden del día, sesión 13 · Moncloa 15‑12"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 12.78,
+      "fin": 18.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "22‑12 · 10:00 · DIPUTACIÓN PERMANENTE",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.87
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "68 DIPUTADOS + LA PRESIDENTA (VOTA)",
+          "y": 380,
+          "en": 1.92,
+          "tamano": 64
+        },
+        {
+          "tipo": "sillasDP",
+          "en": 0.05,
+          "presEn": 3.64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Acuerdo de la Mesa, 3‑11‑2023 · 69 votos el 12‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 18.46,
+      "fin": 26.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DECRETO‑LEY = NORMA URGENTE",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.43
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "VALE DESDE EL BOE",
+          "y": 380,
+          "en": 2.48,
+          "tamano": 64,
+          "hasta": 4.19
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EL CONGRESO: CONFIRMAR O TUMBAR",
+          "y": 380,
+          "en": 4.24,
+          "tamano": 64,
+          "hasta": 6.75
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PLAZO: 30 DÍAS",
+          "y": 380,
+          "en": 6.8,
+          "tamano": 64
+        },
+        {
+          "tipo": "plazoDP",
+          "en": 0.05,
+          "boeEn": 2.58,
+          "marcoEn": 4.34,
+          "selloEn": 5.14,
+          "barraEn": 6.9,
+          "barraDur": 1.08
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 86.2"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 26.54,
+      "fin": 33.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CORTES DISUELTAS → LA DIPUTACIÓN PERMANENTE",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.55
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "REPARTO FIJADO EN 2023",
+          "y": 380,
+          "en": 3.6,
+          "tamano": 64
+        },
+        {
+          "tipo": "sillasDP",
+          "en": -5,
+          "presEn": -3,
+          "apagaEn": 0.3,
+          "hojaEn": 3.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE 78.2 · Acuerdo de la Mesa 3‑11‑2023"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 33.58,
+      "fin": 45.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "balanzaDP",
+          "modo": "reparto",
+          "en": 0.05,
+          "izqEn": 0.2,
+          "derEn": 2.6,
+          "fichasEn": 8.04,
+          "inclinaEn": 10.64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PNV 1 · JUNTS 1",
+          "y": 380,
+          "en": 8.04,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Acuerdo de la Mesa 3‑11‑2023 · 69 votos el 12‑11"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 45.98,
+      "fin": 53.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "12‑N · RDL 29/2026 (VIVIENDA)",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.63
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "35 A FAVOR · 34 EN CONTRA",
+          "y": 380,
+          "en": 3.68,
+          "tamano": 64
+        },
+        {
+          "tipo": "balanzaDP",
+          "modo": "voto",
+          "en": 0.05,
+          "izqEn": 1.76,
+          "derEn": 2.16,
+          "cifraEn": 3.92
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "CONVALIDADO"
+          ],
+          "x": 480,
+          "y": 1000,
+          "en": 6.14,
+          "angulo": -3,
+          "desde": 400
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Nota de prensa del Congreso, 12‑11‑2026"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 53.26,
+      "fin": 63.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "23‑12 · SE CONSTITUYE EL NUEVO CONGRESO",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.71
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PP + VOX + UPN: 186 DE 350 ESCAÑOS",
+          "y": 380,
+          "en": 3.76,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi186DP",
+          "en": 0.1,
+          "llenaEn": 6.64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "RD 806/2026, art. 5"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "hasta": 3.71
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Escrutinio 29‑N (EFE), pendiente de BOE"
+          ],
+          "en": 3.76,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 63.06,
+      "fin": 71.14,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1.1,
+            1.18
+          ],
+          "dur": 8.08,
+          "en": -1,
+          "velo": 0.6,
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LO QUE SIGA EN VIGOR,",
+          "y": 380,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": "tinta",
+          "hasta": 3.4
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SE PODRÁ CAMBIAR",
+          "y": 470,
+          "en": 1.16,
+          "tamano": 64,
+          "pastilla": "tinta",
+          "hasta": 3.4
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DISUELTO"
+          ],
+          "x": 480,
+          "y": 800,
+          "en": 0.5,
+          "hasta": 3.4,
+          "angulo": -5
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿CONGRESO SALIENTE O NUEVO?",
+          "y": 380,
+          "en": 3.45,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "abMesa",
+          "a": [
+            "Congreso",
+            "saliente"
+          ],
+          "b": [
+            "Congreso",
+            "nuevo"
+          ],
+          "y": 700,
+          "en": 5.76
+        }
+      ]
+    },
+    {
+      "inicio": 71.14,
+      "fin": 75.19,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿CONGRESO SALIENTE O NUEVO?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

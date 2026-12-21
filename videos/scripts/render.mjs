@@ -57,7 +57,7 @@ const renders = path.join(RAIZ_VIDEOS, 'renders');
 fs.mkdirSync(renders, {recursive: true});
 const crudo = path.join(dir, '_crudo.mp4');
 const final = path.join(renders, `${id}-${version}.mp4`);
-sh(node, [cli, 'render', 'src/index.ts', 'Pieza', crudo, `--props=${propsF}`, `--public-dir=${dir}`, '--codec=h264', '--crf=18', '--audio-codec=aac', '--audio-bitrate=192k'], REMOTION);
+sh(node, [cli, 'render', 'src/index.ts', 'Pieza', crudo, `--props=${propsF}`, `--public-dir=${dir}`, '--codec=h264', '--pixel-format=yuv420p', '--crf=18', '--audio-codec=aac', '--audio-bitrate=192k'], REMOTION);
 
 // 3b. Música de fondo opcional: "musica": {"pista": "wallpaper.mp3", "volumen": -20} en escenas.json (pistas y licencias en videos/musica/).
 // Baja sola cuando habla la voz (sidechain) y entra y sale con fundido.
