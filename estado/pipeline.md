@@ -292,3 +292,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 125 | diputacion-permanente-22d | ⚙️ Cómo funciona · Actualidad | Reel 75 s | en cola 2026-12-22 19:00 | 1 | 1 | v1 APROBADO 9/10 |
 
 **2026-12-21 (produccion.yml):** 21-12 cubierto (124 19:00); 22-12 cubierto (125 19:00). Próximo número libre: 126. Informe en estado/informe-produccion-2026-12-21.md.
+| am20261221-1726-vox-mesas | Vox tendrá representación en las mesas de Congreso y Senado (Al minuto) | publicando (Al minuto horario) |
