@@ -1,0 +1,85 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 26.6,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 23.1,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "fundidoFin": 23.1,
+          "zoom": [
+            1,
+            1.04
+          ],
+          "dur": 23.1
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "VOX ESTARÁ EN LAS MESAS DE CONGRESO Y SENADO",
+          "fecha": "21 DIC",
+          "credito": "Vídeo: @vox_es"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 3.2,
+              "texto": "Con respecto a las mesas del Congreso"
+            },
+            {
+              "inicio": 3.2,
+              "fin": 5.46,
+              "texto": "y del Senado, efectivamente,"
+            },
+            {
+              "inicio": 5.46,
+              "fin": 10.5,
+              "texto": "se ha alcanzado ese acuerdo en el que el PP,"
+            },
+            {
+              "inicio": 10.5,
+              "fin": 15.58,
+              "texto": "por ser la primera fuerza, va a ostentar\nla presidencia de ambas mesas"
+            },
+            {
+              "inicio": 15.58,
+              "fin": 21,
+              "texto": "y se ha acordado también que Vox esté\nrepresentado"
+            },
+            {
+              "inicio": 21,
+              "fin": 23.1,
+              "texto": "porque Vox no deja de ser\nla tercera fuerza política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 23.1,
+      "fin": 26.6,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "PP presidirá ambas mesas y Vox tendrá representación",
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261221-1726-vox-mesas",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
