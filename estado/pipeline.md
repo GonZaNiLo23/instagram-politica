@@ -278,7 +278,7 @@ Lo mantiene el coordinador. Una fila por pieza.
 | am20261218-1526-alvise-campana-europeas | Alvise defiende su campaña de las europeas (Al minuto) | publicando (Al minuto horario) |
 
 **2026-12-19 (rutina nocturna claude.ai, 03:05):** 19-12 cubierto (122 19:00). 20-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. 121 falló en IG el 18-12 (ProcessingFailedError), no reencolada. Próximo número libre: 123. Informe en estado/informe-produccion-2026-12-19.md.
-| 123 | pp-60-senadores | Datos y mitos · Cómo funciona | Reel 71 s | en cola 2026-12-20 19:00 | 2 | 2 | v2 APROBADO 9/10 |
+| 123 | pp-60-senadores | Datos y mitos · Cómo funciona | Reel 71 s | error IG 2026-12-20 (ProcessingFailedError) | 2 | 2 | v2 APROBADO 9/10 |
 
 **2026-12-19 (produccion.yml):** 19-12 cubierto (122 19:00); 20-12 cubierto (123 19:00). Próximo número libre: 124.
 
@@ -287,3 +287,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 124 | mesa-de-edad-23d | ⚙️ Cómo funciona · Actualidad | Reel 66 s | en cola 2026-12-21 19:00 | 1 | 2 | v2 APROBADO 9/10 |
 
 **2026-12-20 (produccion.yml):** 20-12 cubierto (123 19:00); 21-12 cubierto (124 19:00). Próximo número libre: 125. Informe en estado/informe-produccion-2026-12-20.md.
+
+**2026-12-21 (rutina nocturna claude.ai, 03:05):** 21-12 cubierto (124 19:00). 22-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. 123 falló en IG el 20-12 igual que 121 y 122, pese al contenedor nuevo: revisar el mp4. Próximo número libre: 125.
