@@ -324,3 +324,4 @@
 - 2026-12-19T18:02:39.897Z · 122-pp-senado-constitucional: ERROR al publicar: Error: Subida de 122-pp-senado-constitucional-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 - 2026-12-20T18:02:32.733Z · 123-pp-60-senadores: ERROR al publicar: Error: Subida de 123-pp-60-senadores-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 - 2026-12-21T18:02:16.421Z · am20261221-1726-vox-mesas: ERROR al publicar: Error: Subida de am20261221-1726-vox-mesas-v1.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+- 2026-12-21T19:32:23.878Z · 124-mesa-de-edad-23d: ERROR al publicar: Error: Subida de 124-mesa-de-edad-23d-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
