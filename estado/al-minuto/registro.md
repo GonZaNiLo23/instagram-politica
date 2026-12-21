@@ -619,3 +619,4 @@
 - 2026-12-21 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:28Z con 0 candidatos); sin publicación.
 - 2026-12-21 11:26 UTC (publicación 12:00 Madrid, radar generado 11:28Z): sin candidatos con frases (único: La Moncloa moncloa-211226-sanchez-consejo-seguridad, 22,3 s sin habla, descartado); sin publicación.
 - 2026-12-21 13:26 UTC (publicación 14:00 Madrid, radar generado 13:29Z): sin candidatos con frases (único: La Moncloa moncloa-211226-sanchez-consejo-ministros, 23,9 s sin habla, descartado); sin publicación.
+- 2026-12-21 15:26 UTC (publicación 16:00 Madrid, radar generado 15:29Z) · 2 · @vox_es (ig-18156333370532266, 192 s; viral 405,3) · descartado: spot navideño de ficción (familia a la mesa), sin declaración política clara ni tramo de 15–40 s que se entienda solo; publicidad/felicitación. Sin publicación.
