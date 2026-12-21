@@ -289,3 +289,6 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-20 (produccion.yml):** 20-12 cubierto (123 19:00); 21-12 cubierto (124 19:00). Próximo número libre: 125. Informe en estado/informe-produccion-2026-12-20.md.
 
 **2026-12-21 (rutina nocturna claude.ai, 03:05):** 21-12 cubierto (124 19:00). 22-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. 123 falló en IG el 20-12 igual que 121 y 122, pese al contenedor nuevo: revisar el mp4. Próximo número libre: 125.
+| 125 | diputacion-permanente-22d | ⚙️ Cómo funciona · Actualidad | Reel 75 s | en cola 2026-12-22 19:00 | 1 | 1 | v1 APROBADO 9/10 |
+
+**2026-12-21 (produccion.yml):** 21-12 cubierto (124 19:00); 22-12 cubierto (125 19:00). Próximo número libre: 126. Informe en estado/informe-produccion-2026-12-21.md.

@@ -137,3 +137,4 @@
 - [nube, 2026-12-20] Rutina claude.ai: red igual (403). 122 también falló en IG (como 121): arreglé instagram.mjs para crear contenedor nuevo si Meta dice retriable:false. Mirar si la 123 salió.
 - 2026-12-20 produccion.yml: 124 en ~1 h 15 (buscador→guion→literales→vídeo v1 CAMBIOS por pie/pastilla→v2 9/10); el generador sin --voz en v2 conserva la fusión de tiempos; pedir ya en el encargo el pie en una línea y gancho 110 px.
 - [nube, 2026-12-21] Rutina claude.ai: red igual (403). 123 también falló en IG pese al contenedor nuevo (3 seguidas): el fallo parece del mp4, no del contenedor. Informe, aviso y salida sin subagentes. 22-12 para produccion.yml.
+- 2026-12-21 produccion.yml: 125 en ~1 h 20 (buscador→guion→literales→vídeo v1 APROBADO). Remotion saca yuvj420p aunque se pida yuv420p: recodificar con ffmpeg (posible causa de los fallos de IG 121–123). Los subagentes sin Bash no cuentan el post: contarlo yo.
