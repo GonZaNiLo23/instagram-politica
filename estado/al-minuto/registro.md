@@ -625,3 +625,4 @@
 - 2026-12-21 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:28Z con 0 candidatos); sin publicación.
 - 2026-12-22 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:30Z con 0 candidatos); sin publicación.
 - 2026-12-22 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:29Z con 0 candidatos); sin publicación.
+- 2026-12-22 11:26 UTC (publicación 12:00 Madrid, radar generado 11:29Z) · 4 · @gabrielrufian (ig-18213593047371812, discurso sobre el futuro de la izquierda, tramos 35,65–45,4 y 55,5–61,62 s; viral 316,7; subtítulos cotejados con la transcripción, se omiten fragmentos ininteligibles; descripción atribuida a Rufián, sin acusaciones) · publicado am20261222-1126-rufian-poder

@@ -296,3 +296,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-22 (rutina nocturna claude.ai, 03:10):** 22-12 cubierto (125 19:00). 23-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. IG sigue fallando: 124 y am-vox-mesas también cayeron el 21-12 (5 seguidas desde el 18-12, incluido un Al minuto). Próximo número libre: 126. Informe en estado/informe-produccion-2026-12-22.md.
 | 126 | grupos-parlamentarios | ⚙️ Cómo funciona · Actualidad | Reel 75 s | en cola 2026-12-23 19:00 | 1 | 1 | v1 APROBADO 9/10 |
+| am20261222-1126-rufian-poder | Rufián: la izquierda no sabe cómo funciona el poder (Al minuto) | publicando (Al minuto horario) |
