@@ -75,7 +75,8 @@ for (const e of cola) {
   const hora = Date.parse(e.hora);
   if (!e.aprobacion) { e.estado = 'error'; e.error = 'sin aprobación'; registro(`${e.pieza}: NO publicada, sin aprobación`); cambios++; continue; }
   if (vetada(e.pieza)) { e.estado = 'vetado'; registro(`${e.pieza}: vetada en estado/vetos.md, no se publica`); cambios++; continue; }
-  if (!(hora <= ahora)) continue;
+  // Con --prueba se ensayan también las pendientes que aún no tocan (sube y crea el contenedor, sin publicar)
+  if (!(hora <= ahora) && !prueba) continue;
   if (ahora - hora > 3 * 36e5) { e.estado = 'caducado'; registro(`${e.pieza}: más de 3 h de retraso, no se publica (revisar y reprogramar)`); cambios++; continue; }
   try {
     const previo = prueba ? null : await yaPublicado(fs.readFileSync(textoPost(e.pieza), 'utf8'));
@@ -90,7 +91,7 @@ for (const e of cola) {
     const r = spawnSync(process.execPath, args, {encoding: 'utf8'});
     const salida = `${r.stdout}${r.stderr}`;
     if (r.status !== 0) throw new Error(salida.split('\n').filter((l) => /Error|fallid/.test(l)).slice(-1)[0] || `código ${r.status}`);
-    if (prueba) { console.log(`PRUEBA ${e.pieza}: ${salida.trim().split('\n').pop()}`); continue; }
+    if (prueba) { console.log(`PRUEBA ${e.pieza}:\n${salida.trim()}`); continue; }
     const m = salida.match(/PUBLICADO (\S+)(?: · (\S+))?/);
     Object.assign(e, {estado: 'publicado', id: m?.[1], enlace: m?.[2], publicado_en: new Date().toISOString()});
     registro(`${e.pieza} ${e.version}: PUBLICADA en Instagram ${m?.[2] || m?.[1] || ''}`);
@@ -103,6 +104,7 @@ for (const e of cola) {
       registro(`${e.pieza}: TikTok ${t.status === 0 ? (directo ? 'PUBLICADO' : 'en la bandeja de borradores (falta publicarlo desde la app)') : 'ERROR: ' + `${t.stdout}${t.stderr}`.trim().split('\n').pop()}`);
     }
   } catch (err) {
+    if (prueba) { console.log(`PRUEBA ${e.pieza} FALLIDA: ${err.message}`); continue; }
     Object.assign(e, {estado: 'error', error: String(err.message).slice(0, 300)});
     registro(`${e.pieza}: ERROR al publicar: ${e.error}`);
   }

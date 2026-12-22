@@ -68,7 +68,16 @@ async function contenedor(f, params) {
       if (r.ok && j.success !== false) return id;
       if (j?.debug_info?.retriable === false) break;
     }
-    console.log(`Contenedor ${c + 1} de ${path.basename(f)} rechazado; pruebo con uno nuevo`);
+    const est = await graph(id, {fields: 'status_code,status'}, 'GET').catch((e) => ({status: e.message}));
+    console.log(`Contenedor ${c + 1} de ${path.basename(f)} rechazado (${est.status_code || ''} ${est.status || ''}); pruebo con uno nuevo`);
+  }
+  // Vía alternativa (2026-12-22: la subida directa falla desde el 18-12): Meta descarga el mp4 del release público "listos"
+  if (E.GITHUB_REPOSITORY && path.extname(f) === '.mp4') {
+    console.log(`Subida directa rechazada; pruebo con video_url (release "listos")`);
+    const video_url = `https://github.com/${E.GITHUB_REPOSITORY}/releases/download/listos/${encodeURIComponent(path.basename(f))}`;
+    const {id} = await graph(`${E.IG_USER_ID}/media`, {...params, video_url});
+    await esperarListo(id);
+    return id;
   }
   throw new Error(`Subida de ${path.basename(f)} fallida: ${JSON.stringify(j).slice(0, 200)}`);
 }
