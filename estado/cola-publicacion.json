@@ -1851,5 +1851,12 @@
     "estado": "error",
     "aprobacion": "Al minuto horario: publicación directa sin revisores, autorizada por la persona usuaria el 2026-10-29 (respeta estado/vetos.md)",
     "error": "Error: Subida de am20261221-1726-vox-mesas-v1.mp4 fallida: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+    "pieza": "126-grupos-parlamentarios",
+    "version": "v1",
+    "hora": "2026-12-23T19:00:00+01:00",
+    "aprobacion": "permanente (CLAUDE.md 2026-10-26): revisiones/guiones/126-grupos-parlamentarios-v1.md CAMBIOS→literales aplicados · revisiones/videos/126-grupos-parlamentarios-v1.md APROBADO test 9/10",
+    "estado": "pendiente"
   }
 ]

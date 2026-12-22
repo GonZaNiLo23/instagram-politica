@@ -1,0 +1,377 @@
+{
+  "plantilla": "estandar",
+  "duracion": 79.82,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto",
+            "src": "F1.jpg",
+            "forma": "completa",
+            "foco": "50% 48%",
+            "zoom": [
+              1,
+              1
+            ],
+            "dur": 1,
+            "en": -1,
+            "velo": 0.55,
+            "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+            "sobre": "oscuro",
+            "notas": [
+              "Imagen de archivo"
+            ]
+          },
+          {
+            "tipo": "gancho",
+            "texto": "MENOS VOTOS… ¿Y CON GRUPO?",
+            "y": 330,
+            "tamano": 112,
+            "en": -1,
+            "color": "#F4EFE6"
+          },
+          {
+            "tipo": "barras126",
+            "en": -3,
+            "dy": 240
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 8.54,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F1.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1,
+            1.16
+          ],
+          "dur": 8.54,
+          "en": -1,
+          "velo": 0.55,
+          "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "Recuento del 29‑N, sin voto exterior",
+            "Imagen de archivo"
+          ]
+        },
+        {
+          "tipo": "gancho",
+          "texto": "MENOS VOTOS… ¿Y CON GRUPO?",
+          "y": 330,
+          "tamano": 112,
+          "en": -1,
+          "color": "#F4EFE6",
+          "hasta": 1.2
+        },
+        {
+          "tipo": "gancho",
+          "texto": "MENOS VOTOS… ¿Y CON GRUPO?",
+          "y": 330,
+          "tamano": 90,
+          "en": 1.2,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "barras126",
+          "en": 1.4,
+          "fichasEn": 5.02
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Votos Congreso 29‑N",
+          "y": 615,
+          "en": 1.4,
+          "tamano": 64,
+          "hasta": 4.97,
+          "color": "#1F2A44"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "JUNTS 5 · ADELANTE 4",
+          "y": 615,
+          "en": 5.02,
+          "tamano": 64,
+          "color": "#1F2A44"
+        }
+      ]
+    },
+    {
+      "inicio": 8.54,
+      "fin": 21.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "puertas126",
+          "turnoEn": 4.16,
+          "sitioEn": 4.84,
+          "dineroEn": 6,
+          "unoEn": 7.84,
+          "ppEn": 10.8,
+          "psoeEn": 11.52,
+          "voxEn": 12.12
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "GRUPO: TURNO, COMISIONES, DINERO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 7.79
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PUERTA 1: 15 DIPUTADOS",
+          "y": 330,
+          "en": 7.84,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reglamento, arts. 23, 28 y 40"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "hasta": 7.79
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Escaños tras el voto exterior",
+            "Reglamento, arts. 23, 28 y 40"
+          ],
+          "en": 7.84,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 21.42,
+      "fin": 39.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "segunda126",
+          "tresEn": 3.68,
+          "diezEn": 5.44,
+          "medidorEn": 7.68,
+          "mapaEn": 10.72,
+          "bcnEn": 11.44,
+          "giEn": 12.24,
+          "lleEn": 12.92,
+          "sumaEn": 13.56
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PUERTA 2: 5 ESCAÑOS + VOTOS",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 7.63
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "JUNTS: 1,5 % ESPAÑA",
+          "y": 330,
+          "en": 7.68,
+          "tamano": 64,
+          "hasta": 10.67
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "JUNTS: 10,1 % EN SUS TRES PROVINCIAS",
+          "y": 330,
+          "en": 10.72,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio · recuento sin voto exterior"
+          ],
+          "en": 7.68,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 39.66,
+      "fin": 59.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "giro126",
+          "pscEn": 3.68,
+          "bajaEn": 7.2,
+          "votoEn": 9.84,
+          "contraEn": 12.24,
+          "tarjEn": 14.4,
+          "tarj2En": 16.8
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ANTES: 5 % o 15 %",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.63
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2023: DIPUTADOS PRESTADOS",
+          "y": 330,
+          "en": 3.68,
+          "tamano": 64,
+          "hasta": 7.15
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "AHORA: 3 % o 10 %",
+          "y": 330,
+          "en": 7.2,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Reforma del 23‑7‑2026"
+          ],
+          "en": 7.2,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 59.82,
+      "fin": 72.97,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "mixto126",
+          "relojEn": 2.4,
+          "compEn": 7.28,
+          "adelEn": 10.68
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "GRUPO MIXTO",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.35
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SIN ACUERDO: MÁXIMO 3 ORADORES",
+          "y": 330,
+          "en": 2.4,
+          "tamano": 64,
+          "hasta": 7.23
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "COMPROMÍS: AL MIXTO",
+          "y": 330,
+          "en": 7.28,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Regla general (art. 75)"
+          ],
+          "en": 2.4,
+          "tamano": 36,
+          "hasta": 7.23
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Plazo: 5 días desde la sesión"
+          ],
+          "en": 7.28,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 72.97,
+      "fin": 76.74,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "completa",
+          "foco": "45% 50%",
+          "zoom": [
+            1.05,
+            1.18
+          ],
+          "dur": 3.77,
+          "en": -1,
+          "velo": 0.5,
+          "credito": "Foto: Vickybol · CC BY-SA 3.0 · Wikimedia Commons",
+          "sobre": "oscuro",
+          "notas": [
+            "Imagen de archivo"
+          ]
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿5 O 15 DIPUTADOS?",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "botones126",
+          "en": 0.2
+        },
+        {
+          "tipo": "barras126",
+          "en": 0.69,
+          "dy": 30
+        }
+      ]
+    },
+    {
+      "inicio": 76.74,
+      "fin": 79.82,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿5 O 15 DIPUTADOS?",
+          "tamano": 96,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
