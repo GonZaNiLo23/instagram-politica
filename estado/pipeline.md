@@ -293,3 +293,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-21 (produccion.yml):** 21-12 cubierto (124 19:00); 22-12 cubierto (125 19:00). Próximo número libre: 126. Informe en estado/informe-produccion-2026-12-21.md.
 | am20261221-1726-vox-mesas | Vox tendrá representación en las mesas de Congreso y Senado (Al minuto) | publicando (Al minuto horario) |
+
+**2026-12-22 (rutina nocturna claude.ai, 03:10):** 22-12 cubierto (125 19:00). 23-12 19:00 sin cubrir: red bloqueada (403), queda para produccion.yml. IG sigue fallando: 124 y am-vox-mesas también cayeron el 21-12 (5 seguidas desde el 18-12, incluido un Al minuto). Próximo número libre: 126. Informe en estado/informe-produccion-2026-12-22.md.
