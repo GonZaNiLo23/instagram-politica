@@ -1,0 +1,75 @@
+{
+ "plantilla": "alminuto",
+ "duracion": 18.56,
+ "portadaSegundo": 1,
+ "marca": "@loquepasaenunminuto",
+ "escenas": [
+  {
+   "inicio": 0,
+   "fin": 15.06,
+   "fondo": "tinta",
+   "componentes": [
+    {
+     "tipo": "clip",
+     "src": "clip.mp4",
+     "fundidoFin": 15.06,
+     "zoom": [
+      1,
+      1.04
+     ],
+     "dur": 15.06
+    },
+    {
+     "tipo": "titularAM",
+     "texto": "ABASCAL: PRIMERO EL ACUERDO PROGRAMÁTICO CON EL PP",
+     "fecha": "22 DIC",
+     "credito": "Vídeo: @vox_es"
+    },
+    {
+     "tipo": "citas",
+     "lineas": [
+      {
+       "inicio": 0,
+       "fin": 2.7,
+       "texto": "¿Usted va a entrar, se plantea entrar\nen el gobierno, señor Abascal?"
+      },
+      {
+       "inicio": 2.7,
+       "fin": 4.08,
+       "texto": "Yo creo que realmente lo he contestado en…"
+      },
+      {
+       "inicio": 4.08,
+       "fin": 8.82,
+       "texto": "Bueno, me parece bien que insistan,\nyo también como aprendo de ustedes insistiré"
+      },
+      {
+       "inicio": 8.82,
+       "fin": 13.44,
+       "texto": "vamos a ir al acuerdo programático y,\nen función de la fortaleza de ese acuerdo,"
+      },
+      {
+       "inicio": 13.44,
+       "fin": 15.06,
+       "texto": "de su alcance, tomaremos esa decisión."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "inicio": 15.06,
+   "fin": 18.56,
+   "fondo": "mostaza",
+   "sinSubtitulos": true,
+   "componentes": [
+    {
+     "tipo": "cierre",
+     "frase": "Abascal: acuerdo programático con el PP y después, decisión sobre el gobierno",
+     "guardaEn": 0.1
+    }
+   ]
+  }
+ ],
+ "sinVoz": true
+}
