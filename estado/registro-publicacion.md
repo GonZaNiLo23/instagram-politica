@@ -327,3 +327,5 @@
 - 2026-12-21T19:32:23.878Z · 124-mesa-de-edad-23d: ERROR al publicar: Error: Subida de 124-mesa-de-edad-23d-v2.mp4 fallida: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
 - 2026-12-22T12:00:45.913Z · am20261222-1126-rufian-poder v1: PUBLICADA en Instagram https://www.instagram.com/reel/DhQAMeoBPEf/
 - 2026-12-22T12:00:48.767Z · am20261222-1126-rufian-poder: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-22T16:01:37.865Z · am20261222-1535-abascal-acuerdo v1: PUBLICADA en Instagram https://www.instagram.com/reel/DhQbv31qHh5/
+- 2026-12-22T16:01:41.413Z · am20261222-1535-abascal-acuerdo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
