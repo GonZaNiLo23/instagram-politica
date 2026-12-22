@@ -1851,12 +1851,5 @@
     "estado": "error",
     "aprobacion": "Al minuto horario: publicación directa sin revisores, autorizada por la persona usuaria el 2026-10-29 (respeta estado/vetos.md)",
     "error": "Error: Subida de am20261221-1726-vox-mesas-v1.mp4 fallida: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  },
-  {
-    "pieza": "000-ensayo-subida",
-    "version": "v0",
-    "hora": "2026-12-22T08:00:00+01:00",
-    "estado": "pendiente",
-    "nota": "Ensayo técnico: sin aprobación a propósito, nunca se publica"
   }
 ]
