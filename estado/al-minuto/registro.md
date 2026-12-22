@@ -624,3 +624,4 @@
 - 2026-12-21 17:26 UTC · 2 · @vox_es (ig-18124293287054886, acuerdo PP–Vox en Ceuta, 56 s; viral 42,1) · descartado: otro candidato mejor, más largo y con alusión a «invasión» que requeriría contexto.
 - 2026-12-21 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:28Z con 0 candidatos); sin publicación.
 - 2026-12-22 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:30Z con 0 candidatos); sin publicación.
+- 2026-12-22 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:29Z con 0 candidatos); sin publicación.
