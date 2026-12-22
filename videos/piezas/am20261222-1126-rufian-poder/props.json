@@ -1,0 +1,95 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 19.37,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 15.87,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 15.87,
+          "fundidoFin": 15.87
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "RUFIÁN: «NO SABEMOS CÓMO FUNCIONA EL PODER»",
+          "fecha": "22 DIC",
+          "credito": "Vídeo: @gabrielrufian"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0.1,
+              "fin": 2.11,
+              "texto": "Va a ser muy duro, vienen con muchas ganas"
+            },
+            {
+              "inicio": 2.11,
+              "fin": 3.3,
+              "texto": "y vienen para quedarse."
+            },
+            {
+              "inicio": 3.37,
+              "fin": 5.49,
+              "texto": "¿Quién crea que va a ser algo temporal"
+            },
+            {
+              "inicio": 5.49,
+              "fin": 7.69,
+              "texto": "o que nos vamos a recomponer"
+            },
+            {
+              "inicio": 7.69,
+              "fin": 9.59,
+              "texto": "y esto va a durar poco?"
+            },
+            {
+              "inicio": 9.83,
+              "fin": 11.95,
+              "texto": "Nosotros no sabemos cómo funciona el poder,"
+            },
+            {
+              "inicio": 12.71,
+              "fin": 13.83,
+              "texto": "todavía no nos hemos enterado"
+            },
+            {
+              "inicio": 13.83,
+              "fin": 15.87,
+              "texto": "y ojalá algún día nos enteremos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 15.87,
+      "fin": 19.37,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Rufián admite que la izquierda no sabe cómo funciona el poder",
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261222-1126-rufian-poder",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}

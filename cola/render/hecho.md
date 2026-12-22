@@ -93,3 +93,4 @@
 - 2026-12-15T19:43:11Z · am20261215-1926-moncloa-pensiones-2027 v1 · OK · ffprobe: h264 1080x1920 @30/1 · 28.80 s (objetivo 28.7 s) -> OK Volumen integrado: -14.0 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-18T15:36:10Z · am20261218-1526-alvise-campana-europeas v1 · OK · ffprobe: h264 1080x1920 @30/1 · 26.00 s (objetivo 25.88 s) -> OK Volumen integrado: -14.3 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
 - 2026-12-21T17:40:34Z · am20261221-1726-vox-mesas v1 · OK · ffprobe: h264 1080x1920 @30/1 · 26.70 s (objetivo 26.6 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
+- 2026-12-22T11:41:25Z · am20261222-1126-rufian-poder v1 · OK · ffprobe: h264 1080x1920 @30/1 · 19.50 s (objetivo 19.37 s) -> OK Volumen integrado: -14.1 LUFS (objetivo -14; con voz provisional en silencio no aplica) 
