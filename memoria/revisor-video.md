@@ -154,3 +154,4 @@
 - [124 v2] Vuelta de pie/ÉL: comprobar + loudnorm + control-N.png (hstack 360) + 1 tira de 3 frames (1,5/3,5/5,3 s) bastan; aprobado con 9. (124, 2026-12-20)
 - [125] Pieza 'flash' fotoF1/hemiciclo/balanza: gancho con foto real y pie de 3 líneas OK; BORDE 0,1–4,2 s falso (gancho x≤770); control-N.png (6) + 2 frames del gancho/cierre + comprobar + loudnorm bastan. Guion en borradores. (125, 2026-12-21)
 - [126] Pieza 'flash' barras126/puertas126 (Grupos126.tsx): 10 BORDE = fotos completas (falsos); comprobar + loudnorm + 1 hoja 8x5 (fps=1/2, 216 px) + tira de 5 frames del gancho + 6 de escenas + portada bastan; aprobado con 9. (126, 2026-12-22)
+- [126 v2] Vuelta de un solo bloque: comprobar + ffprobe/loudnorm + tiempos.json (claves t/inicio/fin) + 1 tira fps=2 del tramo (216 px, drawbox x=192) + hoja fps=1/2 bastan (3 llamadas). (126, 2026-12-23)
