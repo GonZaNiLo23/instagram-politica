@@ -298,3 +298,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 126 | grupos-parlamentarios | ⚙️ Cómo funciona · Actualidad | Reel 75 s | en cola 2026-12-23 19:00 | 1 | 1 | v1 APROBADO 9/10 |
 | am20261222-1126-rufian-poder | Rufián: la izquierda no sabe cómo funciona el poder (Al minuto) | publicando (Al minuto horario) |
 | am20261222-1535-abascal-acuerdo | Abascal: primero el acuerdo programático con el PP (Al minuto) | publicando (Al minuto horario) |
+| 127 | mensaje-rey-nochebuena | ⚙️ Cómo funciona · Actualidad | Reel 70 s | video-render | 1 | 0 | 2026-12-24 19:00 | guion v1 CAMBIOS (literales aplicados). Recomprobar antes: Cortes constituidas 23-12; sin candidato ni fecha de consultas |

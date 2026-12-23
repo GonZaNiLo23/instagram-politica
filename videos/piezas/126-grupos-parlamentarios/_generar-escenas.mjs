@@ -6,12 +6,14 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 const T = JSON.parse(fs.readFileSync(path.join(dir, 'tiempos-fonetico.json'), 'utf8'));
 // tiempos.json con la grafía del guion (Junts, PSC)
 const pal = T.palabras.map((p) => ({...p, t: p.t.replace('Yunts', 'Junts')}));
-pal.splice(121, 3, {t: 'PSC.', inicio: pal[121].inicio, fin: pal[123].fin});
+const une = (desde, txt) => { const i = pal.findIndex((p, k) => k >= desde && p.t === txt[0]); pal.splice(i, 3, {t: txt[1], inicio: pal[i].inicio, fin: pal[i + 2].fin}); };
+une(115, ['pe', 'PSC.']);
+une(180, ['be', 'BNG.']);
 fs.writeFileSync(path.join(dir, 'tiempos.json'), JSON.stringify({...T, palabras: pal}, null, 2));
 const t = (i) => T.palabras[i].inicio;
 const r = (x) => +x.toFixed(2);
 const S = (i) => r(t(i) - 0.1);
-const DUR = r(Math.min(T.duracion + 1.3, 79.9));
+const DUR = r(T.duracion + 1.3);
 const ESC = [];
 const esc = (a, b, extra, componentes) => ESC.push({inicio: a, fin: b, ...extra, componentes});
 const NB = '\u00A0';
@@ -25,7 +27,7 @@ const PIE1 = [`Recuento del 29${H}N, sin voto exterior`, 'Imagen de archivo'];
 const gancho = (en, o = {}) => ({tipo: 'gancho', texto: `MENOS VOTOS… ¿Y${NB}CON GRUPO?`, y: 330, tamano: 112, en, color: CRE, ...o});
 const TINTA = '#1F2A44';
 
-const b2 = S(17), b3 = S(49), b4 = S(103), b5 = S(157), b6 = S(196), fin = S(205);
+const b2 = S(17), b3 = S(49), b4 = S(103), b5 = S(157), b6 = S(200), fin = S(209);
 const rel = (base, i) => r(Math.max(0.05, t(i) - 0.1 - base));
 
 // 1-2 · Gancho y primera prueba
@@ -70,9 +72,11 @@ esc(b5, b6, {fondo: 'crema'}, [
   {tipo: 'mixto126', relojEn: rel(b5, 164), compEn: rel(b5, 179), adelEn: rel(b5, 189)},
   rot(`GRUPO MIXTO`, 330, 0.05, {hasta: r(t(164) - b5 - 0.15)}),
   rot(`SIN ACUERDO: MÁXIMO 3${NB}ORADORES`, 330, rel(b5, 164), {hasta: r(t(179) - b5 - 0.15)}),
-  rot(`COMPROMÍS: AL${NB}MIXTO`, 330, rel(b5, 179)),
+  rot(`COMPROMÍS: AL${NB}MIXTO`, 330, rel(b5, 179), {hasta: r(t(189) - b5 - 0.15)}),
+  rot(`ADELANTE + BNG: PACTO`, 330, rel(b5, 189)),
   nota([`Regla general (art. 75)`], rel(b5, 164), {hasta: r(t(179) - b5 - 0.15)}),
-  nota([`Plazo: 5 días desde la sesión`], rel(b5, 179)),
+  nota([`Plazo: 5 días desde la sesión`], rel(b5, 179), {hasta: r(t(189) - b5 - 0.15)}),
+  nota([`elDiario.es, 22${H}12 · pendiente de la Mesa`], rel(b5, 189)),
 ]);
 
 // 6 · Cierre con bucle a las barras
@@ -80,7 +84,7 @@ esc(b6, fin, {fondo: 'tinta'}, [
   {tipo: 'foto', src: 'F2.jpg', forma: 'completa', foco: '45% 50%', zoom: [1.05, 1.18], dur: r(fin - b6), en: -1, velo: 0.5, credito: 'Foto: Vickybol · CC BY-SA 3.0 · Wikimedia Commons', sobre: 'oscuro', notas: ['Imagen de archivo']},
   rot(`¿5 O 15${NB}DIPUTADOS?`, 350, 0.05, PT),
   {tipo: 'botones126', en: 0.2},
-  {tipo: 'barras126', en: rel(b6, 198), dy: 30},
+  {tipo: 'barras126', en: rel(b6, 202), dy: 30},
 ]);
 esc(fin, DUR, {fondo: 'mostaza', sinSubtitulos: true}, [
   {tipo: 'cierre', frase: `¿5 O 15${NB}DIPUTADOS?`, tamano: 96, cta: 'siguenos', pulso: true},

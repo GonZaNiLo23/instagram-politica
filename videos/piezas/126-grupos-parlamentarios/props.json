@@ -1,6 +1,6 @@
 {
   "plantilla": "estandar",
-  "duracion": 79.82,
+  "duracion": 79.98,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -54,7 +54,7 @@
   "escenas": [
     {
       "inicio": 0,
-      "fin": 8.54,
+      "fin": 8.62,
       "fondo": "tinta",
       "componentes": [
         {
@@ -66,7 +66,7 @@
             1,
             1.16
           ],
-          "dur": 8.54,
+          "dur": 8.62,
           "en": -1,
           "velo": 0.55,
           "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
@@ -118,19 +118,19 @@
       ]
     },
     {
-      "inicio": 8.54,
-      "fin": 21.42,
+      "inicio": 8.62,
+      "fin": 21.26,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "puertas126",
-          "turnoEn": 4.16,
-          "sitioEn": 4.84,
-          "dineroEn": 6,
-          "unoEn": 7.84,
-          "ppEn": 10.8,
-          "psoeEn": 11.52,
-          "voxEn": 12.12
+          "turnoEn": 4,
+          "sitioEn": 4.64,
+          "dineroEn": 5.76,
+          "unoEn": 7.52,
+          "ppEn": 10.48,
+          "psoeEn": 11.04,
+          "voxEn": 11.84
         },
         {
           "tipo": "rotulo",
@@ -138,13 +138,13 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 7.79
+          "hasta": 7.47
         },
         {
           "tipo": "rotulo",
           "texto": "PUERTA 1: 15 DIPUTADOS",
           "y": 330,
-          "en": 7.84,
+          "en": 7.52,
           "tamano": 64
         },
         {
@@ -154,7 +154,7 @@
           ],
           "en": 0.05,
           "tamano": 36,
-          "hasta": 7.79
+          "hasta": 7.47
         },
         {
           "tipo": "notas",
@@ -162,26 +162,26 @@
             "Escaños tras el voto exterior",
             "Reglamento, arts. 23, 28 y 40"
           ],
-          "en": 7.84,
+          "en": 7.52,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 21.42,
-      "fin": 39.66,
+      "inicio": 21.26,
+      "fin": 39.26,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "segunda126",
-          "tresEn": 3.68,
-          "diezEn": 5.44,
-          "medidorEn": 7.68,
-          "mapaEn": 10.72,
-          "bcnEn": 11.44,
-          "giEn": 12.24,
-          "lleEn": 12.92,
-          "sumaEn": 13.56
+          "tresEn": 3.6,
+          "diezEn": 5.36,
+          "medidorEn": 7.6,
+          "mapaEn": 10.56,
+          "bcnEn": 11.2,
+          "giEn": 11.92,
+          "lleEn": 12.6,
+          "sumaEn": 13.32
         },
         {
           "tipo": "rotulo",
@@ -189,21 +189,21 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 7.63
+          "hasta": 7.55
         },
         {
           "tipo": "rotulo",
           "texto": "JUNTS: 1,5 % ESPAÑA",
           "y": 330,
-          "en": 7.68,
+          "en": 7.6,
           "tamano": 64,
-          "hasta": 10.67
+          "hasta": 10.51
         },
         {
           "tipo": "rotulo",
           "texto": "JUNTS: 10,1 % EN SUS TRES PROVINCIAS",
           "y": 330,
-          "en": 10.72,
+          "en": 10.56,
           "tamano": 64
         },
         {
@@ -211,24 +211,24 @@
           "lineas": [
             "Cálculo propio · recuento sin voto exterior"
           ],
-          "en": 7.68,
+          "en": 7.6,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 39.66,
-      "fin": 59.82,
+      "inicio": 39.26,
+      "fin": 59.02,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "giro126",
           "pscEn": 3.68,
           "bajaEn": 7.2,
-          "votoEn": 9.84,
-          "contraEn": 12.24,
-          "tarjEn": 14.4,
-          "tarj2En": 16.8
+          "votoEn": 9.76,
+          "contraEn": 11.96,
+          "tarjEn": 14.08,
+          "tarj2En": 16.48
         },
         {
           "tipo": "rotulo",
@@ -264,15 +264,15 @@
       ]
     },
     {
-      "inicio": 59.82,
-      "fin": 72.97,
+      "inicio": 59.02,
+      "fin": 73.18,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "mixto126",
-          "relojEn": 2.4,
-          "compEn": 7.28,
-          "adelEn": 10.68
+          "relojEn": 2.32,
+          "compEn": 7.04,
+          "adelEn": 10.48
         },
         {
           "tipo": "rotulo",
@@ -280,21 +280,29 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 2.35
+          "hasta": 2.27
         },
         {
           "tipo": "rotulo",
           "texto": "SIN ACUERDO: MÁXIMO 3 ORADORES",
           "y": 330,
-          "en": 2.4,
+          "en": 2.32,
           "tamano": 64,
-          "hasta": 7.23
+          "hasta": 6.99
         },
         {
           "tipo": "rotulo",
           "texto": "COMPROMÍS: AL MIXTO",
           "y": 330,
-          "en": 7.28,
+          "en": 7.04,
+          "tamano": 64,
+          "hasta": 10.43
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ADELANTE + BNG: PACTO",
+          "y": 330,
+          "en": 10.48,
           "tamano": 64
         },
         {
@@ -302,23 +310,32 @@
           "lineas": [
             "Regla general (art. 75)"
           ],
-          "en": 2.4,
+          "en": 2.32,
           "tamano": 36,
-          "hasta": 7.23
+          "hasta": 6.99
         },
         {
           "tipo": "notas",
           "lineas": [
             "Plazo: 5 días desde la sesión"
           ],
-          "en": 7.28,
+          "en": 7.04,
+          "tamano": 36,
+          "hasta": 10.43
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "elDiario.es, 22‑12 · pendiente de la Mesa"
+          ],
+          "en": 10.48,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 72.97,
-      "fin": 76.74,
+      "inicio": 73.18,
+      "fin": 76.9,
       "fondo": "tinta",
       "componentes": [
         {
@@ -330,7 +347,7 @@
             1.05,
             1.18
           ],
-          "dur": 3.77,
+          "dur": 3.72,
           "en": -1,
           "velo": 0.5,
           "credito": "Foto: Vickybol · CC BY-SA 3.0 · Wikimedia Commons",
@@ -353,14 +370,14 @@
         },
         {
           "tipo": "barras126",
-          "en": 0.69,
+          "en": 0.72,
           "dy": 30
         }
       ]
     },
     {
-      "inicio": 76.74,
-      "fin": 79.82,
+      "inicio": 76.9,
+      "fin": 79.98,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
@@ -387,22 +404,22 @@
     {
       "t": "saca",
       "inicio": 0.4,
-      "fin": 0.8
+      "fin": 0.76
     },
     {
       "t": "menos",
-      "inicio": 0.88,
-      "fin": 1.2
+      "inicio": 0.8,
+      "fin": 1.28
     },
     {
       "t": "votos",
-      "inicio": 1.28,
+      "inicio": 1.32,
       "fin": 1.6
     },
     {
       "t": "que",
-      "inicio": 1.64,
-      "fin": 1.68
+      "inicio": 1.68,
+      "fin": 1.72
     },
     {
       "t": "Adelante",
@@ -427,47 +444,47 @@
     {
       "t": "tener",
       "inicio": 3.68,
-      "fin": 3.92
+      "fin": 3.84
     },
     {
       "t": "grupo",
-      "inicio": 4,
+      "inicio": 3.92,
       "fin": 4.24
     },
     {
       "t": "propio.",
       "inicio": 4.32,
-      "fin": 4.72
+      "fin": 4.92
     },
     {
       "t": "Junts,",
       "inicio": 5.12,
-      "fin": 5.68
+      "fin": 5.76
     },
     {
       "t": "cinco",
-      "inicio": 5.76,
-      "fin": 5.92
+      "inicio": 5.84,
+      "fin": 6
     },
     {
       "t": "diputados…",
-      "inicio": 6,
-      "fin": 6.96
+      "inicio": 6.08,
+      "fin": 7.04
     },
     {
       "t": "Adelante,",
-      "inicio": 7.04,
-      "fin": 7.76
+      "inicio": 7.12,
+      "fin": 7.92
     },
     {
       "t": "cuatro.",
-      "inicio": 7.84,
-      "fin": 8.24
+      "inicio": 7.96,
+      "fin": 8.52
     },
     {
       "t": "Hay",
-      "inicio": 8.64,
-      "fin": 8.8
+      "inicio": 8.72,
+      "fin": 8.88
     },
     {
       "t": "dos",
@@ -502,917 +519,927 @@
     {
       "t": "el",
       "inicio": 10.48,
-      "fin": 10.52
+      "fin": 10.56
     },
     {
       "t": "Congreso.",
-      "inicio": 10.56,
-      "fin": 11.32
+      "inicio": 10.64,
+      "fin": 11.28
     },
     {
       "t": "Tener",
-      "inicio": 11.52,
-      "fin": 11.76
+      "inicio": 11.44,
+      "fin": 11.68
     },
     {
       "t": "grupo",
-      "inicio": 11.92,
-      "fin": 12.08
+      "inicio": 11.76,
+      "fin": 12
     },
     {
       "t": "propio",
-      "inicio": 12.2,
-      "fin": 12.48
+      "inicio": 12.08,
+      "fin": 12.4
     },
     {
       "t": "da",
-      "inicio": 12.56,
-      "fin": 12.72
+      "inicio": 12.48,
+      "fin": 12.64
     },
     {
       "t": "turno,",
-      "inicio": 12.8,
-      "fin": 13.36
+      "inicio": 12.72,
+      "fin": 13.28
     },
     {
       "t": "sitio",
-      "inicio": 13.48,
-      "fin": 13.68
+      "inicio": 13.36,
+      "fin": 13.52
     },
     {
       "t": "en",
-      "inicio": 13.72,
-      "fin": 13.76
+      "inicio": 13.56,
+      "fin": 13.6
     },
     {
       "t": "comisiones",
-      "inicio": 13.84,
-      "fin": 14.4
+      "inicio": 13.68,
+      "fin": 14.16
     },
     {
       "t": "y",
-      "inicio": 14.56,
-      "fin": 14.6
+      "inicio": 14.4,
+      "fin": 14.44
     },
     {
       "t": "dinero",
-      "inicio": 14.64,
-      "fin": 15.04
+      "inicio": 14.48,
+      "fin": 14.8
     },
     {
       "t": "sin",
-      "inicio": 15.12,
-      "fin": 15.2
+      "inicio": 14.88,
+      "fin": 14.96
     },
     {
       "t": "compartirlos.",
-      "inicio": 15.28,
-      "fin": 16.28
+      "inicio": 15.04,
+      "fin": 15.84
     },
     {
       "t": "La",
-      "inicio": 16.48,
-      "fin": 16.56
+      "inicio": 16.24,
+      "fin": 16.32
     },
     {
       "t": "primera:",
-      "inicio": 16.68,
+      "inicio": 16.44,
       "fin": 17.04
     },
     {
       "t": "quince",
-      "inicio": 17.28,
-      "fin": 17.52
+      "inicio": 17.08,
+      "fin": 17.36
     },
     {
       "t": "diputados.",
-      "inicio": 17.6,
-      "fin": 18.4
+      "inicio": 17.44,
+      "fin": 18.2
     },
     {
       "t": "Por",
-      "inicio": 18.56,
-      "fin": 18.64
+      "inicio": 18.32,
+      "fin": 18.4
     },
     {
       "t": "ahí",
-      "inicio": 18.72,
-      "fin": 18.88
+      "inicio": 18.48,
+      "fin": 18.64
     },
     {
       "t": "entran",
-      "inicio": 18.96,
-      "fin": 19.28
+      "inicio": 18.72,
+      "fin": 19.04
     },
     {
       "t": "PP,",
-      "inicio": 19.44,
-      "fin": 20
+      "inicio": 19.2,
+      "fin": 19.6
     },
     {
       "t": "PSOE",
-      "inicio": 20.16,
-      "fin": 20.48
+      "inicio": 19.76,
+      "fin": 20.24
     },
     {
       "t": "y",
-      "inicio": 20.64,
-      "fin": 20.72
+      "inicio": 20.48,
+      "fin": 20.52
     },
     {
       "t": "Vox.",
-      "inicio": 20.76,
-      "fin": 21.2
+      "inicio": 20.56,
+      "fin": 20.96
     },
     {
       "t": "La",
-      "inicio": 21.52,
-      "fin": 21.6
+      "inicio": 21.36,
+      "fin": 21.44
     },
     {
       "t": "segunda:",
-      "inicio": 21.68,
-      "fin": 22.4
+      "inicio": 21.52,
+      "fin": 22.16
     },
     {
       "t": "cinco",
-      "inicio": 22.48,
-      "fin": 22.72
+      "inicio": 22.24,
+      "fin": 22.4
     },
     {
       "t": "escaños…",
-      "inicio": 22.8,
-      "fin": 23.52
+      "inicio": 22.48,
+      "fin": 23.28
     },
     {
       "t": "y",
-      "inicio": 23.56,
-      "fin": 23.6
+      "inicio": 23.32,
+      "fin": 23.36
     },
     {
       "t": "un",
-      "inicio": 23.68,
-      "fin": 23.76
+      "inicio": 23.44,
+      "fin": 23.52
     },
     {
       "t": "mínimo",
-      "inicio": 23.84,
-      "fin": 24.08
+      "inicio": 23.6,
+      "fin": 23.84
     },
     {
       "t": "de",
-      "inicio": 24.16,
-      "fin": 24.24
+      "inicio": 23.92,
+      "fin": 24
     },
     {
       "t": "votos.",
-      "inicio": 24.28,
-      "fin": 24.72
+      "inicio": 24.04,
+      "fin": 24.56
     },
     {
       "t": "El",
+      "inicio": 24.72,
+      "fin": 24.88
+    },
+    {
+      "t": "tres",
       "inicio": 24.96,
       "fin": 25.04
     },
     {
-      "t": "tres",
+      "t": "por",
       "inicio": 25.2,
       "fin": 25.28
     },
     {
-      "t": "por",
-      "inicio": 25.44,
+      "t": "ciento",
+      "inicio": 25.36,
       "fin": 25.52
     },
     {
-      "t": "ciento",
-      "inicio": 25.6,
-      "fin": 25.76
-    },
-    {
       "t": "en",
-      "inicio": 25.84,
-      "fin": 25.88
+      "inicio": 25.6,
+      "fin": 25.64
     },
     {
       "t": "España…",
-      "inicio": 25.92,
-      "fin": 26.64
+      "inicio": 25.68,
+      "fin": 26.4
     },
     {
       "t": "o",
-      "inicio": 26.68,
-      "fin": 26.72
+      "inicio": 26.44,
+      "fin": 26.48
     },
     {
       "t": "un",
-      "inicio": 26.8,
-      "fin": 26.88
+      "inicio": 26.56,
+      "fin": 26.64
     },
     {
       "t": "diez",
-      "inicio": 26.96,
-      "fin": 27.16
+      "inicio": 26.72,
+      "fin": 26.92
     },
     {
       "t": "de",
-      "inicio": 27.2,
-      "fin": 27.28
+      "inicio": 26.96,
+      "fin": 27.04
     },
     {
       "t": "media",
-      "inicio": 27.36,
-      "fin": 27.6
+      "inicio": 27.2,
+      "fin": 27.36
     },
     {
       "t": "donde",
-      "inicio": 27.68,
-      "fin": 27.84
+      "inicio": 27.44,
+      "fin": 27.6
     },
     {
       "t": "sacas",
-      "inicio": 27.92,
-      "fin": 28.24
+      "inicio": 27.68,
+      "fin": 28
     },
     {
       "t": "escaño.",
-      "inicio": 28.32,
-      "fin": 28.8
+      "inicio": 28.08,
+      "fin": 28.72
     },
     {
       "t": "Junts",
-      "inicio": 29.2,
+      "inicio": 28.96,
+      "fin": 29.36
+    },
+    {
+      "t": "no",
+      "inicio": 29.52,
       "fin": 29.6
     },
     {
-      "t": "no",
-      "inicio": 29.76,
-      "fin": 29.84
-    },
-    {
       "t": "llega",
-      "inicio": 29.92,
-      "fin": 30.12
+      "inicio": 29.68,
+      "fin": 29.867
     },
     {
       "t": "al",
-      "inicio": 30.16,
-      "fin": 30.24
+      "inicio": 29.893,
+      "fin": 29.92
     },
     {
       "t": "tres:",
-      "inicio": 30.32,
-      "fin": 30.72
+      "inicio": 30,
+      "fin": 30.48
     },
     {
       "t": "se",
-      "inicio": 30.8,
-      "fin": 30.88
+      "inicio": 30.56,
+      "fin": 30.64
     },
     {
       "t": "queda",
-      "inicio": 30.96,
-      "fin": 31.12
+      "inicio": 30.76,
+      "fin": 30.88
     },
     {
       "t": "en",
-      "inicio": 31.2,
-      "fin": 31.28
+      "inicio": 30.92,
+      "fin": 30.96
     },
     {
       "t": "uno",
-      "inicio": 31.36,
-      "fin": 31.44
+      "inicio": 31.04,
+      "fin": 31.12
     },
     {
       "t": "y",
-      "inicio": 31.52,
-      "fin": 31.56
+      "inicio": 31.2,
+      "fin": 31.24
     },
     {
       "t": "medio.",
-      "inicio": 31.6,
-      "fin": 32.08
+      "inicio": 31.28,
+      "fin": 31.6
     },
     {
       "t": "Pero",
-      "inicio": 32.24,
-      "fin": 32.4
+      "inicio": 31.92,
+      "fin": 32.08
     },
     {
       "t": "sumando",
-      "inicio": 32.48,
-      "fin": 32.88
+      "inicio": 32.16,
+      "fin": 32.48
     },
     {
       "t": "Barcelona,",
-      "inicio": 32.96,
-      "fin": 33.68
+      "inicio": 32.56,
+      "fin": 33.2
     },
     {
       "t": "Girona",
-      "inicio": 33.76,
-      "fin": 34.16
+      "inicio": 33.28,
+      "fin": 33.68
     },
     {
       "t": "y",
-      "inicio": 34.32,
-      "fin": 34.4
+      "inicio": 33.84,
+      "fin": 33.92
     },
     {
       "t": "Lleida…",
-      "inicio": 34.44,
-      "fin": 35.04
+      "inicio": 33.96,
+      "fin": 34.64
     },
     {
       "t": "tiene",
-      "inicio": 35.08,
-      "fin": 35.28
+      "inicio": 34.68,
+      "fin": 34.88
     },
     {
       "t": "un",
-      "inicio": 35.36,
-      "fin": 35.44
+      "inicio": 34.92,
+      "fin": 34.96
     },
     {
       "t": "diez",
-      "inicio": 35.52,
-      "fin": 35.68
+      "inicio": 35.04,
+      "fin": 35.28
     },
     {
       "t": "coma",
-      "inicio": 35.76,
-      "fin": 35.92
+      "inicio": 35.36,
+      "fin": 35.52
     },
     {
       "t": "uno.",
-      "inicio": 36,
-      "fin": 36.24
+      "inicio": 35.6,
+      "fin": 36
     },
     {
       "t": "Es",
-      "inicio": 36.64,
-      "fin": 36.72
+      "inicio": 36.24,
+      "fin": 36.32
     },
     {
       "t": "recuento",
-      "inicio": 36.84,
-      "fin": 37.2
+      "inicio": 36.4,
+      "fin": 36.88
     },
     {
       "t": "sin",
-      "inicio": 37.28,
-      "fin": 37.44
+      "inicio": 36.96,
+      "fin": 37.04
     },
     {
       "t": "voto",
-      "inicio": 37.48,
-      "fin": 37.68
+      "inicio": 37.12,
+      "fin": 37.28
     },
     {
       "t": "exterior,",
-      "inicio": 37.8,
-      "fin": 38.4
+      "inicio": 37.36,
+      "fin": 38
     },
     {
       "t": "y",
-      "inicio": 38.44,
-      "fin": 38.48
+      "inicio": 38.04,
+      "fin": 38.08
     },
     {
       "t": "decide",
-      "inicio": 38.56,
-      "fin": 38.88
+      "inicio": 38.16,
+      "fin": 38.48
     },
     {
       "t": "la",
-      "inicio": 38.96,
-      "fin": 39.04
+      "inicio": 38.52,
+      "fin": 38.56
     },
     {
       "t": "Mesa.",
-      "inicio": 39.08,
-      "fin": 39.44
+      "inicio": 38.64,
+      "fin": 39.04
     },
     {
       "t": "Y",
-      "inicio": 39.76,
-      "fin": 39.84
+      "inicio": 39.36,
+      "fin": 39.44
     },
     {
       "t": "ojo…",
-      "inicio": 39.92,
-      "fin": 40.48
+      "inicio": 39.52,
+      "fin": 40.08
     },
     {
       "t": "con",
-      "inicio": 40.56,
-      "fin": 40.64
+      "inicio": 40.16,
+      "fin": 40.24
     },
     {
       "t": "las",
-      "inicio": 40.72,
-      "fin": 40.8
+      "inicio": 40.32,
+      "fin": 40.4
     },
     {
       "t": "reglas",
-      "inicio": 40.88,
-      "fin": 41.12
+      "inicio": 40.48,
+      "fin": 40.72
     },
     {
       "t": "antiguas,",
-      "inicio": 41.2,
-      "fin": 41.84
+      "inicio": 40.8,
+      "fin": 41.44
     },
     {
       "t": "no",
-      "inicio": 41.92,
-      "fin": 42
+      "inicio": 41.52,
+      "fin": 41.6
     },
     {
       "t": "habría",
-      "inicio": 42.08,
-      "fin": 42.32
+      "inicio": 41.68,
+      "fin": 41.92
     },
     {
       "t": "podido",
+      "inicio": 42,
+      "fin": 42.32
+    },
+    {
+      "t": "solo.",
       "inicio": 42.4,
       "fin": 42.72
     },
     {
-      "t": "solo.",
-      "inicio": 42.8,
+      "t": "En",
+      "inicio": 43.04,
       "fin": 43.12
     },
     {
-      "t": "En",
-      "inicio": 43.44,
-      "fin": 43.52
-    },
-    {
       "t": "dos",
-      "inicio": 43.6,
-      "fin": 43.68
+      "inicio": 43.2,
+      "fin": 43.28
     },
     {
       "t": "mil",
-      "inicio": 43.76,
-      "fin": 43.8
+      "inicio": 43.36,
+      "fin": 43.44
     },
     {
       "t": "veintitrés",
-      "inicio": 43.84,
-      "fin": 44.4
+      "inicio": 43.48,
+      "fin": 43.92
     },
     {
       "t": "le",
-      "inicio": 44.48,
-      "fin": 44.56
+      "inicio": 44,
+      "fin": 44.16
     },
     {
       "t": "prestaron",
-      "inicio": 44.64,
-      "fin": 45.04
+      "inicio": 44.24,
+      "fin": 44.56
     },
     {
       "t": "diputados",
-      "inicio": 45.08,
-      "fin": 45.6
+      "inicio": 44.64,
+      "fin": 45.2
     },
     {
       "t": "del",
-      "inicio": 45.68,
-      "fin": 45.76
+      "inicio": 45.28,
+      "fin": 45.36
     },
     {
       "t": "PSC.",
-      "inicio": 45.84,
-      "fin": 46.48
+      "inicio": 45.44,
+      "fin": 46.16
     },
     {
       "t": "En",
-      "inicio": 46.96,
-      "fin": 47.04
+      "inicio": 46.56,
+      "fin": 46.64
     },
     {
       "t": "julio,",
-      "inicio": 47.12,
-      "fin": 47.6
+      "inicio": 46.72,
+      "fin": 47.2
     },
     {
       "t": "el",
-      "inicio": 47.64,
-      "fin": 47.68
+      "inicio": 47.24,
+      "fin": 47.28
     },
     {
       "t": "Congreso",
-      "inicio": 47.76,
-      "fin": 48.24
+      "inicio": 47.36,
+      "fin": 47.84
     },
     {
       "t": "rebajó",
-      "inicio": 48.32,
-      "fin": 48.72
+      "inicio": 47.92,
+      "fin": 48.2
     },
     {
       "t": "el",
-      "inicio": 48.76,
-      "fin": 48.8
+      "inicio": 48.24,
+      "fin": 48.28
     },
     {
       "t": "listón.",
-      "inicio": 48.92,
-      "fin": 49.28
+      "inicio": 48.32,
+      "fin": 48.8
     },
     {
       "t": "Votaron",
-      "inicio": 49.6,
-      "fin": 50
+      "inicio": 49.12,
+      "fin": 49.44
     },
     {
       "t": "a",
-      "inicio": 50.04,
-      "fin": 50.08
+      "inicio": 49.52,
+      "fin": 49.56
     },
     {
       "t": "favor",
-      "inicio": 50.16,
-      "fin": 50.4
+      "inicio": 49.6,
+      "fin": 49.84
     },
     {
       "t": "PSOE",
-      "inicio": 50.56,
-      "fin": 51.04
+      "inicio": 50,
+      "fin": 50.48
     },
     {
       "t": "y",
-      "inicio": 51.2,
-      "fin": 51.24
+      "inicio": 50.56,
+      "fin": 50.64
     },
     {
       "t": "Junts;",
-      "inicio": 51.28,
-      "fin": 51.92
+      "inicio": 50.68,
+      "fin": 51.28
     },
     {
       "t": "en",
-      "inicio": 52,
-      "fin": 52.08
+      "inicio": 51.32,
+      "fin": 51.36
     },
     {
       "t": "contra,",
-      "inicio": 52.16,
-      "fin": 52.72
+      "inicio": 51.44,
+      "fin": 52
     },
     {
       "t": "PP",
-      "inicio": 52.8,
-      "fin": 53.12
+      "inicio": 52.08,
+      "fin": 52.4
     },
     {
       "t": "y",
-      "inicio": 53.36,
-      "fin": 53.4
+      "inicio": 52.64,
+      "fin": 52.68
     },
     {
       "t": "Vox.",
-      "inicio": 53.44,
-      "fin": 53.84
+      "inicio": 52.72,
+      "fin": 53.12
     },
     {
       "t": "Sus",
-      "inicio": 54.16,
-      "fin": 54.32
+      "inicio": 53.44,
+      "fin": 53.6
     },
     {
       "t": "impulsores",
-      "inicio": 54.4,
-      "fin": 54.96
+      "inicio": 53.68,
+      "fin": 54.24
     },
     {
       "t": "hablan",
-      "inicio": 55.04,
-      "fin": 55.28
+      "inicio": 54.32,
+      "fin": 54.56
     },
     {
       "t": "de",
-      "inicio": 55.32,
-      "fin": 55.36
+      "inicio": 54.6,
+      "fin": 54.64
     },
     {
       "t": "pluralidad.",
-      "inicio": 55.52,
-      "fin": 56.24
+      "inicio": 54.8,
+      "fin": 55.52
     },
     {
       "t": "PP",
-      "inicio": 56.56,
-      "fin": 56.88
+      "inicio": 55.84,
+      "fin": 56.16
     },
     {
       "t": "y",
-      "inicio": 57.04,
-      "fin": 57.08
+      "inicio": 56.32,
+      "fin": 56.36
     },
     {
       "t": "Vox,",
-      "inicio": 57.12,
-      "fin": 57.6
+      "inicio": 56.4,
+      "fin": 56.88
     },
     {
       "t": "de",
-      "inicio": 57.64,
-      "fin": 57.68
+      "inicio": 56.92,
+      "fin": 56.96
     },
     {
       "t": "favorecer",
-      "inicio": 57.76,
-      "fin": 58.24
+      "inicio": 57.04,
+      "fin": 57.52
     },
     {
       "t": "a",
-      "inicio": 58.28,
-      "fin": 58.32
+      "inicio": 57.547,
+      "fin": 57.573
     },
     {
       "t": "los",
-      "inicio": 58.4,
-      "fin": 58.48
+      "inicio": 57.6,
+      "fin": 57.68
     },
     {
       "t": "socios",
-      "inicio": 58.52,
-      "fin": 58.88
+      "inicio": 57.76,
+      "fin": 58.08
     },
     {
       "t": "del",
-      "inicio": 58.92,
-      "fin": 58.96
+      "inicio": 58.16,
+      "fin": 58.24
     },
     {
       "t": "Gobierno.",
-      "inicio": 59.04,
-      "fin": 59.72
+      "inicio": 58.4,
+      "fin": 58.92
     },
     {
       "t": "¿Y",
-      "inicio": 59.92,
-      "fin": 60
+      "inicio": 59.12,
+      "fin": 59.2
     },
     {
       "t": "quien",
-      "inicio": 60.08,
-      "fin": 60.24
+      "inicio": 59.28,
+      "fin": 59.36
     },
     {
       "t": "no",
-      "inicio": 60.28,
-      "fin": 60.32
+      "inicio": 59.44,
+      "fin": 59.52
     },
     {
       "t": "llega?",
-      "inicio": 60.4,
-      "fin": 60.72
+      "inicio": 59.6,
+      "fin": 59.92
     },
     {
       "t": "Al",
-      "inicio": 61.04,
-      "fin": 61.2
+      "inicio": 60.24,
+      "fin": 60.32
     },
     {
       "t": "Grupo",
-      "inicio": 61.28,
-      "fin": 61.52
+      "inicio": 60.4,
+      "fin": 60.64
     },
     {
       "t": "Mixto.",
-      "inicio": 61.6,
-      "fin": 62
+      "inicio": 60.72,
+      "fin": 61.12
     },
     {
       "t": "Si",
-      "inicio": 62.32,
-      "fin": 62.4
+      "inicio": 61.44,
+      "fin": 61.52
     },
     {
       "t": "no",
-      "inicio": 62.48,
-      "fin": 62.56
+      "inicio": 61.6,
+      "fin": 61.68
     },
     {
       "t": "hay",
-      "inicio": 62.6,
-      "fin": 62.64
+      "inicio": 61.72,
+      "fin": 61.76
     },
     {
       "t": "acuerdo,",
-      "inicio": 62.72,
-      "fin": 63.2
+      "inicio": 61.84,
+      "fin": 62.32
     },
     {
       "t": "intervienen",
-      "inicio": 63.32,
-      "fin": 63.84
+      "inicio": 62.4,
+      "fin": 62.96
     },
     {
       "t": "tres",
-      "inicio": 63.92,
-      "fin": 64.16
+      "inicio": 63.04,
+      "fin": 63.28
     },
     {
       "t": "como",
-      "inicio": 64.24,
-      "fin": 64.4
+      "inicio": 63.36,
+      "fin": 63.52
     },
     {
       "t": "mucho…",
-      "inicio": 64.48,
-      "fin": 65.04
+      "inicio": 63.6,
+      "fin": 64.08
     },
     {
       "t": "con",
-      "inicio": 65.12,
-      "fin": 65.2
+      "inicio": 64.16,
+      "fin": 64.24
     },
     {
       "t": "un",
-      "inicio": 65.28,
-      "fin": 65.36
+      "inicio": 64.28,
+      "fin": 64.32
     },
     {
       "t": "tercio",
-      "inicio": 65.44,
-      "fin": 65.76
+      "inicio": 64.4,
+      "fin": 64.72
     },
     {
       "t": "del",
-      "inicio": 65.84,
-      "fin": 65.92
+      "inicio": 64.8,
+      "fin": 64.88
     },
     {
       "t": "tiempo",
-      "inicio": 66,
-      "fin": 66.24
+      "inicio": 64.96,
+      "fin": 65.2
     },
     {
       "t": "cada",
-      "inicio": 66.32,
-      "fin": 66.48
+      "inicio": 65.28,
+      "fin": 65.44
     },
     {
       "t": "uno.",
-      "inicio": 66.56,
-      "fin": 66.88
+      "inicio": 65.52,
+      "fin": 65.96
     },
     {
       "t": "Compromís,",
-      "inicio": 67.2,
-      "fin": 67.84
+      "inicio": 66.16,
+      "fin": 66.8
     },
     {
       "t": "con",
-      "inicio": 67.92,
-      "fin": 68
+      "inicio": 66.88,
+      "fin": 66.96
     },
     {
       "t": "tres",
+      "inicio": 67.04,
+      "fin": 67.2
+    },
+    {
+      "t": "diputados,",
+      "inicio": 67.253,
+      "fin": 68
+    },
+    {
+      "t": "ya",
       "inicio": 68.08,
       "fin": 68.16
     },
     {
-      "t": "diputados,",
-      "inicio": 68.24,
-      "fin": 69.04
-    },
-    {
-      "t": "ya",
-      "inicio": 69.12,
-      "fin": 69.2
-    },
-    {
       "t": "ha",
-      "inicio": 69.24,
-      "fin": 69.28
+      "inicio": 68.2,
+      "fin": 68.24
     },
     {
       "t": "dicho",
-      "inicio": 69.32,
-      "fin": 69.52
+      "inicio": 68.32,
+      "fin": 68.48
     },
     {
       "t": "que",
-      "inicio": 69.68,
-      "fin": 69.72
+      "inicio": 68.56,
+      "fin": 68.64
     },
     {
       "t": "irá",
-      "inicio": 69.76,
-      "fin": 69.92
+      "inicio": 68.76,
+      "fin": 68.88
     },
     {
       "t": "ahí.",
-      "inicio": 70,
-      "fin": 70.56
+      "inicio": 68.96,
+      "fin": 69.52
     },
     {
-      "t": "A",
-      "inicio": 70.6,
-      "fin": 70.64
+      "t": "Adelante,",
+      "inicio": 69.6,
+      "fin": 70.16
     },
     {
-      "t": "Adelante",
-      "inicio": 70.72,
-      "fin": 71.12
+      "t": "con",
+      "inicio": 70.24,
+      "fin": 70.32
     },
     {
-      "t": "le",
-      "inicio": 71.2,
-      "fin": 71.28
+      "t": "cuatro,",
+      "inicio": 70.4,
+      "fin": 70.96
     },
     {
-      "t": "falta",
-      "inicio": 71.387,
-      "fin": 71.6
+      "t": "ha",
+      "inicio": 71,
+      "fin": 71.04
     },
     {
-      "t": "uno",
-      "inicio": 71.72,
+      "t": "pactado",
+      "inicio": 71.12,
+      "fin": 71.52
+    },
+    {
+      "t": "grupo",
+      "inicio": 71.68,
       "fin": 71.84
     },
     {
-      "t": "para",
+      "t": "con",
       "inicio": 71.92,
-      "fin": 72.08
+      "fin": 72
     },
     {
-      "t": "cinco.",
-      "inicio": 72.16,
-      "fin": 72.96
+      "t": "el",
+      "inicio": 72.08,
+      "fin": 72.16
+    },
+    {
+      "t": "BNG.",
+      "inicio": 72.24,
+      "fin": 73.2
     },
     {
       "t": "¿Grupo",
-      "inicio": 73.067,
-      "fin": 73.28
+      "inicio": 73.28,
+      "fin": 73.44
     },
     {
       "t": "propio",
-      "inicio": 73.36,
-      "fin": 73.68
-    },
-    {
-      "t": "desde",
-      "inicio": 73.76,
+      "inicio": 73.52,
       "fin": 73.92
     },
     {
+      "t": "desde",
+      "inicio": 74,
+      "fin": 74.24
+    },
+    {
       "t": "cinco",
-      "inicio": 74.08,
-      "fin": 74.32
+      "inicio": 74.32,
+      "fin": 74.48
     },
     {
       "t": "diputados…",
-      "inicio": 74.36,
-      "fin": 75.2
+      "inicio": 74.56,
+      "fin": 75.44
     },
     {
       "t": "o",
-      "inicio": 75.24,
-      "fin": 75.28
+      "inicio": 75.48,
+      "fin": 75.52
     },
     {
       "t": "solo",
-      "inicio": 75.44,
-      "fin": 75.68
+      "inicio": 75.6,
+      "fin": 75.84
     },
     {
       "t": "desde",
-      "inicio": 75.76,
-      "fin": 75.92
+      "inicio": 75.92,
+      "fin": 76.08
     },
     {
       "t": "quince?",
-      "inicio": 76,
-      "fin": 76.8
+      "inicio": 76.16,
+      "fin": 76.96
     },
     {
       "t": "Síguenos",
-      "inicio": 76.84,
-      "fin": 77.28
+      "inicio": 77,
+      "fin": 77.44
     },
     {
       "t": "para",
-      "inicio": 77.36,
-      "fin": 77.52
+      "inicio": 77.52,
+      "fin": 77.68
     },
     {
       "t": "estar",
-      "inicio": 77.64,
-      "fin": 77.76
+      "inicio": 77.8,
+      "fin": 77.92
     },
     {
       "t": "informado.",
-      "inicio": 77.92,
-      "fin": 78.56
+      "inicio": 78.08,
+      "fin": 78.72
     }
   ]
 }

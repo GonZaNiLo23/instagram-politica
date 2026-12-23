@@ -1,6 +1,6 @@
 {
   "plantilla": "estandar",
-  "duracion": 79.82,
+  "duracion": 79.98,
   "portadaSegundo": 1.5,
   "marca": "@loquepasaenunminuto",
   "subSinHuerfanas": true,
@@ -54,7 +54,7 @@
   "escenas": [
     {
       "inicio": 0,
-      "fin": 8.54,
+      "fin": 8.62,
       "fondo": "tinta",
       "componentes": [
         {
@@ -66,7 +66,7 @@
             1,
             1.16
           ],
-          "dur": 8.54,
+          "dur": 8.62,
           "en": -1,
           "velo": 0.55,
           "credito": "Foto: JJ Merelo · CC BY-SA 2.0 · Wikimedia Commons",
@@ -118,19 +118,19 @@
       ]
     },
     {
-      "inicio": 8.54,
-      "fin": 21.42,
+      "inicio": 8.62,
+      "fin": 21.26,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "puertas126",
-          "turnoEn": 4.16,
-          "sitioEn": 4.84,
-          "dineroEn": 6,
-          "unoEn": 7.84,
-          "ppEn": 10.8,
-          "psoeEn": 11.52,
-          "voxEn": 12.12
+          "turnoEn": 4,
+          "sitioEn": 4.64,
+          "dineroEn": 5.76,
+          "unoEn": 7.52,
+          "ppEn": 10.48,
+          "psoeEn": 11.04,
+          "voxEn": 11.84
         },
         {
           "tipo": "rotulo",
@@ -138,13 +138,13 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 7.79
+          "hasta": 7.47
         },
         {
           "tipo": "rotulo",
           "texto": "PUERTA 1: 15 DIPUTADOS",
           "y": 330,
-          "en": 7.84,
+          "en": 7.52,
           "tamano": 64
         },
         {
@@ -154,7 +154,7 @@
           ],
           "en": 0.05,
           "tamano": 36,
-          "hasta": 7.79
+          "hasta": 7.47
         },
         {
           "tipo": "notas",
@@ -162,26 +162,26 @@
             "Escaños tras el voto exterior",
             "Reglamento, arts. 23, 28 y 40"
           ],
-          "en": 7.84,
+          "en": 7.52,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 21.42,
-      "fin": 39.66,
+      "inicio": 21.26,
+      "fin": 39.26,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "segunda126",
-          "tresEn": 3.68,
-          "diezEn": 5.44,
-          "medidorEn": 7.68,
-          "mapaEn": 10.72,
-          "bcnEn": 11.44,
-          "giEn": 12.24,
-          "lleEn": 12.92,
-          "sumaEn": 13.56
+          "tresEn": 3.6,
+          "diezEn": 5.36,
+          "medidorEn": 7.6,
+          "mapaEn": 10.56,
+          "bcnEn": 11.2,
+          "giEn": 11.92,
+          "lleEn": 12.6,
+          "sumaEn": 13.32
         },
         {
           "tipo": "rotulo",
@@ -189,21 +189,21 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 7.63
+          "hasta": 7.55
         },
         {
           "tipo": "rotulo",
           "texto": "JUNTS: 1,5 % ESPAÑA",
           "y": 330,
-          "en": 7.68,
+          "en": 7.6,
           "tamano": 64,
-          "hasta": 10.67
+          "hasta": 10.51
         },
         {
           "tipo": "rotulo",
           "texto": "JUNTS: 10,1 % EN SUS TRES PROVINCIAS",
           "y": 330,
-          "en": 10.72,
+          "en": 10.56,
           "tamano": 64
         },
         {
@@ -211,24 +211,24 @@
           "lineas": [
             "Cálculo propio · recuento sin voto exterior"
           ],
-          "en": 7.68,
+          "en": 7.6,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 39.66,
-      "fin": 59.82,
+      "inicio": 39.26,
+      "fin": 59.02,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "giro126",
           "pscEn": 3.68,
           "bajaEn": 7.2,
-          "votoEn": 9.84,
-          "contraEn": 12.24,
-          "tarjEn": 14.4,
-          "tarj2En": 16.8
+          "votoEn": 9.76,
+          "contraEn": 11.96,
+          "tarjEn": 14.08,
+          "tarj2En": 16.48
         },
         {
           "tipo": "rotulo",
@@ -264,15 +264,15 @@
       ]
     },
     {
-      "inicio": 59.82,
-      "fin": 72.97,
+      "inicio": 59.02,
+      "fin": 73.18,
       "fondo": "crema",
       "componentes": [
         {
           "tipo": "mixto126",
-          "relojEn": 2.4,
-          "compEn": 7.28,
-          "adelEn": 10.68
+          "relojEn": 2.32,
+          "compEn": 7.04,
+          "adelEn": 10.48
         },
         {
           "tipo": "rotulo",
@@ -280,21 +280,29 @@
           "y": 330,
           "en": 0.05,
           "tamano": 64,
-          "hasta": 2.35
+          "hasta": 2.27
         },
         {
           "tipo": "rotulo",
           "texto": "SIN ACUERDO: MÁXIMO 3 ORADORES",
           "y": 330,
-          "en": 2.4,
+          "en": 2.32,
           "tamano": 64,
-          "hasta": 7.23
+          "hasta": 6.99
         },
         {
           "tipo": "rotulo",
           "texto": "COMPROMÍS: AL MIXTO",
           "y": 330,
-          "en": 7.28,
+          "en": 7.04,
+          "tamano": 64,
+          "hasta": 10.43
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ADELANTE + BNG: PACTO",
+          "y": 330,
+          "en": 10.48,
           "tamano": 64
         },
         {
@@ -302,23 +310,32 @@
           "lineas": [
             "Regla general (art. 75)"
           ],
-          "en": 2.4,
+          "en": 2.32,
           "tamano": 36,
-          "hasta": 7.23
+          "hasta": 6.99
         },
         {
           "tipo": "notas",
           "lineas": [
             "Plazo: 5 días desde la sesión"
           ],
-          "en": 7.28,
+          "en": 7.04,
+          "tamano": 36,
+          "hasta": 10.43
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "elDiario.es, 22‑12 · pendiente de la Mesa"
+          ],
+          "en": 10.48,
           "tamano": 36
         }
       ]
     },
     {
-      "inicio": 72.97,
-      "fin": 76.74,
+      "inicio": 73.18,
+      "fin": 76.9,
       "fondo": "tinta",
       "componentes": [
         {
@@ -330,7 +347,7 @@
             1.05,
             1.18
           ],
-          "dur": 3.77,
+          "dur": 3.72,
           "en": -1,
           "velo": 0.5,
           "credito": "Foto: Vickybol · CC BY-SA 3.0 · Wikimedia Commons",
@@ -353,14 +370,14 @@
         },
         {
           "tipo": "barras126",
-          "en": 0.69,
+          "en": 0.72,
           "dy": 30
         }
       ]
     },
     {
-      "inicio": 76.74,
-      "fin": 79.82,
+      "inicio": 76.9,
+      "fin": 79.98,
       "fondo": "mostaza",
       "sinSubtitulos": true,
       "componentes": [
