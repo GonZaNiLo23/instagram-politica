@@ -629,3 +629,4 @@
 - 2026-12-22 15:26 UTC (publicación 16:00 Madrid, radar generado 15:28Z) · 3 · @vox_es (ig-17957067249342145, Abascal sobre el acuerdo programático con el PP, tramos 13,68–17,76 y 18,82–29,8 s; viral 232; subtítulos cotejados con la transcripción («señora Bascal»→señor Abascal; se omite el fragmento ininteligible «Sí, el gobernador insista»); descripción atribuida a Abascal, sin acusaciones) · publicado am20261222-1535-abascal-acuerdo
 - 2026-12-22 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:29Z con 0 candidatos); sin publicación.
 - 2026-12-23 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
+- 2026-12-23 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:29Z con 0 candidatos); sin publicación.
