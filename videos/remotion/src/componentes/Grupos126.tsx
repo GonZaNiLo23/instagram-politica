@@ -256,11 +256,11 @@ const Giro126: React.FC<{pscEn: number; bajaEn: number; votoEn: number; contraEn
   );
 };
 
-/** Sala Mixto que se llena, reloj partido en tres, fichas Compromís 3 y Adelante 4. */
+/** Sala Mixto que se llena, reloj partido en tres, fichas Compromís 3; después, Adelante 4 + BNG 2 en grupo conjunto. */
 const Mixto126: React.FC<{relojEn: number; compEn: number; adelEn: number}> = ({relojEn, compEn, adelEn}) => {
   const t = usa();
   const bob = Math.sin(t * 3) * 6;
-  const sala = 1 - eo(t, relojEn - 0.25, 0.3) + eo(t, compEn - 0.2, 0.3);
+  const sala = (1 - eo(t, relojEn - 0.25, 0.3) + eo(t, compEn - 0.2, 0.3)) * (1 - eo(t, adelEn - 0.3, 0.25));
   const reloj = eo(t, relojEn, 0.3) * (1 - eo(t, compEn - 0.25, 0.3));
   const R = 250, cx = 480, cy = 850;
   const P = (g: number) => [cx + R * Math.sin((g * Math.PI) / 180), cy - R * Math.cos((g * Math.PI) / 180)];
@@ -269,7 +269,7 @@ const Mixto126: React.FC<{relojEn: number; compEn: number; adelEn: number}> = ({
   const aguja = ((t - relojEn) * 90) % 360;
   return (
     <Lienzo>
-      <g opacity={cl(sala)}>
+      <g opacity={cl(sala) * (1 - eo(t, adelEn - 0.3, 0.25))}>
         <path d="M60 1120 V600 L480 500 L900 600 V1120 Z" fill={C.crema} stroke={C.tinta} strokeWidth={9} strokeLinejoin="round" />
         <Tx x={480} y={646} s={80} f={F.titular}>Mixto</Tx>
         {Array.from({length: 24}).map((_, i) => {
@@ -297,13 +297,21 @@ const Mixto126: React.FC<{relojEn: number; compEn: number; adelEn: number}> = ({
         <path d={`M${cx} ${cy} L${P(aguja)[0]} ${P(aguja)[1]}`} stroke={C.tinta} strokeWidth={12} strokeLinecap="round" />
         <circle cx={cx} cy={cy} r={R} fill="none" stroke={C.tinta} strokeWidth={10} />
       </g>
-      <g opacity={cl(comp * 3)} transform={`translate(${260} ${1330 - 440 * comp + bob})`}>
+      <g opacity={cl(comp * 3) * (1 - eo(t, adelEn - 0.25, 0.25))} transform={`translate(${260} ${1330 - 440 * comp + bob})`}>
         <rect x={0} y={0} width={440} height={96} rx={22} fill={C.mostaza} stroke={C.tinta} strokeWidth={8} />
         <Tx x={220} y={72}>Compromís 3</Tx>
       </g>
-      <g opacity={cl(adel * 3)} transform={`translate(${260 - (1 - adel) * 180} ${1000 + bob})`}>
-        <rect x={0} y={0} width={440} height={96} rx={22} fill={C.crema} stroke={C.tinta} strokeWidth={8} strokeDasharray="20 12" />
-        <Tx x={220} y={72}>Adelante 4</Tx>
+      <g opacity={cl(adel * 3)} transform={`translate(0 ${bob})`}>
+        <rect x={90} y={640} width={780} height={420} rx={40} fill={C.turquesa} stroke={C.tinta} strokeWidth={9} opacity={eo(t, adelEn + 0.9, 0.4)} />
+        <g transform={`translate(${130 - (1 - adel) * 100} 690)`}>
+          <rect x={0} y={0} width={700} height={120} rx={26} fill={C.crema} stroke={C.tinta} strokeWidth={8} />
+          <Tx x={350} y={86}>Adelante 4</Tx>
+        </g>
+        <Tx x={480} y={886} s={96} f={F.titular}>+</Tx>
+        <g transform={`translate(${130 + (1 - eo(t, adelEn + 0.4, 0.6)) * 100} 910)`} opacity={eo(t, adelEn + 0.4, 0.4)}>
+          <rect x={0} y={0} width={700} height={120} rx={26} fill={C.mostaza} stroke={C.tinta} strokeWidth={8} />
+          <Tx x={350} y={86}>BNG 2</Tx>
+        </g>
       </g>
     </Lienzo>
   );
