@@ -1,0 +1,1213 @@
+{
+  "plantilla": "estandar",
+  "duracion": 73.03,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "rey127",
+            "sillaEn": -3
+          },
+          {
+            "tipo": "gancho",
+            "texto": "EL REY NO ELIGE PRESIDENTE",
+            "y": 335,
+            "tamano": 108,
+            "en": -1,
+            "color": "#F4EFE6"
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.5,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "rey127",
+          "sillaEn": 1.2,
+          "golpeEn": 2.78,
+          "papelEn": 4.06
+        },
+        {
+          "tipo": "gancho",
+          "texto": "EL REY NO ELIGE PRESIDENTE",
+          "y": 335,
+          "tamano": 108,
+          "en": -1,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 5.5,
+      "fin": 10.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "puerta127",
+          "choqueEn": 0.96,
+          "msgEn": 2.8
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ESTA NOCHE, MENSAJE DEL REY",
+          "y": 330,
+          "en": 2.8,
+          "tamano": 80
+        }
+      ]
+    },
+    {
+      "inicio": 10.14,
+      "fin": 20.94,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1.05,
+            1.3
+          ],
+          "dur": 10.8,
+          "en": -1,
+          "velo": 0.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY-SA 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CORTES NUEVAS",
+          "y": 340,
+          "en": 0.05,
+          "tamano": 80,
+          "hasta": 2.59,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "GOBIERNO EN FUNCIONES",
+          "y": 340,
+          "en": 2.64,
+          "tamano": 64,
+          "hasta": 8.67,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ARTS. 99 Y 101",
+          "y": 340,
+          "en": 8.72,
+          "tamano": 80,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "congreso127",
+          "gobEn": 2.64,
+          "selloEn": 3.52,
+          "libroEn": 5.6,
+          "abreEn": 6.48,
+          "fichasEn": 8.72
+        }
+      ]
+    },
+    {
+      "inicio": 20.94,
+      "fin": 43.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "camino127",
+          "gruposEn": 1.68,
+          "propEn": 3.76,
+          "presEn": 5.56,
+          "progEn": 8,
+          "votaEn": 10.56,
+          "absEn": 12.6,
+          "cifraEn": 14.88,
+          "segEn": 16.2,
+          "masEn": 17.92,
+          "nombraEn": 20.08
+        }
+      ]
+    },
+    {
+      "inicio": 43.42,
+      "fin": 51.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "REFRENDO: OTRO FIRMA Y RESPONDE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "firma127",
+          "reyEn": 0.88,
+          "respEn": 3.04,
+          "presEn": 5.28
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE, arts. 56.3, 64 y 65.2"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 51.18,
+      "fin": 66.41,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PROPUESTA: SIN FECHA LÍMITE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.55
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2 MESES DESDE LA 1.ª VOTACIÓN",
+          "y": 330,
+          "en": 3.6,
+          "tamano": 64
+        },
+        {
+          "tipo": "plazo127",
+          "votoEn": 5.08,
+          "sinEn": 7.24,
+          "agotaEn": 11.92,
+          "elecEn": 13.64
+        }
+      ]
+    },
+    {
+      "inicio": 66.41,
+      "fin": 69.86,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "rey127",
+          "sillaEn": 0.1,
+          "golpeEn": 1.09,
+          "y": 565,
+          "ancho": 620,
+          "sy": -110
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿EN DIRECTO O MAÑANA?",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 96,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "botones127",
+          "dirEn": 1.09,
+          "manEn": 2.17
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 69.86,
+      "fin": 73.03,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿EN DIRECTO O MAÑANA?",
+          "tamano": 96,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "127-mensaje-rey-nochebuena",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Tu",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "próximo",
+      "inicio": 0.2,
+      "fin": 0.56
+    },
+    {
+      "t": "presidente",
+      "inicio": 0.68,
+      "fin": 1.28
+    },
+    {
+      "t": "no",
+      "inicio": 1.44,
+      "fin": 1.52
+    },
+    {
+      "t": "lo",
+      "inicio": 1.6,
+      "fin": 1.68
+    },
+    {
+      "t": "elige",
+      "inicio": 1.76,
+      "fin": 2.08
+    },
+    {
+      "t": "el",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "t": "Rey.",
+      "inicio": 2.24,
+      "fin": 2.56
+    },
+    {
+      "t": "Entonces…",
+      "inicio": 2.88,
+      "fin": 3.8
+    },
+    {
+      "t": "¿qué",
+      "inicio": 4,
+      "fin": 4.08
+    },
+    {
+      "t": "papel",
+      "inicio": 4.16,
+      "fin": 4.4
+    },
+    {
+      "t": "tiene",
+      "inicio": 4.48,
+      "fin": 4.64
+    },
+    {
+      "t": "el",
+      "inicio": 4.68,
+      "fin": 4.72
+    },
+    {
+      "t": "Rey?",
+      "inicio": 4.8,
+      "fin": 5.12
+    },
+    {
+      "t": "Felipe",
+      "inicio": 5.6,
+      "fin": 5.92
+    },
+    {
+      "t": "Sexto",
+      "inicio": 6,
+      "fin": 6.48
+    },
+    {
+      "t": "no",
+      "inicio": 6.56,
+      "fin": 6.64
+    },
+    {
+      "t": "puede",
+      "inicio": 6.8,
+      "fin": 7.04
+    },
+    {
+      "t": "nombrar",
+      "inicio": 7.12,
+      "fin": 7.36
+    },
+    {
+      "t": "a",
+      "inicio": 7.4,
+      "fin": 7.44
+    },
+    {
+      "t": "quien",
+      "inicio": 7.52,
+      "fin": 7.68
+    },
+    {
+      "t": "quiera.",
+      "inicio": 7.76,
+      "fin": 8.08
+    },
+    {
+      "t": "Y",
+      "inicio": 8.4,
+      "fin": 8.48
+    },
+    {
+      "t": "esta",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "t": "noche,",
+      "inicio": 8.8,
+      "fin": 9.28
+    },
+    {
+      "t": "habla.",
+      "inicio": 9.44,
+      "fin": 9.84
+    },
+    {
+      "t": "Ayer",
+      "inicio": 10.24,
+      "fin": 10.48
+    },
+    {
+      "t": "se",
+      "inicio": 10.56,
+      "fin": 10.72
+    },
+    {
+      "t": "constituyeron",
+      "inicio": 10.84,
+      "fin": 11.44
+    },
+    {
+      "t": "las",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "t": "nuevas",
+      "inicio": 11.68,
+      "fin": 12
+    },
+    {
+      "t": "Cortes.",
+      "inicio": 12.08,
+      "fin": 12.56
+    },
+    {
+      "t": "El",
+      "inicio": 12.88,
+      "fin": 12.96
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 13.04,
+      "fin": 13.44
+    },
+    {
+      "t": "sigue",
+      "inicio": 13.52,
+      "fin": 13.72
+    },
+    {
+      "t": "en",
+      "inicio": 13.76,
+      "fin": 13.84
+    },
+    {
+      "t": "funciones",
+      "inicio": 13.96,
+      "fin": 14.4
+    },
+    {
+      "t": "hasta",
+      "inicio": 14.44,
+      "fin": 14.64
+    },
+    {
+      "t": "que",
+      "inicio": 14.72,
+      "fin": 14.8
+    },
+    {
+      "t": "haya",
+      "inicio": 14.88,
+      "fin": 15.04
+    },
+    {
+      "t": "otro.",
+      "inicio": 15.12,
+      "fin": 15.44
+    },
+    {
+      "t": "La",
+      "inicio": 15.84,
+      "fin": 15.92
+    },
+    {
+      "t": "Constitución",
+      "inicio": 16,
+      "fin": 16.64
+    },
+    {
+      "t": "ni",
+      "inicio": 16.72,
+      "fin": 16.8
+    },
+    {
+      "t": "siquiera",
+      "inicio": 16.88,
+      "fin": 17.36
+    },
+    {
+      "t": "menciona",
+      "inicio": 17.4,
+      "fin": 17.84
+    },
+    {
+      "t": "este",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "t": "mensaje.",
+      "inicio": 18.32,
+      "fin": 18.64
+    },
+    {
+      "t": "Pero",
+      "inicio": 18.96,
+      "fin": 19.12
+    },
+    {
+      "t": "sí",
+      "inicio": 19.2,
+      "fin": 19.28
+    },
+    {
+      "t": "dice",
+      "inicio": 19.36,
+      "fin": 19.6
+    },
+    {
+      "t": "quién",
+      "inicio": 19.84,
+      "fin": 20.08
+    },
+    {
+      "t": "hace",
+      "inicio": 20.12,
+      "fin": 20.32
+    },
+    {
+      "t": "qué.",
+      "inicio": 20.4,
+      "fin": 20.64
+    },
+    {
+      "t": "Primero,",
+      "inicio": 21.04,
+      "fin": 21.6
+    },
+    {
+      "t": "el",
+      "inicio": 21.68,
+      "fin": 21.76
+    },
+    {
+      "t": "Rey",
+      "inicio": 21.84,
+      "fin": 22
+    },
+    {
+      "t": "escucha",
+      "inicio": 22.08,
+      "fin": 22.4
+    },
+    {
+      "t": "a",
+      "inicio": 22.44,
+      "fin": 22.48
+    },
+    {
+      "t": "los",
+      "inicio": 22.56,
+      "fin": 22.64
+    },
+    {
+      "t": "grupos",
+      "inicio": 22.72,
+      "fin": 22.96
+    },
+    {
+      "t": "políticos",
+      "inicio": 23.12,
+      "fin": 23.6
+    },
+    {
+      "t": "con",
+      "inicio": 23.68,
+      "fin": 23.76
+    },
+    {
+      "t": "escaños.",
+      "inicio": 23.84,
+      "fin": 24.4
+    },
+    {
+      "t": "Después",
+      "inicio": 24.8,
+      "fin": 25.28
+    },
+    {
+      "t": "propone",
+      "inicio": 25.36,
+      "fin": 25.68
+    },
+    {
+      "t": "un",
+      "inicio": 25.76,
+      "fin": 25.8
+    },
+    {
+      "t": "candidato,",
+      "inicio": 25.84,
+      "fin": 26.56
+    },
+    {
+      "t": "a",
+      "inicio": 26.6,
+      "fin": 26.64
+    },
+    {
+      "t": "través",
+      "inicio": 26.72,
+      "fin": 26.96
+    },
+    {
+      "t": "de",
+      "inicio": 27.04,
+      "fin": 27.08
+    },
+    {
+      "t": "la",
+      "inicio": 27.12,
+      "fin": 27.2
+    },
+    {
+      "t": "presidencia",
+      "inicio": 27.28,
+      "fin": 27.76
+    },
+    {
+      "t": "del",
+      "inicio": 27.84,
+      "fin": 27.92
+    },
+    {
+      "t": "Congreso.",
+      "inicio": 28,
+      "fin": 28.56
+    },
+    {
+      "t": "Ese",
+      "inicio": 29.04,
+      "fin": 29.28
+    },
+    {
+      "t": "candidato",
+      "inicio": 29.32,
+      "fin": 29.84
+    },
+    {
+      "t": "explica",
+      "inicio": 29.96,
+      "fin": 30.32
+    },
+    {
+      "t": "su",
+      "inicio": 30.4,
+      "fin": 30.48
+    },
+    {
+      "t": "programa…",
+      "inicio": 30.68,
+      "fin": 31.28
+    },
+    {
+      "t": "y",
+      "inicio": 31.32,
+      "fin": 31.36
+    },
+    {
+      "t": "el",
+      "inicio": 31.4,
+      "fin": 31.44
+    },
+    {
+      "t": "Congreso",
+      "inicio": 31.6,
+      "fin": 32
+    },
+    {
+      "t": "vota.",
+      "inicio": 32.32,
+      "fin": 32.84
+    },
+    {
+      "t": "A",
+      "inicio": 33.04,
+      "fin": 33.12
+    },
+    {
+      "t": "la",
+      "inicio": 33.16,
+      "fin": 33.2
+    },
+    {
+      "t": "primera",
+      "inicio": 33.28,
+      "fin": 33.6
+    },
+    {
+      "t": "necesita",
+      "inicio": 33.64,
+      "fin": 34.08
+    },
+    {
+      "t": "mayoría",
+      "inicio": 34.16,
+      "fin": 34.56
+    },
+    {
+      "t": "absoluta:",
+      "inicio": 34.64,
+      "fin": 35.44
+    },
+    {
+      "t": "ciento",
+      "inicio": 35.52,
+      "fin": 35.84
+    },
+    {
+      "t": "setenta",
+      "inicio": 35.92,
+      "fin": 36.32
+    },
+    {
+      "t": "y",
+      "inicio": 36.36,
+      "fin": 36.4
+    },
+    {
+      "t": "seis.",
+      "inicio": 36.48,
+      "fin": 37.2
+    },
+    {
+      "t": "Si",
+      "inicio": 37.24,
+      "fin": 37.28
+    },
+    {
+      "t": "no",
+      "inicio": 37.36,
+      "fin": 37.44
+    },
+    {
+      "t": "llega,",
+      "inicio": 37.52,
+      "fin": 38
+    },
+    {
+      "t": "dos",
+      "inicio": 38.08,
+      "fin": 38.16
+    },
+    {
+      "t": "días",
+      "inicio": 38.24,
+      "fin": 38.48
+    },
+    {
+      "t": "después",
+      "inicio": 38.56,
+      "fin": 38.88
+    },
+    {
+      "t": "bastan",
+      "inicio": 38.96,
+      "fin": 39.36
+    },
+    {
+      "t": "más",
+      "inicio": 39.44,
+      "fin": 39.68
+    },
+    {
+      "t": "síes",
+      "inicio": 39.72,
+      "fin": 40.08
+    },
+    {
+      "t": "que",
+      "inicio": 40.16,
+      "fin": 40.24
+    },
+    {
+      "t": "noes.",
+      "inicio": 40.32,
+      "fin": 40.72
+    },
+    {
+      "t": "Solo",
+      "inicio": 41.12,
+      "fin": 41.36
+    },
+    {
+      "t": "entonces,",
+      "inicio": 41.44,
+      "fin": 42.16
+    },
+    {
+      "t": "el",
+      "inicio": 42.24,
+      "fin": 42.32
+    },
+    {
+      "t": "Rey",
+      "inicio": 42.4,
+      "fin": 42.56
+    },
+    {
+      "t": "lo",
+      "inicio": 42.64,
+      "fin": 42.72
+    },
+    {
+      "t": "nombra.",
+      "inicio": 42.8,
+      "fin": 43.32
+    },
+    {
+      "t": "Y",
+      "inicio": 43.52,
+      "fin": 43.6
+    },
+    {
+      "t": "casi",
+      "inicio": 43.64,
+      "fin": 43.84
+    },
+    {
+      "t": "todos",
+      "inicio": 43.92,
+      "fin": 44.16
+    },
+    {
+      "t": "sus",
+      "inicio": 44.24,
+      "fin": 44.32
+    },
+    {
+      "t": "actos",
+      "inicio": 44.4,
+      "fin": 44.72
+    },
+    {
+      "t": "necesitan",
+      "inicio": 44.76,
+      "fin": 45.28
+    },
+    {
+      "t": "la",
+      "inicio": 45.36,
+      "fin": 45.44
+    },
+    {
+      "t": "firma",
+      "inicio": 45.52,
+      "fin": 45.76
+    },
+    {
+      "t": "de",
+      "inicio": 45.84,
+      "fin": 45.88
+    },
+    {
+      "t": "otro.",
+      "inicio": 45.92,
+      "fin": 46.24
+    },
+    {
+      "t": "Quien",
+      "inicio": 46.56,
+      "fin": 46.72
+    },
+    {
+      "t": "firma,",
+      "inicio": 46.8,
+      "fin": 47.28
+    },
+    {
+      "t": "responde",
+      "inicio": 47.36,
+      "fin": 47.84
+    },
+    {
+      "t": "por",
+      "inicio": 47.92,
+      "fin": 48
+    },
+    {
+      "t": "ellos.",
+      "inicio": 48.08,
+      "fin": 48.6
+    },
+    {
+      "t": "Aquí",
+      "inicio": 48.8,
+      "fin": 49.12
+    },
+    {
+      "t": "firma",
+      "inicio": 49.16,
+      "fin": 49.44
+    },
+    {
+      "t": "la",
+      "inicio": 49.48,
+      "fin": 49.52
+    },
+    {
+      "t": "presidencia",
+      "inicio": 49.6,
+      "fin": 50.08
+    },
+    {
+      "t": "del",
+      "inicio": 50.16,
+      "fin": 50.24
+    },
+    {
+      "t": "Congreso.",
+      "inicio": 50.32,
+      "fin": 51.04
+    },
+    {
+      "t": "Ojo…",
+      "inicio": 51.28,
+      "fin": 51.92
+    },
+    {
+      "t": "la",
+      "inicio": 52,
+      "fin": 52.08
+    },
+    {
+      "t": "Constitución",
+      "inicio": 52.16,
+      "fin": 52.8
+    },
+    {
+      "t": "no",
+      "inicio": 52.88,
+      "fin": 52.96
+    },
+    {
+      "t": "pone",
+      "inicio": 53.12,
+      "fin": 53.28
+    },
+    {
+      "t": "fecha",
+      "inicio": 53.36,
+      "fin": 53.68
+    },
+    {
+      "t": "para",
+      "inicio": 53.76,
+      "fin": 53.84
+    },
+    {
+      "t": "proponerlo.",
+      "inicio": 53.92,
+      "fin": 54.56
+    },
+    {
+      "t": "El",
+      "inicio": 54.88,
+      "fin": 55.04
+    },
+    {
+      "t": "reloj",
+      "inicio": 55.12,
+      "fin": 55.36
+    },
+    {
+      "t": "de",
+      "inicio": 55.44,
+      "fin": 55.52
+    },
+    {
+      "t": "dos",
+      "inicio": 55.6,
+      "fin": 55.68
+    },
+    {
+      "t": "meses",
+      "inicio": 55.76,
+      "fin": 56.24
+    },
+    {
+      "t": "arranca",
+      "inicio": 56.36,
+      "fin": 56.72
+    },
+    {
+      "t": "con",
+      "inicio": 56.8,
+      "fin": 56.88
+    },
+    {
+      "t": "la",
+      "inicio": 56.96,
+      "fin": 57.04
+    },
+    {
+      "t": "primera",
+      "inicio": 57.12,
+      "fin": 57.36
+    },
+    {
+      "t": "votación.",
+      "inicio": 57.44,
+      "fin": 58.4
+    },
+    {
+      "t": "Sin",
+      "inicio": 58.52,
+      "fin": 58.64
+    },
+    {
+      "t": "candidato",
+      "inicio": 58.747,
+      "fin": 59.36
+    },
+    {
+      "t": "no",
+      "inicio": 59.44,
+      "fin": 59.6
+    },
+    {
+      "t": "hay",
+      "inicio": 59.68,
+      "fin": 59.76
+    },
+    {
+      "t": "votación…",
+      "inicio": 59.813,
+      "fin": 60.56
+    },
+    {
+      "t": "y",
+      "inicio": 60.6,
+      "fin": 60.64
+    },
+    {
+      "t": "sin",
+      "inicio": 60.72,
+      "fin": 60.88
+    },
+    {
+      "t": "votación,",
+      "inicio": 60.92,
+      "fin": 61.68
+    },
+    {
+      "t": "no",
+      "inicio": 61.76,
+      "fin": 61.84
+    },
+    {
+      "t": "hay",
+      "inicio": 61.92,
+      "fin": 62.08
+    },
+    {
+      "t": "cuenta",
+      "inicio": 62.16,
+      "fin": 62.32
+    },
+    {
+      "t": "atrás.",
+      "inicio": 62.44,
+      "fin": 63.12
+    },
+    {
+      "t": "Si",
+      "inicio": 63.2,
+      "fin": 63.28
+    },
+    {
+      "t": "se",
+      "inicio": 63.32,
+      "fin": 63.36
+    },
+    {
+      "t": "agota",
+      "inicio": 63.44,
+      "fin": 63.76
+    },
+    {
+      "t": "sin",
+      "inicio": 63.84,
+      "fin": 63.92
+    },
+    {
+      "t": "presidente,",
+      "inicio": 64.04,
+      "fin": 64.8
+    },
+    {
+      "t": "hay",
+      "inicio": 64.92,
+      "fin": 65.04
+    },
+    {
+      "t": "nuevas",
+      "inicio": 65.08,
+      "fin": 65.36
+    },
+    {
+      "t": "elecciones.",
+      "inicio": 65.44,
+      "fin": 66.48
+    },
+    {
+      "t": "¿Tú",
+      "inicio": 66.507,
+      "fin": 66.6
+    },
+    {
+      "t": "verás",
+      "inicio": 66.64,
+      "fin": 66.88
+    },
+    {
+      "t": "el",
+      "inicio": 66.96,
+      "fin": 67.04
+    },
+    {
+      "t": "mensaje",
+      "inicio": 67.24,
+      "fin": 67.44
+    },
+    {
+      "t": "en",
+      "inicio": 67.48,
+      "fin": 67.52
+    },
+    {
+      "t": "directo…",
+      "inicio": 67.6,
+      "fin": 68.32
+    },
+    {
+      "t": "o",
+      "inicio": 68.36,
+      "fin": 68.4
+    },
+    {
+      "t": "te",
+      "inicio": 68.48,
+      "fin": 68.56
+    },
+    {
+      "t": "enterarás",
+      "inicio": 68.68,
+      "fin": 69.04
+    },
+    {
+      "t": "mañana?",
+      "inicio": 69.12,
+      "fin": 69.92
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 69.96,
+      "fin": 70.48
+    },
+    {
+      "t": "para",
+      "inicio": 70.56,
+      "fin": 70.64
+    },
+    {
+      "t": "estar",
+      "inicio": 70.76,
+      "fin": 70.88
+    },
+    {
+      "t": "informado.",
+      "inicio": 71.08,
+      "fin": 71.68
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 
 ## Resumen de reglas activas (léelo siempre; la entrada completa, con ejemplo, está debajo)
+0. **Componentes nuevos (127-v1)**: usa solo colores que existan en `tema.ts` (las aspas son `C.teja`; `C.coral` no existe y el trazo no se pinta); lo que anima el gráfico no contradice la frase que suena ("no hay cuenta atrás" = reloj parado); el texto cabe dentro de su caja.
 1. **Literal del guion**: rótulos, notas, nombres, iniciales y atribuciones, carácter a carácter. Si no cabe, se pide una versión corta; no se recorta ni se añade nada, tampoco cifras o notas "de ayuda": si algo del guion no se entiende, decláralo al coordinador. (4 ocurrencias: 004 ×2, 002, 010 sigla "DNI" en icono; compruébala la primera.)
 2. **Fundidos sin texto sobre texto**: la escena nueva espera a que salga la anterior (o entra con `en` ≥ 1 s).
 3. **Retratos**: mismo duotono, mismo recorte (≈ 55 % del círculo) y fotos de años y gestos parecidos.
@@ -110,3 +111,8 @@ Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 
 ## 2026-11-11 · 040-v1 (revisor-video)
 - Gancho de 3 líneas a 110 px (y=330) y rótulo secundario en y=620 se solapan; línea de tiempo (y=800) sobre foto (y 760–1220); etiqueta "TOPE" tapada por la casa; cajas de lista/casillas con texto desbordado. Regla 4: calcula la altura real del gancho (3 líneas ≈ 400 px) antes de fijar la y del siguiente elemento; mira un fotograma entero del gancho a 0,5 s del segundo rótulo.
+
+### 2026-12-23 · 127-mensaje-rey-nochebuena · revisor-video
+- Problema: `C.coral` (inexistente) dejó sin pintar dos aspas; el reloj avanzaba mientras la voz decía "no hay cuenta atrás"; "CONGRESO" se salía de la puerta.
+- Regla para el futuro: mira en fotograma cada aspa o tachado y compara cada animación con la frase que suena en ese momento.
+- Ejemplo: stroke={C.coral} → stroke={C.teja}.

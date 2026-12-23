@@ -1,0 +1,287 @@
+{
+  "plantilla": "estandar",
+  "duracion": 73.03,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "rey127",
+            "sillaEn": -3
+          },
+          {
+            "tipo": "gancho",
+            "texto": "EL REY NO ELIGE PRESIDENTE",
+            "y": 335,
+            "tamano": 108,
+            "en": -1,
+            "color": "#F4EFE6"
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.5,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "rey127",
+          "sillaEn": 1.2,
+          "golpeEn": 2.78,
+          "papelEn": 4.06
+        },
+        {
+          "tipo": "gancho",
+          "texto": "EL REY NO ELIGE PRESIDENTE",
+          "y": 335,
+          "tamano": 108,
+          "en": -1,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 5.5,
+      "fin": 10.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "puerta127",
+          "choqueEn": 0.96,
+          "msgEn": 2.8
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ESTA NOCHE, MENSAJE DEL REY",
+          "y": 330,
+          "en": 2.8,
+          "tamano": 80
+        }
+      ]
+    },
+    {
+      "inicio": 10.14,
+      "fin": 20.94,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "completa",
+          "foco": "50% 48%",
+          "zoom": [
+            1.05,
+            1.3
+          ],
+          "dur": 10.8,
+          "en": -1,
+          "velo": 0.6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY-SA 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CORTES NUEVAS",
+          "y": 340,
+          "en": 0.05,
+          "tamano": 80,
+          "hasta": 2.59,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "GOBIERNO EN FUNCIONES",
+          "y": 340,
+          "en": 2.64,
+          "tamano": 64,
+          "hasta": 8.67,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ARTS. 99 Y 101",
+          "y": 340,
+          "en": 8.72,
+          "tamano": 80,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "congreso127",
+          "gobEn": 2.64,
+          "selloEn": 3.52,
+          "libroEn": 5.6,
+          "abreEn": 6.48,
+          "fichasEn": 8.72
+        }
+      ]
+    },
+    {
+      "inicio": 20.94,
+      "fin": 43.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "camino127",
+          "gruposEn": 1.68,
+          "propEn": 3.76,
+          "presEn": 5.56,
+          "progEn": 8,
+          "votaEn": 10.56,
+          "absEn": 12.6,
+          "cifraEn": 14.88,
+          "segEn": 16.2,
+          "masEn": 17.92,
+          "nombraEn": 20.08
+        }
+      ]
+    },
+    {
+      "inicio": 43.42,
+      "fin": 51.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "REFRENDO: OTRO FIRMA Y RESPONDE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "firma127",
+          "reyEn": 0.88,
+          "respEn": 3.04,
+          "presEn": 5.28
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE, arts. 56.3, 64 y 65.2"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 51.18,
+      "fin": 66.41,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PROPUESTA: SIN FECHA LÍMITE",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.55
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2 MESES DESDE LA 1.ª VOTACIÓN",
+          "y": 330,
+          "en": 3.6,
+          "tamano": 64
+        },
+        {
+          "tipo": "plazo127",
+          "votoEn": 5.08,
+          "sinEn": 7.24,
+          "agotaEn": 11.92,
+          "elecEn": 13.64
+        }
+      ]
+    },
+    {
+      "inicio": 66.41,
+      "fin": 69.86,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "rey127",
+          "sillaEn": 0.1,
+          "golpeEn": 1.09,
+          "y": 565,
+          "ancho": 620,
+          "sy": -110
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿EN DIRECTO O MAÑANA?",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 96,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "botones127",
+          "dirEn": 1.09,
+          "manEn": 2.17
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 69.86,
+      "fin": 73.03,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿EN DIRECTO O MAÑANA?",
+          "tamano": 96,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
