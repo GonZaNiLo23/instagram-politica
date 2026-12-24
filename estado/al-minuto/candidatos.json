@@ -1,5 +1,189 @@
 {
- "generado": "2026-12-24T09:29:01.874Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2026-12-24T11:29:27.734Z",
+ "total_detectados": 1,
+ "candidatos": [
+  {
+   "id": "ig-18214267963369983",
+   "fuente": "instagram",
+   "cuenta": "@partidopopular",
+   "nombre": "Partido Popular",
+   "espacio": "afin",
+   "seguidores": 348437,
+   "fecha": "2026-12-24T11:23:10+0000",
+   "horas": 0.1,
+   "me_gusta": 160,
+   "comentarios": 1,
+   "viral": 93,
+   "enlace": "https://www.instagram.com/reel/DhVFfJsNNy-/",
+   "texto": "Que nada nos quite la ilusión de estar unidos.\n\n¡Feliz Navidad!",
+   "credito": "Vídeo: @partidopopular",
+   "duracion": 25,
+   "archivo": "ig-18214267963369983.mp4",
+   "frases": [
+    {
+     "inicio": 4.34,
+     "fin": 8.66,
+     "texto": "llevamos demasiado tiempo escuchando lo que nos separa"
+    },
+    {
+     "inicio": 8.66,
+     "fin": 11.46,
+     "texto": "pero somos mucho más que nuestras diferencias"
+    },
+    {
+     "inicio": 11.46,
+     "fin": 13.58,
+     "texto": "es tiempo de volver a encontrarnos"
+    },
+    {
+     "inicio": 13.58,
+     "fin": 15.26,
+     "texto": "de entendernos"
+    },
+    {
+     "inicio": 15.26,
+     "fin": 16.52,
+     "texto": "y de caminar juntos"
+    }
+   ],
+   "palabras": [
+    {
+     "t": "llevamos",
+     "inicio": 4.34,
+     "fin": 4.96
+    },
+    {
+     "t": "demasiado",
+     "inicio": 4.96,
+     "fin": 5.24
+    },
+    {
+     "t": "tiempo",
+     "inicio": 5.24,
+     "fin": 5.82
+    },
+    {
+     "t": "escuchando",
+     "inicio": 5.82,
+     "fin": 6.5
+    },
+    {
+     "t": "lo",
+     "inicio": 6.5,
+     "fin": 6.64
+    },
+    {
+     "t": "que",
+     "inicio": 6.64,
+     "fin": 6.74
+    },
+    {
+     "t": "nos",
+     "inicio": 6.74,
+     "fin": 6.9
+    },
+    {
+     "t": "separa",
+     "inicio": 6.9,
+     "fin": 8.66
+    },
+    {
+     "t": "pero",
+     "inicio": 8.66,
+     "fin": 8.96
+    },
+    {
+     "t": "somos",
+     "inicio": 8.96,
+     "fin": 9.28
+    },
+    {
+     "t": "mucho",
+     "inicio": 9.28,
+     "fin": 9.8
+    },
+    {
+     "t": "más",
+     "inicio": 9.8,
+     "fin": 10.1
+    },
+    {
+     "t": "que",
+     "inicio": 10.1,
+     "fin": 10.3
+    },
+    {
+     "t": "nuestras",
+     "inicio": 10.3,
+     "fin": 10.56
+    },
+    {
+     "t": "diferencias",
+     "inicio": 10.56,
+     "fin": 11.46
+    },
+    {
+     "t": "es",
+     "inicio": 11.46,
+     "fin": 11.94
+    },
+    {
+     "t": "tiempo",
+     "inicio": 11.94,
+     "fin": 12.26
+    },
+    {
+     "t": "de",
+     "inicio": 12.26,
+     "fin": 12.4
+    },
+    {
+     "t": "volver",
+     "inicio": 12.4,
+     "fin": 12.6
+    },
+    {
+     "t": "a",
+     "inicio": 12.6,
+     "fin": 12.78
+    },
+    {
+     "t": "encontrarnos",
+     "inicio": 12.78,
+     "fin": 13.58
+    },
+    {
+     "t": "de",
+     "inicio": 13.58,
+     "fin": 14.16
+    },
+    {
+     "t": "entendernos",
+     "inicio": 14.16,
+     "fin": 15.26
+    },
+    {
+     "t": "y",
+     "inicio": 15.26,
+     "fin": 15.64
+    },
+    {
+     "t": "de",
+     "inicio": 15.64,
+     "fin": 15.78
+    },
+    {
+     "t": "caminar",
+     "inicio": 15.78,
+     "fin": 16.16
+    },
+    {
+     "t": "juntos",
+     "inicio": 16.16,
+     "fin": 16.52
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
