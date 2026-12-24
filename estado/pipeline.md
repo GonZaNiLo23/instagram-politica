@@ -303,4 +303,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-23 (produccion.yml):** 23-12 cubierto (126 v2, corregido el bloque Adelante-BNG); 24-12 cubierto (127 19:00). Próximo número libre: 128. Informe en estado/informe-produccion-2026-12-23.md.
 
 **2026-12-24 (rutina nocturna claude.ai, 03:08):** red igual (403). 24-12 19:00 cubierto (127 en cola). 25-12 19:00 vacío → produccion.yml. 126 publicada en IG el 23-12. Próximo número libre: 128. Informe en estado/informe-produccion-2026-12-24.md.
-| 128 | consultas-rey-sillas-vacias | ⚙️ Cómo funciona · Actualidad | Reel 61 s | guion v1 en revisión (25-12 19:00) | | |
+| 128 | consultas-rey-sillas-vacias | ⚙️ Cómo funciona · Actualidad | Reel 61 s | guion APROBADO (literales aplicados); vídeo v1 en curso (25-12 19:00) | 1 | |
