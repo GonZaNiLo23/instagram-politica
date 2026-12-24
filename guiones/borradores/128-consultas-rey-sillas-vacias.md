@@ -1,4 +1,4 @@
-# 128 · Cinco partidos con diputados no verán al Rey
+# 128 · ERC y Bildu no verán al Rey: ¿se bloquea la investidura?
 
 | Campo | Valor |
 |---|---|
@@ -7,7 +7,7 @@
 | Duración objetivo | 61 s (158 palabras a 155 pal/min) |
 | Palabras de voz | 158. Frase más larga: 15 palabras |
 | Vigencia | URGENTE (publicar el 25-12 a las 19:00; la ronda es el 28 y 29). Recomprobar la agenda antes de publicar |
-| Portada | "5 PARTIDOS NO VERÁN AL REY" + foto de Felipe VI ("Imagen de archivo") |
+| Portada | "ERC Y BILDU NO VERÁN AL REY" + foto de Felipe VI ("Imagen de archivo") |
 | Versión | v1 |
 | Estado | borrador |
 
@@ -21,12 +21,12 @@ Pregunta A/B: sí.
 
 | # | Tiempo | Voz en off | En pantalla (rótulo) | Visual / animación |
 |---|---|---|---|---|
-| 1 · Gancho | 0–4,6 s | Cinco partidos con diputados no verán al Rey. ¿Se bloquea la investidura? | "5 PARTIDOS NO VERÁN AL REY" (fotograma 0) → "¿SE BLOQUEA LA INVESTIDURA?" | FOTO F1: Felipe VI a pantalla completa con zoom desde el fotograma 0, texto a 120 px. A 1,2 s entra abajo una fila de 5 sillas vectoriales vacías, una a una. |
-| 2 · Primera prueba | 4,6–12,4 s | Son Esquerra, Bildu, Junts, el Bloque y Adelante Andalucía. No están en la agenda del Rey del veintiocho y veintinueve. | "ERC · EH BILDU · JUNTS" → "BNG · ADELANTE ANDALUCÍA" → "NO ESTÁN EN LA AGENDA DEL 28-29" · pie: "Agenda de la Casa del Rey, consultada el 24-12" | Esquema de 14 sillas (etiqueta "SALA DE CONSULTAS · esquema"). Se encienden 9 en mostaza y 5 quedan huecas; cada nombre cae sobre su silla vacía a medida que la voz lo dice. |
+| 1 · Gancho | 0–4,6 s | Esquerra y Bildu no irán a ver al Rey. ¿Se bloquea la investidura? | "ERC Y BILDU NO VERÁN AL REY" (fotograma 0) → "¿SE BLOQUEA LA INVESTIDURA?" | FOTO F1: Felipe VI a pantalla completa con zoom desde el fotograma 0, texto a 120 px. A 1,2 s entra abajo una fila de 5 sillas vectoriales vacías, una a una. |
+| 2 · Primera prueba | 4,6–12,4 s | Tampoco figuran Junts, el Bloque ni Adelante Andalucía. Así está la agenda del Rey del veintiocho y veintinueve. | "TAMPOCO: JUNTS · BNG · ADELANTE ANDALUCÍA" → "AGENDA DEL REY, 28 Y 29" · pie: "Agenda de la Casa del Rey, consultada el 24-12" | Solo cinco sillas vacías (etiqueta "SALA DE CONSULTAS · esquema"), cada una con su nombre (ERC, EH BILDU, JUNTS, BNG, ADELANTE); se iluminan según la voz. Sin ningún total escrito ni más sillas. |
 | 2b · Contexto | 12,4–20,5 s | Son las consultas: el Rey escucha antes de proponer un candidato. El artículo noventa y nueve de la Constitución lo manda. | "CONSULTAS: ANTES DE PROPONER CANDIDATO" → "ART. 99 CE" · pie: "BOE" | Las sillas ocupadas desfilan una a una ante una silla central con icono de corona. Flecha "CONSULTAS → CANDIDATO". Entra una ficha "ART. 99". |
 | 3a · La silla | 20,5–32,5 s | Pero ojo. La silla queda vacía en Zarzuela… no en el Congreso. Esos diputados conservan su voto en la investidura. No ir a ver al Rey no es votar que no. | "SILLA VACÍA EN ZARZUELA" → "NO EN EL CONGRESO" → "CONSERVAN SU VOTO" → "NO IR ≠ VOTAR NO" | Las 5 sillas vacías vuelan a un hemiciclo de puntos (sin colores de partido, "esquema, no a escala") y se convierten en 5 zonas encendidas. F2 (hemiciclo real) 2 s al decir "Congreso". Golpe de rótulo "≠". |
 | 3b · La votación | 32,5–40,6 s | Quien decide es el Congreso. Primera votación: mayoría absoluta. Si no sale, dos días después basta con más síes que noes. | "DECIDE EL CONGRESO" → "1.ª: MAYORÍA ABSOLUTA" → "48 H DESPUÉS: MÁS SÍES QUE NOES" · pie: "CE art. 99.3" | Barra de votos que crece hasta la línea "MAYORÍA ABSOLUTA"; un reloj marca 48 h; la línea baja y queda una balanza "SÍ > NO". Sin cifras ni nombres de partido. |
-| 4 · Giro / respuesta | 40,6–53,8 s | Entonces, ¿se bloquea? Por esta ausencia, no. Ya pasó en octubre de dos mil veintitrés. Esquerra, Junts, Bildu y el Bloque tampoco fueron. El Rey propuso a Pedro Sánchez… y en noviembre fue investido. | "¿SE BLOQUEA? POR ESTO, NO" → "OCTUBRE 2023: FALTARON CUATRO" → "3-OCT: PROPONE A SÁNCHEZ" → "16-NOV: INVESTIDO" · pie: "Congreso · Maldita" | Sello "NO" (mostaza, no teja). Línea de tiempo 2023: 4 sillas vacías (2–3 oct) → ficha "PROPUESTA 3-OCT" → hemiciclo que se llena → "16-NOV". F3 (retrato de Sánchez, "Foto de archivo") 2 s al nombrarlo. |
+| 4 · Giro / respuesta | 40,6–53,8 s | Entonces, ¿se bloquea? Por esta ausencia, no. Ya pasó en octubre de dos mil veintitrés. Esquerra, Junts, Bildu y el Bloque tampoco fueron. El Rey propuso a Pedro Sánchez… y los cuatro votaron sí. Fue investido en noviembre. | "¿SE BLOQUEA? POR ESTO, NO" → "2023: ERC, JUNTS, BILDU Y BNG, TAMPOCO" → "LOS CUATRO VOTARON SÍ" → "16-NOV-2023: INVESTIDO" · pie: "Congreso · El Independiente · Voz de América" | Sello "NO" (mostaza, no teja). Línea de tiempo 2023: 4 sillas vacías (2–3 oct) → ficha "PROPUESTA 3-OCT" → hemiciclo que se llena → "16-NOV". F3 (retrato de Sánchez, "Foto de archivo") 2 s al nombrarlo. |
 | 5 · Cierre | 53,8–61,2 s | Tú, si una reunión no te convence… ¿vas a decirlo, o dejas la silla vacía? Síguenos para estar informado. | "¿VAS A DECIRLO O NO VAS?" → tarjeta "Síguenos / para estar informado · Fuentes en la descripción" | Vuelven F1 y la fila de sillas (bucle). Dos botones: "Voy y lo digo" / "Silla vacía". |
 
 Recuento por bloque: 12 + 20 + 21 + 31 + 21 + 34 + 19 = 158.
@@ -41,7 +41,7 @@ Recuento por bloque: 12 + 20 + 21 + 31 + 21 + 34 + 19 = 158.
 | 5 | Escena en presente | Zarzuela, veintiocho de diciembre. Faltan cinco partidos. | 28-12: FALTAN CINCO | 0 | 1 | 1 | 0 (empieza por lugar y fecha) | 1 | 3/5 |
 
 ## Texto de voz limpio
-Cinco partidos con diputados no verán al Rey. ¿Se bloquea la investidura? Son Esquerra, Bildu, Junts, el Bloque y Adelante Andalucía. No están en la agenda del Rey del veintiocho y veintinueve. Son las consultas: el Rey escucha antes de proponer un candidato. El artículo noventa y nueve de la Constitución lo manda. Pero ojo. La silla queda vacía en Zarzuela… no en el Congreso. Esos diputados conservan su voto en la investidura. No ir a ver al Rey no es votar que no. Quien decide es el Congreso. Primera votación: mayoría absoluta. Si no sale, dos días después basta con más síes que noes. Entonces, ¿se bloquea? Por esta ausencia, no. Ya pasó en octubre de dos mil veintitrés. Esquerra, Junts, Bildu y el Bloque tampoco fueron. El Rey propuso a Pedro Sánchez… y en noviembre fue investido. Tú, si una reunión no te convence… ¿vas a decirlo, o dejas la silla vacía? Síguenos para estar informado.
+Esquerra y Bildu no irán a ver al Rey. ¿Se bloquea la investidura? Tampoco figuran Junts, el Bloque ni Adelante Andalucía. Así está la agenda del Rey del veintiocho y veintinueve. Son las consultas: el Rey escucha antes de proponer un candidato. El artículo noventa y nueve de la Constitución lo manda. Pero ojo. La silla queda vacía en Zarzuela… no en el Congreso. Esos diputados conservan su voto en la investidura. No ir a ver al Rey no es votar que no. Quien decide es el Congreso. Primera votación: mayoría absoluta. Si no sale, dos días después basta con más síes que noes. Entonces, ¿se bloquea? Por esta ausencia, no. Ya pasó en octubre de dos mil veintitrés. Esquerra, Junts, Bildu y el Bloque tampoco fueron. El Rey propuso a Pedro Sánchez… y los cuatro votaron sí. Fue investido en noviembre. Tú, si una reunión no te convence… ¿vas a decirlo, o dejas la silla vacía? Síguenos para estar informado.
 
 Recuento por frase: 8 + 4 + 9 + 11 + 11 + 10 + 2 + 10 + 8 + 11 + 5 + 4 + 12 + 3 + 4 + 8 + 8 + 11 + 15 + 4 = 158 palabras.
 
@@ -78,20 +78,20 @@ Sillas, hemiciclo de puntos, barra, reloj y línea de tiempo: vectoriales (esque
 - No se ha encontrado el motivo que da cada uno de los cinco para no acudir en 2026; la pieza no lo atribuye.
 
 ## Texto del post
-Cinco partidos con diputados no verán al Rey. ¿Se bloquea la investidura?
+ERC y EH Bildu no irán a ver al Rey. ¿Se bloquea la investidura?
 
-ERC, EH Bildu, Junts, BNG y Adelante Andalucía no figuran en la ronda de consultas del 28 y 29 de diciembre.
+ERC, EH Bildu, BNG y Adelante Andalucía no participarán en la ronda del 28 y 29 de diciembre, según EFE, que recuerda que ERC y Bildu no suelen acudir. Junts tampoco figura en la agenda de la Casa del Rey.
 
 Qué son: el art. 99 de la Constitución manda que el Rey consulte a los representantes de los grupos con representación antes de proponer candidato a la Presidencia del Gobierno.
 
 No acudir no quita a sus diputados el voto en la investidura. En la primera votación hace falta mayoría absoluta; si no se logra, 48 horas después basta con más síes que noes.
 
-Precedente: en octubre de 2023, ERC, Junts, EH Bildu y BNG tampoco acudieron. El Rey propuso a Pedro Sánchez, investido el 16 de noviembre.
+Precedente: en octubre de 2023, ERC, Junts, EH Bildu y BNG tampoco acudieron. El Rey propuso a Pedro Sánchez, los cuatro votaron a favor y fue investido el 16 de noviembre.
 
 Si una reunión no te convence, ¿vas a decirlo o dejas la silla vacía?
 
-Fuentes: Casa del Rey (agenda prevista, 24-12) · Constitución, art. 99 (BOE) · Congreso (sesiones de investidura) · EFE vía Infobae, 23-12 · Maldita.es
-Fotos: Felipe VI, hemiciclo (JJ Merelo, CC BY-SA 2.0) y Pedro Sánchez, Wikimedia Commons (autores y licencias en pantalla).
+Fuentes: Casa del Rey (agenda prevista) · Constitución, art. 99 · Congreso (sesiones de investidura) · EFE vía Infobae, 23-12 · El Independiente, 1-10-2023 · Voz de América, 16-11-2023
+Fotos (Wikimedia Commons, recortadas): Felipe VI, Palácio do Planalto / Ricardo Stuckert (CC BY 2.0) · Hemiciclo, JJ Merelo (CC BY-SA 2.0) · Pedro Sánchez, Stenbocki maja (CC BY 4.0)
 Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0
 
 #Investidura #Rey #Congreso #Constitución #España #Política
