@@ -142,3 +142,4 @@
 - [nube, 2026-12-22] La sesión de produccion.yml no puede hacer push de .github/workflows ni `gh workflow run` (403): no lo intentes. IG: fallback video_url en instagram.mjs sin probar; mirar el registro de las 19:00. Literales del revisor aplicados con un script node: sin segunda vuelta.
 - [nube, 2026-12-23] Rutina claude.ai: red igual (403). IG volvió a publicar el 22-12 (125 y dos Al minuto): mirar registro-publicacion al empezar. Informe y salida sin subagentes. 24-12 para produccion.yml.
 - 2026-12-23 produccion.yml: 126 v2 + 127 en ~30 min; el informe de la rutina nocturna pedía recomprobar 126 y había cambiado (Adelante-BNG): encargarlo al guionista junto con el guion nuevo ahorró un agente.
+- [nube, 2026-12-24] Rutina claude.ai: red igual (403). 126 salió en IG (n = 2 tras yuv420p). Informe y salida sin subagentes. 25-12 para produccion.yml.

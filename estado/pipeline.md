@@ -301,3 +301,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 127 | mensaje-rey-nochebuena | ⚙️ Cómo funciona · Actualidad | Reel 70 s | en cola 2026-12-24 19:00 | 1 | 2 | 2026-12-24 19:00 | guion v1 CAMBIOS (literales aplicados). Recomprobar antes: Cortes constituidas 23-12; sin candidato ni fecha de consultas |
 
 **2026-12-23 (produccion.yml):** 23-12 cubierto (126 v2, corregido el bloque Adelante-BNG); 24-12 cubierto (127 19:00). Próximo número libre: 128. Informe en estado/informe-produccion-2026-12-23.md.
+
+**2026-12-24 (rutina nocturna claude.ai, 03:08):** red igual (403). 24-12 19:00 cubierto (127 en cola). 25-12 19:00 vacío → produccion.yml. 126 publicada en IG el 23-12. Próximo número libre: 128. Informe en estado/informe-produccion-2026-12-24.md.
