@@ -333,3 +333,5 @@
 - 2026-12-22T18:04:17.532Z · 125-diputacion-permanente-22d: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-23T18:03:17.503Z · 126-grupos-parlamentarios v2: PUBLICADA en Instagram https://www.instagram.com/reel/DhTOcTjAJUW/
 - 2026-12-23T18:03:21.069Z · 126-grupos-parlamentarios: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-24T18:04:08.420Z · 127-mensaje-rey-nochebuena v2: PUBLICADA en Instagram https://www.instagram.com/reel/DhVzVP_hpg2/
+- 2026-12-24T18:04:11.373Z · 127-mensaje-rey-nochebuena: TikTok en la bandeja de borradores (falta publicarlo desde la app)
