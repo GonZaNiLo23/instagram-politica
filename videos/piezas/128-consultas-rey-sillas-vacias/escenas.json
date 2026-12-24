@@ -1,0 +1,441 @@
+{
+  "plantilla": "estandar",
+  "duracion": 62.39,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "retrato128",
+            "sillasEn": -3,
+            "ancho": 700
+          },
+          {
+            "tipo": "gancho",
+            "texto": "ERC Y BILDU NO VERÁN AL REY",
+            "y": 350,
+            "color": "#F4EFE6",
+            "tamano": 108,
+            "en": -1
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.38,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "retrato128",
+          "sillasEn": 1.2,
+          "ancho": 700
+        },
+        {
+          "tipo": "gancho",
+          "texto": "ERC Y BILDU NO VERÁN AL REY",
+          "y": 350,
+          "color": "#F4EFE6",
+          "tamano": 108,
+          "en": -1,
+          "hasta": 2.52
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿SE BLOQUEA LA INVESTIDURA?",
+          "y": 350,
+          "color": "#F4EFE6",
+          "tamano": 90,
+          "en": 2.62
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 4.38,
+      "fin": 11.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "TAMPOCO: JUNTS · BNG · ADELANTE ANDALUCÍA",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.77
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "AGENDA DEL REY, 28 Y 29",
+          "y": 335,
+          "en": 3.92,
+          "tamano": 64
+        },
+        {
+          "tipo": "sala128",
+          "enc": [
+            0.1,
+            0.35,
+            0.96,
+            1.68,
+            2.4
+          ],
+          "repasoEn": 3.92
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Agenda de la Casa del Rey, consultada el 24-12"
+          ],
+          "en": 3.62,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.66,
+      "fin": 19.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONSULTAS: ANTES DE PROPONER CANDIDATO",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.41
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ART. 99 CE",
+          "y": 335,
+          "en": 4.56,
+          "tamano": 96
+        },
+        {
+          "tipo": "desfile128",
+          "flechaEn": 2.4,
+          "artEn": 4.56
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "BOE"
+          ],
+          "en": 4.56,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 19.26,
+      "fin": 22.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SILLA VACÍA EN ZARZUELA",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "sala128",
+          "enc": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repasoEn": 1.72
+        }
+      ]
+    },
+    {
+      "inicio": 22.54,
+      "fin": 25.29,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto",
+          "src": "F2.jpg",
+          "forma": "completa",
+          "foco": "50% 50%",
+          "zoom": [
+            1.04,
+            1.22
+          ],
+          "dur": 2.75,
+          "en": -1,
+          "velo": 0.5
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO EN EL CONGRESO",
+          "y": 350,
+          "en": 0.05,
+          "tamano": 80,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY-SA 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 25.29,
+      "fin": 29.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONSERVAN SU VOTO",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 80,
+          "hasta": 1.5
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO IR ≠ VOTAR NO",
+          "y": 335,
+          "en": 1.65,
+          "tamano": 80
+        },
+        {
+          "tipo": "vuela128",
+          "vueloEn": 0.1,
+          "votoEn": 0.21,
+          "noEn": 2.69
+        }
+      ]
+    },
+    {
+      "inicio": 29.34,
+      "fin": 37.9,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "DECIDE EL CONGRESO",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.77
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1.ª: MAYORÍA ABSOLUTA",
+          "y": 335,
+          "en": 1.92,
+          "tamano": 64,
+          "hasta": 5.21
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "48 H DESPUÉS: MÁS SÍES QUE NOES",
+          "y": 335,
+          "en": 5.36,
+          "tamano": 64
+        },
+        {
+          "tipo": "votacion128",
+          "mayEn": 1.92,
+          "dosEn": 5.36,
+          "masEn": 6.4
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 99.3"
+          ],
+          "en": 1.92,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 37.9,
+      "fin": 41.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿SE BLOQUEA? POR ESTO, NO",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "sala128",
+          "enc": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "noEn": 1.84
+        }
+      ]
+    },
+    {
+      "inicio": 41.66,
+      "fin": 52.83,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2023: ERC, JUNTS, BILDU Y BNG, TAMPOCO",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 7.85
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LOS CUATRO VOTARON SÍ",
+          "y": 335,
+          "en": 8,
+          "tamano": 64,
+          "hasta": 9.51
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "16-NOV-2023: INVESTIDO",
+          "y": 335,
+          "en": 9.56,
+          "tamano": 64
+        },
+        {
+          "tipo": "linea128",
+          "sillasEn": 0.6,
+          "propEn": 5.3,
+          "siEn": 9.15,
+          "novEn": 9.56,
+          "ocultarDe": 7,
+          "ocultarA": 9.15
+        },
+        {
+          "tipo": "foto",
+          "src": "F3.jpg",
+          "x": 505,
+          "y": 830,
+          "ancho": 480,
+          "alto": 640,
+          "foco": "50% 30%",
+          "zoom": [
+            1.02,
+            1.12
+          ],
+          "dur": 2.15,
+          "en": 7,
+          "hasta": 9.15
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Congreso · El Independiente · Voz de América"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "hasta": 7
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Foto de archivo · Stenbocki maja · CC BY 4.0"
+          ],
+          "en": 7,
+          "tamano": 36,
+          "hasta": 9.7
+        }
+      ]
+    },
+    {
+      "inicio": 52.83,
+      "fin": 58.02,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "retrato128",
+          "sillasEn": 0.1,
+          "y": 575,
+          "ancho": 600,
+          "col0": 600,
+          "paso": 92,
+          "botonesEn": 2.47
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿VAS A DECIRLO O NO VAS?",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 88,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Ricardo Stuckert · CC BY 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 58.02,
+      "fin": 62.39,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿VAS A DECIRLO O NO VAS?",
+          "tamano": 96,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

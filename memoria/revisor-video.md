@@ -156,3 +156,4 @@
 - [126] Pieza 'flash' barras126/puertas126 (Grupos126.tsx): 10 BORDE = fotos completas (falsos); comprobar + loudnorm + 1 hoja 8x5 (fps=1/2, 216 px) + tira de 5 frames del gancho + 6 de escenas + portada bastan; aprobado con 9. (126, 2026-12-22)
 - [126 v2] Vuelta de un solo bloque: comprobar + ffprobe/loudnorm + tiempos.json (claves t/inicio/fin) + 1 tira fps=2 del tramo (216 px, drawbox x=192) + hoja fps=1/2 bastan (3 llamadas). (126, 2026-12-23)
 - [127] En componentes propios nuevos, grep de `C\.` contra tema.ts (un color inexistente oculta aspas sin avisar) y compara en la hoja cada animación con la voz en frases negativas. (127, 2026-12-23)
+- [128] En componentes propios, lee el .tsx: `ocultarDe`/`hasta` frente a `en` delata textos de < 1 s que la hoja no ve; la tira de 5 frames de cada escena final destapa solapes. (128, 2026-12-24)
