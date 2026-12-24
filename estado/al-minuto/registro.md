@@ -638,3 +638,4 @@
 - 2026-12-24 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:29Z con 0 candidatos); sin publicación.
 - 2026-12-24 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:29Z con 0 candidatos); sin publicación.
 - 2026-12-24 11:26 UTC (publicación 12:00 Madrid, radar generado 11:29Z) · 2 · @partidopopular (ig-18214267963369983, felicitación navideña de 25 s, 27 palabras) · descartado: felicitación/publicidad sin declaración política ni dato noticioso. Sin publicación.
+- 2026-12-24 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:29Z con 0 candidatos); sin publicación.
