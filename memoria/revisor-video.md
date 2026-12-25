@@ -157,3 +157,4 @@
 - [126 v2] Vuelta de un solo bloque: comprobar + ffprobe/loudnorm + tiempos.json (claves t/inicio/fin) + 1 tira fps=2 del tramo (216 px, drawbox x=192) + hoja fps=1/2 bastan (3 llamadas). (126, 2026-12-23)
 - [127] En componentes propios nuevos, grep de `C\.` contra tema.ts (un color inexistente oculta aspas sin avisar) y compara en la hoja cada animación con la voz en frases negativas. (127, 2026-12-23)
 - [128] En componentes propios, lee el .tsx: `ocultarDe`/`hasta` frente a `en` delata textos de < 1 s que la hoja no ve; la tira de 5 frames de cada escena final destapa solapes. (128, 2026-12-24)
+- [129] Pieza Carburantes129.tsx: hoja fps=1/1.5 + 2 hstack de 4 frames + leer el .tsx bastan; los textos sobre tarjetas con balanceo se tachan solo en parte del ciclo (mirar tira fps=2 del recorte). (129, 2026-12-25)

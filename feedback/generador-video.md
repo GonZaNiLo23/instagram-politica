@@ -3,7 +3,7 @@
 Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 
 ## Resumen de reglas activas (léelo siempre; la entrada completa, con ejemplo, está debajo)
-0. **Componentes nuevos (127-v1)**: usa solo colores que existan en `tema.ts` (las aspas son `C.teja`; `C.coral` no existe y el trazo no se pinta); lo que anima el gráfico no contradice la frase que suena ("no hay cuenta atrás" = reloj parado); el texto cabe dentro de su caja.
+0. **Componentes nuevos (127-v1)**: usa solo colores que existan en `tema.ts` (las aspas son `C.teja`; `C.coral` no existe y el trazo no se pinta); lo que anima el gráfico no contradice la frase que suena ("no hay cuenta atrás" = reloj parado); el texto cabe dentro de su caja (129-v1: el borde de la tarjeta tacha "mínimo UE"; una curva de "PRECIO" sin datos necesita "Esquema ilustrativo").
 1. **Literal del guion**: rótulos, notas, nombres, iniciales y atribuciones, carácter a carácter. Si no cabe, se pide una versión corta; no se recorta ni se añade nada, tampoco cifras o notas "de ayuda": si algo del guion no se entiende, decláralo al coordinador. (4 ocurrencias: 004 ×2, 002, 010 sigla "DNI" en icono; compruébala la primera.)
 2. **Fundidos sin texto sobre texto**: la escena nueva espera a que salga la anterior (o entra con `en` ≥ 1 s).
 3. **Retratos**: mismo duotono, mismo recorte (≈ 55 % del círculo) y fotos de años y gestos parecidos.

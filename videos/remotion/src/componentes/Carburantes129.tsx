@@ -94,15 +94,16 @@ export const Barras129: React.FC<{gasEn?: number}> = ({gasEn = 2}) => {
 export const Precio129: React.FC<{en?: number}> = ({en = 0.1}) => {
   const t = useT();
   const k = interpolate(t, [en, en + 3.6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const d = 'M110 1050 L220 940 L290 990 L380 780 L450 850 L540 660 L620 720 Q700 690 760 696 L930 696';
+  const d = 'M110 1020 C230 990 290 850 440 810 C520 790 560 790 640 790 L922 790';
   const px = 930;
   return lienzo(
     <g>
       <g transform={`translate(0 ${Math.sin(t * 3) * 10})`}>
       <path d="M100 600 V1100 H940" fill="none" stroke={C.tinta} strokeWidth={8} strokeLinecap="round" />
       <path d={d} fill="none" stroke={C.turquesa} strokeWidth={20} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - k} />
-      <circle cx={px - 8} cy={696} r={22 + 8 * Math.abs(Math.sin(t * 4))} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} opacity={cl((k - 0.95) * 20)} />
+      <circle cx={px - 8} cy={790} r={22 + 8 * Math.abs(Math.sin(t * 4))} fill={C.mostaza} stroke={C.tinta} strokeWidth={6} opacity={cl((k - 0.95) * 20)} />
       <T x={140} y={650} s={48} a="start">PRECIO</T>
+      <T x={930} y={1070} s={44} f={F.texto} a="end">Esquema ilustrativo</T>
       </g>
     </g>,
   );
@@ -218,7 +219,7 @@ export const Mayoria129: React.FC<{ppEn?: number; voxEn?: number}> = ({ppEn = 0.
 export const Tarjetas129: React.FC<{ppEn?: number; voxEn?: number; minEn?: number}> = ({ppEn = 3, voxEn = 7, minEn = 9}) => {
   const t = useT();
   const flecha = eo(t, minEn + 0.2, minEn + 1.2);
-  const carta = (x: number, nombre: string, color: string, en: number, voto: string | null) => {
+  const carta = (x: number, nombre: string, color: string, en: number, voto: string | null, extra?: React.ReactNode) => {
     const p = eo(t, en, en + 0.4);
     const y = Math.sin(t * 3 + x) * 6;
     return (
@@ -227,10 +228,11 @@ export const Tarjetas129: React.FC<{ppEn?: number; voxEn?: number; minEn?: numbe
         <rect x={x + 28} y={586} width={364} height={22} rx={11} fill={color} />
         <T x={x + 210} y={705} s={90}>{nombre}</T>
         {voto ? (
-          <g opacity={p} transform={`translate(${x + 210} 790) scale(${1.25 - 0.25 * p})`}>
+          <g opacity={p} transform={`translate(${x + 210} 774) scale(${1.25 - 0.25 * p})`}>
             <T x={0} y={34} s={96} c={voto === 'NO' ? C.teja : C.turquesa}>{voto}</T>
           </g>
         ) : null}
+        {extra}
       </g>
     );
   };
@@ -243,12 +245,13 @@ export const Tarjetas129: React.FC<{ppEn?: number; voxEn?: number; minEn?: numbe
   return lienzo(
     <g>
       {carta(60, 'PP', PARTIDOS.PP, 0, t >= ppEn ? 'SÍ' : null)}
-      {carta(520, 'VOX', PARTIDOS.VOX, 0, t >= voxEn ? 'NO' : null)}
-      <g opacity={eo(t, minEn, minEn + 0.3)}>
-        <path d={`M730 850 V${850 + 40 * flecha} M710 ${832 + 40 * flecha} L730 ${852 + 40 * flecha} L750 ${832 + 40 * flecha}`} fill="none" stroke={C.tinta} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
-        <line x1={555} y1={904} x2={905} y2={904} stroke={C.tinta} strokeWidth={6} strokeDasharray="16 10" />
-        <T x={730} y={944} s={44} f={F.texto}>mínimo UE</T>
-      </g>
+      {carta(520, 'VOX', PARTIDOS.VOX, 0, t >= voxEn ? 'NO' : null, (
+        <g opacity={eo(t, minEn, minEn + 0.3)}>
+          <path d={`M730 830 V${830 + 20 * flecha} M714 ${816 + 20 * flecha} L730 ${832 + 20 * flecha} L746 ${816 + 20 * flecha}`} fill="none" stroke={C.tinta} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+          <line x1={555} y1={862} x2={905} y2={862} stroke={C.tinta} strokeWidth={6} strokeDasharray="16 10" />
+          <T x={730} y={910} s={48} f={F.texto}>mínimo UE</T>
+        </g>
+      ))}
       {col(190, '62', 'a favor', 1.0)}
       {col(505, '6', 'en contra', 1.4)}
       {col(810, '1', 'abstención', 1.8)}
