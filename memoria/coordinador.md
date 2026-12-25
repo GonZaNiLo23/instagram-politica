@@ -144,3 +144,4 @@
 - 2026-12-23 produccion.yml: 126 v2 + 127 en ~30 min; el informe de la rutina nocturna pedía recomprobar 126 y había cambiado (Adelante-BNG): encargarlo al guionista junto con el guion nuevo ahorró un agente.
 - [nube, 2026-12-24] Rutina claude.ai: red igual (403). 126 salió en IG (n = 2 tras yuv420p). Informe y salida sin subagentes. 25-12 para produccion.yml.
 - 2026-12-24 produccion.yml: 128 en ~45 min; casareal.es (agenda prevista) abre con curl --http1.1 y es primaria de consultas del Rey; vídeo v1 CAMBIOS por solapes/duración de rótulo, v2 10/10.
+- [nube, 2026-12-25] Rutina claude.ai: red igual (403). curl boe.es + cola bastó; informe y salida sin subagentes. 26-12 para produccion.yml. Ojo: la sesión arranca en HEAD separado; hacer git checkout main antes.

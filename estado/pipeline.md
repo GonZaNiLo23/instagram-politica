@@ -306,3 +306,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 128 | consultas-rey-sillas-vacias | ⚙️ Cómo funciona · Actualidad | Reel 61 s | en cola 2026-12-25 19:00 | 1 | 2 | v2 APROBADO 10/10 |
 
 **2026-12-24 (produccion.yml):** 24-12 cubierto (127); 25-12 cubierto (128 v2, 19:00). Recomprobar el 25 la agenda de la Casa del Rey. Próximo número libre: 129. Informe en estado/informe-produccion-2026-12-24.md.
+
+**2026-12-25 (rutina nocturna claude.ai, 03:05):** red igual (403). 25-12 19:00 cubierto (128 en cola). 26-12 19:00 vacío → produccion.yml. 127 publicada en IG el 24-12. Próximo número libre: 129. Informe en estado/informe-produccion-2026-12-25.md.
