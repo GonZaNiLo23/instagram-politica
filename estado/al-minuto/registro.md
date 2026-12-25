@@ -642,3 +642,4 @@
 - 2026-12-24 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:29Z con 0 candidatos); sin publicación.
 - 2026-12-24 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:29Z con 0 candidatos); sin publicación.
 - 2026-12-24 19:26 UTC (publicación 20:00 Madrid, radar generado 19:29Z) · 2 · @alviseperez (ig-17910775989607253, felicitación de Navidad, 219 s; viral 267,7) · descartado: felicitación navideña sin declaración política ni dato noticioso. Sin publicación.
+- 2026-12-25 07:26 UTC (publicación 08:00): radar sin respuesta tras 20 min (candidatos.json sigue en 00:19Z). Sin publicación.
