@@ -645,3 +645,4 @@
 - 2026-12-25 07:26 UTC (publicación 08:00): radar sin respuesta tras 20 min (candidatos.json sigue en 00:19Z). Sin publicación.
 - 2026-12-25 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:29Z con 0 candidatos); sin publicación.
 - 2026-12-25 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:30Z con 0 candidatos); sin publicación.
+- 2026-12-25 14:00 Madrid (radar 13:29Z): sin candidatos con frases; sin publicación.
