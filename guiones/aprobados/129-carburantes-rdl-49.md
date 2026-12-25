@@ -97,7 +97,7 @@ El mismo decreto mantiene hasta el 31 de enero los descuentos del bono social el
 
 Fuentes: BOE (RDL 25/2026 y 49/2026; Constitución; STC 32/2026), Ministerio de Hacienda y Diario de Sesiones del Congreso (16-10-2026).
 Fotos (imágenes de archivo): Rjcastillo, CC BY-SA 4.0, y JJ Merelo, CC BY-SA 2.0, vía Wikimedia Commons.
-Música: "Hidden Agenda", Kevin MacLeod (incompetech.com) · CC BY 4.0
+Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0
 
 #carburantes #diesel #gasolina #Congreso #impuestos #política
 

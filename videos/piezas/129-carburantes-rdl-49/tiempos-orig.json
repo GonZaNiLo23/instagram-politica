@@ -1,0 +1,733 @@
+{
+  "palabras": [
+    {
+      "t": "Tu",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "diésel:",
+      "inicio": 0.24,
+      "fin": 0.96
+    },
+    {
+      "t": "veinte",
+      "inicio": 1,
+      "fin": 1.2
+    },
+    {
+      "t": "céntimos",
+      "inicio": 1.36,
+      "fin": 1.76
+    },
+    {
+      "t": "menos",
+      "inicio": 1.84,
+      "fin": 2.08
+    },
+    {
+      "t": "de",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "t": "impuesto.",
+      "inicio": 2.28,
+      "fin": 3.04
+    },
+    {
+      "t": "Pe-pe",
+      "inicio": 3.08,
+      "fin": 3.44
+    },
+    {
+      "t": "y",
+      "inicio": 3.52,
+      "fin": 3.6
+    },
+    {
+      "t": "Vox",
+      "inicio": 3.64,
+      "fin": 4
+    },
+    {
+      "t": "pueden",
+      "inicio": 4.08,
+      "fin": 4.32
+    },
+    {
+      "t": "quitarlos.",
+      "inicio": 4.4,
+      "fin": 5.28
+    },
+    {
+      "t": "El",
+      "inicio": 5.32,
+      "fin": 5.36
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 5.44,
+      "fin": 5.76
+    },
+    {
+      "t": "en",
+      "inicio": 5.8,
+      "fin": 5.84
+    },
+    {
+      "t": "funciones",
+      "inicio": 5.92,
+      "fin": 6.4
+    },
+    {
+      "t": "prorroga",
+      "inicio": 6.48,
+      "fin": 6.88
+    },
+    {
+      "t": "la",
+      "inicio": 6.96,
+      "fin": 7
+    },
+    {
+      "t": "rebaja…",
+      "inicio": 7.04,
+      "fin": 7.92
+    },
+    {
+      "t": "solo",
+      "inicio": 7.96,
+      "fin": 8.16
+    },
+    {
+      "t": "en",
+      "inicio": 8.24,
+      "fin": 8.32
+    },
+    {
+      "t": "enero.",
+      "inicio": 8.44,
+      "fin": 9.04
+    },
+    {
+      "t": "El",
+      "inicio": 9.08,
+      "fin": 9.12
+    },
+    {
+      "t": "diésel",
+      "inicio": 9.2,
+      "fin": 9.6
+    },
+    {
+      "t": "sigue",
+      "inicio": 9.68,
+      "fin": 9.84
+    },
+    {
+      "t": "igual",
+      "inicio": 9.92,
+      "fin": 10.24
+    },
+    {
+      "t": "que",
+      "inicio": 10.28,
+      "fin": 10.32
+    },
+    {
+      "t": "en",
+      "inicio": 10.4,
+      "fin": 10.44
+    },
+    {
+      "t": "diciembre.",
+      "inicio": 10.48,
+      "fin": 11.28
+    },
+    {
+      "t": "Pero",
+      "inicio": 11.333,
+      "fin": 11.44
+    },
+    {
+      "t": "en",
+      "inicio": 11.48,
+      "fin": 11.52
+    },
+    {
+      "t": "la",
+      "inicio": 11.56,
+      "fin": 11.6
+    },
+    {
+      "t": "gasolina,",
+      "inicio": 11.68,
+      "fin": 12.32
+    },
+    {
+      "t": "la",
+      "inicio": 12.36,
+      "fin": 12.4
+    },
+    {
+      "t": "rebaja",
+      "inicio": 12.48,
+      "fin": 12.8
+    },
+    {
+      "t": "baja",
+      "inicio": 12.88,
+      "fin": 13.12
+    },
+    {
+      "t": "de",
+      "inicio": 13.2,
+      "fin": 13.28
+    },
+    {
+      "t": "veinte",
+      "inicio": 13.32,
+      "fin": 13.6
+    },
+    {
+      "t": "a",
+      "inicio": 13.84,
+      "fin": 14
+    },
+    {
+      "t": "quince.",
+      "inicio": 14.04,
+      "fin": 14.72
+    },
+    {
+      "t": "El",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 14.88,
+      "fin": 15.28
+    },
+    {
+      "t": "lo",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "t": "explica",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "t": "así:",
+      "inicio": 15.92,
+      "fin": 16.48
+    },
+    {
+      "t": "su",
+      "inicio": 16.56,
+      "fin": 16.64
+    },
+    {
+      "t": "precio",
+      "inicio": 16.88,
+      "fin": 17.12
+    },
+    {
+      "t": "se",
+      "inicio": 17.16,
+      "fin": 17.2
+    },
+    {
+      "t": "está",
+      "inicio": 17.28,
+      "fin": 17.52
+    },
+    {
+      "t": "estabilizando.",
+      "inicio": 17.6,
+      "fin": 18.64
+    },
+    {
+      "t": "Todo",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "t": "esto",
+      "inicio": 19.04,
+      "fin": 19.2
+    },
+    {
+      "t": "ya",
+      "inicio": 19.28,
+      "fin": 19.36
+    },
+    {
+      "t": "está",
+      "inicio": 19.44,
+      "fin": 19.64
+    },
+    {
+      "t": "en",
+      "inicio": 19.68,
+      "fin": 19.76
+    },
+    {
+      "t": "el",
+      "inicio": 19.8,
+      "fin": 19.84
+    },
+    {
+      "t": "BOE.",
+      "inicio": 19.92,
+      "fin": 20.4
+    },
+    {
+      "t": "Falta",
+      "inicio": 20.48,
+      "fin": 20.64
+    },
+    {
+      "t": "el",
+      "inicio": 20.68,
+      "fin": 20.72
+    },
+    {
+      "t": "Congreso.",
+      "inicio": 20.8,
+      "fin": 21.52
+    },
+    {
+      "t": "Tiene",
+      "inicio": 21.6,
+      "fin": 21.76
+    },
+    {
+      "t": "treinta",
+      "inicio": 21.84,
+      "fin": 22.16
+    },
+    {
+      "t": "días",
+      "inicio": 22.24,
+      "fin": 22.48
+    },
+    {
+      "t": "hábiles",
+      "inicio": 22.56,
+      "fin": 22.88
+    },
+    {
+      "t": "para",
+      "inicio": 22.96,
+      "fin": 23.12
+    },
+    {
+      "t": "aprobar",
+      "inicio": 23.24,
+      "fin": 23.44
+    },
+    {
+      "t": "el",
+      "inicio": 23.52,
+      "fin": 23.6
+    },
+    {
+      "t": "decreto…",
+      "inicio": 23.68,
+      "fin": 24.4
+    },
+    {
+      "t": "o",
+      "inicio": 24.44,
+      "fin": 24.48
+    },
+    {
+      "t": "tumbarlo.",
+      "inicio": 24.56,
+      "fin": 25.36
+    },
+    {
+      "t": "Mientras",
+      "inicio": 25.467,
+      "fin": 25.68
+    },
+    {
+      "t": "no",
+      "inicio": 25.76,
+      "fin": 25.84
+    },
+    {
+      "t": "vote,",
+      "inicio": 26,
+      "fin": 26.32
+    },
+    {
+      "t": "la",
+      "inicio": 26.36,
+      "fin": 26.4
+    },
+    {
+      "t": "rebaja",
+      "inicio": 26.48,
+      "fin": 26.88
+    },
+    {
+      "t": "sigue",
+      "inicio": 26.96,
+      "fin": 27.2
+    },
+    {
+      "t": "en",
+      "inicio": 27.24,
+      "fin": 27.28
+    },
+    {
+      "t": "vigor.",
+      "inicio": 27.36,
+      "fin": 27.92
+    },
+    {
+      "t": "Y",
+      "inicio": 27.947,
+      "fin": 27.973
+    },
+    {
+      "t": "si",
+      "inicio": 28,
+      "fin": 28.08
+    },
+    {
+      "t": "lo",
+      "inicio": 28.16,
+      "fin": 28.24
+    },
+    {
+      "t": "tumban",
+      "inicio": 28.28,
+      "fin": 28.56
+    },
+    {
+      "t": "en",
+      "inicio": 28.64,
+      "fin": 28.72
+    },
+    {
+      "t": "enero,",
+      "inicio": 28.84,
+      "fin": 29.28
+    },
+    {
+      "t": "la",
+      "inicio": 29.32,
+      "fin": 29.36
+    },
+    {
+      "t": "rebaja",
+      "inicio": 29.44,
+      "fin": 29.84
+    },
+    {
+      "t": "acaba",
+      "inicio": 29.92,
+      "fin": 30.16
+    },
+    {
+      "t": "antes",
+      "inicio": 30.32,
+      "fin": 30.48
+    },
+    {
+      "t": "de",
+      "inicio": 30.52,
+      "fin": 30.56
+    },
+    {
+      "t": "tiempo.",
+      "inicio": 30.64,
+      "fin": 31.28
+    },
+    {
+      "t": "Y",
+      "inicio": 31.32,
+      "fin": 31.36
+    },
+    {
+      "t": "ojo…",
+      "inicio": 31.44,
+      "fin": 32
+    },
+    {
+      "t": "Pe-pe",
+      "inicio": 32.04,
+      "fin": 32.32
+    },
+    {
+      "t": "y",
+      "inicio": 32.36,
+      "fin": 32.4
+    },
+    {
+      "t": "Vox,",
+      "inicio": 32.48,
+      "fin": 32.96
+    },
+    {
+      "t": "juntos,",
+      "inicio": 33,
+      "fin": 33.6
+    },
+    {
+      "t": "suman",
+      "inicio": 33.72,
+      "fin": 33.92
+    },
+    {
+      "t": "mayoría",
+      "inicio": 34,
+      "fin": 34.4
+    },
+    {
+      "t": "absoluta.",
+      "inicio": 34.52,
+      "fin": 35.28
+    },
+    {
+      "t": "En",
+      "inicio": 35.32,
+      "fin": 35.36
+    },
+    {
+      "t": "octubre,",
+      "inicio": 35.44,
+      "fin": 35.92
+    },
+    {
+      "t": "con",
+      "inicio": 36,
+      "fin": 36.08
+    },
+    {
+      "t": "las",
+      "inicio": 36.16,
+      "fin": 36.24
+    },
+    {
+      "t": "Cortes",
+      "inicio": 36.28,
+      "fin": 36.56
+    },
+    {
+      "t": "disueltas,",
+      "inicio": 36.64,
+      "fin": 37.28
+    },
+    {
+      "t": "votaron",
+      "inicio": 37.333,
+      "fin": 37.68
+    },
+    {
+      "t": "distinto.",
+      "inicio": 37.8,
+      "fin": 38.48
+    },
+    {
+      "t": "El",
+      "inicio": 38.52,
+      "fin": 38.56
+    },
+    {
+      "t": "Pe-pe",
+      "inicio": 38.64,
+      "fin": 38.96
+    },
+    {
+      "t": "apoyó",
+      "inicio": 39.04,
+      "fin": 39.36
+    },
+    {
+      "t": "la",
+      "inicio": 39.4,
+      "fin": 39.44
+    },
+    {
+      "t": "rebaja",
+      "inicio": 39.52,
+      "fin": 39.84
+    },
+    {
+      "t": "anterior,",
+      "inicio": 39.92,
+      "fin": 40.48
+    },
+    {
+      "t": "aunque",
+      "inicio": 40.52,
+      "fin": 40.72
+    },
+    {
+      "t": "la",
+      "inicio": 40.8,
+      "fin": 40.88
+    },
+    {
+      "t": "vio",
+      "inicio": 40.96,
+      "fin": 41.04
+    },
+    {
+      "t": "insuficiente.",
+      "inicio": 41.12,
+      "fin": 42.08
+    },
+    {
+      "t": "Vox",
+      "inicio": 42.12,
+      "fin": 42.48
+    },
+    {
+      "t": "votó",
+      "inicio": 42.56,
+      "fin": 42.8
+    },
+    {
+      "t": "en",
+      "inicio": 42.88,
+      "fin": 42.96
+    },
+    {
+      "t": "contra.",
+      "inicio": 43.04,
+      "fin": 43.6
+    },
+    {
+      "t": "Pedía",
+      "inicio": 43.68,
+      "fin": 43.92
+    },
+    {
+      "t": "bajar",
+      "inicio": 44,
+      "fin": 44.16
+    },
+    {
+      "t": "el",
+      "inicio": 44.2,
+      "fin": 44.24
+    },
+    {
+      "t": "impuesto",
+      "inicio": 44.32,
+      "fin": 44.72
+    },
+    {
+      "t": "hasta",
+      "inicio": 44.76,
+      "fin": 44.96
+    },
+    {
+      "t": "el",
+      "inicio": 45.04,
+      "fin": 45.12
+    },
+    {
+      "t": "mínimo",
+      "inicio": 45.2,
+      "fin": 45.52
+    },
+    {
+      "t": "europeo.",
+      "inicio": 45.6,
+      "fin": 46.4
+    },
+    {
+      "t": "Ahora,",
+      "inicio": 46.52,
+      "fin": 46.96
+    },
+    {
+      "t": "con",
+      "inicio": 47.04,
+      "fin": 47.12
+    },
+    {
+      "t": "el",
+      "inicio": 47.16,
+      "fin": 47.2
+    },
+    {
+      "t": "Congreso",
+      "inicio": 47.28,
+      "fin": 47.68
+    },
+    {
+      "t": "nuevo…",
+      "inicio": 47.76,
+      "fin": 48.4
+    },
+    {
+      "t": "¿qué",
+      "inicio": 48.453,
+      "fin": 48.56
+    },
+    {
+      "t": "harán?",
+      "inicio": 48.64,
+      "fin": 49.2
+    },
+    {
+      "t": "¿Mantendrías",
+      "inicio": 49.227,
+      "fin": 49.84
+    },
+    {
+      "t": "la",
+      "inicio": 49.88,
+      "fin": 49.92
+    },
+    {
+      "t": "rebaja",
+      "inicio": 50,
+      "fin": 50.24
+    },
+    {
+      "t": "en",
+      "inicio": 50.28,
+      "fin": 50.32
+    },
+    {
+      "t": "febrero?",
+      "inicio": 50.4,
+      "fin": 51.12
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 51.16,
+      "fin": 51.6
+    },
+    {
+      "t": "para",
+      "inicio": 51.68,
+      "fin": 51.84
+    },
+    {
+      "t": "estar",
+      "inicio": 51.96,
+      "fin": 52.08
+    },
+    {
+      "t": "informado.",
+      "inicio": 52.16,
+      "fin": 52.96
+    }
+  ],
+  "duracion": 52.924082,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}
