@@ -313,3 +313,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-25 (produccion.yml):** 25-12 cubierto (128; agenda de casareal.es recomprobada a las 08:30, sin ERC, Bildu, Junts, BNG ni Adelante); 26-12 cubierto (129 v2, 19:00). Próximo número libre: 130.
 
 **2026-12-26 (rutina nocturna claude.ai, 03:05):** red igual (403). 26-12 19:00 cubierto (129 en cola). 27-12 19:00 vacío → produccion.yml. 128 publicada en IG el 25-12. Próximo número libre: 130. Informe en estado/informe-produccion-2026-12-26.md.
+| 130 | indulto-garcia-ortiz | ⚙️ Cómo funciona · Actualidad | Reel ~63 s | guion en revisión | 1 | 0 | 2026-12-27 19:00 | |
