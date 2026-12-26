@@ -1,0 +1,1158 @@
+{
+  "plantilla": "estandar",
+  "duracion": 67.07,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "retrato130",
+            "barra": false,
+            "arriba": 830
+          },
+          {
+            "tipo": "gancho",
+            "texto": "LE QUEDABA CASI UN AÑO. AHORA, UN MES",
+            "y": 320,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 104
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "García Ortiz · imagen de archivo",
+              "Pool Moncloa / Fernando Calvo"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.7,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "retrato130",
+          "corteEn": 2.46
+        },
+        {
+          "tipo": "gancho",
+          "texto": "LE QUEDABA CASI UN AÑO",
+          "y": 340,
+          "color": "#F4EFE6",
+          "en": -1,
+          "hasta": 1.75,
+          "tamano": 108
+        },
+        {
+          "tipo": "gancho",
+          "texto": "AHORA, UN MES",
+          "y": 340,
+          "color": "#F4EFE6",
+          "en": 1.8,
+          "tamano": 112
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "García Ortiz · imagen de archivo",
+            "Pool Moncloa / Fernando Calvo",
+            "Fuentes: EFE y BOE"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 4.7,
+      "fin": 10.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "INDULTO AL EX FISCAL GENERAL",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "supremo130",
+          "supremoEn": 2.24
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "INFORME: NO"
+          ],
+          "en": 4.16,
+          "suave": true,
+          "x": 560,
+          "y": 640,
+          "tamano": 80
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Pool Moncloa / Fernando Calvo",
+            "Javier Perez Montes · CC BY-SA 4.0"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.54,
+      "fin": 15.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 AÑOS DE INHABILITACIÓN",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "condena130"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Sentencia: 9‑12‑2025",
+          "y": 1040,
+          "en": 2.96,
+          "tamano": 72
+        }
+      ]
+    },
+    {
+      "inicio": 15.26,
+      "fin": 22.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "informe130",
+          "fiscEn": 4.32
+        }
+      ]
+    },
+    {
+      "inicio": 22.94,
+      "fin": 32.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LEY DE INDULTO · 1870",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72,
+          "hasta": 3.18
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TOTAL: si el tribunal ve razones",
+          "y": 345,
+          "en": 3.28,
+          "tamano": 72,
+          "hasta": 7.46
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PARCIAL: sigue abierto",
+          "y": 345,
+          "en": 7.56,
+          "tamano": 72
+        },
+        {
+          "tipo": "puertas130",
+          "cierraEn": 6.56,
+          "abreEn": 7.56,
+          "y": 660
+        }
+      ]
+    },
+    {
+      "inicio": 32.22,
+      "fin": 44.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PENDIENTE: CASI UN AÑO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.62
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PENDIENTE: UN MES",
+          "y": 345,
+          "en": 2.72,
+          "tamano": 64
+        },
+        {
+          "tipo": "pendiente130",
+          "corteEn": 2.72,
+          "multaEn": 9.68
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Gobierno: justicia y equidad",
+          "y": 1030,
+          "en": 4.24,
+          "tamano": 64,
+          "hasta": 9.58
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Multa pagada: no cambia",
+          "y": 1030,
+          "en": 9.68,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 44.54,
+      "fin": 48.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "reacciones130",
+          "voxEn": 2.64
+        }
+      ]
+    },
+    {
+      "inicio": 48.86,
+      "fin": 59.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿FIN? NO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72,
+          "hasta": 1.9
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Recursos ante el Supremo",
+          "y": 345,
+          "en": 2,
+          "tamano": 64,
+          "hasta": 8.22
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Indulto: EN VIGOR",
+          "y": 345,
+          "en": 8.32,
+          "tamano": 72
+        },
+        {
+          "tipo": "recursos130",
+          "gaEn": 2,
+          "mlEn": 6.08,
+          "dur": 10.72
+        }
+      ]
+    },
+    {
+      "inicio": 59.58,
+      "fin": 63.26,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "¿DEBE PODER?",
+          "y": 355,
+          "color": "#F4EFE6",
+          "en": 0.05,
+          "tamano": 112
+        },
+        {
+          "tipo": "puertas130",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 680
+        }
+      ]
+    },
+    {
+      "inicio": 63.26,
+      "fin": 67.07,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿DEBE PODER? SÍ / NO",
+          "tamano": 104,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ],
+  "id": "130-indulto-garcia-ortiz",
+  "audio": "voz.mp3",
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": [
+    {
+      "t": "Le",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "t": "quedaba",
+      "inicio": 0.213,
+      "fin": 0.48
+    },
+    {
+      "t": "casi",
+      "inicio": 0.64,
+      "fin": 0.96
+    },
+    {
+      "t": "un",
+      "inicio": 1.04,
+      "fin": 1.12
+    },
+    {
+      "t": "año.",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "t": "Ahora,",
+      "inicio": 1.84,
+      "fin": 2.48
+    },
+    {
+      "t": "un",
+      "inicio": 2.56,
+      "fin": 2.64
+    },
+    {
+      "t": "mes.",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "t": "Es",
+      "inicio": 3.52,
+      "fin": 3.68
+    },
+    {
+      "t": "la",
+      "inicio": 3.72,
+      "fin": 3.76
+    },
+    {
+      "t": "inhabilitación",
+      "inicio": 3.84,
+      "fin": 4.56
+    },
+    {
+      "t": "del",
+      "inicio": 4.64,
+      "fin": 4.72
+    },
+    {
+      "t": "ex",
+      "inicio": 4.8,
+      "fin": 4.88
+    },
+    {
+      "t": "fiscal",
+      "inicio": 4.96,
+      "fin": 5.28
+    },
+    {
+      "t": "general",
+      "inicio": 5.36,
+      "fin": 5.76
+    },
+    {
+      "t": "García",
+      "inicio": 5.84,
+      "fin": 6.16
+    },
+    {
+      "t": "Ortiz.",
+      "inicio": 6.24,
+      "fin": 6.88
+    },
+    {
+      "t": "Y",
+      "inicio": 7.04,
+      "fin": 7.12
+    },
+    {
+      "t": "el",
+      "inicio": 7.16,
+      "fin": 7.2
+    },
+    {
+      "t": "Supremo,",
+      "inicio": 7.28,
+      "fin": 7.76
+    },
+    {
+      "t": "que",
+      "inicio": 7.8,
+      "fin": 7.84
+    },
+    {
+      "t": "lo",
+      "inicio": 7.92,
+      "fin": 8
+    },
+    {
+      "t": "condenó,",
+      "inicio": 8.12,
+      "fin": 8.72
+    },
+    {
+      "t": "informó",
+      "inicio": 8.96,
+      "fin": 9.28
+    },
+    {
+      "t": "contra",
+      "inicio": 9.36,
+      "fin": 9.6
+    },
+    {
+      "t": "el",
+      "inicio": 9.64,
+      "fin": 9.68
+    },
+    {
+      "t": "indulto.",
+      "inicio": 9.76,
+      "fin": 10.44
+    },
+    {
+      "t": "La",
+      "inicio": 10.64,
+      "fin": 10.72
+    },
+    {
+      "t": "condena:",
+      "inicio": 10.8,
+      "fin": 11.28
+    },
+    {
+      "t": "revelar",
+      "inicio": 11.6,
+      "fin": 12
+    },
+    {
+      "t": "datos",
+      "inicio": 12.16,
+      "fin": 12.48
+    },
+    {
+      "t": "reservados.",
+      "inicio": 12.56,
+      "fin": 13.4
+    },
+    {
+      "t": "Dos",
+      "inicio": 13.6,
+      "fin": 13.76
+    },
+    {
+      "t": "años",
+      "inicio": 13.84,
+      "fin": 14.08
+    },
+    {
+      "t": "sin",
+      "inicio": 14.16,
+      "fin": 14.32
+    },
+    {
+      "t": "ese",
+      "inicio": 14.4,
+      "fin": 14.48
+    },
+    {
+      "t": "cargo.",
+      "inicio": 14.56,
+      "fin": 14.96
+    },
+    {
+      "t": "En",
+      "inicio": 15.36,
+      "fin": 15.44
+    },
+    {
+      "t": "junio,",
+      "inicio": 15.52,
+      "fin": 16
+    },
+    {
+      "t": "el",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "t": "tribunal,",
+      "inicio": 16.16,
+      "fin": 16.72
+    },
+    {
+      "t": "por",
+      "inicio": 16.76,
+      "fin": 16.8
+    },
+    {
+      "t": "mayoría,",
+      "inicio": 16.88,
+      "fin": 17.6
+    },
+    {
+      "t": "no",
+      "inicio": 17.68,
+      "fin": 17.76
+    },
+    {
+      "t": "vio",
+      "inicio": 17.84,
+      "fin": 17.92
+    },
+    {
+      "t": "razones",
+      "inicio": 18,
+      "fin": 18.4
+    },
+    {
+      "t": "para",
+      "inicio": 18.48,
+      "fin": 18.64
+    },
+    {
+      "t": "perdonarlo.",
+      "inicio": 18.72,
+      "fin": 19.36
+    },
+    {
+      "t": "La",
+      "inicio": 19.68,
+      "fin": 19.72
+    },
+    {
+      "t": "Fiscalía,",
+      "inicio": 19.76,
+      "fin": 20.293
+    },
+    {
+      "t": "en",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "t": "cambio,",
+      "inicio": 20.507,
+      "fin": 20.96
+    },
+    {
+      "t": "sí",
+      "inicio": 21,
+      "fin": 21.12
+    },
+    {
+      "t": "apoyó",
+      "inicio": 21.2,
+      "fin": 21.56
+    },
+    {
+      "t": "un",
+      "inicio": 21.6,
+      "fin": 21.68
+    },
+    {
+      "t": "indulto",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "t": "parcial.",
+      "inicio": 22.16,
+      "fin": 22.64
+    },
+    {
+      "t": "Ojo,",
+      "inicio": 23.04,
+      "fin": 23.44
+    },
+    {
+      "t": "porque",
+      "inicio": 23.52,
+      "fin": 23.76
+    },
+    {
+      "t": "manda",
+      "inicio": 23.88,
+      "fin": 24
+    },
+    {
+      "t": "una",
+      "inicio": 24.08,
+      "fin": 24.16
+    },
+    {
+      "t": "ley",
+      "inicio": 24.24,
+      "fin": 24.4
+    },
+    {
+      "t": "de",
+      "inicio": 24.44,
+      "fin": 24.48
+    },
+    {
+      "t": "mil",
+      "inicio": 24.64,
+      "fin": 24.72
+    },
+    {
+      "t": "ochocientos",
+      "inicio": 24.8,
+      "fin": 25.36
+    },
+    {
+      "t": "setenta.",
+      "inicio": 25.44,
+      "fin": 25.92
+    },
+    {
+      "t": "El",
+      "inicio": 26.32,
+      "fin": 26.4
+    },
+    {
+      "t": "perdón",
+      "inicio": 26.48,
+      "fin": 26.72
+    },
+    {
+      "t": "total",
+      "inicio": 26.8,
+      "fin": 27.12
+    },
+    {
+      "t": "exige",
+      "inicio": 27.28,
+      "fin": 27.68
+    },
+    {
+      "t": "que",
+      "inicio": 27.76,
+      "fin": 27.84
+    },
+    {
+      "t": "el",
+      "inicio": 27.88,
+      "fin": 27.92
+    },
+    {
+      "t": "tribunal",
+      "inicio": 28,
+      "fin": 28.4
+    },
+    {
+      "t": "vea",
+      "inicio": 28.48,
+      "fin": 28.64
+    },
+    {
+      "t": "razones.",
+      "inicio": 28.72,
+      "fin": 29.44
+    },
+    {
+      "t": "Si",
+      "inicio": 29.6,
+      "fin": 29.68
+    },
+    {
+      "t": "no",
+      "inicio": 29.72,
+      "fin": 29.76
+    },
+    {
+      "t": "las",
+      "inicio": 29.84,
+      "fin": 30
+    },
+    {
+      "t": "ve…",
+      "inicio": 30.08,
+      "fin": 30.56
+    },
+    {
+      "t": "solo",
+      "inicio": 30.6,
+      "fin": 30.8
+    },
+    {
+      "t": "cabe",
+      "inicio": 30.88,
+      "fin": 31.12
+    },
+    {
+      "t": "uno",
+      "inicio": 31.2,
+      "fin": 31.36
+    },
+    {
+      "t": "parcial.",
+      "inicio": 31.44,
+      "fin": 31.92
+    },
+    {
+      "t": "El",
+      "inicio": 32.32,
+      "fin": 32.4
+    },
+    {
+      "t": "Gobierno",
+      "inicio": 32.48,
+      "fin": 32.8
+    },
+    {
+      "t": "en",
+      "inicio": 32.84,
+      "fin": 32.88
+    },
+    {
+      "t": "funciones",
+      "inicio": 32.96,
+      "fin": 33.44
+    },
+    {
+      "t": "aprobó",
+      "inicio": 33.52,
+      "fin": 33.84
+    },
+    {
+      "t": "ese",
+      "inicio": 33.92,
+      "fin": 34
+    },
+    {
+      "t": "parcial…",
+      "inicio": 34.08,
+      "fin": 34.88
+    },
+    {
+      "t": "y",
+      "inicio": 34.92,
+      "fin": 34.96
+    },
+    {
+      "t": "dejó",
+      "inicio": 35.04,
+      "fin": 35.36
+    },
+    {
+      "t": "un",
+      "inicio": 35.6,
+      "fin": 35.68
+    },
+    {
+      "t": "mes.",
+      "inicio": 35.76,
+      "fin": 36.16
+    },
+    {
+      "t": "Alega",
+      "inicio": 36.56,
+      "fin": 36.88
+    },
+    {
+      "t": "justicia",
+      "inicio": 36.96,
+      "fin": 37.52
+    },
+    {
+      "t": "y",
+      "inicio": 37.6,
+      "fin": 37.68
+    },
+    {
+      "t": "equidad:",
+      "inicio": 37.76,
+      "fin": 38.48
+    },
+    {
+      "t": "la",
+      "inicio": 38.52,
+      "fin": 38.56
+    },
+    {
+      "t": "condena",
+      "inicio": 38.64,
+      "fin": 39.04
+    },
+    {
+      "t": "le",
+      "inicio": 39.12,
+      "fin": 39.2
+    },
+    {
+      "t": "causó",
+      "inicio": 39.24,
+      "fin": 39.52
+    },
+    {
+      "t": "un",
+      "inicio": 39.56,
+      "fin": 39.6
+    },
+    {
+      "t": "daño",
+      "inicio": 39.68,
+      "fin": 39.92
+    },
+    {
+      "t": "reputacional",
+      "inicio": 40,
+      "fin": 40.64
+    },
+    {
+      "t": "desproporcionado.",
+      "inicio": 40.76,
+      "fin": 41.6
+    },
+    {
+      "t": "La",
+      "inicio": 42,
+      "fin": 42.08
+    },
+    {
+      "t": "multa",
+      "inicio": 42.2,
+      "fin": 42.4
+    },
+    {
+      "t": "ya",
+      "inicio": 42.48,
+      "fin": 42.56
+    },
+    {
+      "t": "estaba",
+      "inicio": 42.64,
+      "fin": 42.88
+    },
+    {
+      "t": "pagada:",
+      "inicio": 42.96,
+      "fin": 43.6
+    },
+    {
+      "t": "no",
+      "inicio": 43.64,
+      "fin": 43.68
+    },
+    {
+      "t": "cambia.",
+      "inicio": 43.76,
+      "fin": 44.24
+    },
+    {
+      "t": "El",
+      "inicio": 44.64,
+      "fin": 44.72
+    },
+    {
+      "t": "PP",
+      "inicio": 44.8,
+      "fin": 45.12
+    },
+    {
+      "t": "habla",
+      "inicio": 45.2,
+      "fin": 45.36
+    },
+    {
+      "t": "de",
+      "inicio": 45.44,
+      "fin": 45.52
+    },
+    {
+      "t": "desprecio",
+      "inicio": 45.68,
+      "fin": 46.16
+    },
+    {
+      "t": "a",
+      "inicio": 46.187,
+      "fin": 46.213
+    },
+    {
+      "t": "la",
+      "inicio": 46.24,
+      "fin": 46.28
+    },
+    {
+      "t": "Justicia;",
+      "inicio": 46.32,
+      "fin": 47.2
+    },
+    {
+      "t": "Vox,",
+      "inicio": 47.28,
+      "fin": 47.76
+    },
+    {
+      "t": "de",
+      "inicio": 47.84,
+      "fin": 47.92
+    },
+    {
+      "t": "traición.",
+      "inicio": 48,
+      "fin": 48.76
+    },
+    {
+      "t": "¿Fin",
+      "inicio": 48.96,
+      "fin": 49.12
+    },
+    {
+      "t": "de",
+      "inicio": 49.2,
+      "fin": 49.24
+    },
+    {
+      "t": "la",
+      "inicio": 49.28,
+      "fin": 49.32
+    },
+    {
+      "t": "historia?",
+      "inicio": 49.36,
+      "fin": 49.84
+    },
+    {
+      "t": "No.",
+      "inicio": 50.32,
+      "fin": 50.56
+    },
+    {
+      "t": "González",
+      "inicio": 50.96,
+      "fin": 51.36
+    },
+    {
+      "t": "Amador,",
+      "inicio": 51.4,
+      "fin": 51.92
+    },
+    {
+      "t": "el",
+      "inicio": 51.96,
+      "fin": 52
+    },
+    {
+      "t": "afectado",
+      "inicio": 52.08,
+      "fin": 52.48
+    },
+    {
+      "t": "por",
+      "inicio": 52.56,
+      "fin": 52.64
+    },
+    {
+      "t": "la",
+      "inicio": 52.68,
+      "fin": 52.72
+    },
+    {
+      "t": "filtración,",
+      "inicio": 52.8,
+      "fin": 53.52
+    },
+    {
+      "t": "anunció",
+      "inicio": 53.6,
+      "fin": 53.96
+    },
+    {
+      "t": "un",
+      "inicio": 54,
+      "fin": 54.08
+    },
+    {
+      "t": "recurso.",
+      "inicio": 54.16,
+      "fin": 54.72
+    },
+    {
+      "t": "Manos",
+      "inicio": 55.04,
+      "fin": 55.28
+    },
+    {
+      "t": "Limpias",
+      "inicio": 55.36,
+      "fin": 55.84
+    },
+    {
+      "t": "ya",
+      "inicio": 55.92,
+      "fin": 56.08
+    },
+    {
+      "t": "lo",
+      "inicio": 56.16,
+      "fin": 56.24
+    },
+    {
+      "t": "ha",
+      "inicio": 56.28,
+      "fin": 56.32
+    },
+    {
+      "t": "recurrido.",
+      "inicio": 56.44,
+      "fin": 56.96
+    },
+    {
+      "t": "Por",
+      "inicio": 57.28,
+      "fin": 57.36
+    },
+    {
+      "t": "ahora,",
+      "inicio": 57.44,
+      "fin": 57.84
+    },
+    {
+      "t": "el",
+      "inicio": 57.88,
+      "fin": 57.92
+    },
+    {
+      "t": "indulto",
+      "inicio": 58,
+      "fin": 58.48
+    },
+    {
+      "t": "sigue",
+      "inicio": 58.56,
+      "fin": 58.8
+    },
+    {
+      "t": "en",
+      "inicio": 58.84,
+      "fin": 58.88
+    },
+    {
+      "t": "vigor.",
+      "inicio": 58.92,
+      "fin": 59.48
+    },
+    {
+      "t": "Con",
+      "inicio": 59.68,
+      "fin": 59.76
+    },
+    {
+      "t": "el",
+      "inicio": 59.84,
+      "fin": 59.88
+    },
+    {
+      "t": "tribunal",
+      "inicio": 59.92,
+      "fin": 60.32
+    },
+    {
+      "t": "en",
+      "inicio": 60.36,
+      "fin": 60.4
+    },
+    {
+      "t": "contra…",
+      "inicio": 60.48,
+      "fin": 61.2
+    },
+    {
+      "t": "¿debe",
+      "inicio": 61.253,
+      "fin": 61.44
+    },
+    {
+      "t": "poder",
+      "inicio": 61.52,
+      "fin": 61.76
+    },
+    {
+      "t": "indultar",
+      "inicio": 61.84,
+      "fin": 62.24
+    },
+    {
+      "t": "un",
+      "inicio": 62.28,
+      "fin": 62.32
+    },
+    {
+      "t": "Gobierno?",
+      "inicio": 62.4,
+      "fin": 63.12
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 63.36,
+      "fin": 63.84
+    },
+    {
+      "t": "para",
+      "inicio": 63.92,
+      "fin": 64.08
+    },
+    {
+      "t": "estar",
+      "inicio": 64.2,
+      "fin": 64.32
+    },
+    {
+      "t": "informado.",
+      "inicio": 64.48,
+      "fin": 65.12
+    }
+  ]
+}

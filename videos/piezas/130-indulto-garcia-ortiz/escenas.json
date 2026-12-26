@@ -1,0 +1,322 @@
+{
+  "plantilla": "estandar",
+  "duracion": 67.07,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "retrato130",
+            "barra": false,
+            "arriba": 830
+          },
+          {
+            "tipo": "gancho",
+            "texto": "LE QUEDABA CASI UN AÑO. AHORA, UN MES",
+            "y": 320,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 104
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "García Ortiz · imagen de archivo",
+              "Pool Moncloa / Fernando Calvo"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.7,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "retrato130",
+          "corteEn": 2.46
+        },
+        {
+          "tipo": "gancho",
+          "texto": "LE QUEDABA CASI UN AÑO",
+          "y": 340,
+          "color": "#F4EFE6",
+          "en": -1,
+          "hasta": 1.75,
+          "tamano": 108
+        },
+        {
+          "tipo": "gancho",
+          "texto": "AHORA, UN MES",
+          "y": 340,
+          "color": "#F4EFE6",
+          "en": 1.8,
+          "tamano": 112
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "García Ortiz · imagen de archivo",
+            "Pool Moncloa / Fernando Calvo",
+            "Fuentes: EFE y BOE"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 4.7,
+      "fin": 10.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "INDULTO AL EX FISCAL GENERAL",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "supremo130",
+          "supremoEn": 2.24
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "INFORME: NO"
+          ],
+          "en": 4.16,
+          "suave": true,
+          "x": 560,
+          "y": 640,
+          "tamano": 80
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Pool Moncloa / Fernando Calvo",
+            "Javier Perez Montes · CC BY-SA 4.0"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 10.54,
+      "fin": 15.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2 AÑOS DE INHABILITACIÓN",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "condena130"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Sentencia: 9‑12‑2025",
+          "y": 1040,
+          "en": 2.96,
+          "tamano": 72
+        }
+      ]
+    },
+    {
+      "inicio": 15.26,
+      "fin": 22.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "informe130",
+          "fiscEn": 4.32
+        }
+      ]
+    },
+    {
+      "inicio": 22.94,
+      "fin": 32.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "LEY DE INDULTO · 1870",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72,
+          "hasta": 3.18
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "TOTAL: si el tribunal ve razones",
+          "y": 345,
+          "en": 3.28,
+          "tamano": 72,
+          "hasta": 7.46
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PARCIAL: sigue abierto",
+          "y": 345,
+          "en": 7.56,
+          "tamano": 72
+        },
+        {
+          "tipo": "puertas130",
+          "cierraEn": 6.56,
+          "abreEn": 7.56,
+          "y": 660
+        }
+      ]
+    },
+    {
+      "inicio": 32.22,
+      "fin": 44.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PENDIENTE: CASI UN AÑO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.62
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PENDIENTE: UN MES",
+          "y": 345,
+          "en": 2.72,
+          "tamano": 64
+        },
+        {
+          "tipo": "pendiente130",
+          "corteEn": 2.72,
+          "multaEn": 9.68
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Gobierno: justicia y equidad",
+          "y": 1030,
+          "en": 4.24,
+          "tamano": 64,
+          "hasta": 9.58
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Multa pagada: no cambia",
+          "y": 1030,
+          "en": 9.68,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 44.54,
+      "fin": 48.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "reacciones130",
+          "voxEn": 2.64
+        }
+      ]
+    },
+    {
+      "inicio": 48.86,
+      "fin": 59.58,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿FIN? NO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72,
+          "hasta": 1.9
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Recursos ante el Supremo",
+          "y": 345,
+          "en": 2,
+          "tamano": 64,
+          "hasta": 8.22
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Indulto: EN VIGOR",
+          "y": 345,
+          "en": 8.32,
+          "tamano": 72
+        },
+        {
+          "tipo": "recursos130",
+          "gaEn": 2,
+          "mlEn": 6.08,
+          "dur": 10.72
+        }
+      ]
+    },
+    {
+      "inicio": 59.58,
+      "fin": 63.26,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "gancho",
+          "texto": "¿DEBE PODER?",
+          "y": 355,
+          "color": "#F4EFE6",
+          "en": 0.05,
+          "tamano": 112
+        },
+        {
+          "tipo": "puertas130",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 680
+        }
+      ]
+    },
+    {
+      "inicio": 63.26,
+      "fin": 67.07,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿DEBE PODER? SÍ / NO",
+          "tamano": 104,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

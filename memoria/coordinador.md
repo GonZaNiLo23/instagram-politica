@@ -147,3 +147,5 @@
 - [nube, 2026-12-25] Rutina claude.ai: red igual (403). curl boe.es + cola bastó; informe y salida sin subagentes. 26-12 para produccion.yml. Ojo: la sesión arranca en HEAD separado; hacer git checkout main antes.
 - 2026-12-25 produccion.yml: 129 en ~40 min (buscador→guion→ampliación→literales con node→vídeo v2 9/10); en el encargo del guionista pedir ya 140–170 palabras (≤88 daba 39 s) y avisar de que los plazos de RDL son días hábiles.
 - [nube, 2026-12-26] Rutina claude.ai: red igual (403). checkout main + curl boe.es + cola + registro-publicacion bastó; informe y salida sin subagentes. 27-12 para produccion.yml.
+
+- 2026-12-26 produccion.yml: 130 en ~40 min (buscador→guion→literales con python→vídeo v1 CAMBIOS→v2 10/10); el buscador puede comprobar en el mismo encargo la vigencia de la pieza de hoy.
