@@ -150,3 +150,4 @@
 - [nube, 2026-12-27] Rutina claude.ai: red igual (403). Mismo atajo (checkout main + curl boe.es + cola + registro); informe y salida sin subagentes. 28-12 para produccion.yml.
 
 - 2026-12-26 produccion.yml: 130 en ~40 min (buscador→guion→literales con python→vídeo v1 CAMBIOS→v2 10/10); el buscador puede comprobar en el mismo encargo la vigencia de la pieza de hoy.
+- 2026-12-27 produccion.yml: 131 en ~35 min (buscador con vigencia de la de hoy→guion→literales con python→vídeo v1 CAMBIOS por pies <36 px→v2 10/10); pedir ya en el encargo pies y créditos a 36 px. Agentes reanudados por SendMessage van en segundo plano: esperar el archivo con un bucle.

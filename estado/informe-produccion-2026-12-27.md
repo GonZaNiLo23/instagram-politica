@@ -15,3 +15,16 @@
 
 ## Publicación
 - 129 publicada en IG el 26-12 a las 19:03 (registro-publicacion).
+
+# Producción 2026-12-27 (produccion.yml)
+
+## En cola
+- 2026-12-27 19:00 · 130-indulto-garcia-ortiz v2 (ya estaba). Comprobado esta mañana: la búsqueda no encuentra suspensión ni resolución del Supremo.
+- 2026-12-28 19:00 · 131-feijoo-sin-vox-abstencion v2 (guion con literales aplicados; vídeo APROBADO 10/10). Instagram + TikTok borrador.
+
+## Pendiente
+- 28-12 antes de las 19:00, recomprobar la 131: PNV (consultas del 28), PSOE y Vox. Si el PSOE cambia de postura, vetar en estado/vetos.md. Si cambian Vox o el PNV, usar las variantes B, C o E de revisiones/guiones/131-…-v1.md (requiere re-render).
+- Escaños: proclamación en BOE no localizada; el vídeo lo dice en el pie («pendiente de BOE»).
+
+## A medias
+- Nada. Próximo número libre: 132.

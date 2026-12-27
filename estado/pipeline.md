@@ -319,3 +319,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-27 (rutina nocturna claude.ai, 03:05):** red igual (403). 27-12 19:00 cubierto (130 en cola). 28-12 19:00 vacío → produccion.yml. 129 publicada en IG el 26-12. Próximo número libre: 131. Informe en estado/informe-produccion-2026-12-27.md.
 | 131 | feijoo-sin-vox-abstencion | ⚙️ Cómo funciona · Actualidad | Reel 66 s | en cola 2026-12-28 19:00 | 1 | 2 | 2026-12-28 19:00 | v2 APROBADO 10/10. Recomprobar 28-12: PNV, PSOE, Vox |
+
+**2026-12-27 (produccion.yml):** 27-12 cubierto (130); 28-12 cubierto (131 v2, 19:00; recomprobar PNV, PSOE y Vox ese día). Próximo número libre: 132.
