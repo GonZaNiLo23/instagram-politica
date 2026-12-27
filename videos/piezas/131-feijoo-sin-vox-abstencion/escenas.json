@@ -1,0 +1,558 @@
+{
+  "plantilla": "estandar",
+  "duracion": 65.86,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto131",
+            "z0": 1.05,
+            "z1": 1.05,
+            "dur": 3
+          },
+          {
+            "tipo": "gancho",
+            "texto": "¿SIN VOTOS",
+            "y": 830,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 104
+          },
+          {
+            "tipo": "gancho",
+            "texto": "DE VOX?",
+            "y": 942,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 104
+          },
+          {
+            "tipo": "gancho",
+            "texto": "DEPENDE",
+            "y": 1054,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 104
+          },
+          {
+            "tipo": "gancho",
+            "texto": "DEL PSOE",
+            "y": 1166,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 104
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Feijóo · imagen de archivo",
+              "European People’s Party · CC BY 2.0"
+            ],
+            "en": -1,
+            "sobre": "oscuro",
+            "tamano": 36
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.02,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto131",
+          "z0": 1.02,
+          "z1": 1.18,
+          "dur": 5.02
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿SIN VOTOS DE VOX?",
+          "y": 880,
+          "color": "#F4EFE6",
+          "en": -1,
+          "hasta": 3.53,
+          "tamano": 120
+        },
+        {
+          "tipo": "gancho",
+          "texto": "DEPENDE DEL PSOE",
+          "y": 880,
+          "color": "#F4EFE6",
+          "en": 3.58,
+          "tamano": 120
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Feijóo · imagen de archivo",
+            "European People’s Party · CC BY 2.0"
+          ],
+          "en": -1,
+          "sobre": "oscuro",
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 5.02,
+      "fin": 9.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SI EL PSOE SE ABSTIENE",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi131",
+          "modo": "absten",
+          "cambio": 0.92
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "132 SÍES BASTAN",
+          "y": 515,
+          "en": 0.92,
+          "tamano": 72
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "En la segunda votación · cálculo propio",
+            "CE art. 99.3"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 9.34,
+      "fin": 12.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "350 DIPUTADOS",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 80
+        },
+        {
+          "tipo": "real131",
+          "dur": 3.04
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY-SA 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 12.38,
+      "fin": 15.47,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "1.ª VOTACIÓN: 176 SÍES",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi131",
+          "modo": "mayoria"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 99.3 · La Moncloa"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 15.47,
+      "fin": 23.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "48 H DESPUÉS: MÁS SÍES QUE NOES",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.62
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "ABSTENCIÓN: NI SÍ NI NO",
+          "y": 345,
+          "en": 4.67,
+          "tamano": 64
+        },
+        {
+          "tipo": "reloj131",
+          "dur": 2.51,
+          "fuera": 2.51
+        },
+        {
+          "tipo": "balanza131",
+          "desde": 2.51,
+          "saleEn": 4.97
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 99.3 · La Moncloa"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 23.42,
+      "fin": 29.87,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PP: 132 · PSOE: 117",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi131",
+          "modo": "huecos",
+          "resalta": 2.88,
+          "cambio": 5.08
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Escrutinio general 29-N, pendiente de BOE",
+            "cálculo propio"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 29.87,
+      "fin": 33.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "NOES: COMO MUCHO 101",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "VOX, INCLUIDO",
+          "y": 510,
+          "en": 2.19,
+          "tamano": 72
+        },
+        {
+          "tipo": "columnas131",
+          "cols": [
+            {
+              "txt": "SÍ 132",
+              "n": 132,
+              "color": "#F2B134"
+            },
+            {
+              "txt": "NO 101",
+              "n": 101,
+              "color": "#8D99AE",
+              "marca": 52,
+              "marcaTxt": "VOX"
+            }
+          ],
+          "marcaEn": 2.39
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Escrutinio general 29-N, pendiente de BOE",
+            "cálculo propio"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 33.34,
+      "fin": 37.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "BASTAN 87 ABSTENCIONES",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.75
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "132 SÍES · 131 NOES",
+          "y": 345,
+          "en": 2.8,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi131",
+          "modo": "menos",
+          "cambio": 2,
+          "fuera": 2.8
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "ESQUEMA"
+          ],
+          "en": 2.8,
+          "suave": true,
+          "x": 510,
+          "y": 450,
+          "tamano": 56,
+          "angulo": -3
+        },
+        {
+          "tipo": "columnas131",
+          "desde": 2.8,
+          "cols": [
+            {
+              "txt": "SÍ 132",
+              "n": 132,
+              "color": "#F2B134"
+            },
+            {
+              "txt": "NO 131",
+              "n": 131,
+              "color": "#8D99AE"
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Cálculo propio: solo el PP a favor.",
+            "Con UPN-PP, bastan 83"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 37.82,
+      "fin": 50.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "fichas131",
+          "fichas": [
+            {
+              "lineas": [
+                "PNV LO",
+                "PLANTEÓ (30-11)"
+              ],
+              "ico": "bocadillo",
+              "en": 0.15
+            },
+            {
+              "lineas": [
+                "PSOE: NO"
+              ],
+              "ico": "aspa",
+              "en": 5.68
+            },
+            {
+              "lineas": [
+                "VOX: APOYARÁ",
+                "A FEIJÓO"
+              ],
+              "ico": "tick",
+              "en": 8.08
+            },
+            {
+              "lineas": [
+                "¿ENTRARÁ EN",
+                "EL GOBIERNO?"
+              ],
+              "ico": "duda",
+              "en": 10.16
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EFE, 30-11 y 22-12 · Infobae, 1-12"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 50.14,
+      "fin": 53.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "ABSTENCIÓN ≠ VOX FUERA",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "distinto131"
+        }
+      ]
+    },
+    {
+      "inicio": 53.94,
+      "fin": 58.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2016: 170 SÍ · 111 NO · 68 ABSTENCIONES",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "en": 0.6,
+          "suave": true,
+          "x": 790,
+          "y": 650,
+          "tamano": 56
+        },
+        {
+          "tipo": "columnas131",
+          "porFila": 9,
+          "paso": 28,
+          "cols": [
+            {
+              "txt": "SÍ 170",
+              "n": 170,
+              "color": "#F2B134"
+            },
+            {
+              "txt": "NO 111",
+              "n": 111,
+              "color": "#8D99AE"
+            },
+            {
+              "txt": "ABST. 68",
+              "n": 68,
+              "color": "#2A9D8F",
+              "hueco": true
+            }
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Congreso · EITB · 15 del PSOE votaron no"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 58.02,
+      "fin": 61.78,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto131",
+          "z0": 1,
+          "z1": 1.08,
+          "dur": 3.76,
+          "velo": 520
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿TE ABSTIENES O VOTAS NO?",
+          "y": 700,
+          "color": "#F4EFE6",
+          "en": -1,
+          "tamano": 96
+        },
+        {
+          "tipo": "botones131",
+          "y": 1030
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Feijóo · imagen de archivo",
+            "European People’s Party · CC BY 2.0"
+          ],
+          "en": -1,
+          "sobre": "oscuro",
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 61.78,
+      "fin": 65.86,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿TE ABSTIENES O VOTAS NO?",
+          "tamano": 76,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}
