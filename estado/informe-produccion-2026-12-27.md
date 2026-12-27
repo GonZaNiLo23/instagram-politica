@@ -28,3 +28,8 @@
 
 ## A medias
 - Nada. Próximo número libre: 132.
+
+## produccion.yml (07:51)
+- Sin producción nueva: 27-12 19:00 cubierto (130 v2) y 28-12 19:00 cubierto (131 v2); ambas "pendiente" en cola y con su mp4 en el release "listos". Ningún subagente lanzado.
+- Recomprobación de la 130 (búsqueda web, sin abrir fuente primaria): no aparece resolución del Supremo que suspenda el indulto. OKDIARIO informa de que admitió el recurso de Manos Limpias y abrió pieza separada sobre la cautelar (plazo de alegaciones a la Abogacía del Estado). El guion ("Por ahora, el indulto sigue en vigor") sigue siendo válido; no se veta.
+- Pendiente para el 28-12: recomprobar la 131 (PNV, PSOE, Vox; variantes en la ficha del guion). Toca también la evaluación del cambio de rumbo del 14-12 (estilo/ganchos-y-temas.md).
