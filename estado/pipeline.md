@@ -316,3 +316,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 130 | indulto-garcia-ortiz | ⚙️ Cómo funciona · Actualidad | Reel 67 s | en cola 2026-12-27 19:00 | 1 | 2 | 2026-12-27 19:00 | v2 APROBADO 10/10. Recomprobar suspensión cautelar antes de publicar |
 
 **2026-12-26 (produccion.yml):** 26-12 cubierto (129; sin anuncio de voto de PP o Vox ni pleno, comprobado hoy); 27-12 cubierto (130 v2, 19:00). Próximo número libre: 131.
+
+**2026-12-27 (rutina nocturna claude.ai, 03:05):** red igual (403). 27-12 19:00 cubierto (130 en cola). 28-12 19:00 vacío → produccion.yml. 129 publicada en IG el 26-12. Próximo número libre: 131. Informe en estado/informe-produccion-2026-12-27.md.
