@@ -152,3 +152,4 @@
 - 2026-12-26 produccion.yml: 130 en ~40 min (buscador→guion→literales con python→vídeo v1 CAMBIOS→v2 10/10); el buscador puede comprobar en el mismo encargo la vigencia de la pieza de hoy.
 - 2026-12-27 produccion.yml: 131 en ~35 min (buscador con vigencia de la de hoy→guion→literales con python→vídeo v1 CAMBIOS por pies <36 px→v2 10/10); pedir ya en el encargo pies y créditos a 36 px. Agentes reanudados por SendMessage van en segundo plano: esperar el archivo con un bucle.
 - 2026-12-27 produccion.yml (07:51): hoy y mañana ya en cola (130, 131); git pull + cola + 1 WebSearch de vigencia de la de hoy, sin agentes.
+- [nube, 2026-12-28] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 29-12 para produccion.yml.
