@@ -665,3 +665,4 @@
 - 2026-12-28 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:28Z con 0 candidatos); sin publicación.
 - 2026-12-28 09:2x UTC (publicación 10:00 Madrid): radar respondió con 0 candidatos; sin candidatos, sin publicación.
 - 2026-12-28 11:26 UTC (publicación 12:00 Madrid): radar generado 11:30Z con 0 candidatos; sin candidatos, sin publicación.
+- 2026-12-28 13:26 UTC (publicación 14:00 Madrid, radar generado 13:27Z) · 2 · @psoe (ig-18114391145632871, 131 s, viral 84,6) · descartado: mitin/opinión partidista sin hecho nuevo ni frase corta aislable; tramo de 15–40 s cambiaría el sentido y obligaría a amplificar acusaciones sin pruebas contra PP/Vox. Sin publicación.
