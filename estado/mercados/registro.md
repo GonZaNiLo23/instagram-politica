@@ -39,3 +39,4 @@
 - 2026-12-23: FALLO: GitHub Actions no actualizó estado/mercados/2026-12-23.json tras esperar 20 min (22:16–22:37 Madrid); solo había uno generado a las 02:16 Madrid con cierres del 21-dic (IBEX) y 22-dic (EE. UU.), sin sesión del 23-dic. No se escriben textos ni se publica historia.
 - 2026-12-24: FALLO: GitHub Actions no actualizó estado/mercados/2026-12-24.json tras esperar 20 min (22:16–22:37 Madrid); solo había uno generado a las 02:24 Madrid con cierres del 22-dic (IBEX) y 23-dic (EE. UU.), sin sesión del 24-dic. No se escriben textos ni se publica historia.
 - 2026-12-25: festivo (Navidad): el JSON indica que no hay sesión el 2026-12-25 en el IBEX ni en Wall Street (últimos cierres 23 y 24-dic). No hay historia ni textos.
+- 2026-12-28: FALLO: GitHub Actions no dejó estado/mercados/2026-12-28.json tras esperar 20 min (22:16–22:36 Madrid); el último existente es el del 2026-12-26. No se escriben textos ni se publica historia.
