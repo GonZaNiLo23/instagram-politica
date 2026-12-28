@@ -323,3 +323,6 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-27 (produccion.yml):** 27-12 cubierto (130); 28-12 cubierto (131 v2, 19:00; recomprobar PNV, PSOE y Vox ese día). Próximo número libre: 132.
 
 **2026-12-28 (rutina nocturna claude.ai, 03:05):** red igual (403). 28-12 19:00 cubierto (131 en cola). 29-12 19:00 vacío → produccion.yml. 130 publicada en IG el 27-12. Próximo número libre: 132. Informe en estado/informe-produccion-2026-12-28.md.
+| 132 | cuentas-2023-cuarta-prorroga | ⚙️ Cómo funciona · Actualidad | Reel 70 s | en cola 2026-12-29 19:00 | 1 | 2 | 2026-12-29 19:00 | v2 APROBADO 10/10 |
+
+**2026-12-28 (produccion.yml):** 28-12 cubierto (131; PNV aún no recibido a las 09:00, sin novedad que obligue a vetar); 29-12 cubierto (132 v2, 19:00). Próximo número libre: 133.

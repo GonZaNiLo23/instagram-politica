@@ -1,0 +1,431 @@
+{
+  "plantilla": "estandar",
+  "duracion": 69.98,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto132",
+            "z0": 1.02,
+            "z1": 1.02,
+            "dur": 3,
+            "velo": 560
+          },
+          {
+            "tipo": "cae132",
+            "en": -1,
+            "y": 660
+          },
+          {
+            "tipo": "gancho",
+            "texto": "2027 CON CUENTAS DE 2023",
+            "y": 850,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 108
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo · Stenbocki maja · CC BY 4.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 4.14,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto132",
+          "z0": 1,
+          "z1": 1.14,
+          "dur": 4.14,
+          "velo": 560
+        },
+        {
+          "tipo": "cae132",
+          "en": 0.7,
+          "y": 660
+        },
+        {
+          "tipo": "gancho",
+          "texto": "2027 CON CUENTAS DE 2023",
+          "y": 815,
+          "color": "#F4EFE6",
+          "en": -1,
+          "hasta": 2.89,
+          "tamano": 108
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿HASTA CUÁNDO?",
+          "y": 860,
+          "color": "#F4EFE6",
+          "en": 2.94,
+          "tamano": 120
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Stenbocki maja · CC BY 4.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 4.14,
+      "fin": 13.22,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PRESUPUESTOS DEL ESTADO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CUARTA PRÓRROGA SEGUIDA",
+          "y": 510,
+          "en": 1.6,
+          "tamano": 64
+        },
+        {
+          "tipo": "sellos132",
+          "ens": [
+            4.92,
+            5.8,
+            6.76,
+            7.8
+          ]
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Ley 31/2022 · BOE"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 13.22,
+      "fin": 22.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CONSTITUCIÓN, ARTÍCULO 134.3",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 1.91
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PRESENTARLAS ANTES DEL 1‑OCT",
+          "y": 345,
+          "en": 1.96,
+          "tamano": 64,
+          "hasta": 5.75
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LEGISLATURA PASADA: NINGUNA PRESENTADA",
+          "y": 345,
+          "en": 5.8,
+          "tamano": 64
+        },
+        {
+          "tipo": "plazo132",
+          "bandera": 4.16,
+          "vacio": 7.32
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 134.3 · RTVC, 21‑12‑2026"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.06,
+      "fin": 31.74,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto132",
+          "src": "F2.jpg",
+          "z0": 1,
+          "z1": 1.18,
+          "dur": 9.68,
+          "velo": 900,
+          "oscuro": 0.6
+        },
+        {
+          "tipo": "posturas132",
+          "en2": 4.88
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY-SA 2.0",
+            "Alegría, 25‑3‑2025 · Gamarra, 14‑5‑2026"
+          ],
+          "en": 0.05,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 31.74,
+      "fin": 37.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿SIN CUENTAS EL 1 DE ENERO?",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.43
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PRÓRROGA AUTOMÁTICA · ART. 134.4",
+          "y": 345,
+          "en": 2.48,
+          "tamano": 64
+        },
+        {
+          "tipo": "cruce132",
+          "salto": 2.48
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 134.4 · BOE"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 37.66,
+      "fin": 45.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "21‑DIC: CRITERIOS DE LA PRÓRROGA",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.39
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "FUERA CRÉDITOS DEL PLAN EUROPEO",
+          "y": 345,
+          "en": 3.44,
+          "tamano": 64,
+          "hasta": 5.95
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Y SE REASIGNAN OTROS",
+          "y": 345,
+          "en": 6,
+          "tamano": 64
+        },
+        {
+          "tipo": "ajustes132",
+          "sale": 3.44,
+          "cambia": 6
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Consejo de Ministros, 21‑12‑2026"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 45.42,
+      "fin": 55.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "SIN FECHA FINAL",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 80,
+          "hasta": 3.63
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "«HASTA LA APROBACIÓN DE LOS NUEVOS»",
+          "y": 345,
+          "en": 3.68,
+          "tamano": 64,
+          "hasta": 6.91
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EL ARTÍCULO 134 NO FIJA CASTIGO",
+          "y": 345,
+          "en": 6.96,
+          "tamano": 64
+        },
+        {
+          "tipo": "selloTexto",
+          "lineas": [
+            "DATO"
+          ],
+          "en": 4.08,
+          "suave": true,
+          "x": 790,
+          "y": 660,
+          "tamano": 56
+        },
+        {
+          "tipo": "sinfin132"
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "CE art. 134 · BOE"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 55.1,
+      "fin": 61.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "EN FUNCIONES: NO PUEDE APROBARLO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.59
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LE TOCA AL PRÓXIMO GOBIERNO",
+          "y": 345,
+          "en": 4.64,
+          "tamano": 64
+        },
+        {
+          "tipo": "relevo132",
+          "sello": 2.96,
+          "pasa": 4.64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Ley 50/1997, art. 21.5 · BOE"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 61.82,
+      "fin": 66.5,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto132",
+          "z0": 1,
+          "z1": 1.1,
+          "dur": 4.68,
+          "velo": 500
+        },
+        {
+          "tipo": "cae132",
+          "en": 0.05,
+          "y": 610,
+          "k": 0.52
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿CONSECUENCIAS O BASTA PRORROGAR?",
+          "y": 755,
+          "color": "#F4EFE6",
+          "en": -1,
+          "tamano": 84
+        },
+        {
+          "tipo": "botones132",
+          "y": 1045
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Stenbocki maja · CC BY 4.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 66.5,
+      "fin": 69.98,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿CONSECUENCIAS O BASTA PRORROGAR?",
+          "tamano": 68,
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

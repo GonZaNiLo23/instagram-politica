@@ -13,7 +13,7 @@ Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 7. **Tiempo de lectura**: ≥ 1 s por cada 3 palabras de rótulo; si la voz es más corta, el rótulo entra antes; incluye notas con dato (128-v1: ficha "PROPUESTA 3-OCT" visible 0,4 s porque la foto la sustituye; resta la hora de salida a la de entrada; 022-v1: 12 palabras en 1,2 s; 016-v1: foto F2 de 1,3 s y rótulo de 5 palabras + nota en 1,5 s); recalcúlalo tras reanclar a una voz nueva (006-v2: 6 palabras en 1,7 s; 023-v1: rótulo + subrótulo de 11 palabras en 2,0 s: con rótulos + subrótulo, suma las palabras de los dos y empieza antes o pide pausa de voz).
 8. **Cierre**: toda frase hablada (CTA incluido) tiene texto en pantalla; el pin es 📌. Nunca entregar con `--aviso` una versión con voz real.
 9. **Iconos**: candados y tachados al lado o debajo del icono, nunca encima; si un icono no se reconoce solo, lleva etiqueta de 64 px. Con línea de tiempo + icono + subtítulo, ≥ 40 px de aire y sin etiquetas escalonadas.
-10. **Rótulos ≥ 64 px; pies y notas ≥ 36 px** (131-v1: pies con dato a 28–30 px, ilegibles); sobre foto o mapa, pastilla tinta con texto crema.
+10. **Rótulos ≥ 64 px; toda foto con licencia CC lleva crédito en pantalla, también las de fondo** (132-v1: hemiciclo sin crédito; etiqueta de silla en x≈15 y sello "NO PUEDE" sobre "PROYECTO 2027": margen ≥ 60 px a ambos lados); pies y notas ≥ 36 px (131-v1: pies con dato a 28–30 px, ilegibles); sobre foto o mapa, pastilla tinta con texto crema.
 11. **Contadores**: la etiqueta cambia en el mismo fotograma en que empieza la cuenta; nunca una cifra intermedia con la etiqueta de un dato oficial ni sin etiqueta (023-v1: "REGIONAL" 1,3 s después de empezar la cuenta de 600+).
 12. **Pantalla partida**: un icono y un rótulo por mitad, con línea divisoria.
 13. **Cifras**: separador de miles bien pegado (compruébalo ampliado); titulares de cierre en ≤ 3 líneas y con ≥ 40 px antes de la pregunta.
@@ -24,6 +24,11 @@ Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 15. **Orden y tamaño**: elementos que enumeran (pastillas, hitos) en el orden en que los dice la voz, cada uno ≤ 0,2 s de su palabra; iconos que cuentan la idea ≥ 240 px (llaves ≥ escala 1,1), no 70–140 px (005-v1, bloque 4c).
 
 ## Reglas activas
+### 2026-12-28 · 132-cuentas-2023-cuarta-prorroga (v1, voz real) · revisor-video
+- Problema: foto de fondo CC BY-SA sin crédito (20,5–31,7 s); etiqueta SVG en x≈15; sello sobre el texto de la carpeta.
+- Regla para el futuro: cada `foto` o fondo de tercero tiene su línea de crédito en la misma escena; etiquetas SVG dentro de x 60–960; los sellos van bajo el texto.
+- Ocurrencias: 1 (pieza 132); suma a reglas 4 y 10.
+
 ### 2026-10-26 · 013-articulo-155-27-octubre (v1, voz real) · revisor-video
 - Problema: (1) etiqueta "27-OCT" de lineaS cruza x=960; (2) sobre y carpeta animados tapan el nombre de las tarjetas "GENERALITAT" y "COMUNIDAD AUTÓNOMA" (equidad visual); (3) carpeta con texto "SOLICITUD DEL GOBIERNO" no está en el guion; (4) contador con etiquetas oficiales y cifras intermedias (44 NO, 151 SÍ).
 - Regla para el futuro: hitos de lineaS dentro de x ≤ 900; los objetos que viajan hacia una tarjeta acaban en su borde, nunca sobre el texto; sin texto añadido en objetos animados.

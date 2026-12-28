@@ -161,3 +161,4 @@
 - [130] En componentes propios, leer en el .tsx los tamaños de fuente calculados (`s={...w...}`) y los marcadores que avanzan en barras de fechas: delatan texto diminuto y "plazo ya cumplido". Hoja fps=1/2 6x6 + tira de 5 frames + .tsx bastan. (130, 2026-12-26)
 - [130 v2] Vuelta de 3 arreglos en componente propio: comprobar + ffprobe/loudnorm + huecos + hoja fps=1/2 6x6 + 3 tiras de los tramos tocados bastan (3 llamadas); aprobado con 10. (130, 2026-12-26)
 - [131] Pies de componente estándar 'notas' con tamano 28-30 pasan comprobar.mjs: Grep de "tamano" < 36 en escenas.json. Botones/latidos: calcular borde con el escalado. (131, 2026-12-27)
+- [132] Componente propio + 2 fotos: comprobar no avisa de crédito ausente (grep de autor de cada foto en escenas.json) ni de etiquetas SVG pegadas a x=0; hoja fps=1/1.5 8x3 + tira del gancho + 7 fotogramas bastan. (132, 2026-12-28)
