@@ -1,5 +1,49 @@
 {
- "generado": "2026-12-28T17:34:58.733Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2026-12-28T19:27:47.157Z",
+ "total_detectados": 1,
+ "candidatos": [
+  {
+   "id": "ig-18189396115425071",
+   "fuente": "instagram",
+   "cuenta": "@nngg_es",
+   "nombre": "NNGG de España 🇪🇸",
+   "espacio": "afin",
+   "seguidores": 29499,
+   "fecha": "2026-12-28T17:45:19+0000",
+   "horas": 1.7,
+   "me_gusta": 1000,
+   "comentarios": 11,
+   "viral": 2028.6,
+   "enlace": "https://www.instagram.com/reel/DhgEUupNTSo/",
+   "texto": "Cuba será libre \nAbajo el socialismo \n\n🇨🇺🔜",
+   "credito": "Vídeo: @nngg_es",
+   "duracion": 27.7,
+   "archivo": "ig-18189396115425071.mp4",
+   "frases": [
+    {
+     "inicio": 21.68,
+     "fin": 25.47,
+     "texto": "Por favor, departe."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "Por",
+     "inicio": 21.68,
+     "fin": 22.02
+    },
+    {
+     "t": "favor,",
+     "inicio": 22.02,
+     "fin": 22.32
+    },
+    {
+     "t": "departe.",
+     "inicio": 24.83,
+     "fin": 25.47
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
