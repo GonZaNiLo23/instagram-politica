@@ -14,3 +14,7 @@
 
 ## Consumo
 - `herramientas/medir-tokens.js` falla en la nube (busca la carpeta del portátil).
+
+## Segunda pasada (09:00)
+- 28 y 29-12 siguen cubiertos (131 y 132 en cola como "pendiente"; los dos mp4 están en el release "listos"; sin vetos). No se han encargado piezas.
+- 131: búsqueda rápida a las 09:00, sin noticia del 28-12 sobre PNV o PSOE que obligue a vetar ([El Progreso](https://www.elprogreso.es/espana/rey-inicia-consultas-investidura-feijoo-encarrilada-apoyo-vox/202612271355242023349.html), [Infobae](https://www.infobae.com/espana/2026/12/27/el-rey-felipe-vi-abre-la-ronda-de-consultas-este-lunes-comienza-la-cuenta-atras-para-investir-a-alberto-nunez-feijoo-despues-de-navidades/)). El PNV tiene la consulta a las 12:30: no queda comprobado lo que diga allí.
