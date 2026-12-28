@@ -668,3 +668,4 @@
 - 2026-12-28 13:26 UTC (publicación 14:00 Madrid, radar generado 13:27Z) · 2 · @psoe (ig-18114391145632871, 131 s, viral 84,6) · descartado: mitin/opinión partidista sin hecho nuevo ni frase corta aislable; tramo de 15–40 s cambiaría el sentido y obligaría a amplificar acusaciones sin pruebas contra PP/Vox. Sin publicación.
 - 2026-12-28 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:29Z con 0 candidatos); sin publicación.
 - 2026-12-28 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:34Z con 0 candidatos); sin publicación.
+- 2026-12-28 19:26 UTC (publicación 20:00 Madrid, radar generado 19:27Z) · 2 · @nngg_es (ig-18189396115425071, 27,7 s, viral 2028,6) · descartado: consigna 'Cuba será libre' sin declaración inteligible (única frase transcrita: 'Por favor, departe.'), sin contexto ni hecho noticioso. Sin publicación.
