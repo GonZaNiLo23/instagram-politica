@@ -1,0 +1,463 @@
+{
+  "plantilla": "estandar",
+  "duracion": 69.06,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto133",
+            "z0": 1.02,
+            "z1": 1.02,
+            "dur": 3
+          },
+          {
+            "tipo": "gancho",
+            "texto": "¿52 VOTOS Y NI UN MINISTRO?",
+            "y": 830,
+            "color": "#F4EFE6",
+            "en": -1,
+            "tamano": 112
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo · Gage Skidmore · CC BY‑SA 2.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 3.5,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto133",
+          "z0": 1,
+          "z1": 1.15,
+          "dur": 3.5
+        },
+        {
+          "tipo": "nombre133",
+          "texto": "ABASCAL · VOX",
+          "y": 755,
+          "en": -1
+        },
+        {
+          "tipo": "gancho",
+          "texto": "52 VOTOS PARA FEIJÓO",
+          "y": 855,
+          "color": "#F4EFE6",
+          "en": -1,
+          "hasta": 2.09,
+          "tamano": 120
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿Y NI UN MINISTRO?",
+          "y": 855,
+          "color": "#F4EFE6",
+          "en": 2.14,
+          "tamano": 120
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Gage Skidmore · CC BY‑SA 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 3.5,
+      "fin": 12.14,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "investidura"
+        },
+        {
+          "tipo": "silla133",
+          "no": 2.56,
+          "salen": 4.32
+        },
+        {
+          "tipo": "encoge133"
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "INVESTIDURA: SE VOTA PRESIDENTE",
+          "y": 345,
+          "en": 0.45,
+          "tamano": 64,
+          "hasta": 2.51
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "NO SE REPARTEN MINISTERIOS",
+          "y": 345,
+          "en": 2.56,
+          "tamano": 64,
+          "hasta": 4.27
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "LOS PROPONE EL PRESIDENTE",
+          "y": 345,
+          "en": 4.32,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Constitución, arts. 99 y 100"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 12.14,
+      "fin": 18.7,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "cuenta",
+          "en": 2.96
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PP 132 + VOX 52 = 184",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.91
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "MAYORÍA: 176",
+          "y": 345,
+          "en": 2.96,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Sin contar UPN-PP (2) · escrutinio, pendiente de BOE"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 18.7,
+      "fin": 29.26,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "dosmil16",
+          "en": 2.56,
+          "etiqueta": "2016"
+        },
+        {
+          "tipo": "gobierno133",
+          "llenas": 3.72,
+          "fueraCs": 5.8
+        },
+        {
+          "tipo": "pacto133",
+          "en": 7.52
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2016: APOYO DESDE FUERA",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.67
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "CIUDADANOS: SÍ A RAJOY",
+          "y": 345,
+          "en": 3.72,
+          "tamano": 64,
+          "hasta": 5.75
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SIN MINISTROS",
+          "y": 345,
+          "en": 5.8,
+          "tamano": 64,
+          "hasta": 7.47
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PACTO: 150 COMPROMISOS",
+          "y": 345,
+          "en": 7.52,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "170 síes · Congreso"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 29.26,
+      "fin": 38.86,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "dosmil20",
+          "en": 3.52,
+          "etiqueta": "2020"
+        },
+        {
+          "tipo": "gobierno133",
+          "llenas": 0.3,
+          "entra": 6.24,
+          "vice": 7.36
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "COALICIÓN: GOBIERNO COMPARTIDO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.47
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2020: UNIDAS PODEMOS ENTRA",
+          "y": 345,
+          "en": 3.52,
+          "tamano": 64,
+          "hasta": 7.31
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "IGLESIAS, VICEPRESIDENTE",
+          "y": 345,
+          "en": 7.36,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "BOE, 13-1-2020"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 38.86,
+      "fin": 45.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "vox"
+        },
+        {
+          "tipo": "duda133",
+          "duda": 4.16
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "¿Y VOX?",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 2.39
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "1.º PACTAR EL PROGRAMA",
+          "y": 345,
+          "en": 2.44,
+          "tamano": 64,
+          "hasta": 4.11
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "2.º DECIDIR SI ENTRA",
+          "y": 345,
+          "en": 4.16,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Abascal, 22-12 · Servimedia y EFE"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 45.42,
+      "fin": 53.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "giro"
+        },
+        {
+          "tipo": "cese133",
+          "propone": 2.04,
+          "sale": 4.4,
+          "sigue": 6.48
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "EL PRESIDENTE PROPONE",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 4.35
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Y PUEDE PROPONER SU CESE",
+          "y": 345,
+          "en": 4.4,
+          "tamano": 64,
+          "hasta": 6.43
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "SIN NUEVA INVESTIDURA",
+          "y": 345,
+          "en": 6.48,
+          "tamano": 64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Constitución, art. 100"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 53.74,
+      "fin": 61.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "hemi133",
+          "modo": "fuera",
+          "en": 3.16
+        },
+        {
+          "tipo": "fuera133",
+          "en": 99
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "FUERA: CONSERVA 52 VOTOS",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.11
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "PP SOLO: SIN MAYORÍA",
+          "y": 345,
+          "en": 3.16,
+          "tamano": 64
+        }
+      ]
+    },
+    {
+      "inicio": 61.42,
+      "fin": 65.46,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto133",
+          "z0": 1.02,
+          "z1": 1.14,
+          "dur": 4.04
+        },
+        {
+          "tipo": "gancho",
+          "texto": "¿DENTRO O FUERA?",
+          "y": 750,
+          "color": "#F4EFE6",
+          "en": -1,
+          "tamano": 120
+        },
+        {
+          "tipo": "botones133",
+          "y": 1085
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Gage Skidmore · CC BY‑SA 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 65.46,
+      "fin": 69.06,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿DENTRO O FUERA?",
+          "cta": "siguenos",
+          "pulso": true
+        }
+      ]
+    }
+  ]
+}

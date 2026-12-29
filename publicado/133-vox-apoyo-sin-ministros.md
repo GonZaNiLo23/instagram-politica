@@ -15,7 +15,7 @@ Cuando apoyas un plan, ¿quieres mandar dentro o vigilar desde fuera?
 
 Fuentes: Constitución (La Moncloa) · Congreso · BOE · Última Hora, 2-11-2016 · Orain, 28-8-2016 · Infobae, 29-12 · EFE vía Infobae, 22-12 · Servimedia, 22-12
 Foto (Wikimedia Commons, recortada): Santiago Abascal, Gage Skidmore (CC BY-SA 2.0)
-Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0
+Música: "Hidden Agenda", Kevin MacLeod (incompetech.com) · CC BY 4.0
 
 #Investidura #Feijóo #Vox #Abascal #Congreso #España
 

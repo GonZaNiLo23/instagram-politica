@@ -1,0 +1,913 @@
+{
+  "palabras": [
+    {
+      "t": "Cincuenta",
+      "inicio": 0,
+      "fin": 0.48
+    },
+    {
+      "t": "y",
+      "inicio": 0.52,
+      "fin": 0.56
+    },
+    {
+      "t": "dos",
+      "inicio": 0.64,
+      "fin": 0.72
+    },
+    {
+      "t": "votos",
+      "inicio": 0.8,
+      "fin": 1.12
+    },
+    {
+      "t": "para",
+      "inicio": 1.2,
+      "fin": 1.28
+    },
+    {
+      "t": "Feijóo.",
+      "inicio": 1.36,
+      "fin": 2.04
+    },
+    {
+      "t": "¿Y",
+      "inicio": 2.24,
+      "fin": 2.32
+    },
+    {
+      "t": "ni",
+      "inicio": 2.4,
+      "fin": 2.48
+    },
+    {
+      "t": "un",
+      "inicio": 2.52,
+      "fin": 2.56
+    },
+    {
+      "t": "ministro?",
+      "inicio": 2.64,
+      "fin": 3.36
+    },
+    {
+      "t": "En",
+      "inicio": 3.6,
+      "fin": 3.68
+    },
+    {
+      "t": "la",
+      "inicio": 3.76,
+      "fin": 3.8
+    },
+    {
+      "t": "investidura",
+      "inicio": 3.84,
+      "fin": 4.4
+    },
+    {
+      "t": "se",
+      "inicio": 4.48,
+      "fin": 4.56
+    },
+    {
+      "t": "vota",
+      "inicio": 4.6,
+      "fin": 4.88
+    },
+    {
+      "t": "a",
+      "inicio": 4.96,
+      "fin": 5.04
+    },
+    {
+      "t": "un",
+      "inicio": 5.12,
+      "fin": 5.2
+    },
+    {
+      "t": "presidente.",
+      "inicio": 5.28,
+      "fin": 6.04
+    },
+    {
+      "t": "No",
+      "inicio": 6.16,
+      "fin": 6.24
+    },
+    {
+      "t": "se",
+      "inicio": 6.32,
+      "fin": 6.4
+    },
+    {
+      "t": "reparten",
+      "inicio": 6.48,
+      "fin": 6.88
+    },
+    {
+      "t": "ministerios.",
+      "inicio": 6.96,
+      "fin": 7.76
+    },
+    {
+      "t": "A",
+      "inicio": 7.92,
+      "fin": 8
+    },
+    {
+      "t": "los",
+      "inicio": 8.08,
+      "fin": 8.16
+    },
+    {
+      "t": "ministros",
+      "inicio": 8.24,
+      "fin": 8.72
+    },
+    {
+      "t": "los",
+      "inicio": 8.8,
+      "fin": 8.88
+    },
+    {
+      "t": "nombra",
+      "inicio": 8.96,
+      "fin": 9.2
+    },
+    {
+      "t": "el",
+      "inicio": 9.24,
+      "fin": 9.28
+    },
+    {
+      "t": "Rey…",
+      "inicio": 9.36,
+      "fin": 9.92
+    },
+    {
+      "t": "a",
+      "inicio": 9.96,
+      "fin": 10
+    },
+    {
+      "t": "propuesta",
+      "inicio": 10.08,
+      "fin": 10.64
+    },
+    {
+      "t": "de",
+      "inicio": 10.72,
+      "fin": 10.8
+    },
+    {
+      "t": "ese",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "t": "presidente.",
+      "inicio": 11.12,
+      "fin": 11.76
+    },
+    {
+      "t": "Vox",
+      "inicio": 12.24,
+      "fin": 12.56
+    },
+    {
+      "t": "y",
+      "inicio": 12.6,
+      "fin": 12.64
+    },
+    {
+      "t": "el",
+      "inicio": 12.68,
+      "fin": 12.72
+    },
+    {
+      "t": "PP",
+      "inicio": 12.8,
+      "fin": 13.12
+    },
+    {
+      "t": "suman",
+      "inicio": 13.28,
+      "fin": 13.6
+    },
+    {
+      "t": "ciento",
+      "inicio": 13.76,
+      "fin": 14
+    },
+    {
+      "t": "ochenta",
+      "inicio": 14.08,
+      "fin": 14.4
+    },
+    {
+      "t": "y",
+      "inicio": 14.44,
+      "fin": 14.48
+    },
+    {
+      "t": "cuatro.",
+      "inicio": 14.56,
+      "fin": 15
+    },
+    {
+      "t": "Para",
+      "inicio": 15.2,
+      "fin": 15.36
+    },
+    {
+      "t": "ser",
+      "inicio": 15.44,
+      "fin": 15.52
+    },
+    {
+      "t": "presidente",
+      "inicio": 15.6,
+      "fin": 16.08
+    },
+    {
+      "t": "a",
+      "inicio": 16.107,
+      "fin": 16.133
+    },
+    {
+      "t": "la",
+      "inicio": 16.16,
+      "fin": 16.2
+    },
+    {
+      "t": "primera",
+      "inicio": 16.24,
+      "fin": 16.56
+    },
+    {
+      "t": "bastan",
+      "inicio": 16.72,
+      "fin": 17.12
+    },
+    {
+      "t": "ciento",
+      "inicio": 17.2,
+      "fin": 17.52
+    },
+    {
+      "t": "setenta",
+      "inicio": 17.6,
+      "fin": 17.92
+    },
+    {
+      "t": "y",
+      "inicio": 17.96,
+      "fin": 18
+    },
+    {
+      "t": "seis.",
+      "inicio": 18.08,
+      "fin": 18.52
+    },
+    {
+      "t": "¿Apoyar",
+      "inicio": 18.8,
+      "fin": 19.2
+    },
+    {
+      "t": "desde",
+      "inicio": 19.28,
+      "fin": 19.44
+    },
+    {
+      "t": "fuera?",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "t": "Ya",
+      "inicio": 20.24,
+      "fin": 20.4
+    },
+    {
+      "t": "ha",
+      "inicio": 20.44,
+      "fin": 20.48
+    },
+    {
+      "t": "pasado.",
+      "inicio": 20.56,
+      "fin": 21.04
+    },
+    {
+      "t": "En",
+      "inicio": 21.36,
+      "fin": 21.44
+    },
+    {
+      "t": "dos",
+      "inicio": 21.52,
+      "fin": 21.6
+    },
+    {
+      "t": "mil",
+      "inicio": 21.68,
+      "fin": 21.76
+    },
+    {
+      "t": "dieciséis,",
+      "inicio": 21.84,
+      "fin": 22.48
+    },
+    {
+      "t": "Ciudadanos",
+      "inicio": 22.52,
+      "fin": 23.04
+    },
+    {
+      "t": "votó",
+      "inicio": 23.08,
+      "fin": 23.36
+    },
+    {
+      "t": "sí",
+      "inicio": 23.52,
+      "fin": 23.68
+    },
+    {
+      "t": "a",
+      "inicio": 23.72,
+      "fin": 23.76
+    },
+    {
+      "t": "Rajoy…",
+      "inicio": 23.84,
+      "fin": 24.56
+    },
+    {
+      "t": "y",
+      "inicio": 24.6,
+      "fin": 24.64
+    },
+    {
+      "t": "no",
+      "inicio": 24.8,
+      "fin": 24.88
+    },
+    {
+      "t": "entró",
+      "inicio": 24.96,
+      "fin": 25.2
+    },
+    {
+      "t": "en",
+      "inicio": 25.24,
+      "fin": 25.28
+    },
+    {
+      "t": "su",
+      "inicio": 25.36,
+      "fin": 25.44
+    },
+    {
+      "t": "Gobierno.",
+      "inicio": 25.6,
+      "fin": 26
+    },
+    {
+      "t": "Firmó",
+      "inicio": 26.32,
+      "fin": 26.613
+    },
+    {
+      "t": "un",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "t": "pacto",
+      "inicio": 26.8,
+      "fin": 27.04
+    },
+    {
+      "t": "de",
+      "inicio": 27.12,
+      "fin": 27.2
+    },
+    {
+      "t": "ciento",
+      "inicio": 27.28,
+      "fin": 27.52
+    },
+    {
+      "t": "cincuenta",
+      "inicio": 27.68,
+      "fin": 28.08
+    },
+    {
+      "t": "compromisos.",
+      "inicio": 28.16,
+      "fin": 29.12
+    },
+    {
+      "t": "La",
+      "inicio": 29.36,
+      "fin": 29.44
+    },
+    {
+      "t": "otra",
+      "inicio": 29.52,
+      "fin": 29.68
+    },
+    {
+      "t": "vía",
+      "inicio": 29.72,
+      "fin": 29.92
+    },
+    {
+      "t": "es",
+      "inicio": 30,
+      "fin": 30.08
+    },
+    {
+      "t": "la",
+      "inicio": 30.16,
+      "fin": 30.24
+    },
+    {
+      "t": "coalición:",
+      "inicio": 30.32,
+      "fin": 31.2
+    },
+    {
+      "t": "un",
+      "inicio": 31.24,
+      "fin": 31.28
+    },
+    {
+      "t": "gobierno",
+      "inicio": 31.36,
+      "fin": 31.76
+    },
+    {
+      "t": "compartido.",
+      "inicio": 31.84,
+      "fin": 32.48
+    },
+    {
+      "t": "En",
+      "inicio": 32.88,
+      "fin": 32.96
+    },
+    {
+      "t": "dos",
+      "inicio": 33.04,
+      "fin": 33.12
+    },
+    {
+      "t": "mil",
+      "inicio": 33.2,
+      "fin": 33.28
+    },
+    {
+      "t": "veinte,",
+      "inicio": 33.32,
+      "fin": 33.76
+    },
+    {
+      "t": "Unidas",
+      "inicio": 33.84,
+      "fin": 34.16
+    },
+    {
+      "t": "Podemos",
+      "inicio": 34.24,
+      "fin": 34.64
+    },
+    {
+      "t": "votó",
+      "inicio": 34.693,
+      "fin": 34.88
+    },
+    {
+      "t": "a",
+      "inicio": 34.92,
+      "fin": 34.96
+    },
+    {
+      "t": "Sánchez",
+      "inicio": 35.04,
+      "fin": 35.44
+    },
+    {
+      "t": "y",
+      "inicio": 35.6,
+      "fin": 35.68
+    },
+    {
+      "t": "sí",
+      "inicio": 35.76,
+      "fin": 35.92
+    },
+    {
+      "t": "entró.",
+      "inicio": 36,
+      "fin": 36.4
+    },
+    {
+      "t": "Pablo",
+      "inicio": 36.72,
+      "fin": 36.96
+    },
+    {
+      "t": "Iglesias",
+      "inicio": 37,
+      "fin": 37.44
+    },
+    {
+      "t": "fue",
+      "inicio": 37.52,
+      "fin": 37.6
+    },
+    {
+      "t": "vicepresidente.",
+      "inicio": 37.68,
+      "fin": 38.76
+    },
+    {
+      "t": "¿Y",
+      "inicio": 38.96,
+      "fin": 39.04
+    },
+    {
+      "t": "Vox?",
+      "inicio": 39.12,
+      "fin": 39.64
+    },
+    {
+      "t": "Abascal",
+      "inicio": 39.84,
+      "fin": 40.24
+    },
+    {
+      "t": "puso",
+      "inicio": 40.32,
+      "fin": 40.56
+    },
+    {
+      "t": "el",
+      "inicio": 40.6,
+      "fin": 40.64
+    },
+    {
+      "t": "orden:",
+      "inicio": 40.72,
+      "fin": 41.28
+    },
+    {
+      "t": "primero,",
+      "inicio": 41.4,
+      "fin": 41.84
+    },
+    {
+      "t": "pactar",
+      "inicio": 41.88,
+      "fin": 42.16
+    },
+    {
+      "t": "el",
+      "inicio": 42.24,
+      "fin": 42.32
+    },
+    {
+      "t": "programa.",
+      "inicio": 42.4,
+      "fin": 42.88
+    },
+    {
+      "t": "Después,",
+      "inicio": 43.12,
+      "fin": 43.76
+    },
+    {
+      "t": "decidir",
+      "inicio": 43.84,
+      "fin": 44.24
+    },
+    {
+      "t": "si",
+      "inicio": 44.32,
+      "fin": 44.4
+    },
+    {
+      "t": "entran",
+      "inicio": 44.48,
+      "fin": 44.8
+    },
+    {
+      "t": "o",
+      "inicio": 44.84,
+      "fin": 44.88
+    },
+    {
+      "t": "no.",
+      "inicio": 44.96,
+      "fin": 45.12
+    },
+    {
+      "t": "Y",
+      "inicio": 45.52,
+      "fin": 45.6
+    },
+    {
+      "t": "ojo:",
+      "inicio": 45.68,
+      "fin": 46.24
+    },
+    {
+      "t": "aunque",
+      "inicio": 46.28,
+      "fin": 46.56
+    },
+    {
+      "t": "haya",
+      "inicio": 46.64,
+      "fin": 46.8
+    },
+    {
+      "t": "coalición,",
+      "inicio": 46.92,
+      "fin": 47.52
+    },
+    {
+      "t": "a",
+      "inicio": 47.56,
+      "fin": 47.6
+    },
+    {
+      "t": "cada",
+      "inicio": 47.68,
+      "fin": 47.84
+    },
+    {
+      "t": "ministro",
+      "inicio": 47.92,
+      "fin": 48.32
+    },
+    {
+      "t": "lo",
+      "inicio": 48.4,
+      "fin": 48.48
+    },
+    {
+      "t": "propone",
+      "inicio": 48.6,
+      "fin": 48.8
+    },
+    {
+      "t": "el",
+      "inicio": 48.88,
+      "fin": 48.96
+    },
+    {
+      "t": "presidente.",
+      "inicio": 49.08,
+      "fin": 49.68
+    },
+    {
+      "t": "Y",
+      "inicio": 49.92,
+      "fin": 50
+    },
+    {
+      "t": "también",
+      "inicio": 50.08,
+      "fin": 50.4
+    },
+    {
+      "t": "puede",
+      "inicio": 50.48,
+      "fin": 50.72
+    },
+    {
+      "t": "proponer",
+      "inicio": 50.8,
+      "fin": 51.12
+    },
+    {
+      "t": "que",
+      "inicio": 51.2,
+      "fin": 51.28
+    },
+    {
+      "t": "salga.",
+      "inicio": 51.4,
+      "fin": 51.68
+    },
+    {
+      "t": "Sin",
+      "inicio": 52,
+      "fin": 52.16
+    },
+    {
+      "t": "repetir",
+      "inicio": 52.24,
+      "fin": 52.64
+    },
+    {
+      "t": "la",
+      "inicio": 52.68,
+      "fin": 52.72
+    },
+    {
+      "t": "investidura.",
+      "inicio": 52.8,
+      "fin": 53.64
+    },
+    {
+      "t": "Fuera",
+      "inicio": 53.84,
+      "fin": 54.08
+    },
+    {
+      "t": "del",
+      "inicio": 54.12,
+      "fin": 54.16
+    },
+    {
+      "t": "Gobierno,",
+      "inicio": 54.24,
+      "fin": 54.88
+    },
+    {
+      "t": "Vox",
+      "inicio": 54.92,
+      "fin": 55.2
+    },
+    {
+      "t": "seguiría",
+      "inicio": 55.36,
+      "fin": 55.76
+    },
+    {
+      "t": "teniendo",
+      "inicio": 55.84,
+      "fin": 56.16
+    },
+    {
+      "t": "sus",
+      "inicio": 56.24,
+      "fin": 56.32
+    },
+    {
+      "t": "votos.",
+      "inicio": 56.4,
+      "fin": 56.96
+    },
+    {
+      "t": "Y",
+      "inicio": 57,
+      "fin": 57.04
+    },
+    {
+      "t": "el",
+      "inicio": 57.08,
+      "fin": 57.12
+    },
+    {
+      "t": "PP,",
+      "inicio": 57.2,
+      "fin": 57.68
+    },
+    {
+      "t": "sin",
+      "inicio": 57.76,
+      "fin": 57.84
+    },
+    {
+      "t": "mayoría",
+      "inicio": 57.92,
+      "fin": 58.24
+    },
+    {
+      "t": "absoluta,",
+      "inicio": 58.32,
+      "fin": 59.04
+    },
+    {
+      "t": "tendría",
+      "inicio": 59.093,
+      "fin": 59.36
+    },
+    {
+      "t": "que",
+      "inicio": 59.44,
+      "fin": 59.52
+    },
+    {
+      "t": "buscar",
+      "inicio": 59.68,
+      "fin": 59.84
+    },
+    {
+      "t": "apoyos",
+      "inicio": 59.92,
+      "fin": 60.24
+    },
+    {
+      "t": "para",
+      "inicio": 60.32,
+      "fin": 60.48
+    },
+    {
+      "t": "sus",
+      "inicio": 60.56,
+      "fin": 60.64
+    },
+    {
+      "t": "leyes.",
+      "inicio": 60.72,
+      "fin": 61.12
+    },
+    {
+      "t": "Cuando",
+      "inicio": 61.52,
+      "fin": 61.68
+    },
+    {
+      "t": "apoyas",
+      "inicio": 61.76,
+      "fin": 62.08
+    },
+    {
+      "t": "un",
+      "inicio": 62.16,
+      "fin": 62.24
+    },
+    {
+      "t": "plan,",
+      "inicio": 62.36,
+      "fin": 62.72
+    },
+    {
+      "t": "¿quieres",
+      "inicio": 62.773,
+      "fin": 63.04
+    },
+    {
+      "t": "mandar",
+      "inicio": 63.12,
+      "fin": 63.36
+    },
+    {
+      "t": "dentro",
+      "inicio": 63.44,
+      "fin": 63.76
+    },
+    {
+      "t": "o",
+      "inicio": 64,
+      "fin": 64.08
+    },
+    {
+      "t": "vigilar",
+      "inicio": 64.16,
+      "fin": 64.48
+    },
+    {
+      "t": "desde",
+      "inicio": 64.56,
+      "fin": 64.8
+    },
+    {
+      "t": "fuera?",
+      "inicio": 64.88,
+      "fin": 65.52
+    },
+    {
+      "t": "Síguenos",
+      "inicio": 65.56,
+      "fin": 66
+    },
+    {
+      "t": "para",
+      "inicio": 66.08,
+      "fin": 66.16
+    },
+    {
+      "t": "estar",
+      "inicio": 66.28,
+      "fin": 66.4
+    },
+    {
+      "t": "informado.",
+      "inicio": 66.56,
+      "fin": 67.2
+    }
+  ],
+  "duracion": 67.160816,
+  "provisional": false,
+  "motor": "elevenlabs",
+  "voz": "7xK0jqLEWCrIBJ8ymBJi"
+}
