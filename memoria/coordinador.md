@@ -155,3 +155,4 @@
 - [nube, 2026-12-28] Rutina claude.ai: red igual (403). Informe y salida, sin subagentes. 29-12 para produccion.yml.
 - 2026-12-28 produccion.yml: 132 en ~40 min (buscador con vigencia de 131→guion→literales con python→vídeo v1 CAMBIOS→v2 10/10); medir-tokens.js falla en la nube, no reintentar; pedir en el encargo del vídeo crédito visible en cada foto CC.
 - 2026-12-28: si hoy y mañana ya están en cola (mirar cola + release "listos"), no encargar nada; basta una búsqueda de novedades de la pieza del día.
+- [nube, 2026-12-29] Rutina claude.ai: red igual (403). El main local del contenedor venía divergido: `git fetch && git checkout -B main origin/main` antes de nada. Informe y salida sin subagentes. 30-12 para produccion.yml.
