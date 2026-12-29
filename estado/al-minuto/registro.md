@@ -672,3 +672,7 @@
 - 2026-12-29 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:28Z con 0 candidatos); sin publicación.
 - 2026-12-29 10:00 (Madrid): sin candidatos (radar 09:28Z, 0 detectados); sin publicación
 - 2026-12-29 11:26 UTC (publicación 12:00 Madrid): sin candidatos (radar generado 11:27Z con 0 candidatos); sin publicación.
+- 2026-12-29 13:26 UTC (publicación 14:00 Madrid, radar generado 13:28Z) · 5 · @vox_es (ig-17964786663291309, viral 355,3) · publicado am20261229-1326-abascal-vota-feijoo (tramo 0–25,42 s).
+- 2026-12-29 13:26 UTC · 3 · @vox_es (ig-18190101682426499, Cuba) · descartado: una pieza por hora; menor relevancia/viral (131,7).
+- 2026-12-29 13:26 UTC · 2 · @vox_es (ig-17922575925468770, Cuba) · descartado: viral 26, menor relevancia.
+- 2026-12-29 13:26 UTC · 2 · @vox_es (ig-18123854419798087, investidura/cargos) · descartado: viral 8, mismo tema que el publicado.
