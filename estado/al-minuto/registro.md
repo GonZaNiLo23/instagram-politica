@@ -676,3 +676,4 @@
 - 2026-12-29 13:26 UTC · 3 · @vox_es (ig-18190101682426499, Cuba) · descartado: una pieza por hora; menor relevancia/viral (131,7).
 - 2026-12-29 13:26 UTC · 2 · @vox_es (ig-17922575925468770, Cuba) · descartado: viral 26, menor relevancia.
 - 2026-12-29 13:26 UTC · 2 · @vox_es (ig-18123854419798087, investidura/cargos) · descartado: viral 8, mismo tema que el publicado.
+- 2026-12-29 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:28Z con 0 candidatos); sin publicación.
