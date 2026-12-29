@@ -678,3 +678,4 @@
 - 2026-12-29 13:26 UTC · 2 · @vox_es (ig-18123854419798087, investidura/cargos) · descartado: viral 8, mismo tema que el publicado.
 - 2026-12-29 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:28Z con 0 candidatos); sin publicación.
 - 2026-12-29 17:26 UTC (publicación 18:00 Madrid, radar generado 17:28Z) · 2 · @psoe (ig-17889074958528080, 78 s, viral 125,3) · descartado: declaración partidista tras reunirse con el Rey; el único hecho (voto en contra de la investidura) va envuelto en consignas ('menos democracia', 'Partido de Bots') sin frase corta aislable que no amplifique acusaciones sin pruebas. Sin publicación.
+- 2026-12-29 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:28Z con 0 candidatos); sin publicación.
