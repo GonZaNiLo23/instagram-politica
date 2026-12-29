@@ -329,3 +329,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 
 **2026-12-29 (rutina claude.ai, 03:05):** red igual (403); 29-12 cubierto (132, 19:00); 30-12 para produccion.yml. Próximo número libre: 133.
 | 133 | vox-apoyo-sin-ministros | ⚙️ Cómo funciona · Actualidad | Reel 69 s | en cola 2026-12-30 19:00 | 1 | 2 | 2026-12-30 19:00 | v2 APROBADO 10/10 |
+
+**2026-12-29 (produccion.yml):** 29-12 cubierto (132); 30-12 cubierto (133 v2, 19:00; recomprobar Vox el 30 antes de las 17:00). Próximo número libre: 134.
