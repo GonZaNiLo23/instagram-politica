@@ -343,3 +343,5 @@
 - 2026-12-27T18:01:01.426Z · 130-indulto-garcia-ortiz: TikTok en la bandeja de borradores (falta publicarlo desde la app)
 - 2026-12-28T18:02:32.725Z · 131-feijoo-sin-vox-abstencion v2: PUBLICADA en Instagram https://www.instagram.com/reel/DhgGWAzt1JJ/
 - 2026-12-28T18:02:36.814Z · 131-feijoo-sin-vox-abstencion: TikTok en la bandeja de borradores (falta publicarlo desde la app)
+- 2026-12-29T14:01:26.362Z · am20261229-1326-abascal-vota-feijoo v1: PUBLICADA en Instagram https://www.instagram.com/reel/DhiPkqbyBKt/
+- 2026-12-29T14:01:30.124Z · am20261229-1326-abascal-vota-feijoo: TikTok en la bandeja de borradores (falta publicarlo desde la app)
