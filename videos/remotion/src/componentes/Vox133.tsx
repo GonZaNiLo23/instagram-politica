@@ -98,7 +98,7 @@ export const Hemi133: React.FC<{modo: Modo; en?: number; etiqueta?: string}> = (
         } else if (modo === 'fuera') {
           if (i < 132) fill = t > en ? C.mostaza : C.piedra;
           if (i >= 132 && i < 184) {
-            if (t > en) { fill = C.crema; stroke = C.turquesa; r = 7; } else { fill = C.turquesa; r = 9 + 2 * Math.max(0, Math.sin(t * 5 - i * 0.12)); }
+            fill = C.turquesa; r = 9 + 2 * Math.max(0, Math.sin(t * 5 - i * 0.12));
           }
         }
         return <circle key={i} cx={p.x} cy={p.y} r={r} fill={fill} stroke={stroke} strokeWidth={4} />;
@@ -108,6 +108,16 @@ export const Hemi133: React.FC<{modo: Modo; en?: number; etiqueta?: string}> = (
           <line x1={CX + 150 * Math.cos(a176)} y1={CY - 150 * Math.sin(a176)} x2={CX + (150 + 235 * linea) * Math.cos(a176)} y2={CY - (150 + 235 * linea) * Math.sin(a176)} stroke={C.tinta} strokeWidth={9} strokeDasharray="20 10" />
           <rect x={CX - 52} y={CY - 150} width={104} height={58} rx={10} fill={C.tinta} />
           <T x={CX} y={CY - 107} s={42} c={C.crema}>176</T>
+        </g>
+      ) : null}
+      {modo === 'dosmil20' ? (
+        <g>
+          <circle cx={222} cy={1140} r={16} fill={C.mostaza} />
+          <T x={250} y={1155} a="start">PSOE</T>
+          <g opacity={eo(t, en, en + 0.3)}>
+            <circle cx={440} cy={1140} r={16} fill={C.turquesa} />
+            <T x={468} y={1155} a="start">UNIDAS PODEMOS</T>
+          </g>
         </g>
       ) : null}
       {etiqueta ? (
@@ -264,7 +274,7 @@ export const Pacto133: React.FC<{en: number}> = ({en}) => {
   if (t < en) return null;
   const k = eo(t, en, en + 0.35);
   return lienzo(
-    <g transform={`translate(${CX} ${990 - (1 - k) * 60 + 5 * Math.sin(t * 4)}) rotate(-4) scale(${k})`}>
+    <g transform={`translate(${CX} ${870 - (1 - k) * 60 + 5 * Math.sin(t * 4)}) rotate(-4) scale(${k})`}>
       <rect x={-95} y={-105} width={190} height={215} rx={14} fill="#FFFFFF" stroke={C.tinta} strokeWidth={8} />
       <T x={0} y={-35} s={66}>150</T>
       {[0, 1, 2].map((i) => <rect key={i} x={-65} y={0 + i * 33} width={130 * eo(t, en + 0.4 + i * 0.35, en + 0.75 + i * 0.35)} height={12} rx={6} fill={C.piedra} />)}

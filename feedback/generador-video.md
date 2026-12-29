@@ -3,7 +3,7 @@
 Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 
 ## Resumen de reglas activas (léelo siempre; la entrada completa, con ejemplo, está debajo)
-0. **Componentes nuevos (127-v1)**: usa solo colores que existan en `tema.ts` (las aspas son `C.teja`; `C.coral` no existe y el trazo no se pinta); lo que anima el gráfico no contradice la frase que suena ("no hay cuenta atrás" = reloj parado); el texto cabe dentro de su caja (129-v1: el borde de la tarjeta tacha "mínimo UE"; una curva de "PRECIO" sin datos necesita "Esquema ilustrativo"). (130-v1: el tramo "1 MES" se rellena entero y parece cumplido; "PARCIAL" baja a 32 px al abrirse la puerta: el texto no se escala con la forma animada; punto en bucle que parece un marcador de fecha.) (131-v1: la ficha de "abstención" acaba sobre el plato "NO": un elemento animado no puede caer donde signifique lo contrario de la frase.)
+0. **Componentes nuevos (127-v1)**: (133-v1: los 52 puntos de Vox se vacían bajo "CONSERVA 52 VOTOS": un cambio de relleno no puede decir lo contrario del rótulo; la tarjeta "150" tapa la etiqueta "2016".) usa solo colores que existan en `tema.ts` (las aspas son `C.teja`; `C.coral` no existe y el trazo no se pinta); lo que anima el gráfico no contradice la frase que suena ("no hay cuenta atrás" = reloj parado); el texto cabe dentro de su caja (129-v1: el borde de la tarjeta tacha "mínimo UE"; una curva de "PRECIO" sin datos necesita "Esquema ilustrativo"). (130-v1: el tramo "1 MES" se rellena entero y parece cumplido; "PARCIAL" baja a 32 px al abrirse la puerta: el texto no se escala con la forma animada; punto en bucle que parece un marcador de fecha.) (131-v1: la ficha de "abstención" acaba sobre el plato "NO": un elemento animado no puede caer donde signifique lo contrario de la frase.)
 1. **Literal del guion**: rótulos, notas, nombres, iniciales y atribuciones, carácter a carácter. Si no cabe, se pide una versión corta; no se recorta ni se añade nada, tampoco cifras o notas "de ayuda": si algo del guion no se entiende, decláralo al coordinador. (4 ocurrencias: 004 ×2, 002, 010 sigla "DNI" en icono; compruébala la primera.)
 2. **Fundidos sin texto sobre texto**: la escena nueva espera a que salga la anterior (o entra con `en` ≥ 1 s).
 3. **Retratos**: mismo duotono, mismo recorte (≈ 55 % del círculo) y fotos de años y gestos parecidos.
@@ -24,6 +24,11 @@ Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 15. **Orden y tamaño**: elementos que enumeran (pastillas, hitos) en el orden en que los dice la voz, cada uno ≤ 0,2 s de su palabra; iconos que cuentan la idea ≥ 240 px (llaves ≥ escala 1,1), no 70–140 px (005-v1, bloque 4c).
 
 ## Reglas activas
+
+### 2026-12-29 · 133-v1 · El dibujo dice lo contrario del rótulo
+- Problema: en el modo "fuera" los 52 puntos de Vox pasan a huecos mientras se lee "CONSERVA 52 VOTOS"; la tarjeta "150" tapa "2016".
+- Regla: lo que "se conserva" no cambia de relleno; comprobar en reposo que ninguna tarjeta tapa etiquetas. Cumplir la columna Visual del guion.
+- Ocurrencias: 1 (ver regla 0).
 ### 2026-12-28 · 132-cuentas-2023-cuarta-prorroga (v1, voz real) · revisor-video
 - Problema: foto de fondo CC BY-SA sin crédito (20,5–31,7 s); etiqueta SVG en x≈15; sello sobre el texto de la carpeta.
 - Regla para el futuro: cada `foto` o fondo de tercero tiene su línea de crédito en la misma escena; etiquetas SVG dentro de x 60–960; los sellos van bajo el texto.
