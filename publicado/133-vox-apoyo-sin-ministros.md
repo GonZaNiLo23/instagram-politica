@@ -9,11 +9,11 @@ PP (132) y Vox (52) suman 184 escaños; con los 2 de UPN-PP, 186. A la primera b
 
 Hay dos caminos con precedente. En 2016, Ciudadanos firmó 150 compromisos con el PP, votó sí a Rajoy y no entró en su Gobierno. En 2020, Unidas Podemos apoyó a Sánchez y sí entró: Pablo Iglesias fue vicepresidente.
 
-A 29-12, antes de ver al Rey, Vox no había aclarado si entrará. El 22-12 explicó que primero quiere pactar el programa y que de ese acuerdo dependerá la fórmula.
+El 22-12, Abascal explicó el orden: primero, el acuerdo programático con el PP; después, según su fortaleza y su alcance, decidir entre apoyar solo la investidura o entrar en un Gobierno de coalición. En la mañana del 29-12, antes de la audiencia con el Rey, Vox no había aclarado si entrará.
 
 Cuando apoyas un plan, ¿quieres mandar dentro o vigilar desde fuera?
 
-Fuentes: Constitución (La Moncloa) · Congreso · BOE · Última Hora, 2-11-2016 · Orain, 28-8-2016 · Infobae, 29-12 · EFE vía Infobae, 22-12
+Fuentes: Constitución (La Moncloa) · Congreso · BOE · Última Hora, 2-11-2016 · Orain, 28-8-2016 · Infobae, 29-12 · EFE vía Infobae, 22-12 · Servimedia, 22-12
 Foto (Wikimedia Commons, recortada): Santiago Abascal, Gage Skidmore (CC BY-SA 2.0)
 Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0
 
