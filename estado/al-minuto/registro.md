@@ -670,3 +670,4 @@
 - 2026-12-28 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:34Z con 0 candidatos); sin publicación.
 - 2026-12-28 19:26 UTC (publicación 20:00 Madrid, radar generado 19:27Z) · 2 · @nngg_es (ig-18189396115425071, 27,7 s, viral 2028,6) · descartado: consigna 'Cuba será libre' sin declaración inteligible (única frase transcrita: 'Por favor, departe.'), sin contexto ni hecho noticioso. Sin publicación.
 - 2026-12-29 07:26 UTC (publicación 08:00 Madrid): sin candidatos (radar generado 07:28Z con 0 candidatos); sin publicación.
+- 2026-12-29 10:00 (Madrid): sin candidatos (radar 09:28Z, 0 detectados); sin publicación
