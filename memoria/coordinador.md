@@ -157,3 +157,4 @@
 - 2026-12-28: si hoy y mañana ya están en cola (mirar cola + release "listos"), no encargar nada; basta una búsqueda de novedades de la pieza del día.
 - [nube, 2026-12-29] Rutina claude.ai: red igual (403). El main local del contenedor venía divergido: `git fetch && git checkout -B main origin/main` antes de nada. Informe y salida sin subagentes. 30-12 para produccion.yml.
 - [actualidad] Con una comparecencia o anuncio el mismo día, redacta el guion para que aguante pase lo que pase ("primero pactar, después decidir") y encola ya; esperar la noticia costó horas sin cambiar nada. (2026-12-29)
+- [2ª pasada] Antes de nada, mira si ya hay informe de producción de hoy y la cola: si los dos huecos están cubiertos, solo recomprueba las pendientes (2 búsquedas), sin subagentes. (2026-12-29)

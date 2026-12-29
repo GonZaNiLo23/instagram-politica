@@ -15,3 +15,9 @@
 
 ## Publicación
 - 131 publicada en IG el 28-12 19:02 según registro-publicacion.md.
+
+## Segunda pasada de produccion.yml (29-12, 11:23)
+- 29-12 y 30-12 ya cubiertos (132 y 133, 19:00): no se encarga nada.
+- 132: la búsqueda no muestra novedad sobre la prórroga que obligue a vetar.
+- 133: Abascal ha comunicado al Rey que los 52 diputados de Vox apoyarán a Feijóo (El Español, 29-12, 11:17); sobre entrar en el Gobierno no aparece declaración. Rige el literal actual; no se toca el vídeo.
+- Sigue pendiente: recomprobar la 133 el 30-12 antes de las 17:00.
