@@ -1,0 +1,110 @@
+{
+  "plantilla": "alminuto",
+  "duracion": 28.92,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 25.42,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "clip",
+          "src": "clip.mp4",
+          "fundidoFin": 25.42,
+          "zoom": [
+            1,
+            1.03
+          ],
+          "dur": 25.42
+        },
+        {
+          "tipo": "titularAM",
+          "texto": "ABASCAL: VOX VOTARÁ A FAVOR DE FEIJÓO",
+          "fecha": "29 DIC",
+          "credito": "Vídeo: @vox_es"
+        },
+        {
+          "tipo": "citas",
+          "lineas": [
+            {
+              "inicio": 0,
+              "fin": 3.6,
+              "texto": "Buenos días, he comunicado al Rey"
+            },
+            {
+              "inicio": 3.6,
+              "fin": 5.7,
+              "texto": "que estamos absolutamente comprometidos"
+            },
+            {
+              "inicio": 5.7,
+              "fin": 6.8,
+              "texto": "con el mandato de las urnas"
+            },
+            {
+              "inicio": 6.8,
+              "fin": 10.2,
+              "texto": "y que por lo tanto Vox y sus 52 diputados"
+            },
+            {
+              "inicio": 10.2,
+              "fin": 12.48,
+              "texto": "votarán a favor de la investidura"
+            },
+            {
+              "inicio": 12.48,
+              "fin": 14.8,
+              "texto": "del señor Alberto Núñez Feijóo."
+            },
+            {
+              "inicio": 14.8,
+              "fin": 16.5,
+              "texto": "España ha votado para que Sánchez"
+            },
+            {
+              "inicio": 16.5,
+              "fin": 18.28,
+              "texto": "salga de la Moncloa"
+            },
+            {
+              "inicio": 18.28,
+              "fin": 21.8,
+              "texto": "y nosotros cumpliremos ese mandato"
+            },
+            {
+              "inicio": 21.8,
+              "fin": 23.7,
+              "texto": "sin ningún tipo de reticencia"
+            },
+            {
+              "inicio": 23.7,
+              "fin": 25.42,
+              "texto": "y sin ningún tipo de dilación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 25.42,
+      "fin": 28.92,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "Vox votará a favor de la investidura de Feijóo",
+          "guardaEn": 0.1
+        }
+      ]
+    }
+  ],
+  "sinVoz": true,
+  "id": "am20261229-1326-abascal-vota-feijoo",
+  "audio": null,
+  "provisional": false,
+  "avisoProvisional": false,
+  "palabras": []
+}
