@@ -22,3 +22,8 @@
 - 133 rechecada: el 29-12 Abascal confirmó el voto a favor y la entrada en el Gobierno sigue "en duda" (Infobae): no se veta.
 - 134, a recomprobar el 31-12: fechas 12 y 13 de enero (la del voto del 13 sale de Infobae y Demócrata, no de fuente oficial) y 186 apoyos.
 - A medias: nada.
+
+## GitHub Actions, 2ª pasada (30-12, ~09:00)
+- Sin producción nueva: 133 v2 (30-12 19:00) y 134 v2 (31-12 19:00) siguen "pendiente" en la cola y con su mp4 en el release "listos". A medias: nada.
+- Vigencia (2 búsquedas, prensa): Vox mantiene el voto a Feijóo; la coalición se negocia, sin pacto ni reparto cerrado; pleno el 12 y 13 de enero (catnoticias, El Cotidiano). No se veta ninguna.
+- Siguiente hueco sin cubrir: 01-01 19:00 (pieza 135).
