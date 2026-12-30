@@ -164,3 +164,5 @@
 - [132] Componente propio + 2 fotos: comprobar no avisa de crédito ausente (grep de autor de cada foto en escenas.json) ni de etiquetas SVG pegadas a x=0; hoja fps=1/1.5 8x3 + tira del gancho + 7 fotogramas bastan. (132, 2026-12-28)
 - [133] Componente propio de hemiciclo: leer el .tsx (rellenos por modo) y contrastar con la columna Visual del guion; 2 hstack de 8 frames + hoja fps=1/1.5 bastan. (133, 2026-12-29)
 - [vueltas] Regresión sin mirar: `ffmpeg -i v1 -i v2 -lavfi ssim=stats_file=...` y agrupar los fotogramas con All<0.995 da los tramos cambiados; `-vn -f md5` confirma audio idéntico. (133, 2026-12-29)
+- [134] Abre las fotos de `imagenes/` en franjas/recortes: pueden venir ya retocadas (bandera pixelada en el jpg). Componente propio: hoja fps=1/1.5 + 4 tiras de 4 + portada bastan; BORDE en escenas con foto = falso. (134, 2026-12-30)
+- [vueltas] Regresión sin mirar: `ffmpeg -i v1 -i v2 -lavfi ssim=stats_file=ssim.txt -f null -` y listar los fotogramas con All < 0.97 da los tramos cambiados. (134, 2026-12-30)

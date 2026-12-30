@@ -13,7 +13,7 @@ Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 7. **Tiempo de lectura**: ≥ 1 s por cada 3 palabras de rótulo; si la voz es más corta, el rótulo entra antes; incluye notas con dato (128-v1: ficha "PROPUESTA 3-OCT" visible 0,4 s porque la foto la sustituye; resta la hora de salida a la de entrada; 022-v1: 12 palabras en 1,2 s; 016-v1: foto F2 de 1,3 s y rótulo de 5 palabras + nota en 1,5 s); recalcúlalo tras reanclar a una voz nueva (006-v2: 6 palabras en 1,7 s; 023-v1: rótulo + subrótulo de 11 palabras en 2,0 s: con rótulos + subrótulo, suma las palabras de los dos y empieza antes o pide pausa de voz).
 8. **Cierre**: toda frase hablada (CTA incluido) tiene texto en pantalla; el pin es 📌. Nunca entregar con `--aviso` una versión con voz real.
 9. **Iconos**: candados y tachados al lado o debajo del icono, nunca encima; si un icono no se reconoce solo, lleva etiqueta de 64 px. Con línea de tiempo + icono + subtítulo, ≥ 40 px de aire y sin etiquetas escalonadas.
-10. **Rótulos ≥ 64 px; toda foto con licencia CC lleva crédito en pantalla, también las de fondo** (132-v1: hemiciclo sin crédito; etiqueta de silla en x≈15 y sello "NO PUEDE" sobre "PROYECTO 2027": margen ≥ 60 px a ambos lados); pies y notas ≥ 36 px (131-v1: pies con dato a 28–30 px, ilegibles); sobre foto o mapa, pastilla tinta con texto crema.
+10. **Rótulos ≥ 64 px; toda foto con licencia CC lleva crédito en pantalla, también las de fondo** (134-v1: nunca pixelar la bandera ni símbolos del Estado; "evitar" algo en una foto = reencuadrar para dejarlo fuera, sin mosaico) (132-v1: hemiciclo sin crédito; etiqueta de silla en x≈15 y sello "NO PUEDE" sobre "PROYECTO 2027": margen ≥ 60 px a ambos lados); pies y notas ≥ 36 px (131-v1: pies con dato a 28–30 px, ilegibles); sobre foto o mapa, pastilla tinta con texto crema.
 11. **Contadores**: la etiqueta cambia en el mismo fotograma en que empieza la cuenta; nunca una cifra intermedia con la etiqueta de un dato oficial ni sin etiqueta (023-v1: "REGIONAL" 1,3 s después de empezar la cuenta de 600+).
 12. **Pantalla partida**: un icono y un rótulo por mitad, con línea divisoria.
 13. **Cifras**: separador de miles bien pegado (compruébalo ampliado); titulares de cierre en ≤ 3 líneas y con ≥ 40 px antes de la pregunta.
@@ -25,6 +25,10 @@ Léelo antes de producir cada vídeo. Las reglas más recientes van arriba.
 
 ## Reglas activas
 
+### 2026-12-30 · 134-investidura-12-13-enero (v1) · revisor-video
+- Problema: el guion pedía evitar la bandera del estrado y se entregó pixelada; parece censura.
+- Regla: lo que haya que evitar se deja fuera del encuadre (objectPosition/recorte); nunca se pixelan banderas ni símbolos.
+- Ocurrencias: 1 (ver regla 10).
 ### 2026-12-29 · 133-v1 · El dibujo dice lo contrario del rótulo
 - Problema: en el modo "fuera" los 52 puntos de Vox pasan a huecos mientras se lee "CONSERVA 52 VOTOS"; la tarjeta "150" tapa "2016".
 - Regla: lo que "se conserva" no cambia de relleno; comprobar en reposo que ninguna tarjeta tapa etiquetas. Cumplir la columna Visual del guion.

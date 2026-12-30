@@ -16,3 +16,9 @@
 
 ## Publicación
 - 132 publicada en IG el 29-12 a las 19:03, y el Al minuto de Abascal el 29-12 a las 15:01 (registro-publicacion.md). Sin errores.
+
+## GitHub Actions (mañana del 30-12)
+- En cola: 133 v2 (30-12 19:00) y **134-investidura-12-13-enero v2** (31-12 19:00; guion aprobado con literales, vídeo APROBADO 9/10).
+- 133 rechecada: el 29-12 Abascal confirmó el voto a favor y la entrada en el Gobierno sigue "en duda" (Infobae): no se veta.
+- 134, a recomprobar el 31-12: fechas 12 y 13 de enero (la del voto del 13 sale de Infobae y Demócrata, no de fuente oficial) y 186 apoyos.
+- A medias: nada.

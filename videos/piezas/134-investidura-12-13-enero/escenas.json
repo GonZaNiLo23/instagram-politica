@@ -1,0 +1,387 @@
+{
+  "plantilla": "estandar",
+  "duracion": 68.33,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto134",
+            "src": "imagenes/F1.jpg",
+            "origen": "50% 14%",
+            "z0": 1.14,
+            "z1": 1.14,
+            "dur": 3
+          },
+          {
+            "tipo": "gancho134",
+            "y": 720
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo · European People's Party · CC BY 2.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.26,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto134",
+          "src": "imagenes/F1.jpg",
+          "origen": "50% 14%",
+          "z0": 1.08,
+          "z1": 1.26,
+          "dur": 5.26
+        },
+        {
+          "tipo": "gancho134",
+          "y": 700
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · European People's Party · CC BY 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 5.26,
+      "fin": 8.38,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PP y UPN 134 + Vox 52",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "ficha134",
+          "texto": "Anunciados",
+          "y": 540,
+          "en": 0.3,
+          "ancho": 460
+        },
+        {
+          "tipo": "hemi134",
+          "modo": "contorno",
+          "cy": 1080,
+          "marca": 1.92
+        }
+      ]
+    },
+    {
+      "inicio": 8.38,
+      "fin": 11.5,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto134",
+          "src": "imagenes/F1.jpg",
+          "origen": "50% 14%",
+          "z0": 1.26,
+          "z1": 1.12,
+          "dur": 3.12,
+          "velo": 700
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "29-12: candidato, no presidente",
+          "y": 860,
+          "en": 0.05,
+          "tamano": 72,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "ficha134",
+          "texto": "CANDIDATO",
+          "y": 1100,
+          "en": 1.08
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · European People's Party · CC BY 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 11.5,
+      "fin": 15.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Investidura: 12 y 13 enero",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendario134",
+          "marca": 1.64
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Fecha fijada por la presidenta del Congreso"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 15.02,
+      "fin": 22.06,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "12: programa, sin límite",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.79
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Grupos: 30 minutos",
+          "y": 345,
+          "en": 3.84,
+          "tamano": 64
+        },
+        {
+          "tipo": "franja134",
+          "dur": 7.04
+        },
+        {
+          "tipo": "reloj134",
+          "cambio": 3.84
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY‑SA 2.0"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 22.06,
+      "fin": 31.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "13: últimos grupos y votación",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 5.79
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "176: nombrado",
+          "y": 345,
+          "en": 5.84,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi134",
+          "modo": "vota",
+          "cy": 950,
+          "en": 1.84,
+          "marca": 1.84
+        },
+        {
+          "tipo": "barra134",
+          "en": 1.84,
+          "y": 1030
+        }
+      ]
+    },
+    {
+      "inicio": 31.02,
+      "fin": 37.42,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Si no: 48 horas después",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.63
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Basta más síes que noes",
+          "y": 345,
+          "en": 3.68,
+          "tamano": 64
+        },
+        {
+          "tipo": "planB134",
+          "pesa": 3.98
+        }
+      ]
+    },
+    {
+      "inicio": 37.42,
+      "fin": 44.94,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto134",
+          "src": "imagenes/F3.jpg",
+          "z0": 1.04,
+          "z1": 1.16,
+          "dur": 7.52,
+          "origen": "45% 10%",
+          "velo": 620
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Gobierno en funciones",
+          "y": 720,
+          "en": 0.05,
+          "tamano": 72,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "lista134",
+          "si": 3.92,
+          "no": 5.36
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · Stenbocki maja · CC BY 4.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 44.94,
+      "fin": 51.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Ganar no es relevar",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "camino134",
+          "paso": 1.55
+        }
+      ]
+    },
+    {
+      "inicio": 51.18,
+      "fin": 57.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "2023: voto, 16-11",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64,
+          "hasta": 3.67
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Ministros nuevos: 21-11",
+          "y": 345,
+          "en": 3.72,
+          "tamano": 64
+        },
+        {
+          "tipo": "hueco134",
+          "avanza": 3.72,
+          "llega": 5.56
+        }
+      ]
+    },
+    {
+      "inicio": 57.82,
+      "fin": 64.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿Escuchas primero o ya vas decidido?",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "hemi134",
+          "modo": "contorno",
+          "cy": 990,
+          "cifra": true
+        },
+        {
+          "tipo": "botones134",
+          "y": 1100
+        }
+      ]
+    },
+    {
+      "inicio": 64.66,
+      "fin": 68.33,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿Escuchas primero o ya vas decidido?",
+          "cta": "siguenos",
+          "pulso": true,
+          "tamano": 88
+        }
+      ]
+    }
+  ]
+}

@@ -159,3 +159,4 @@
 - [actualidad] Con una comparecencia o anuncio el mismo día, redacta el guion para que aguante pase lo que pase ("primero pactar, después decidir") y encola ya; esperar la noticia costó horas sin cambiar nada. (2026-12-29)
 - [2ª pasada] Antes de nada, mira si ya hay informe de producción de hoy y la cola: si los dos huecos están cubiertos, solo recomprueba las pendientes (2 búsquedas), sin subagentes. (2026-12-29)
 - [nube, 2026-12-30] Rutina claude.ai: red igual (403). checkout -B main origin/main + curl boe.es + cola + registro bastó; informe y salida sin subagentes. 31-12 para produccion.yml.
+- [nube, 2026-12-30] Un hueco (134): guion→revisión→render→revisión v2 en ~30 min; un cambio de encuadre cerrado lo apliqué yo y re-rendericé sin generador.
