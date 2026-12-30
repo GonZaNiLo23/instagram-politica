@@ -682,3 +682,4 @@
 - 2026-12-30 07:26 UTC (pub. 08:00): radar sin respuesta (candidatos.json sigue en 2026-12-29T21:15Z tras 20+ min). Sin publicación.
 - 2026-12-30 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:28Z con 0 candidatos); sin publicación.
 - 2026-12-30 13:26 UTC (publicación 14:00 Madrid): sin candidatos (radar generado 13:28Z con 0 candidatos); sin publicación.
+- 2026-12-30 15:26 UTC (publicación 16:00 Madrid, radar generado 15:27Z): 1 candidato (@sanchezcastejon, homenaje a Azaña, ig-17989598706130415) sin habla ni frases; sin candidatos aptos, sin publicación.
