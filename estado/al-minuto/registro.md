@@ -680,3 +680,4 @@
 - 2026-12-29 17:26 UTC (publicación 18:00 Madrid, radar generado 17:28Z) · 2 · @psoe (ig-17889074958528080, 78 s, viral 125,3) · descartado: declaración partidista tras reunirse con el Rey; el único hecho (voto en contra de la investidura) va envuelto en consignas ('menos democracia', 'Partido de Bots') sin frase corta aislable que no amplifique acusaciones sin pruebas. Sin publicación.
 - 2026-12-29 19:26 UTC (publicación 20:00 Madrid): sin candidatos (radar generado 19:28Z con 0 candidatos); sin publicación.
 - 2026-12-30 07:26 UTC (pub. 08:00): radar sin respuesta (candidatos.json sigue en 2026-12-29T21:15Z tras 20+ min). Sin publicación.
+- 2026-12-30 09:26 UTC (publicación 10:00 Madrid): sin candidatos (radar generado 09:28Z con 0 candidatos); sin publicación.
