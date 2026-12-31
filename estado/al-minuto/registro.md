@@ -691,3 +691,4 @@
 - 2026-12-31 14:00 Madrid (radar 13:34 UTC): sin candidatos (total_detectados: 1). Sin publicación.
 - 2026-12-31 15:26 UTC (publicación 16:00 Madrid): sin candidatos (radar generado 15:28Z con 0 candidatos); sin publicación.
 - 2026-12-31 17:26 UTC (publicación 18:00 Madrid): sin candidatos (radar generado 17:28Z con 0 candidatos); sin publicación.
+- 2026-12-31 19:26 UTC (publicación 20:00 Madrid): radar sin respuesta tras 20 min (candidatos.json sigue en 17:28Z); no se publica nada.
