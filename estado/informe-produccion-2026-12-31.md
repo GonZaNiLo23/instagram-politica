@@ -12,3 +12,9 @@
 
 ## TikTok a mano
 - 126–133 y el Al minuto am20261229-1326-abascal-vota-feijoo siguen en la bandeja de borradores de TikTok; 134 llegará igual tras las 19:00.
+
+## GitHub Actions (31-12, ~08:30)
+- En cola: 134 v2 (31-12 19:00) y **135-pensiones-2027-subida v1** (01-01 19:00; guion CAMBIOS con literales aplicados sin 2.ª vuelta, vídeo APROBADO 9/10). mp4 en el release "listos".
+- 134 recomprobada (prensa, 29 y 30-12): pleno 12 y 13 de enero y sí de Vox siguen en pie; no se veta.
+- 135: mejora no bloqueante sin aplicar (el gancho roza la boca de Saiz; en la portada la tapa). A recomprobar el 01-01: que Vox mantenga el voto a Feijóo. Si no, vetar.
+- A medias: nada. TikTok: 135 llegará como borrador.
