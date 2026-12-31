@@ -162,3 +162,4 @@
 - [nube, 2026-12-30] Un hueco (134): guion→revisión→render→revisión v2 en ~30 min; un cambio de encuadre cerrado lo apliqué yo y re-rendericé sin generador.
 - 2026-12-30 2ª pasada (produccion.yml): cola + release + 2 búsquedas de vigencia, sin subagentes.
 - 2026-12-31 produccion.yml: 135 en ~30 min (buscador con vigencia de 134→guion→literales con python→vídeo v1 9/10 a la primera: pedir en el encargo gancho ≥104 px, pies ≥36 px y crédito visible funciona). Comprobar que la música del post coincide con la del render.
+- 2026-12-31: si el informe de hoy ya muestra una pasada de produccion.yml y la cola cubre hoy y mañana, cerrar en 3 llamadas (cola, informe, release), sin agentes.
