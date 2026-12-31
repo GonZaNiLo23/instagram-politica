@@ -21,7 +21,7 @@ Ejemplo (cálculo propio): 1.000 euros al mes pasan a 1.035. Con 14 pagas, 490 e
 Fuentes: BOE (RDL 46/2026 y su convalidación), La Moncloa, Banco de España, EFE, RTVC, Europa Press y elDiario.es.
 
 Fotos: Elma Saiz, U.S. Department of Homeland Security (dominio público), imagen de archivo de 2024. Congreso, Vickybol, CC BY-SA 3.0, recortada. Wikimedia Commons.
-Música: "Wallpaper", Kevin MacLeod (incompetech.com) · CC BY 4.0
+Música: "Hidden Agenda", Kevin MacLeod (incompetech.com) · CC BY 4.0
 
 #pensiones #jubilación #Congreso #PP #Vox #políticaespañola #2027
 

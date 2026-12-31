@@ -1,0 +1,308 @@
+{
+  "plantilla": "estandar",
+  "duracion": 61.45,
+  "portadaSegundo": 1.5,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "hidden-agenda.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto135",
+            "src": "imagenes/F1.jpg",
+            "dy": -180,
+            "velo": 780,
+            "z0": 1.1,
+            "z1": 1.1,
+            "dur": 3
+          },
+          {
+            "tipo": "gancho135",
+            "portada": true
+          },
+          {
+            "tipo": "pie135",
+            "texto": "Elma Saiz · ministra en funciones · Archivo 2024",
+            "osc": true,
+            "w": 860
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 5.26,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto135",
+          "src": "imagenes/F1.jpg",
+          "dy": -180,
+          "velo": 780,
+          "z0": 1,
+          "z1": 1.1,
+          "dur": 5.26,
+          "golpe": true
+        },
+        {
+          "tipo": "gancho135",
+          "cambio": 2.9
+        },
+        {
+          "tipo": "pie135",
+          "texto": "Elma Saiz · ministra en funciones · Archivo 2024",
+          "osc": true,
+          "w": 860
+        }
+      ]
+    },
+    {
+      "inicio": 5.26,
+      "fin": 12.94,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "recibo135",
+          "sube": 1.92,
+          "fichas": 3.92,
+          "fin": 5
+        }
+      ]
+    },
+    {
+      "inicio": 12.94,
+      "fin": 16.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "+3,5 % con carácter general",
+          "y": 320,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Mínimas y no contributivas: +8,8 % a +14,2 %",
+          "y": 500,
+          "en": 0.15,
+          "tamano": 64
+        },
+        {
+          "tipo": "barras135",
+          "sube": 0.5
+        },
+        {
+          "tipo": "pie135",
+          "texto": "BOE, RDL 46/2026 · La Moncloa"
+        }
+      ]
+    },
+    {
+      "inicio": 16.54,
+      "fin": 19.54,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Se cobra con la mensualidad de enero",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "calendario135",
+          "marca": 2.04
+        },
+        {
+          "tipo": "pie135",
+          "texto": "BOE, RDL 46/2026 · La Moncloa"
+        }
+      ]
+    },
+    {
+      "inicio": 19.54,
+      "fin": 30.82,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto135",
+          "src": "imagenes/F2.jpg",
+          "z0": 1,
+          "z1": 1.14,
+          "dur": 11.28,
+          "origen": "55% 20%",
+          "velo": 1100
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "DECRETO LEY: norma urgente",
+          "y": 330,
+          "en": 0.05,
+          "tamano": 64,
+          "pastilla": "tinta",
+          "hasta": 4.27
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "Convalidado el 22-12-2026",
+          "y": 330,
+          "en": 4.32,
+          "tamano": 64,
+          "pastilla": "tinta"
+        },
+        {
+          "tipo": "votos135",
+          "entra": 1.56,
+          "en": 7.34,
+          "cifra": 8.64
+        },
+        {
+          "tipo": "pie135",
+          "texto": "Foto: Vickybol, CC BY-SA 3.0 · EFE",
+          "osc": true
+        }
+      ]
+    },
+    {
+      "inicio": 30.82,
+      "fin": 40.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "postura135",
+          "nombre": "GOBIERNO:",
+          "lineas": [
+            "mantiene el",
+            "poder de compra"
+          ],
+          "y": 350,
+          "en": 0.05,
+          "hasta": 4.48
+        },
+        {
+          "tipo": "postura135",
+          "nombre": "PP:",
+          "lineas": [
+            "sí a la subida,",
+            "sin otras medidas"
+          ],
+          "y": 750,
+          "en": 4.48
+        }
+      ]
+    },
+    {
+      "inicio": 40.46,
+      "fin": 44.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "flechas135",
+          "separa": 2.28
+        },
+        {
+          "tipo": "pie135",
+          "texto": "EFE · RTVC, 22-12-2026"
+        }
+      ]
+    },
+    {
+      "inicio": 44.66,
+      "fin": 47.37,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vox: no a los 5 decretos del día",
+          "y": 320,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "cinco135"
+        },
+        {
+          "tipo": "pie135",
+          "texto": "EFE · RTVC, 22-12-2026"
+        }
+      ]
+    },
+    {
+      "inicio": 47.37,
+      "fin": 53.52,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "Figaredo: critica cambios en autónomos",
+          "y": 320,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "documento135",
+          "abre": 3.09,
+          "micro": 1.41
+        },
+        {
+          "tipo": "pie135",
+          "texto": "EFE · RTVC, 22-12-2026"
+        }
+      ]
+    },
+    {
+      "inicio": 53.52,
+      "fin": 57.46,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto135",
+          "src": "imagenes/F1.jpg",
+          "dy": -180,
+          "velo": 1000,
+          "z0": 1.12,
+          "z1": 1,
+          "dur": 3.94
+        },
+        {
+          "tipo": "botones135",
+          "b": 2.66
+        },
+        {
+          "tipo": "pie135",
+          "texto": "Elma Saiz · ministra en funciones · Archivo 2024",
+          "osc": true,
+          "w": 860
+        }
+      ]
+    },
+    {
+      "inicio": 57.46,
+      "fin": 61.45,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿Tú qué prefieres: cada medida en su decreto… o todo junto?",
+          "cta": "siguenos",
+          "pulso": true,
+          "tamano": 72
+        }
+      ]
+    }
+  ]
+}
