@@ -1,15 +1,15 @@
-# 135 · Tu pensión sube desde hoy: solo Vox votó en contra
+# 135 · Tu pensión sube desde hoy: solo Vox votó no al decreto
 
 | Campo | Valor |
 |---|---|
 | Pilar | ⚙️ Cómo funciona · Bolsillo |
 | Formato | Estándar (60–75 s) |
-| Duración objetivo | 62 s (158 palabras ÷ 155 × 60, más pausas) |
-| Palabras de voz | 158. Frase más larga: 13 palabras |
+| Duración objetivo | 62 s (163 palabras ÷ 155 × 60, más pausas) |
+| Palabras de voz | 163. Frase más larga: 13 palabras |
 | Vigencia | SEMANA · publicar 2027-01-01 19:00 |
-| Portada | "Tu pensión sube. Vox votó no" + cara de Elma Saiz (F1) |
+| Portada | "Tu pensión sube. Vox, no al decreto" + cara de Elma Saiz (F1) |
 | Versión | v1 |
-| Estado | borrador |
+| Estado | aprobado (literales v1) |
 
 ## Idea en una frase
 Las pensiones contributivas suben un 3,5 % desde el 1 de enero de 2027, se cobran con la mensualidad de enero, y el decreto se convalidó con el PP a favor y Vox en contra.
@@ -18,13 +18,13 @@ Las pensiones contributivas suben un 3,5 % desde el 1 de enero de 2027, se cobra
 
 | # | Tiempo | Voz en off | En pantalla (rótulo) | Visual / animación |
 |---|---|---|---|---|
-| 1 · Gancho | 0–5 s | Pensionista, tu pensión sube desde hoy. Solo Vox votó en contra. | PENSIÓN SUBE HOY · VOX VOTÓ NO. Pie: "Elma Saiz · ministra en funciones · Archivo 2024" | F1 desde el fotograma 0: cara de Saiz a pantalla completa con zoom rápido; "+3,5 %" entra de golpe antes de 1,5 s. |
+| 1 · Gancho | 0–5 s | Pensionista, tu pensión sube desde hoy. Solo Vox votó no al decreto. | PENSIÓN SUBE HOY · VOX, NO AL DECRETO. Pie: "Elma Saiz · ministra en funciones · Archivo 2024" | F1 desde el fotograma 0: cara de Saiz a pantalla completa con zoom rápido; "+3,5 %" entra de golpe antes de 1,5 s. |
 | 2 · Primera prueba | 5–15 s | Imagina mil euros al mes: pasan a mil treinta y cinco. Con catorce pagas, cuatrocientos noventa euros más al año. | EJEMPLO · 1.000 € → 1.035 € · +490 € al año (14 pagas) · "Cálculo propio" | RECORTE: recibo de pensión o billetes (si no hay foto libre, ficha vectorial). La cifra sube de 1.000 a 1.035; luego 14 fichas de +35 € se apilan hasta 490. Etiqueta EJEMPLO desde el primer fotograma del bloque. |
-| 2b · Matices | 15–23 s | Es un tres coma cinco por ciento, y las mínimas suben más. Ojo: lo cobrarás con la paga de enero. | +3,5 % con carácter general · Mínimas: +8,8 % a +14,2 % · Se cobra con la mensualidad de enero | Barra del 3,5 % y, al lado, barra mayor "mínimas y no contributivas". Calendario de enero con marca al final. Pie: "BOE, RDL 46/2026 · La Moncloa". |
-| 3a · Quién lo decidió | 23–35 s | Lo aprobó por decreto ley, una norma urgente, el Gobierno en funciones. Y lo confirmó la Diputación Permanente, la guardia del Congreso disuelto. Sesenta y tres síes… seis noes. | DECRETO LEY: norma urgente · Convalidado el 22-12-2026 · 63 SÍ · 6 NO | F2: fachada del Congreso con zoom lento. Encima, 69 puntos se colorean: 63 verdes y 6 en otro tono neutro; contador 63–6. Pie: "EFE". |
-| 3b · Posturas | 35–46 s | La ministra Elma Saiz lo defendió: así no se pierde poder de compra. El PP votó sí y negó querer privatizar o frenar las pensiones. | GOBIERNO: mantiene el poder de compra · PP: sí; niega querer privatizarlas | Dos tarjetas iguales con icono de micrófono y nombre (sin retratos ni siglas). Se encienden una a una y suman al marcador. |
-| 4 · Giro | 46–57 s | Vox dice que votará a Feijóo… y aquí votó distinto que él. ¿Por qué? Su diputado Figaredo criticó los cambios para autónomos dentro del decreto. Y acusó al Gobierno de empeorar la vida de los españoles. | PP: SÍ · VOX: NO · Investidura: 12 y 13 de enero · Figaredo: autónomos en el decreto | Dos flechas que iban juntas hacia "Feijóo" se separan hacia SÍ y NO. Después, el documento del decreto se abre y sale una pestaña "Autónomos". Tarjeta de micrófono "Figaredo (Vox)". |
-| 5 · Cierre | 57–62 s | ¿Tú qué prefieres: cada medida en su decreto… o todo junto? Síguenos para estar informado. | A: CADA MEDIDA APARTE · B: TODO JUNTO · Síguenos | Dos botones A/B; vuelve F1 con "+3,5 %" (bucle). Tarjeta de cierre. |
+| 2b · Matices | 15–23 s | Es un tres coma cinco por ciento, y las mínimas suben más. Ojo: la notarás con la mensualidad de enero. | +3,5 % con carácter general · Mínimas y no contributivas: +8,8 % a +14,2 % · Se cobra con la mensualidad de enero | Barra del 3,5 % y, al lado, barra mayor "mínimas y no contributivas". Calendario de enero con marca al final. Pie: "BOE, RDL 46/2026 · La Moncloa". |
+| 3a · Quién lo decidió | 23–35 s | Lo aprobó por decreto ley, una norma urgente, el Gobierno en funciones. Y lo confirmó la Diputación Permanente, la guardia del Congreso disuelto. Sesenta y tres síes… seis noes. | DECRETO LEY: norma urgente · Convalidado el 22-12-2026 · 63 SÍ · 6 NO | F2: fachada del Congreso con zoom lento. Encima, 69 puntos se colorean: 63 en tinta oscura y 6 en mostaza; contador 63–6. Pie: "EFE". |
+| 3b · Posturas | 35–46 s | La ministra Elma Saiz lo defendió: así no se pierde poder de compra. El PP votó sí. Dice que siempre ha apoyado la subida si iba sin otras medidas. | GOBIERNO: mantiene el poder de compra · PP: sí a la subida, sin otras medidas | Dos tarjetas iguales con icono de micrófono y nombre (sin retratos ni siglas). Se encienden una a una y suman al marcador. |
+| 4 · Giro | 46–60 s | Vox dice que votará a Feijóo… y aquí votó distinto que el PP. Ese día votó no a los cinco decretos. ¿Qué criticó de este? Figaredo, su diputado: que se usara para cambiar la cotización de los autónomos. | PP: SÍ · VOX: NO · Vox: no a los 5 decretos del día · Figaredo: critica cambios en autónomos. Pie: "EFE · RTVC, 22-12-2026" | Dos flechas que iban juntas hacia "Feijóo" se separan hacia SÍ y NO. Después, el documento del decreto se abre y sale una pestaña "Autónomos". Tarjeta de micrófono "Figaredo (Vox)". |
+| 5 · Cierre | 60–66 s | ¿Tú qué prefieres: cada medida en su decreto… o todo junto? Síguenos para estar informado. | A: CADA MEDIDA APARTE · B: TODO JUNTO · Síguenos | Dos botones A/B; vuelve F1 con "+3,5 %" (bucle). Tarjeta de cierre. |
 
 Pregunta A/B: sí.
 
@@ -46,9 +46,7 @@ Pregunta A/B: sí.
 Elegido: el 1 (5/5). El colectivo ("pensionista") va en la voz.
 
 ## Texto de voz limpio
-Pensionista, tu pensión sube desde hoy. Solo Vox votó en contra. Imagina mil euros al mes: pasan a mil treinta y cinco. Con catorce pagas, cuatrocientos noventa euros más al año. Es un tres coma cinco por ciento, y las mínimas suben más. Ojo: lo cobrarás con la paga de enero. Lo aprobó por decreto ley, una norma urgente, el Gobierno en funciones. Y lo confirmó la Diputación Permanente, la guardia del Congreso disuelto. Sesenta y tres síes… seis noes. La ministra Elma Saiz lo defendió: así no se pierde poder de compra. El PP votó sí y negó querer privatizar o frenar las pensiones. Vox dice que votará a Feijóo… y aquí votó distinto que él. ¿Por qué? Su diputado Figaredo criticó los cambios para autónomos dentro del decreto. Y acusó al Gobierno de empeorar la vida de los españoles. ¿Tú qué prefieres: cada medida en su decreto… o todo junto? Síguenos para estar informado.
-
-Recuento por frase: 6 + 5 + 11 + 9 + 13 + 8 + 12 + 11 + 7 + 13 + 12 + 12 + 2 + 11 + 11 + 11 + 4 = 158 palabras.
+Pensionista, tu pensión sube desde hoy. Solo Vox votó no al decreto. Imagina mil euros al mes: pasan a mil treinta y cinco. Con catorce pagas, cuatrocientos noventa euros más al año. Es un tres coma cinco por ciento, y las mínimas suben más. Ojo: la notarás con la mensualidad de enero. Lo aprobó por decreto ley, una norma urgente, el Gobierno en funciones. Y lo confirmó la Diputación Permanente, la guardia del Congreso disuelto. Sesenta y tres síes… seis noes. La ministra Elma Saiz lo defendió: así no se pierde poder de compra. El PP votó sí. Dice que siempre ha apoyado la subida si iba sin otras medidas. Vox dice que votará a Feijóo… y aquí votó distinto que el PP. Ese día votó no a los cinco decretos. ¿Qué criticó de este? Figaredo, su diputado: que se usara para cambiar la cotización de los autónomos. ¿Tú qué prefieres: cada medida en su decreto… o todo junto? Síguenos para estar informado.
 
 ## Autoevaluación de formato Reel/TikTok
 9/10. Dudoso el criterio 3: la subida y el voto son dos ángulos, unidos por el gancho.
