@@ -166,3 +166,4 @@
 - [vueltas] Regresión sin mirar: `ffmpeg -i v1 -i v2 -lavfi ssim=stats_file=...` y agrupar los fotogramas con All<0.995 da los tramos cambiados; `-vn -f md5` confirma audio idéntico. (133, 2026-12-29)
 - [134] Abre las fotos de `imagenes/` en franjas/recortes: pueden venir ya retocadas (bandera pixelada en el jpg). Componente propio: hoja fps=1/1.5 + 4 tiras de 4 + portada bastan; BORDE en escenas con foto = falso. (134, 2026-12-30)
 - [vueltas] Regresión sin mirar: `ffmpeg -i v1 -i v2 -lavfi ssim=stats_file=ssim.txt -f null -` y listar los fotogramas con All < 0.97 da los tramos cambiados. (134, 2026-12-30)
+- [135] Gancho con retrato: mira portada.png (suele tapar más boca que el vídeo) + tira de 4 frames; 13 BORDE con foto completa = falsos. comprobar + hoja fps=1/2 6x6 + 2 tiras bastan; aprobado con 9. (135, 2026-12-31)
