@@ -1,5 +1,54 @@
 {
- "generado": "2027-01-01T13:28:41.753Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2027-01-01T13:42:05.796Z",
+ "total_detectados": 1,
+ "candidatos": [
+  {
+   "id": "ig-17983616625170025",
+   "fuente": "instagram",
+   "cuenta": "@partidopopular",
+   "nombre": "Partido Popular",
+   "espacio": "afin",
+   "seguidores": 349069,
+   "fecha": "2027-01-01T13:40:50+0000",
+   "horas": 0,
+   "me_gusta": 23,
+   "comentarios": 0,
+   "viral": 13.2,
+   "enlace": "https://www.instagram.com/reel/Dhp7ijkN2tW/",
+   "texto": "Un futuro que escribir. \nEmpieza un año apasionante.\n\n¡Feliz 2027!",
+   "credito": "Vídeo: @partidopopular",
+   "duracion": 55.2,
+   "archivo": "ig-17983616625170025.mp4",
+   "frases": [
+    {
+     "inicio": 0.4,
+     "fin": 1.52,
+     "texto": "¡Corre, corre, corre la..."
+    }
+   ],
+   "palabras": [
+    {
+     "t": "¡Corre,",
+     "inicio": 0.4,
+     "fin": 0.86
+    },
+    {
+     "t": "corre,",
+     "inicio": 0.88,
+     "fin": 1.04
+    },
+    {
+     "t": "corre",
+     "inicio": 1.04,
+     "fin": 1.2
+    },
+    {
+     "t": "la...",
+     "inicio": 1.2,
+     "fin": 1.52
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
