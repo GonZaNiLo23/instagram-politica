@@ -165,3 +165,4 @@
 - 2026-12-31: si el informe de hoy ya muestra una pasada de produccion.yml y la cola cubre hoy y mañana, cerrar en 3 llamadas (cola, informe, release), sin agentes.
 - [nube, 2027-01-01] Rutina claude.ai: red igual (403). checkout -B main origin/main + curl boe.es + cola + registro bastó; informe y salida sin subagentes. 02-01 para produccion.yml.
 - 2027-01-01 produccion.yml: 136 en ~35 min (buscador con vigencia de 135→guion→literales con python→vídeo v1 CAMBIOS por sellos fuera de caja→v2 10/10). Encargos en primer plano (run_in_background:false) evitan esperas.
+- 2027-01-01: si ya hay informe del día y hoy+mañana están en cola, basta comprobar release, vetos y vigencia; sin subagentes.

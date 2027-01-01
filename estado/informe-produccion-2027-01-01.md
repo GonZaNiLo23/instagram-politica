@@ -14,3 +14,7 @@
 
 ## Nota de la rutina nocturna (03:05)
 - boe.es daba 403 desde la rutina claude.ai; en este ejecutor no afectó a la 136.
+
+## Segunda pasada (produccion.yml, 08:51)
+- Hoy (135, 19:00) y mañana (136, 19:00) ya cubiertos: sin producción nueva. Renders en el release "listos", textos del post < 2.200 y sin vetos sobre ellas.
+- Vox y el Gobierno: sin decisión conocida (búsqueda del 01-01; noticias más recientes del 29/30-12). La 136 sigue vigente; repetir la comprobación el 02-01 antes de las 17:00.
