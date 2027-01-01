@@ -696,3 +696,4 @@
 - 2027-01-01 07:26 UTC (publicación 08:00 Madrid, radar generado 07:27Z): sin candidatos (0 detectados); sin publicación.
 - 2027-01-01 09:26 UTC (publicación 10:00 Madrid, radar generado 09:28Z) · 2 · @alviseperez (ig-17918843133569972, 173 s, viral 87) · descartado: promoción de su libro (publicidad) sin hecho noticioso; discurso de opinión sin frase aislable. Sin publicación.
 - 2027-01-01 11:26 UTC (publicación 12:00 Madrid, radar generado 11:28Z): sin candidatos (0 detectados); sin publicación.
+- 2027-01-01 13:26 UTC (publicación 14:00 Madrid, radar generado 13:28Z): sin candidatos (0 detectados); sin publicación.
