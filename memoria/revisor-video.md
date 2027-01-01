@@ -167,3 +167,5 @@
 - [134] Abre las fotos de `imagenes/` en franjas/recortes: pueden venir ya retocadas (bandera pixelada en el jpg). Componente propio: hoja fps=1/1.5 + 4 tiras de 4 + portada bastan; BORDE en escenas con foto = falso. (134, 2026-12-30)
 - [vueltas] Regresión sin mirar: `ffmpeg -i v1 -i v2 -lavfi ssim=stats_file=ssim.txt -f null -` y listar los fotogramas con All < 0.97 da los tramos cambiados. (134, 2026-12-30)
 - [135] Gancho con retrato: mira portada.png (suele tapar más boca que el vídeo) + tira de 4 frames; 13 BORDE con foto completa = falsos. comprobar + hoja fps=1/2 6x6 + 2 tiras bastan; aprobado con 9. (135, 2026-12-31)
+- [136] Sellos SVG con ancho por número de letras: amplía siempre un recorte (el texto desborda la caja y comprobar no lo ve); compara el lado de cada bando entre modos del hemiciclo. (136, 2027-01-01)
+- [136 v2] Vuelta de sello/hemiciclo/cola: comprobar + ffprobe/loudnorm + 1 hoja 4x3 de momentos tocados bastan (3 llamadas); el SSIM < 0,985 no detecta cambios de sello. Aprobado con 10. (136, 2027-01-01)

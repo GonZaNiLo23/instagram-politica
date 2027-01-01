@@ -338,4 +338,6 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2026-12-30 (produccion.yml):** 30-12 cubierto (133 v2, 19:00; Vox rechecado por la mañana: apoya la investidura y la entrada en el Gobierno sigue sin decidir, sin veto); 31-12 cubierto (134 v2, 19:00). Próximo número libre: 135.
 
 **2026-12-31 (rutina claude.ai, 03:05):** red igual (403); 31-12 cubierto (134, 19:00); 01-01 para produccion.yml. Próximo número libre: 135.
-| 136 | censura-sin-vox | ⚙️ Cómo funciona · Actualidad | Reel ≈68 s | guion aprobado (literales); vídeo en curso | 1 | 0 | 2027-01-02 19:00 | |
+| 136 | censura-sin-vox | ⚙️ Cómo funciona · Actualidad | Reel 70 s | en cola 2027-01-02 19:00 | 1 | 2 | 2027-01-02 19:00 | v2 APROBADO 10/10 |
+
+**2027-01-01 (produccion.yml):** 01-01 cubierto (135, comprobada vigente, sin veto); 02-01 cubierto (136 v2, 19:00; pie «Vox: entrada en el Gobierno sin decidir, a 29-12»). Próximo número libre: 137.

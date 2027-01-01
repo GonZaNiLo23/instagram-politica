@@ -1,14 +1,16 @@
-# Producción 2027-01-01 (rutina nocturna claude.ai, 03:05)
+# Producción 2027-01-01 (produccion.yml, mañana)
 
 ## En cola
-- 2027-01-01 19:00 · 135-pensiones-2027-subida v1 (ya estaba; guion CAMBIOS con literales aplicados, vídeo APROBADO 9/10; estado "pendiente").
-
-## Pendiente
-- Hoy, antes de las 17:00: recomprobar la 135 (que Vox mantenga el voto a Feijóo y que las cifras de la revalorización de 2027 sigan vigentes). Si cambia algo, vetar en estado/vetos.md.
-- 02-01 (sábado) 19:00 sin cubrir: le toca a produccion.yml (pieza 136; rige 1 pieza al día a las 19:00 desde el 14-12, no las 2 del encargo de la rutina). Recomendación del informe de rendimiento: molde de la 133 (pregunta con cifra, artículo de la Constitución, dos precedentes con año) y cierre que pida guardar con motivo concreto.
+- 2027-01-01 19:00 · 135-pensiones-2027-subida v1 (ya estaba; vigencia comprobada, sin veto).
+- 2027-01-02 19:00 · 136-censura-sin-vox v2 (guion con literales aplicados; vídeo APROBADO 10/10).
 
 ## A medias
-- Nada. Misma red que otras noches (boe.es: 403 del proxy): sin fuentes primarias no se encargan guiones (§7).
+- Nada.
 
-## TikTok a mano
-- 126–134 y el Al minuto am20261229-1326-abascal-vota-feijoo siguen en la bandeja de borradores de TikTok; 135 llegará igual tras las 19:00.
+## Pendiente
+- 02-01 antes de las 17:00: si Vox anuncia si entra o no en el Gobierno, el pie del bloque 8 y el texto del post dirían «sin decidir, a 29-12»: actualizar (pie en el render) o vetar.
+- La 136 no lleva golpe de sonido en el bloque 7 (el render no admite efectos); solo era recomendado.
+- TikTok a mano: 135 y 136 llegan como borradores, igual que las anteriores.
+
+## Nota de la rutina nocturna (03:05)
+- boe.es daba 403 desde la rutina claude.ai; en este ejecutor no afectó a la 136.
