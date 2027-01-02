@@ -341,3 +341,5 @@ Lo mantiene el coordinador. Una fila por pieza.
 | 136 | censura-sin-vox | ⚙️ Cómo funciona · Actualidad | Reel 70 s | en cola 2027-01-02 19:00 | 1 | 2 | 2027-01-02 19:00 | v2 APROBADO 10/10 |
 
 **2027-01-01 (produccion.yml):** 01-01 cubierto (135, comprobada vigente, sin veto); 02-01 cubierto (136 v2, 19:00; pie «Vox: entrada en el Gobierno sin decidir, a 29-12»). Próximo número libre: 137.
+
+**2027-01-02 (rutina claude.ai, 03:05):** red igual (403); 02-01 cubierto (136, 19:00; recomprobar Vox antes de las 17:00); 03-01 para produccion.yml. Próximo número libre: 137. Informe en estado/informe-produccion-2027-01-02.md.
