@@ -1,5 +1,199 @@
 {
- "generado": "2027-01-02T13:28:37.291Z",
- "total_detectados": 0,
- "candidatos": []
+ "generado": "2027-01-02T15:28:21.126Z",
+ "total_detectados": 1,
+ "candidatos": [
+  {
+   "id": "ig-18216642610370409",
+   "fuente": "instagram",
+   "cuenta": "@isabeldiazayuso",
+   "nombre": "Isabel Díaz Ayuso",
+   "espacio": "afin",
+   "seguidores": 1193249,
+   "fecha": "2027-01-02T13:30:29+0000",
+   "horas": 2,
+   "me_gusta": 7452,
+   "comentarios": 384,
+   "viral": 350.7,
+   "enlace": "https://www.instagram.com/reel/DhsfFE6hxVS/",
+   "texto": "Y con esta sentida maravilla, Nacho Cano volvió a acompañar a los españoles en momentos importantes. \n\nLarga vida a la cultura en libertad.",
+   "credito": "Vídeo: @isabeldiazayuso",
+   "duracion": 295.4,
+   "archivo": "ig-18216642610370409.mp4",
+   "frases": [
+    {
+     "inicio": 21.26,
+     "fin": 35.32,
+     "texto": "de el sol como el año que fue otra vez el zambán y la subas y el alquitra de alfubras"
+    },
+    {
+     "inicio": 36.02,
+     "fin": 49.05,
+     "texto": "ran sonidos que ayer y a calor an el ánimo para aceptar"
+    }
+   ],
+   "palabras": [
+    {
+     "t": "de",
+     "inicio": 21.26,
+     "fin": 21.68
+    },
+    {
+     "t": "el",
+     "inicio": 21.68,
+     "fin": 21.88
+    },
+    {
+     "t": "sol",
+     "inicio": 21.88,
+     "fin": 22.18
+    },
+    {
+     "t": "como",
+     "inicio": 22.18,
+     "fin": 22.86
+    },
+    {
+     "t": "el",
+     "inicio": 22.86,
+     "fin": 23.12
+    },
+    {
+     "t": "año",
+     "inicio": 23.12,
+     "fin": 23.54
+    },
+    {
+     "t": "que",
+     "inicio": 23.54,
+     "fin": 23.86
+    },
+    {
+     "t": "fue",
+     "inicio": 23.86,
+     "fin": 24.5
+    },
+    {
+     "t": "otra",
+     "inicio": 24.5,
+     "fin": 25.32
+    },
+    {
+     "t": "vez",
+     "inicio": 25.32,
+     "fin": 25.98
+    },
+    {
+     "t": "el",
+     "inicio": 25.98,
+     "fin": 26.4
+    },
+    {
+     "t": "zambán",
+     "inicio": 26.4,
+     "fin": 27.4
+    },
+    {
+     "t": "y",
+     "inicio": 27.4,
+     "fin": 27.66
+    },
+    {
+     "t": "la",
+     "inicio": 27.66,
+     "fin": 27.84
+    },
+    {
+     "t": "subas",
+     "inicio": 27.84,
+     "fin": 28.62
+    },
+    {
+     "t": "y",
+     "inicio": 28.62,
+     "fin": 28.86
+    },
+    {
+     "t": "el",
+     "inicio": 28.86,
+     "fin": 29.16
+    },
+    {
+     "t": "alquitra",
+     "inicio": 29.16,
+     "fin": 31.06
+    },
+    {
+     "t": "de",
+     "inicio": 31.06,
+     "fin": 32.52
+    },
+    {
+     "t": "alfubras",
+     "inicio": 32.52,
+     "fin": 35.32
+    },
+    {
+     "t": "ran",
+     "inicio": 36.02,
+     "fin": 36.54
+    },
+    {
+     "t": "sonidos",
+     "inicio": 42.27,
+     "fin": 43.35
+    },
+    {
+     "t": "que",
+     "inicio": 43.35,
+     "fin": 43.69
+    },
+    {
+     "t": "ayer",
+     "inicio": 43.69,
+     "fin": 44.65
+    },
+    {
+     "t": "y",
+     "inicio": 44.65,
+     "fin": 44.87
+    },
+    {
+     "t": "a",
+     "inicio": 44.87,
+     "fin": 45.01
+    },
+    {
+     "t": "calor",
+     "inicio": 45.01,
+     "fin": 45.49
+    },
+    {
+     "t": "an",
+     "inicio": 45.49,
+     "fin": 46.39
+    },
+    {
+     "t": "el",
+     "inicio": 46.39,
+     "fin": 46.69
+    },
+    {
+     "t": "ánimo",
+     "inicio": 46.69,
+     "fin": 47.71
+    },
+    {
+     "t": "para",
+     "inicio": 47.71,
+     "fin": 48.27
+    },
+    {
+     "t": "aceptar",
+     "inicio": 48.27,
+     "fin": 49.05
+    }
+   ],
+   "habla": true
+  }
+ ]
 }
