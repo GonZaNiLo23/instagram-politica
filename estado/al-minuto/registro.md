@@ -704,3 +704,4 @@
 - 2027-01-02 11:26 UTC (publicación 12:00 Madrid, radar generado 11:28Z): sin candidatos (0 detectados); sin publicación.
 - 2027-01-02 13:26 UTC (publicación 14:00 Madrid, radar generado 13:28Z): sin candidatos (0 detectados); sin publicación.
 - 2027-01-02 15:26 UTC (publicación 16:00 Madrid, radar generado 15:28Z) · 2 · @isabeldiazayuso (ig-18216642610370409, 295 s, viral 350,7) · descartado: vídeo de música (Nacho Cano), sin habla política aislable; transcripción ininteligible. Sin publicación.
+- 2027-01-02 17:26 UTC (publicación 18:00 Madrid, radar generado 17:28Z): sin candidatos (0 detectados); sin publicación.
