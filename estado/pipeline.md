@@ -343,4 +343,4 @@ Lo mantiene el coordinador. Una fila por pieza.
 **2027-01-01 (produccion.yml):** 01-01 cubierto (135, comprobada vigente, sin veto); 02-01 cubierto (136 v2, 19:00; pie «Vox: entrada en el Gobierno sin decidir, a 29-12»). Próximo número libre: 137.
 
 **2027-01-02 (rutina claude.ai, 03:05):** red igual (403); 02-01 cubierto (136, 19:00; recomprobar Vox antes de las 17:00); 03-01 para produccion.yml. Próximo número libre: 137. Informe en estado/informe-produccion-2027-01-02.md.
-| 137 | fijo-grupos-congreso | ⚙️ Cómo funciona · Actualidad | Reel 65 s | guion aprobado (literales), en vídeo | 1 | 0 | 2027-01-03 19:00 | revisiones/guiones/137-…-v1.md. Antes de publicar: que la Mesa no haya adelantado la decisión |
+| 137 | fijo-grupos-congreso | ⚙️ Cómo funciona · Actualidad | Reel 65 s | en cola 2027-01-03 19:00 | 1 | 1 | 2027-01-03 19:00 | revisiones/guiones/137-…-v1.md. v1 APROBADO 9/10. Antes de publicar: que la Mesa no haya adelantado la decisión |

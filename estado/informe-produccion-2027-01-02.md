@@ -12,3 +12,13 @@
 
 ## TikTok a mano
 - 126–135 siguen como borradores en TikTok; la 136 llegará igual tras las 19:00.
+
+## Segunda pasada (produccion.yml, 08:28)
+### En cola
+- 2027-01-02 19:00 · 136-censura-sin-vox v2 (ya estaba). Vigencia comprobada el 02-01: Vox no ha decidido si entra en el Gobierno (El Independiente, 02-01); el pie «a 29-12» sigue siendo cierto.
+- 2027-01-03 19:00 · 137-fijo-grupos-congreso v1 (guion con literales aplicados; vídeo APROBADO 9/10; TikTok borrador).
+### A medias
+- Nada.
+### Pendiente
+- 03-01 antes de las 17:00: comprobar que la Mesa no ha adelantado la decisión y que PP y Vox no han dado la cifra por diputado; si pasa, vetar en estado/vetos.md o rehacer.
+- Cuantías del Congreso: la página oficial da 404 (leídas en extracto del buscador y en tres medios); la norma (art. 28) sí está verificada en BOE.

@@ -1,0 +1,423 @@
+{
+  "plantilla": "estandar",
+  "duracion": 66.01,
+  "portadaSegundo": 1,
+  "marca": "@loquepasaenunminuto",
+  "subSinHuerfanas": true,
+  "subDy": 40,
+  "musica": {
+    "pista": "wallpaper.mp3",
+    "volumen": -16
+  },
+  "portada": {
+    "escenas": [
+      {
+        "inicio": 0,
+        "fin": 3,
+        "fondo": "tinta",
+        "sinMarca": true,
+        "componentes": [
+          {
+            "tipo": "foto137",
+            "z0": 1.1,
+            "z1": 1.1,
+            "dur": 3,
+            "velo": 0.52
+          },
+          {
+            "tipo": "gancho137",
+            "corte": -1
+          },
+          {
+            "tipo": "notas",
+            "lineas": [
+              "Imagen de archivo",
+              "JJ Merelo · CC BY‑SA 2.0"
+            ],
+            "en": -1,
+            "tamano": 36,
+            "sobre": "oscuro"
+          }
+        ]
+      }
+    ]
+  },
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 3.66,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto137",
+          "z0": 1.04,
+          "z1": 1.2,
+          "dur": 3.66,
+          "golpe": true,
+          "velo": 0.52
+        },
+        {
+          "tipo": "gancho137",
+          "corte": 1.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Propuesta sin aprobar · grupos del Congreso"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro",
+          "y": 1392
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "Imagen de archivo · JJ Merelo · CC BY‑SA 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 3.66,
+      "fin": 7.74,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PP Y VOX PROPONEN: MITAD DEL FIJO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 68
+        },
+        {
+          "tipo": "parte137",
+          "en": 1.4
+        }
+      ]
+    },
+    {
+      "inicio": 7.74,
+      "fin": 11.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "HOY: 30.346,72 € AL MES",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "fichas137",
+          "modo": "cae",
+          "en": 0.2
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "por grupo · fuente: Congreso"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 11.82,
+      "fin": 15.82,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PROPUESTA: UNOS 15.000 €",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "fichas137",
+          "modo": "mitad",
+          "en": 0.96,
+          "nomina": 2
+        }
+      ]
+    },
+    {
+      "inicio": 15.82,
+      "fin": 19.66,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "POR DIPUTADO: HOY 1.746,16 € AL MES",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 68
+        },
+        {
+          "tipo": "fichas137",
+          "modo": "pilas",
+          "en": 0.2,
+          "duda": 2.4
+        }
+      ]
+    },
+    {
+      "inicio": 19.66,
+      "fin": 25.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "GRUPO PP: −5,8 %",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "corte137",
+          "en": 3.12
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "sin contar la subida · cálculo propio"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 25.18,
+      "fin": 29.34,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "GRUPO DE 4: −40,6 %",
+          "y": 335,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "como el Mixto previsto (según Infobae)",
+          "y": 430,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "corte137",
+          "en": 0.3,
+          "chica": true
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "cálculo propio"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 29.34,
+      "fin": 36.46,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PSOE: \"ASFIXIAR ECONÓMICAMENTE\" A LAS MINORÍAS",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 64
+        },
+        {
+          "tipo": "tarjetas137",
+          "y": 740,
+          "items": [
+            {
+              "n": "PSOE",
+              "en": 0.05
+            },
+            {
+              "n": "Compromís",
+              "en": 3.04
+            },
+            {
+              "n": "UPN",
+              "en": 3.8
+            },
+            {
+              "n": "Coalición Canaria",
+              "en": 4.56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 36.46,
+      "fin": 41.02,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "PP: \"MÁS EQUITATIVO\" · VOX: MENOS GASTO",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 68
+        },
+        {
+          "tipo": "tarjetas137",
+          "y": 850,
+          "items": [
+            {
+              "n": "PP",
+              "en": 0.05
+            },
+            {
+              "n": "Vox",
+              "en": 2.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "inicio": 41.02,
+      "fin": 47.18,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "POR DIPUTADO: 9.333 € / 1.974 €",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 68
+        },
+        {
+          "tipo": "dos137",
+          "enA": 0.2,
+          "enB": 4.24
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "fijo + variable · cálculo propio"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 47.18,
+      "fin": 53.1,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "CON +120 €, EL PP GANA",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "gana137",
+          "en": 0.3,
+          "gana": 3.8
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "EJEMPLO · cálculo propio"
+          ],
+          "en": 0.05,
+          "tamano": 36
+        }
+      ]
+    },
+    {
+      "inicio": 53.1,
+      "fin": 59.61,
+      "fondo": "tinta",
+      "componentes": [
+        {
+          "tipo": "foto137",
+          "z0": 1.3,
+          "z1": 1.45,
+          "dur": 6.51,
+          "origen": "50% 55%",
+          "velo": 0.55
+        },
+        {
+          "tipo": "rotulo",
+          "texto": "JUEVES 7: DECIDE LA MESA",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72,
+          "color": "#F4EFE6"
+        },
+        {
+          "tipo": "sillas137",
+          "en": 4.36
+        },
+        {
+          "tipo": "notas",
+          "lineas": [
+            "PP y Vox: 5 de 9",
+            "Imagen de archivo · JJ Merelo · CC BY‑SA 2.0"
+          ],
+          "en": -1,
+          "tamano": 36,
+          "sobre": "oscuro"
+        }
+      ]
+    },
+    {
+      "inicio": 59.61,
+      "fin": 62.98,
+      "fondo": "crema",
+      "componentes": [
+        {
+          "tipo": "rotulo",
+          "texto": "¿IGUAL POR GRUPO O POR DIPUTADOS?",
+          "y": 345,
+          "en": 0.05,
+          "tamano": 72
+        },
+        {
+          "tipo": "duda137"
+        }
+      ]
+    },
+    {
+      "inicio": 62.98,
+      "fin": 66.01,
+      "fondo": "mostaza",
+      "sinSubtitulos": true,
+      "componentes": [
+        {
+          "tipo": "cierre",
+          "frase": "¿Igual por grupo o por diputados?",
+          "cta": "siguenos",
+          "pulso": true,
+          "tamano": 76,
+          "guardaEn": 0.15
+        },
+        {
+          "tipo": "cruce137",
+          "dur": 3.03,
+          "y": 920
+        }
+      ]
+    }
+  ]
+}

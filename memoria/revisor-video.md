@@ -169,3 +169,4 @@
 - [135] Gancho con retrato: mira portada.png (suele tapar más boca que el vídeo) + tira de 4 frames; 13 BORDE con foto completa = falsos. comprobar + hoja fps=1/2 6x6 + 2 tiras bastan; aprobado con 9. (135, 2026-12-31)
 - [136] Sellos SVG con ancho por número de letras: amplía siempre un recorte (el texto desborda la caja y comprobar no lo ve); compara el lado de cada bando entre modos del hemiciclo. (136, 2027-01-01)
 - [136 v2] Vuelta de sello/hemiciclo/cola: comprobar + ffprobe/loudnorm + 1 hoja 4x3 de momentos tocados bastan (3 llamadas); el SSIM < 0,985 no detecta cambios de sello. Aprobado con 10. (136, 2027-01-01)
+- [137] Iconos reutilizados en el cierre sobre fondo mostaza: sus partes mostaza desaparecen (mira el fotograma del cierre). BORDE por foto completa y línea de corte = falso; comprobar + 2 hojas 6x4 + frame 0 + .tsx bastan; aprobado con 9. (137, 2027-01-02)

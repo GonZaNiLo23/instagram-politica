@@ -166,3 +166,4 @@
 - [nube, 2027-01-01] Rutina claude.ai: red igual (403). checkout -B main origin/main + curl boe.es + cola + registro bastó; informe y salida sin subagentes. 02-01 para produccion.yml.
 - 2027-01-01 produccion.yml: 136 en ~35 min (buscador con vigencia de 135→guion→literales con python→vídeo v1 CAMBIOS por sellos fuera de caja→v2 10/10). Encargos en primer plano (run_in_background:false) evitan esperas.
 - 2027-01-01: si ya hay informe del día y hoy+mañana están en cola, basta comprobar release, vetos y vigencia; sin subagentes.
+- 2027-01-02 produccion.yml: 137 en ~35 min (buscador con vigencia de 136→guion→6 literales con python leyendo Quitar/Poner del informe→vídeo v1 9/10 a la primera con las reglas en el encargo).
